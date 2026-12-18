@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>اختبار صوت الحِداء</title>
+<style>body{font-family:system-ui;background:#10101a;color:#fff;padding:24px;max-width:640px;margin:auto}button{padding:14px 20px;border:0;border-radius:14px;background:#8270e8;color:white;font-size:17px}p{line-height:1.7}audio{width:100%;margin-top:18px}#status{white-space:pre-wrap;margin-top:18px;color:#c9c3ff}</style></head>
+<body><h2>اختبار الصوت العربي — الحِداء</h2><p>سيُرسل هذا الاختبار جملة قصيرة إلى Worker، ثم يشغّل الصوت الناتج إذا نجح الطلب.</p>
+<button id="go">توليد الصوت الآن</button><div id="status"></div><audio id="player" controls></audio>
+<script>
+const button=document.getElementById('go'), status=document.getElementById('status'), player=document.getElementById('player');
+button.addEventListener('click',async()=>{
+ button.disabled=true; status.textContent='جارٍ الاتصال بخدمة الصوت…'; player.removeAttribute('src');
+ try{
+  const r=await fetch('https://alhidaa-audio.salehmedlemin125.workers.dev/speech',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({language:'ar',speed:1.05,text:'هذه تجربة صوتية لخدمة الحِداء. نختبر الآن اتصال الموقع بمحرك تحويل النص إلى كلام.'})});
+  const data=await r.json();
+  if(!r.ok) throw new Error(data.detail||data.error||('HTTP '+r.status));
+  if(!data.audio_url) throw new Error('لم يصل رابط الملف الصوتي من الخدمة.');
+  player.src=data.audio_url; status.textContent='نجح توليد الصوت. اضغط تشغيل للاستماع.';
+  await player.play().catch(()=>{});
+ }catch(e){status.textContent='فشل الاختبار: '+e.message;}
+ finally{button.disabled=false;}
+});
+</script></body></html>
