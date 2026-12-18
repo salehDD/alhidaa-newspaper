@@ -1,0 +1,4 @@
+name = "alhidaa-audio"
+main = "audio-worker/src/index.js"
+compatibility_date = "2026-12-18"
+workers_dev = true
