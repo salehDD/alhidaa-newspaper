@@ -113,6 +113,51 @@ body.day .intro p{color:#555777}
 @media(max-width:680px){.intro-panel{min-height:225px;margin-top:20px;padding:31px 12px 40px;border-radius:28px}.intro h2{font-size:clamp(49px,12.6vw,66px);line-height:1.42;letter-spacing:-.8px;margin:13px 0}.intro .over{font-size:9px;letter-spacing:2.5px}.intro p{font-size:11px}}
 @media(prefers-reduced-motion:reduce){.intro-panel:before,.intro .over,.intro h2 .word,.intro p{animation:none!important;opacity:1!important;transform:none!important;filter:none!important}}
 
+
+/* 2026 LIQUID GLASS SYSTEM — navigation glass, content clarity, adaptive light */
+:root{--lg-blur:30px;--lg-sat:185%;--lg-edge:rgba(255,255,255,.46);--lg-glow:rgba(151,139,255,.26);--lg-shadow:0 22px 65px rgba(0,0,0,.28)}
+html{scroll-behavior:smooth;scroll-padding-top:92px}
+body{isolation:isolate}
+.top{position:relative}
+.head{position:relative}
+.nav{position:sticky;top:10px;z-index:30;margin:0 auto 8px;isolation:isolate;background:linear-gradient(120deg,rgba(255,255,255,.23),rgba(255,255,255,.075) 55%,rgba(130,145,255,.13));border:1px solid var(--lg-edge);backdrop-filter:blur(var(--lg-blur)) saturate(var(--lg-sat));-webkit-backdrop-filter:blur(var(--lg-blur)) saturate(var(--lg-sat));box-shadow:0 16px 42px rgba(0,0,0,.2),inset 0 1px 0 rgba(255,255,255,.72),inset 0 -1px 0 rgba(255,255,255,.12);transition:background .35s,border-color .35s,box-shadow .35s,transform .35s}
+.nav:before{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;background:linear-gradient(105deg,rgba(255,255,255,.18),transparent 30%,transparent 68%,rgba(166,157,255,.13));opacity:.85}
+.nav a{position:relative;z-index:1}
+body.scrolled .nav{background:linear-gradient(120deg,rgba(21,21,48,.82),rgba(30,36,78,.68));box-shadow:0 18px 48px rgba(0,0,0,.34),inset 0 1px 0 rgba(255,255,255,.42)}
+body.day .nav{background:linear-gradient(120deg,rgba(255,255,255,.82),rgba(255,255,255,.58),rgba(214,215,255,.58));border-color:rgba(91,91,150,.28);box-shadow:0 16px 42px rgba(65,70,130,.13),inset 0 1px 0 #fff}
+body.day.scrolled .nav{background:rgba(248,248,255,.88)}
+/* Large glass headline with a soft refractive rim and luminous lower lip */
+.intro-panel{border:1px solid rgba(255,255,255,.56);background:linear-gradient(142deg,rgba(255,255,255,.25),rgba(255,255,255,.075) 48%,rgba(111,119,230,.19));backdrop-filter:blur(38px) saturate(205%);-webkit-backdrop-filter:blur(38px) saturate(205%);box-shadow:0 30px 90px rgba(0,0,0,.34),inset 0 1.5px 0 rgba(255,255,255,.82),inset 0 -2px 0 rgba(255,255,255,.18),inset 0 -32px 62px rgba(151,143,255,.14),0 0 55px rgba(120,112,240,.12)}
+.intro-panel:after{height:94px;bottom:-28px;filter:blur(27px);background:linear-gradient(90deg,transparent,rgba(143,132,255,.42),rgba(189,207,255,.56),rgba(143,132,255,.42),transparent)}
+.intro h2{letter-spacing:-1.1px}
+.intro h2 .word{text-shadow:0 2px 28px rgba(170,162,255,.26)}
+/* Cards remain the editorial content layer; glass is concentrated in their controls and lower caption surface */
+.card{border:1px solid rgba(255,255,255,.72);box-shadow:0 38px 100px rgba(0,0,0,.56),inset 0 1px 0 rgba(255,255,255,.92),0 0 0 1px rgba(151,143,255,.12);transition:transform .88s cubic-bezier(.16,1,.3,1),opacity .62s ease,filter .62s ease,box-shadow .62s ease}
+.card:before{background:radial-gradient(circle at var(--light-x,50%) var(--light-y,25%),rgba(255,255,255,.26),transparent 39%),linear-gradient(135deg,rgba(255,255,255,.12),transparent 42%);border:1px solid rgba(255,255,255,.68);box-shadow:inset 0 1px 0 rgba(255,255,255,.9),inset 0 0 42px rgba(255,255,255,.045);opacity:.95}
+.card:after{background:linear-gradient(0deg,rgba(5,7,22,.56),rgba(5,7,22,.12) 48%,transparent 78%)}
+.card.is-active{box-shadow:0 44px 115px rgba(0,0,0,.62),0 0 55px rgba(125,115,255,.19),inset 0 1px 0 rgba(255,255,255,.92)}
+.copy{background:linear-gradient(180deg,rgba(12,14,35,.04),rgba(9,11,29,.56) 18%,rgba(8,10,27,.86));border-top:1px solid rgba(255,255,255,.28);backdrop-filter:blur(22px) saturate(155%);-webkit-backdrop-filter:blur(22px) saturate(155%);box-shadow:inset 0 1px 0 rgba(255,255,255,.18),0 -14px 42px rgba(5,7,22,.16)}
+.pill{backdrop-filter:blur(22px) saturate(190%);-webkit-backdrop-filter:blur(22px) saturate(190%);border-color:rgba(255,255,255,.68)}
+.arrow,.actions .btn,.read{backdrop-filter:blur(26px) saturate(190%);-webkit-backdrop-filter:blur(26px) saturate(190%);transform:translateZ(0)}
+.arrow:focus-visible,.btn:focus-visible,.read:focus-visible,.nav a:focus-visible{outline:2px solid #b9b0ff;outline-offset:4px}
+.story{background:linear-gradient(135deg,rgba(255,255,255,.18),rgba(255,255,255,.065) 58%,rgba(121,116,220,.12));border:1px solid rgba(255,255,255,.42);box-shadow:0 24px 70px rgba(0,0,0,.25),inset 0 1px 0 rgba(255,255,255,.66)}
+.story:before{content:"";position:absolute;pointer-events:none}
+.story{position:relative;overflow:hidden;backdrop-filter:blur(24px) saturate(160%);-webkit-backdrop-filter:blur(24px) saturate(160%)}
+.story .read{border-radius:999px}
+body.day .intro-panel{background:linear-gradient(142deg,rgba(255,255,255,.92),rgba(255,255,255,.68) 48%,rgba(204,202,255,.65));border-color:rgba(92,91,151,.35);box-shadow:0 30px 80px rgba(73,78,145,.17),inset 0 1px 0 #fff,inset 0 -30px 60px rgba(128,119,220,.15)}
+body.day .card{border-color:rgba(255,255,255,.9);box-shadow:0 34px 85px rgba(47,51,100,.25),inset 0 1px 0 #fff}
+body.day .copy{background:linear-gradient(180deg,rgba(20,23,55,.02),rgba(20,23,55,.54) 22%,rgba(13,16,43,.86));border-color:rgba(255,255,255,.4)}
+body.day .story{background:linear-gradient(135deg,rgba(255,255,255,.9),rgba(255,255,255,.64),rgba(213,212,255,.64));border-color:rgba(91,91,150,.3);box-shadow:0 24px 65px rgba(65,70,130,.14),inset 0 1px 0 #fff}
+body.day.scrolled .nav a{color:#45456f}
+body.day.scrolled .nav a:first-child,body.day.scrolled .nav a:hover{background:rgba(112,103,204,.16);color:#282653}
+/* Gentle, sequenced arrival: content settles into place instead of flashing in */
+@keyframes settleIn{0%{opacity:0;transform:translateY(18px) scale(.985);filter:blur(7px)}70%{opacity:1;filter:blur(0)}100%{opacity:1;transform:translateY(0) scale(1);filter:blur(0)}}
+body.is-ready .head,body.is-ready .nav,body.is-ready .kicker,body.is-ready .intro-panel,body.is-ready .controls,body.is-ready .hint,body.is-ready .story,body.is-ready .foot{animation:settleIn .85s cubic-bezier(.16,1,.3,1) both}
+body.is-ready .nav{animation-delay:.08s}body.is-ready .kicker{animation-delay:.16s}body.is-ready .intro-panel{animation-delay:.23s}body.is-ready .controls{animation-delay:.35s}body.is-ready .hint{animation-delay:.4s}body.is-ready .story{animation-delay:.48s}body.is-ready .foot{animation-delay:.56s}
+@media(max-width:680px){.nav{top:7px;border-radius:19px}.nav a{padding:10px 14px}.intro-panel{backdrop-filter:blur(30px) saturate(190%);-webkit-backdrop-filter:blur(30px) saturate(190%)}.copy{backdrop-filter:blur(18px) saturate(150%);-webkit-backdrop-filter:blur(18px) saturate(150%)}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}body.is-ready .head,body.is-ready .nav,body.is-ready .kicker,body.is-ready .intro-panel,body.is-ready .controls,body.is-ready .hint,body.is-ready .story,body.is-ready .foot{animation:none!important;opacity:1!important;transform:none!important;filter:none!important}}
+@media(prefers-reduced-transparency:reduce){.nav,.intro-panel,.copy,.story,.arrow,.actions .btn{backdrop-filter:none!important;-webkit-backdrop-filter:none!important;background:rgba(25,27,57,.96)!important}body.day .nav,body.day .intro-panel,body.day .story{background:rgba(250,250,255,.97)!important}}
+
 </style></head>
 <body><main class="wrap">
 <div class="top"><span id="date">صحافة واضحة · معرفة أعمق</span><span>ALHIDAA / DIGITAL</span></div>
@@ -141,5 +186,5 @@ document.addEventListener("keydown",e=>{if(e.key==="ArrowRight")move(-1);if(e.ke
 document.getElementById("language").onclick=()=>{lang=lang==="ar"?"fr":"ar";document.documentElement.lang=lang;document.documentElement.dir=lang==="ar"?"rtl":"ltr";document.querySelectorAll("[data-ar]").forEach(e=>e.textContent=e.dataset[lang]||e.dataset.ar);document.getElementById("language").textContent=lang==="ar"?"FR":"عربي";render();animateIntro()};
 document.getElementById("theme").onclick=()=>{document.body.classList.toggle("day");document.getElementById("theme").textContent=document.body.classList.contains("day")?"◑ نهاري":"◐ ليلي";document.querySelector('meta[name="theme-color"]').content=document.body.classList.contains("day")?"#e2e4ff":"#090a18"};
 if("serviceWorker" in navigator && location.protocol.startsWith("http"))window.addEventListener("load",()=>navigator.serviceWorker.register("./sw.js").catch(()=>{}));
-render();animateIntro();
+render();animateIntro();requestAnimationFrame(()=>requestAnimationFrame(()=>document.body.classList.add("is-ready")));window.addEventListener("scroll",()=>document.body.classList.toggle("scrolled",window.scrollY>24),{passive:true});stage.addEventListener("pointermove",e=>{const r=e.target.closest(".card");if(!r)return;const b=r.getBoundingClientRect();r.style.setProperty("--light-x",((e.clientX-b.left)/b.width*100)+"%");r.style.setProperty("--light-y",((e.clientY-b.top)/b.height*100)+"%")},{passive:true});
 </script></body></html>
