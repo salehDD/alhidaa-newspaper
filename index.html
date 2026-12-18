@@ -345,7 +345,31 @@ body.day .top,body.day .kicker,body.day .hint{color:#424366}body.day .intro .her
 body.day .story-rating{border-color:#7778a944}body.day .story-rating>span{color:#242148}body.day .story-rating small{color:#555577}
 .weekly-block{margin:8px 0 24px}.weekly-title{display:flex;justify-content:space-between;align-items:baseline;gap:10px;margin-bottom:14px;font-weight:750;font-size:20px}.weekly-title small{font-size:11px;color:var(--muted);font-weight:400}.weekly-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}.weekly-card{display:flex;flex-direction:column;gap:9px;min-width:0;text-align:start;padding:11px;border-radius:20px;border:1px solid #ffffff55;background:#ffffff12;color:var(--fg);cursor:pointer;box-shadow:inset 0 1px 0 #ffffff55;transition:transform .2s}.weekly-card:hover{transform:translateY(-3px)}.weekly-card img{width:100%;aspect-ratio:16/10;object-fit:cover;border-radius:13px;background:#7773}.weekly-card strong{font-size:13px;line-height:1.6}.weekly-label{font-size:11px;font-weight:700;color:#c4baff}.weekly-card small{font-size:10px;color:var(--muted)}body.day .weekly-card{background:linear-gradient(145deg,#fff,#eceeff);border-color:#7778a955;color:#222047}body.day .weekly-label{color:#50459d}body.day .weekly-card small,body.day .weekly-title small{color:#555577}.weekly-note{font-size:10px;color:var(--muted);line-height:1.7;margin-top:10px}
 @media(max-width:680px){.weekly-grid{grid-template-columns:1fr;gap:9px}.weekly-card{display:grid;grid-template-columns:112px 1fr;grid-template-rows:auto 1fr;align-items:center;column-gap:12px}.weekly-card .weekly-label{grid-column:1/-1}.weekly-card img{grid-row:2;grid-column:1;aspect-ratio:1}.weekly-card strong,.weekly-card small{grid-column:2}.weekly-title{font-size:18px}}
- .brand-motto{display:block;margin-top:5px;font-size:10px;line-height:1.7;font-weight:400;letter-spacing:0;color:#d8d3ffb8;max-width:440px}body.day .brand-motto{color:#5d5a82}@media(max-width:680px){.brand-motto{font-size:9px;max-width:245px;line-height:1.55}}</style></head>
+ .brand-motto{display:block;margin-top:5px;font-size:10px;line-height:1.7;font-weight:400;letter-spacing:0;color:#d8d3ffb8;max-width:440px}body.day .brand-motto{color:#5d5a82}@media(max-width:680px){.brand-motto{font-size:9px;max-width:245px;line-height:1.55}}
+/* Editorial typography — calm, native-feeling Arabic and French */
+.copy h3{
+  font-family:-apple-system,BlinkMacSystemFont,"SF Pro Display","Geeza Pro","IBM Plex Sans Arabic",sans-serif;
+  font-size:clamp(25px,3.15vw,36px);
+  font-weight:600;
+  line-height:1.52;
+  letter-spacing:0;
+  text-wrap:pretty;
+  -webkit-font-smoothing:antialiased;
+  text-shadow:0 2px 14px rgba(0,0,0,.34);
+}
+html[lang="fr"] .copy h3{
+  font-family:-apple-system,BlinkMacSystemFont,"SF Pro Display","Helvetica Neue",Arial,sans-serif;
+  font-size:clamp(24px,3vw,34px);
+  font-weight:650;
+  line-height:1.28;
+  letter-spacing:-.45px;
+}
+@media(max-width:680px){
+  .copy h3{font-size:25px;line-height:1.5;font-weight:600}
+  html[lang="fr"] .copy h3{font-size:24px;line-height:1.3;letter-spacing:-.35px}
+}
+
+</style></head>
 <body><main class="wrap">
 <div class="top"><span id="date">صحافة واضحة · معرفة أعمق</span><span>ALHIDAA / DIGITAL</span></div>
 <header class="head glass masthead"><a class="identity" href="./"><span class="mark">ح</span><span><h1 class="name">الحِداء</h1><span class="tag" data-ar="صحافة واضحة. معرفة أعمق." data-fr="Une information claire. Une lecture approfondie.">صحافة واضحة. معرفة أعمق.</span><span class="brand-motto" data-ar="الحِداء… صوتٌ يُسمع، لا لأنه الأعلى، بل لأنه الأجدر بالإنصات." data-fr="Al-Hidaa… une voix que l’on écoute, non parce qu’elle est la plus forte, mais parce qu’elle mérite d’être entendue.">الحِداء… صوتٌ يُسمع، لا لأنه الأعلى، بل لأنه الأجدر بالإنصات.</span></span></a><div class="actions"><button class="btn" id="language">FR</button><button class="btn" id="theme">◐ ليلي</button></div></header>
@@ -372,7 +396,7 @@ const stories=[
 
 let active=0,lang="ar",activeFilter="all";const stage=document.getElementById("stage"),allStories=stories.slice();
 stories[0].section="sports";stories[1].section="mauritania";stories[2].section="politics";stories[3].section="world";
-function openArticle(s){location.href="./article.html?lang="+lang+"&story="+encodeURIComponent(JSON.stringify(s))}
+function openArticle(s){try{sessionStorage.setItem("alhidaa_current_story",JSON.stringify(s))}catch(e){}location.href="./article.html?lang="+lang+"&story="+encodeURIComponent(s.title)}
 function filteredStories(){return activeFilter==="all"?allStories:allStories.filter(s=>s.section===activeFilter)}
 
 const voteStore="alhidaa_votes_v1",visitStore="alhidaa_weekly_visits_v1";
