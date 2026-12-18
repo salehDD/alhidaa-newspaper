@@ -158,6 +158,82 @@ body.is-ready .nav{animation-delay:.08s}body.is-ready .kicker{animation-delay:.1
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}body.is-ready .head,body.is-ready .nav,body.is-ready .kicker,body.is-ready .intro-panel,body.is-ready .controls,body.is-ready .hint,body.is-ready .story,body.is-ready .foot{animation:none!important;opacity:1!important;transform:none!important;filter:none!important}}
 @media(prefers-reduced-transparency:reduce){.nav,.intro-panel,.copy,.story,.arrow,.actions .btn{backdrop-filter:none!important;-webkit-backdrop-filter:none!important;background:rgba(25,27,57,.96)!important}body.day .nav,body.day .intro-panel,body.day .story{background:rgba(250,250,255,.97)!important}}
 
+
+/* ALHIDAA — VISIBLE LIQUID GLASS PASS (v3) */
+:root{--lg-violet:#9b8cff;--lg-blue:#78a4ff;--lg-rim:rgba(255,255,255,.72)}
+body{background-image:radial-gradient(ellipse at 16% 9%,rgba(112,91,230,.34),transparent 33%),radial-gradient(ellipse at 86% 20%,rgba(61,116,225,.30),transparent 34%),radial-gradient(ellipse at 50% 78%,rgba(100,73,195,.2),transparent 45%),linear-gradient(145deg,#070817 0%,#11132c 48%,#080a19 100%)}
+.top{height:42px;letter-spacing:.07em}
+.masthead{min-height:126px;margin:18px 0 15px;padding:25px 30px;border-radius:34px;background:linear-gradient(118deg,rgba(255,255,255,.27),rgba(255,255,255,.075) 48%,rgba(111,128,255,.2));border:1px solid rgba(255,255,255,.68);backdrop-filter:blur(34px) saturate(210%);-webkit-backdrop-filter:blur(34px) saturate(210%);box-shadow:0 30px 85px rgba(0,0,0,.38),inset 0 1.5px 0 rgba(255,255,255,.9),inset 0 -1px 0 rgba(255,255,255,.2),0 0 42px rgba(129,117,255,.13)}
+.masthead:after{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;background:linear-gradient(105deg,rgba(255,255,255,.19),transparent 34%,transparent 70%,rgba(150,164,255,.16))}
+.identity,.actions{position:relative;z-index:1}
+.name{font-size:clamp(68px,8vw,94px);letter-spacing:-2.5px;line-height:1;background:linear-gradient(105deg,#fff 8%,#ded9ff 48%,#a8c6ff 92%);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 8px 24px rgba(143,132,255,.38))}
+.mark{width:78px;height:78px;border-radius:26px;background:linear-gradient(145deg,rgba(192,180,255,.98),rgba(99,119,226,.96) 58%,rgba(52,74,155,.98));box-shadow:0 16px 40px rgba(105,94,220,.5),inset 0 1px 0 rgba(255,255,255,.95),inset 0 -8px 18px rgba(26,36,100,.22)}
+.actions .btn{min-height:46px;padding:11px 19px;border:1px solid rgba(255,255,255,.72);background:linear-gradient(145deg,rgba(255,255,255,.29),rgba(255,255,255,.075));box-shadow:0 10px 28px rgba(0,0,0,.24),inset 0 1px 0 rgba(255,255,255,.88);backdrop-filter:blur(28px) saturate(210%);-webkit-backdrop-filter:blur(28px) saturate(210%);font-size:13px}
+.nav{position:sticky;top:10px;z-index:40;min-height:58px;margin:0 auto 12px;padding:8px;border:1px solid rgba(255,255,255,.7);border-radius:23px;background:linear-gradient(120deg,rgba(255,255,255,.28),rgba(255,255,255,.09) 56%,rgba(117,137,255,.2));backdrop-filter:blur(32px) saturate(220%);-webkit-backdrop-filter:blur(32px) saturate(220%);box-shadow:0 18px 48px rgba(0,0,0,.3),inset 0 1px 0 rgba(255,255,255,.88),inset 0 -1px 0 rgba(255,255,255,.15)}
+.nav a{border-radius:16px;padding:12px 19px;transition:background .28s,transform .28s,color .28s}
+.nav a:first-child,.nav a:hover{background:linear-gradient(135deg,rgba(177,164,255,.45),rgba(102,139,255,.27));box-shadow:inset 0 1px 0 rgba(255,255,255,.65),0 5px 18px rgba(90,78,190,.2)}
+body.scrolled .nav{background:rgba(19,20,48,.88);box-shadow:0 20px 55px rgba(0,0,0,.43),inset 0 1px 0 rgba(255,255,255,.64)}
+.intro-panel{max-width:1040px;min-height:300px;margin:30px auto 10px;padding:46px 24px 58px;border-radius:40px;border:1px solid rgba(255,255,255,.72);background:linear-gradient(140deg,rgba(255,255,255,.29),rgba(255,255,255,.075) 45%,rgba(106,120,255,.2));backdrop-filter:blur(42px) saturate(220%);-webkit-backdrop-filter:blur(42px) saturate(220%);box-shadow:0 36px 100px rgba(0,0,0,.42),inset 0 1.5px 0 rgba(255,255,255,.95),inset 0 -3px 0 rgba(255,255,255,.23),inset 0 -38px 75px rgba(153,143,255,.2),0 0 75px rgba(122,110,255,.2)}
+.intro-panel:before{content:"";position:absolute;inset:-30% -10% 4%;z-index:-1;background:radial-gradient(ellipse at 50% 72%,rgba(165,153,255,.44),transparent 54%),radial-gradient(circle at 13% 28%,rgba(255,255,255,.5) 0 1px,transparent 2px),radial-gradient(circle at 82% 32%,rgba(255,255,255,.58) 0 1.5px,transparent 2.5px),radial-gradient(circle at 73% 82%,rgba(151,181,255,.55) 0 2px,transparent 3px);filter:blur(1px);animation:glassFloat 8s ease-in-out infinite alternate}
+.intro-panel:after{content:"";position:absolute;inset:auto 5% -25px;height:100px;border-radius:50%;background:linear-gradient(90deg,transparent,rgba(146,133,255,.65),rgba(185,211,255,.75),rgba(146,133,255,.65),transparent);filter:blur(28px);pointer-events:none}
+@keyframes glassFloat{from{transform:translate3d(-1.5%,0,0) scale(1)}to{transform:translate3d(1.5%,-2%,0) scale(1.06)}}
+.intro .over{font-size:12px;letter-spacing:5px;color:#d7d0ff;text-shadow:0 0 25px rgba(172,158,255,.9)}
+.intro h2{font-size:clamp(68px,9vw,112px);line-height:1.35;letter-spacing:-1.7px;margin:14px 0 15px;filter:drop-shadow(0 8px 28px rgba(143,132,255,.42))}
+.intro h2 .word{ text-shadow:0 0 26px rgba(193,184,255,.32)}
+.intro p{font-size:15px;color:#e5e2ff}
+.stage{height:690px;perspective:1800px;overflow:visible;margin-top:2px}
+.stage:before{bottom:42px;height:200px;background:radial-gradient(ellipse,rgba(143,127,255,.65),rgba(83,116,228,.23) 42%,transparent 73%);filter:blur(38px)}
+.card{width:min(720px,80vw);height:490px;border-radius:36px;border:1px solid rgba(255,255,255,.78);background:rgba(255,255,255,.1);box-shadow:0 42px 115px rgba(0,0,0,.62),inset 0 1.5px 0 rgba(255,255,255,.95),0 0 0 1px rgba(160,149,255,.2);transition:transform .95s cubic-bezier(.18,.92,.22,1),opacity .55s ease,filter .55s ease,box-shadow .55s ease;will-change:transform}
+.card.is-active{box-shadow:0 48px 130px rgba(0,0,0,.68),0 0 70px rgba(137,124,255,.34),inset 0 1.5px 0 rgba(255,255,255,.98)}
+.card:before{border:1px solid rgba(255,255,255,.82);box-shadow:inset 0 1.5px 0 rgba(255,255,255,.98),inset 0 0 55px rgba(255,255,255,.09)}
+.card>img{filter:saturate(1.17) contrast(1.06);transition:transform 1.35s cubic-bezier(.16,1,.3,1)}
+.card.is-active>img{transform:scale(1.035)}
+.card:after{background:linear-gradient(0deg,rgba(5,7,22,.96) 0%,rgba(5,7,22,.83) 34%,rgba(5,7,22,.17) 72%,transparent 100%)}
+.copy{padding:34px 38px 30px;background:linear-gradient(180deg,rgba(8,10,28,.02),rgba(9,11,32,.42) 12%,rgba(7,9,27,.84) 100%);border-top:1px solid rgba(255,255,255,.42);backdrop-filter:blur(25px) saturate(175%);-webkit-backdrop-filter:blur(25px) saturate(175%);box-shadow:0 -18px 55px rgba(5,7,22,.28),inset 0 1px 0 rgba(255,255,255,.28)}
+.pill{padding:9px 16px;border:1px solid rgba(255,255,255,.82);background:linear-gradient(120deg,rgba(146,128,255,.76),rgba(74,112,211,.72));box-shadow:0 8px 25px rgba(26,23,80,.32),inset 0 1px 0 rgba(255,255,255,.8);font-size:12px}
+.copy h3{font-size:clamp(30px,3.8vw,43px);line-height:1.48;margin:13px 0 8px;text-shadow:0 4px 25px rgba(0,0,0,.75)}
+.copy p{font-size:15px;line-height:1.95;color:#f5f3ff;text-shadow:0 2px 12px rgba(0,0,0,.65)}
+.meta{font-size:12px;color:#dedaff;margin-top:17px}
+.reflection{top:calc(50% + 250px);height:145px;opacity:.25;filter:blur(2px)}
+.controls{width:max-content;max-width:calc(100% - 28px);min-height:76px;margin:0 auto 0;padding:10px 15px;gap:25px;border:1px solid rgba(255,255,255,.68);border-radius:28px;background:linear-gradient(120deg,rgba(255,255,255,.25),rgba(255,255,255,.075),rgba(113,130,255,.17));backdrop-filter:blur(32px) saturate(210%);-webkit-backdrop-filter:blur(32px) saturate(210%);box-shadow:0 20px 55px rgba(0,0,0,.35),inset 0 1px 0 rgba(255,255,255,.88),inset 0 -1px 0 rgba(255,255,255,.16)}
+.arrow{width:54px;height:54px;border:1px solid rgba(255,255,255,.8);background:linear-gradient(145deg,rgba(255,255,255,.36),rgba(255,255,255,.08));box-shadow:0 9px 24px rgba(0,0,0,.25),inset 0 1px 0 rgba(255,255,255,.95);transition:transform .35s cubic-bezier(.18,.92,.22,1),box-shadow .3s,background .3s}
+.arrow:active{transform:scale(.88)}
+.count{font-size:14px;letter-spacing:2px;padding:12px 18px;background:rgba(13,15,42,.35);border:1px solid rgba(255,255,255,.3);border-radius:18px;box-shadow:inset 0 1px 0 rgba(255,255,255,.25)}
+.story{background:linear-gradient(135deg,rgba(255,255,255,.16),rgba(255,255,255,.055) 58%,rgba(117,110,220,.13));border:1px solid rgba(255,255,255,.52);box-shadow:0 28px 80px rgba(0,0,0,.32),inset 0 1px 0 rgba(255,255,255,.72)}
+.story h3{font-size:clamp(27px,3.4vw,38px)}
+.read{padding:14px 21px;border-radius:18px;box-shadow:0 13px 34px rgba(78,67,191,.38),inset 0 1px 0 rgba(255,255,255,.8)}
+body.day .masthead,body.day .nav,body.day .intro-panel,body.day .controls,body.day .story{background:linear-gradient(125deg,rgba(255,255,255,.92),rgba(255,255,255,.64),rgba(207,207,255,.68));border-color:rgba(92,91,151,.38);box-shadow:0 26px 75px rgba(68,73,139,.18),inset 0 1px 0 #fff}
+body.day .name,body.day .intro h2{background:linear-gradient(100deg,#25204f,#5549b3 52%,#315da9);-webkit-background-clip:text;background-clip:text;color:transparent}
+body.day .intro p,body.day .tag{color:#45466e}
+body.day .intro .over{color:#5549a7}
+body.day .actions .btn,body.day .arrow{color:#302e60;background:linear-gradient(145deg,rgba(255,255,255,.96),rgba(228,229,255,.74));border-color:rgba(95,92,157,.38)}
+@media(max-width:680px){
+ .masthead{min-height:96px;margin:12px 0 10px;padding:16px 14px;border-radius:26px}
+ .mark{width:56px;height:56px;border-radius:18px;font-size:35px}
+ .name{font-size:clamp(55px,14vw,70px);letter-spacing:-1px}
+ .actions .btn{min-height:42px;padding:8px 11px;font-size:11px}
+ .nav{top:6px;min-height:51px;padding:6px;border-radius:19px}
+ .nav a{padding:10px 13px;font-size:12px}
+ .intro-panel{min-height:230px;margin:20px auto 7px;padding:31px 12px 42px;border-radius:28px}
+ .intro .over{font-size:9px;letter-spacing:3px}
+ .intro h2{font-size:clamp(48px,12.4vw,66px);line-height:1.42;letter-spacing:-.8px;margin:13px 0}
+ .intro p{font-size:11px}
+ .stage{height:555px;perspective:1250px}
+ .card{width:88vw;height:390px;border-radius:27px}
+ .copy{padding:24px 21px 22px}
+ .copy h3{font-size:27px;line-height:1.48}
+ .copy p{font-size:12px;line-height:1.85}
+ .pill{font-size:11px;padding:7px 12px}
+ .meta{font-size:10px}
+ .reflection{width:88vw;top:calc(50% + 200px);height:110px}
+ .controls{min-height:66px;padding:8px 11px;gap:17px;border-radius:23px}
+ .arrow{width:47px;height:47px}
+ .count{font-size:12px;padding:10px 12px}
+ .story{padding:23px 20px}
+}
+@media(prefers-reduced-motion:reduce){.intro-panel:before{animation:none!important}.card,.card>img,.arrow{transition:none!important}}
+@media(prefers-reduced-transparency:reduce){.masthead,.nav,.intro-panel,.actions .btn,.controls,.arrow{backdrop-filter:none!important;-webkit-backdrop-filter:none!important;background:rgba(23,24,58,.97)!important}}
+
 </style></head>
 <body><main class="wrap">
 <div class="top"><span id="date">صحافة واضحة · معرفة أعمق</span><span>ALHIDAA / DIGITAL</span></div>
@@ -178,7 +254,7 @@ const stories=[
 {cat:"اقتصاد واستثمار",catFr:"Économie et investissement",title:"منتدى الأعمال الموريتاني التشيكي ضمن برنامج الزيارة",titleFr:"Un forum d’affaires mauritano-tchèque au programme de la visite",desc:"شكّل منتدى الأعمال محطة لبحث فرص التعاون الاقتصادي والاستثمار بين موريتانيا وجمهورية التشيك.",descFr:"Le forum d’affaires a permis d’examiner les possibilités de coopération économique et d’investissement entre la Mauritanie et la République tchèque.",date:"15 ديسمبر 2026"}];
 let active=0,lang="ar";const stage=document.getElementById("stage");
 function render(){stage.innerHTML="";stories.forEach((s,i)=>{let c=document.createElement("article");c.className="card glass";c.tabIndex=0;c.innerHTML='<img src="'+image+'" alt="صورة مرتبطة بالخبر من الوكالة الموريتانية للأنباء"><div class="copy"><span class="pill">'+(lang==="ar"?s.cat:s.catFr)+'</span><h3>'+(lang==="ar"?s.title:s.titleFr)+'</h3><p>'+(lang==="ar"?s.desc:s.descFr)+'</p><div class="meta">'+s.date+' · AMI</div></div><div class="reflection"><img src="'+image+'" alt=""></div>';c.onclick=()=>{active=i;update(true)};c.onkeydown=e=>{if(e.key==="Enter"){active=i;update(true)}};stage.appendChild(c)});update(false)}
-function update(haptic){let n=stories.length;[...stage.children].forEach((c,i)=>{let d=i-active;if(d>n/2)d-=n;if(d< -n/2)d+=n;let a=Math.abs(d);c.style.transform='translateX('+(d*265)+'px) translateZ('+(-a*95)+'px) rotateY('+(-d*31)+'deg) scale('+(a?Math.max(.68,1-a*.16):1)+')';c.style.opacity=a>1?0:a?0.72:1;c.style.filter=a?'brightness(.62) saturate(.7)':'none';c.style.zIndex=10-a;c.style.pointerEvents=a>1?'none':'auto';c.classList.toggle('is-active',i===active)});let s=stories[active];document.getElementById("count").textContent="0"+(active+1)+" / 0"+n;document.getElementById("detailTitle").textContent=lang==="ar"?s.title:s.titleFr;document.getElementById("detailText").textContent=lang==="ar"?s.desc:s.descFr;if(haptic&&navigator.vibrate){try{navigator.vibrate(12)}catch(e){}}}
+function update(haptic){let n=stories.length,shift=Math.min(440,Math.max(215,stage.clientWidth*.36));[...stage.children].forEach((c,i)=>{let d=i-active;if(d>n/2)d-=n;if(d< -n/2)d+=n;let a=Math.abs(d);c.style.transform='translateX('+(d*shift)+'px) translateZ('+(-a*95)+'px) rotateY('+(-d*31)+'deg) scale('+(a?Math.max(.68,1-a*.16):1)+')';c.style.opacity=a>1?0:a?0.72:1;c.style.filter=a?'brightness(.62) saturate(.7)':'none';c.style.zIndex=10-a;c.style.pointerEvents=a>1?'none':'auto';c.classList.toggle('is-active',i===active)});let s=stories[active];document.getElementById("count").textContent="0"+(active+1)+" / 0"+n;document.getElementById("detailTitle").textContent=lang==="ar"?s.title:s.titleFr;document.getElementById("detailText").textContent=lang==="ar"?s.desc:s.descFr;if(haptic&&navigator.vibrate){try{navigator.vibrate(12)}catch(e){}}}
 function move(d){active=(active+d+stories.length)%stories.length;update(true)}
 document.getElementById("next").onclick=()=>move(1);document.getElementById("prev").onclick=()=>move(-1);
 let sx=0,drag=false;stage.addEventListener("pointerdown",e=>{sx=e.clientX;drag=true;stage.setPointerCapture(e.pointerId)});stage.addEventListener("pointerup",e=>{if(!drag)return;let dx=e.clientX-sx;if(Math.abs(dx)>35)move(dx<0?1:-1);drag=false});stage.addEventListener("pointercancel",()=>drag=false);
