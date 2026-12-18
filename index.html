@@ -234,6 +234,37 @@ body.day .actions .btn,body.day .arrow{color:#302e60;background:linear-gradient(
 @media(prefers-reduced-motion:reduce){.intro-panel:before{animation:none!important}.card,.card>img,.arrow{transition:none!important}}
 @media(prefers-reduced-transparency:reduce){.masthead,.nav,.intro-panel,.actions .btn,.controls,.arrow{backdrop-filter:none!important;-webkit-backdrop-filter:none!important;background:rgba(23,24,58,.97)!important}}
 
+
+/* PERFORMANCE PASS: preserve the glass look without overloading mobile Safari */
+html{scroll-behavior:auto}
+body{background-attachment:scroll!important}
+body:before,body:after{display:none!important}
+.glass,.masthead,.nav,.intro-panel,.story,.controls,.arrow,.pill,.copy{
+  -webkit-backdrop-filter:blur(12px) saturate(135%)!important;
+  backdrop-filter:blur(12px) saturate(135%)!important;
+}
+.masthead,.intro-panel,.story,.nav,.controls{box-shadow:0 12px 32px rgba(0,0,0,.22),inset 0 1px 0 rgba(255,255,255,.5)!important}
+.stage{height:560px;overflow:hidden;contain:layout paint;perspective:1050px}
+.card{width:min(620px,78vw);height:410px;transition:transform .48s cubic-bezier(.2,.75,.25,1),opacity .32s ease;filter:none!important;box-shadow:0 22px 48px rgba(0,0,0,.38),inset 0 1px 0 rgba(255,255,255,.7)!important;backface-visibility:hidden}
+.card>img{transform:none!important;filter:none!important}
+.card:hover>img,.card.is-active>img{transform:none!important}
+.card:after{background:linear-gradient(0deg,rgba(5,7,22,.94),rgba(5,7,22,.55) 42%,transparent 88%)}
+.copy{backdrop-filter:none!important;-webkit-backdrop-filter:none!important;background:linear-gradient(180deg,transparent,rgba(7,9,27,.5) 20%,rgba(7,9,27,.9))!important}
+.reflection{display:none!important}
+.intro-panel:before,.intro-panel:after,.masthead:before,.masthead:after{animation:none!important;filter:none!important}
+.intro-panel:before{opacity:.5}
+.intro h2 .word{animation-duration:.48s!important}
+.controls{margin-top:8px}
+@media(max-width:680px){
+ .stage{height:455px;perspective:900px}
+ .card{width:84vw;height:335px;border-radius:24px}
+ .copy{padding:18px 19px}
+ .copy h3{font-size:22px;line-height:1.45}
+ .copy p{font-size:11px;line-height:1.7}
+ .controls{margin-top:4px}
+}
+@media(prefers-reduced-motion:reduce){.card{transition:none!important}.intro h2 .word{animation:none!important;opacity:1!important;transform:none!important;filter:none!important}}
+
 </style></head>
 <body><main class="wrap">
 <div class="top"><span id="date">صحافة واضحة · معرفة أعمق</span><span>ALHIDAA / DIGITAL</span></div>
@@ -254,13 +285,13 @@ const stories=[
 {cat:"اقتصاد واستثمار",catFr:"Économie et investissement",title:"منتدى الأعمال الموريتاني التشيكي ضمن برنامج الزيارة",titleFr:"Un forum d’affaires mauritano-tchèque au programme de la visite",desc:"شكّل منتدى الأعمال محطة لبحث فرص التعاون الاقتصادي والاستثمار بين موريتانيا وجمهورية التشيك.",descFr:"Le forum d’affaires a permis d’examiner les possibilités de coopération économique et d’investissement entre la Mauritanie et la République tchèque.",date:"15 ديسمبر 2026"}];
 let active=0,lang="ar";const stage=document.getElementById("stage");
 function render(){stage.innerHTML="";stories.forEach((s,i)=>{let c=document.createElement("article");c.className="card glass";c.tabIndex=0;c.innerHTML='<img src="'+image+'" alt="صورة مرتبطة بالخبر من الوكالة الموريتانية للأنباء"><div class="copy"><span class="pill">'+(lang==="ar"?s.cat:s.catFr)+'</span><h3>'+(lang==="ar"?s.title:s.titleFr)+'</h3><p>'+(lang==="ar"?s.desc:s.descFr)+'</p><div class="meta">'+s.date+' · AMI</div></div><div class="reflection"><img src="'+image+'" alt=""></div>';c.onclick=()=>{active=i;update(true)};c.onkeydown=e=>{if(e.key==="Enter"){active=i;update(true)}};stage.appendChild(c)});update(false)}
-function update(haptic){let n=stories.length,shift=Math.min(440,Math.max(215,stage.clientWidth*.36));[...stage.children].forEach((c,i)=>{let d=i-active;if(d>n/2)d-=n;if(d< -n/2)d+=n;let a=Math.abs(d);c.style.transform='translateX('+(d*shift)+'px) translateZ('+(-a*95)+'px) rotateY('+(-d*31)+'deg) scale('+(a?Math.max(.68,1-a*.16):1)+')';c.style.opacity=a>1?0:a?0.72:1;c.style.filter=a?'brightness(.62) saturate(.7)':'none';c.style.zIndex=10-a;c.style.pointerEvents=a>1?'none':'auto';c.classList.toggle('is-active',i===active)});let s=stories[active];document.getElementById("count").textContent="0"+(active+1)+" / 0"+n;document.getElementById("detailTitle").textContent=lang==="ar"?s.title:s.titleFr;document.getElementById("detailText").textContent=lang==="ar"?s.desc:s.descFr;if(haptic&&navigator.vibrate){try{navigator.vibrate(12)}catch(e){}}}
+function update(haptic){let n=stories.length,shift=Math.max(150,Math.min(260,stage.clientWidth*.43));[...stage.children].forEach((c,i)=>{let d=i-active;if(d>n/2)d-=n;if(d< -n/2)d+=n;let a=Math.abs(d);c.style.transform='translateX('+(d*shift)+'px) translateZ('+(-a*95)+'px) rotateY('+(-d*31)+'deg) scale('+(a?Math.max(.68,1-a*.16):1)+')';c.style.opacity=a>1?0:a?0.72:1;c.style.filter=a?'brightness(.62) saturate(.7)':'none';c.style.zIndex=10-a;c.style.pointerEvents=a>1?'none':'auto';c.classList.toggle('is-active',i===active)});let s=stories[active];document.getElementById("count").textContent="0"+(active+1)+" / 0"+n;document.getElementById("detailTitle").textContent=lang==="ar"?s.title:s.titleFr;document.getElementById("detailText").textContent=lang==="ar"?s.desc:s.descFr;if(haptic&&navigator.vibrate){try{navigator.vibrate(12)}catch(e){}}}
 function move(d){active=(active+d+stories.length)%stories.length;update(true)}
 document.getElementById("next").onclick=()=>move(1);document.getElementById("prev").onclick=()=>move(-1);
-let sx=0,drag=false;stage.addEventListener("pointerdown",e=>{sx=e.clientX;drag=true;stage.setPointerCapture(e.pointerId)});stage.addEventListener("pointerup",e=>{if(!drag)return;let dx=e.clientX-sx;if(Math.abs(dx)>35)move(dx<0?1:-1);drag=false});stage.addEventListener("pointercancel",()=>drag=false);
+let sx=0,sy=0,drag=false;stage.addEventListener("pointerdown",e=>{sx=e.clientX;sy=e.clientY;drag=true},{passive:true});stage.addEventListener("pointerup",e=>{if(!drag)return;let dx=e.clientX-sx,dy=e.clientY-sy;if(Math.abs(dx)>42&&Math.abs(dx)>Math.abs(dy)*1.25)move(dx<0?1:-1);drag=false},{passive:true});stage.addEventListener("pointercancel",()=>drag=false,{passive:true});
 document.addEventListener("keydown",e=>{if(e.key==="ArrowRight")move(-1);if(e.key==="ArrowLeft")move(1)});
 document.getElementById("language").onclick=()=>{lang=lang==="ar"?"fr":"ar";document.documentElement.lang=lang;document.documentElement.dir=lang==="ar"?"rtl":"ltr";document.querySelectorAll("[data-ar]").forEach(e=>e.textContent=e.dataset[lang]||e.dataset.ar);document.getElementById("language").textContent=lang==="ar"?"FR":"عربي";render();animateIntro()};
 document.getElementById("theme").onclick=()=>{document.body.classList.toggle("day");document.getElementById("theme").textContent=document.body.classList.contains("day")?"◑ نهاري":"◐ ليلي";document.querySelector('meta[name="theme-color"]').content=document.body.classList.contains("day")?"#e2e4ff":"#090a18"};
 if("serviceWorker" in navigator && location.protocol.startsWith("http"))window.addEventListener("load",()=>navigator.serviceWorker.register("./sw.js").catch(()=>{}));
-render();animateIntro();requestAnimationFrame(()=>requestAnimationFrame(()=>document.body.classList.add("is-ready")));window.addEventListener("scroll",()=>document.body.classList.toggle("scrolled",window.scrollY>24),{passive:true});stage.addEventListener("pointermove",e=>{const r=e.target.closest(".card");if(!r)return;const b=r.getBoundingClientRect();r.style.setProperty("--light-x",((e.clientX-b.left)/b.width*100)+"%");r.style.setProperty("--light-y",((e.clientY-b.top)/b.height*100)+"%")},{passive:true});
+render();animateIntro();requestAnimationFrame(()=>requestAnimationFrame(()=>document.body.classList.add("is-ready")));window.addEventListener("scroll",()=>document.body.classList.toggle("scrolled",window.scrollY>24),{passive:true});/* pointer-follow lighting disabled on the mobile performance profile */
 </script></body></html>
