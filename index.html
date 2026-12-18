@@ -428,7 +428,7 @@ const stories=[
 
 let active=0,lang="ar",activeFilter="all";const stage=document.getElementById("stage"),allStories=stories.slice();
 stories[0].section="sports";stories[1].section="mauritania";stories[2].section="politics";stories[3].section="world";
-function openArticle(s){try{sessionStorage.setItem("alhidaa_current_story",JSON.stringify(s))}catch(e){}location.href="./article.html?lang="+lang+"&story="+encodeURIComponent(s.title)}
+function openArticle(s){const payload=JSON.stringify(s);try{sessionStorage.setItem("alhidaa_current_story",payload)}catch(e){}location.href="./article.html?lang="+lang+"&story="+encodeURIComponent(payload)}
 function filteredStories(){return activeFilter==="all"?allStories:allStories.filter(s=>s.section===activeFilter)}
 
 const voteStore="alhidaa_votes_v1",visitStore="alhidaa_weekly_visits_v1";
