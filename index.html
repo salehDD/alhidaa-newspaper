@@ -19,13 +19,86 @@
 body.day .top,body.day .tag,body.day .nav a,body.day .kicker,body.day .intro p,body.day .hint,body.day .story p,body.day .foot{color:#555777}
 @media(max-width:680px){.wrap{width:calc(100% - 22px)}.head{padding:18px 0}.mark{width:46px;height:46px;border-radius:15px;font-size:29px}.name{font-size:40px}.tag{font-size:10px}.btn{padding:9px 11px}.intro h2{font-size:43px}.stage{height:500px}.card{width:84vw;height:355px}.copy{padding:20px}.copy h3{font-size:23px}.reflection{width:84vw;top:calc(50% + 182px)}.story{display:block;padding:20px}.story h3{font-size:22px}.read{display:inline-block;margin-top:17px}.foot{flex-direction:column}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
+
+/* ALHIDAA GLASS REFINEMENT */
+:root{--glass-edge:#ffffff55;--glass-violet:#8f83ff;--glass-blue:#526fe0}
+body{background-color:#080916;background-image:radial-gradient(ellipse at 13% 12%,#5545a955 0,transparent 34%),radial-gradient(ellipse at 88% 25%,#315bb955 0,transparent 34%),radial-gradient(ellipse at 50% 70%,#30266b66 0,transparent 48%),linear-gradient(145deg,#080916,#10142b 56%,#080916);background-attachment:fixed}
+body:before,body:after{content:"";position:fixed;z-index:-1;pointer-events:none;border-radius:50%;filter:blur(75px);opacity:.42}
+body:before{width:280px;height:280px;top:22%;left:-100px;background:#6c5bd9}
+body:after{width:340px;height:340px;right:-130px;bottom:8%;background:#315dbb}
+body.day{background-image:radial-gradient(ellipse at 12% 10%,#b9b0ff99,transparent 35%),radial-gradient(ellipse at 90% 22%,#a8c7ff99,transparent 35%),linear-gradient(145deg,#f8f8ff,#e5e8ff 55%,#d7dcfa)}
+.masthead{position:relative;margin:24px 0 17px;padding:24px 28px;border-radius:30px;overflow:hidden;isolation:isolate;background:linear-gradient(115deg,#ffffff24,#ffffff09 48%,#8e83ff24);border-color:#ffffff55;box-shadow:0 25px 80px #0005,inset 0 1px 0 #ffffffa8,inset 0 -1px 0 #ffffff12}
+.masthead:before{content:"";position:absolute;z-index:-1;width:360px;height:180px;right:18%;top:-130px;background:#a69aff88;filter:blur(65px);border-radius:50%}
+.masthead:after{content:"";position:absolute;z-index:-1;inset:0;background:linear-gradient(125deg,#ffffff12,transparent 38%,#7c8fff12);pointer-events:none}
+.name{font-size:clamp(62px,8vw,88px);letter-spacing:-2px;line-height:1.15;background:linear-gradient(110deg,#fff 12%,#d9d4ff 48%,#9eb8ff 85%);-webkit-background-clip:text;background-clip:text;color:transparent;text-shadow:none;filter:drop-shadow(0 8px 24px #8d83ff44)}
+.mark{width:72px;height:72px;border-radius:24px;font-size:45px;background:linear-gradient(145deg,#b7aaff,#647ce0 58%,#334b9c);box-shadow:0 14px 38px #6f65e966,inset 0 1px 0 #ffffffb5}
+.tag{font-size:13px;letter-spacing:.2px}
+.actions .btn{border-color:#ffffff5c;background:linear-gradient(145deg,#ffffff2c,#ffffff0b);box-shadow:inset 0 1px 0 #ffffff75,0 8px 22px #0002;transition:transform .25s,background .25s}
+.actions .btn:active,.arrow:active{transform:scale(.94)}
+.nav{border-radius:22px;padding:9px;background:linear-gradient(120deg,#ffffff20,#ffffff08);border-color:#ffffff48;box-shadow:0 16px 45px #0003,inset 0 1px 0 #ffffff75}
+.nav a{padding:11px 19px;border-radius:15px;transition:background .25s,transform .25s,color .25s}
+.nav a:hover{transform:translateY(-2px)}
+.intro-panel{position:relative;overflow:hidden;margin:27px auto 0;padding:30px 18px 28px;border-radius:30px;max-width:950px;background:linear-gradient(130deg,#ffffff1e,#ffffff08 55%,#8b80ff18);border-color:#ffffff45;box-shadow:0 22px 70px #0003,inset 0 1px 0 #ffffff85}
+.intro-panel:before{content:"";position:absolute;inset:-60% 20%;background:radial-gradient(ellipse,#9287ff33,transparent 62%);pointer-events:none}
+.intro .over{font-size:12px;letter-spacing:5px;text-shadow:0 0 22px #a69aff}
+.intro h2{position:relative;font-size:clamp(49px,7vw,82px);line-height:1.28;margin:9px 0 10px;background:linear-gradient(100deg,#fff 10%,#d8d3ff 50%,#a9c3ff);-webkit-background-clip:text;background-clip:text;color:transparent;text-shadow:none;filter:drop-shadow(0 8px 24px #8277ff44)}
+.intro p{position:relative;font-size:14px}
+.stage{height:640px;margin-top:10px;overflow:visible;touch-action:pan-y}
+.stage:before{bottom:44px;height:170px;background:radial-gradient(ellipse,#8d82ff55 0,#526fe033 38%,transparent 72%);filter:blur(32px)}
+.card{width:min(680px,78vw);height:455px;border-radius:32px;border:1px solid #ffffff72;background:linear-gradient(145deg,#ffffff24,#ffffff08 58%,#7770c822);box-shadow:0 34px 95px #0008,inset 0 1px 0 #ffffffa8,inset 0 -1px 0 #ffffff22;backdrop-filter:blur(26px) saturate(175%);-webkit-backdrop-filter:blur(26px) saturate(175%);transition:transform .82s cubic-bezier(.16,1,.3,1),opacity .58s ease,filter .58s ease,box-shadow .58s ease}
+.card:before{border:1px solid #ffffff7a;box-shadow:inset 0 1px 0 #ffffffb8,inset 0 0 45px #ffffff0b}
+.card:after{background:linear-gradient(0deg,#080a1cf5 0%,#080a1ccf 38%,#080a1c22 78%,#080a1c05 100%)}
+.card:hover{box-shadow:0 42px 110px #0009,inset 0 1px 0 #ffffffc9}
+.card>img{filter:saturate(1.12) contrast(1.04);transition:transform 1.2s cubic-bezier(.16,1,.3,1)}
+.card:hover>img{transform:scale(1.045)}
+.copy{padding:32px 35px}
+.pill{padding:8px 15px;background:linear-gradient(120deg,#8275e8a8,#4569c99c);border-color:#ffffff9c;box-shadow:inset 0 1px 0 #ffffff9c,0 7px 22px #17143e55;font-size:12px}
+.copy h3{font-size:clamp(27px,3.5vw,39px);line-height:1.48;text-shadow:0 3px 18px #0008}
+.copy p{font-size:14px;line-height:2;color:#f0efff;max-width:95%}
+.meta{font-size:11px;color:#d5d2f4;margin-top:16px}
+.reflection{top:calc(50% + 232px);width:min(680px,78vw);height:120px;opacity:.22;filter:blur(2px)}
+.controls{gap:25px;margin-top:-4px}
+.arrow{width:56px;height:56px;font-size:29px;border-color:#ffffff65;background:linear-gradient(145deg,#ffffff30,#ffffff0b);box-shadow:0 12px 30px #0004,inset 0 1px 0 #ffffff90;transition:transform .22s cubic-bezier(.2,.9,.2,1),background .22s}
+.arrow:hover{transform:translateY(-3px);background:#ffffff2b}
+.count{padding:10px 16px;border-radius:99px;border:1px solid #ffffff36;background:#ffffff12;backdrop-filter:blur(18px)}
+.hint{font-size:12px;margin:17px 0 39px}
+.story{max-width:940px;padding:32px 35px;border-radius:30px;background:linear-gradient(125deg,#ffffff22,#ffffff09 58%,#7770d91c);border-color:#ffffff52;box-shadow:0 26px 75px #0004,inset 0 1px 0 #ffffff85}
+.story h3{font-size:clamp(25px,3vw,34px)}
+.read{background:linear-gradient(125deg,#9385f2,#526fca);border:1px solid #ffffff65;box-shadow:0 12px 30px #544bbd55,inset 0 1px 0 #ffffff80;transition:transform .25s,box-shadow .25s}
+.read:hover{transform:translateY(-3px);box-shadow:0 18px 38px #544bbd77}
+.foot{padding-top:30px}
+body.day .masthead,body.day .intro-panel,body.day .nav,body.day .story{background:linear-gradient(125deg,#ffffffd9,#ffffff8c 58%,#c9c8ff8c);border-color:#7778a944;box-shadow:0 24px 70px #535b9b20,inset 0 1px 0 #fff}
+body.day .name,body.day .intro h2{background:linear-gradient(100deg,#28245a,#5146a8 52%,#3459a4);-webkit-background-clip:text;background-clip:text;color:transparent}
+body.day .intro p,body.day .tag{color:#555777}
+body.day .actions .btn,body.day .arrow{color:#302e60;background:linear-gradient(145deg,#ffffffdd,#ffffff80);border-color:#7778a955}
+body.day .count{color:#42436e;background:#ffffff8c;border-color:#7778a944}
+body.day .story .source{color:#5146a8}
+@media(max-width:680px){
+ .masthead{margin:13px 0 12px;padding:17px 15px;border-radius:24px;gap:10px}
+ .identity{gap:10px}.mark{width:53px;height:53px;border-radius:18px;font-size:34px}
+ .name{font-size:clamp(53px,14vw,68px);letter-spacing:-1px}
+ .tag{font-size:10px}.actions{gap:6px}.btn{padding:9px 10px;font-size:11px}
+ .intro-panel{margin-top:18px;padding:25px 13px 22px;border-radius:24px}
+ .intro h2{font-size:clamp(43px,11vw,58px)}
+ .intro p{font-size:11px}
+ .stage{height:535px;margin-top:2px}
+ .card{width:88vw;height:390px;border-radius:26px}
+ .copy{padding:23px 21px}
+ .copy h3{font-size:26px;line-height:1.48}
+ .copy p{font-size:12px;line-height:1.85}
+ .reflection{width:88vw;top:calc(50% + 198px)}
+ .arrow{width:49px;height:49px}
+ .story{padding:23px 21px;border-radius:24px}
+}
+@media(prefers-reduced-motion:reduce){.card,.card>img,.arrow,.read{transition:none!important}}
+
 </style></head>
 <body><main class="wrap">
 <div class="top"><span id="date">صحافة واضحة · معرفة أعمق</span><span>ALHIDAA / DIGITAL</span></div>
-<header class="head"><a class="identity" href="./"><span class="mark">ح</span><span><h1 class="name">الحِداء</h1><span class="tag" data-ar="صحافة واضحة. معرفة أعمق." data-fr="Une information claire. Une lecture approfondie.">صحافة واضحة. معرفة أعمق.</span></span></a><div class="actions"><button class="btn" id="language">FR</button><button class="btn" id="theme">◐ ليلي</button></div></header>
+<header class="head glass masthead"><a class="identity" href="./"><span class="mark">ح</span><span><h1 class="name">الحِداء</h1><span class="tag" data-ar="صحافة واضحة. معرفة أعمق." data-fr="Une information claire. Une lecture approfondie.">صحافة واضحة. معرفة أعمق.</span></span></a><div class="actions"><button class="btn" id="language">FR</button><button class="btn" id="theme">◐ ليلي</button></div></header>
 <nav class="nav glass"><a href="#home" data-ar="الرئيسية" data-fr="Accueil">الرئيسية</a><a href="#news" data-ar="موريتانيا" data-fr="Mauritanie">موريتانيا</a><a href="#news" data-ar="العالم" data-fr="Monde">العالم</a><a href="#news" data-ar="سياسة" data-fr="Politique">سياسة</a><a href="#news" data-ar="اقتصاد" data-fr="Économie">اقتصاد</a><a href="#news" data-ar="ثقافة" data-fr="Culture">ثقافة</a></nav>
 <div class="kicker"><i class="dot"></i><span data-ar="مختارات إخبارية · الوكالة الموريتانية للأنباء" data-fr="Sélection d’actualités · AMI">مختارات إخبارية · الوكالة الموريتانية للأنباء</span></div>
-<section class="intro" id="home"><div class="over">ALHIDAA / COVER FLOW</div><h2 data-ar="الخبر… في قلب المشهد" data-fr="L’actualité au cœur de la scène">الخبر… في قلب المشهد</h2><p data-ar="اسحب البطاقات أو استخدم الأسهم للتنقل بين القصص." data-fr="Faites glisser les cartes ou utilisez les flèches pour parcourir les actualités.">اسحب البطاقات أو استخدم الأسهم للتنقل بين القصص.</p></section>
+<section class="intro glass intro-panel" id="home"><div class="over">ALHIDAA / COVER FLOW</div><h2 data-ar="الخبر… في قلب المشهد" data-fr="L’actualité au cœur de la scène">الخبر… في قلب المشهد</h2><p data-ar="اسحب البطاقات أو استخدم الأسهم للتنقل بين القصص." data-fr="Faites glisser les cartes ou utilisez les flèches pour parcourir les actualités.">اسحب البطاقات أو استخدم الأسهم للتنقل بين القصص.</p></section>
 <section class="stage" id="stage" aria-label="بطاقات الأخبار"></section><div class="controls"><button class="arrow" id="prev" aria-label="السابق">‹</button><span class="count" id="count">01 / 03</span><button class="arrow" id="next" aria-label="التالي">›</button></div><p class="hint" data-ar="اسحب يمينًا أو يسارًا · اضغط على بطاقة جانبية لفتحها" data-fr="Glissez à gauche ou à droite · Touchez une carte latérale">اسحب يمينًا أو يسارًا · اضغط على بطاقة جانبية لفتحها</p>
 <section class="story glass" id="news"><div><small data-ar="الخبر المختار · الوكالة الموريتانية للأنباء" data-fr="À LA UNE · Agence Mauritanienne d’Information">الخبر المختار · الوكالة الموريتانية للأنباء</small><h3 id="detailTitle">رئيس الجمهورية يعود إلى نواكشوط بعد زيارة رسمية لجمهورية التشيك</h3><p id="detailText">عاد الرئيس محمد ولد الشيخ الغزواني إلى نواكشوط بعد زيارة رسمية إلى جمهورية التشيك، تضمنت مباحثات ثنائية ومنتدى للأعمال لتعزيز التعاون الاقتصادي والاستثماري.</p><a class="source" href="https://ami.mr/" target="_blank" rel="noopener" data-ar="المصدر الأصلي: الوكالة الموريتانية للأنباء ↗" data-fr="Source originale : AMI ↗">المصدر الأصلي: الوكالة الموريتانية للأنباء ↗</a></div><a class="read" href="https://ami.mr/" target="_blank" rel="noopener" data-ar="زيارة المصدر" data-fr="Voir la source">زيارة المصدر</a></section>
 <footer class="foot"><span>© 2026 ALHIDAA</span><span data-ar="صحيفة رقمية مستقلة · نموذج أولي قابل للتطوير" data-fr="Média indépendant · Prototype évolutif">صحيفة رقمية مستقلة · نموذج أولي قابل للتطوير</span></footer>
