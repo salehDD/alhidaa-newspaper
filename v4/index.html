@@ -439,6 +439,43 @@ body.day button,body.day .read,body.day .nav a{
 }
 html{touch-action:manipulation}
 
+
+/* V4 SETTINGS PANEL — native Alhidaa liquid glass */
+.hub-panel{position:relative;max-height:min(76vh,820px);overflow:auto;overscroll-behavior:contain;padding:20px;background:linear-gradient(135deg,rgba(255,255,255,.23),rgba(255,255,255,.07) 55%,rgba(137,126,255,.13));border:1px solid rgba(255,255,255,.52);border-radius:25px;backdrop-filter:blur(var(--settings-glass-blur,28px)) saturate(180%);-webkit-backdrop-filter:blur(var(--settings-glass-blur,28px)) saturate(180%);box-shadow:0 24px 70px #0004,inset 0 1px 0 #ffffff90}
+.settings-head{display:flex;align-items:center;justify-content:space-between;gap:12px;font-size:22px;font-weight:750}
+.settings-head #closeSettings{width:38px;height:38px;padding:0;margin:0;font-size:24px;line-height:1}
+.settings-intro{margin:5px 0 16px;color:var(--muted);font-size:12px}
+.settings-groups{display:grid;gap:10px}
+.settings-group{border:1px solid #ffffff38;border-radius:18px;background:linear-gradient(135deg,#ffffff13,#ffffff06);overflow:hidden}
+.settings-group summary{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:15px 17px;cursor:pointer;font-weight:700;list-style:none}
+.settings-group summary::-webkit-details-marker{display:none}
+.settings-group summary span{color:#bcb2ff;font-size:19px;transition:transform .2s}
+.settings-group[open] summary span{transform:rotate(180deg)}
+.settings-options{padding:0 15px 10px}
+.pref-row{min-height:52px;display:flex;align-items:center;justify-content:space-between;gap:14px;padding:9px 2px;border-top:1px solid #ffffff20;font-size:13px}
+.pref-row>span{flex:1;line-height:1.6}
+.pref-row input[type=checkbox]{appearance:none;width:44px;height:25px;flex:0 0 44px;border-radius:99px;background:#77778b88;border:1px solid #ffffff55;position:relative;cursor:pointer;transition:background .2s}
+.pref-row input[type=checkbox]:before{content:"";position:absolute;width:19px;height:19px;top:2px;right:2px;border-radius:50%;background:#fff;box-shadow:0 2px 7px #0004;transition:transform .2s}
+.pref-row input[type=checkbox]:checked{background:linear-gradient(110deg,#766ce0,#4d73cf)}
+.pref-row input[type=checkbox]:checked:before{transform:translateX(-19px)}
+.pref-row select,.pref-action{max-width:48%;border:1px solid #ffffff55;border-radius:12px;padding:8px 10px;background:#ffffff18;color:inherit;font:inherit;font-size:12px}
+.pref-row select option{color:#17172b}
+.pref-range input{width:min(44%,190px);accent-color:#9185ff}
+.pref-range output{min-width:30px;text-align:center;font-variant-numeric:tabular-nums}
+.pref-action{cursor:pointer}
+body.day .hub-panel{background:linear-gradient(135deg,#ffffffeb,#ffffffb8 55%,#d8d5ffb5);border-color:#7778a955;color:#242148}
+body.day .settings-group{background:linear-gradient(135deg,#ffffffb8,#e9eaff8c);border-color:#7778a944}
+body.day .settings-intro{color:#555777}
+body.day .pref-row{border-color:#7778a933}
+body.day .pref-row select,body.day .pref-action{background:#ffffffb8;border-color:#7778a955;color:#242148}
+body.high-contrast{--muted:#dedcff}
+body.day.high-contrast{--muted:#252347}
+body.reduce-motion *,body.reduce-motion *:before,body.reduce-motion *:after{scroll-behavior:auto!important;animation:none!important;transition:none!important}
+body{font-size:var(--reader-size,17px)}
+.story p,.detail-stack p{line-height:var(--reader-line,1.9)}
+.story,.detail-stack{max-width:var(--reader-width,850px)}
+@media(max-width:680px){.hub-panel{padding:14px;border-radius:21px;max-height:72vh}.settings-head{font-size:19px}.settings-group summary{padding:13px}.settings-options{padding:0 11px 8px}.pref-row{font-size:12px;gap:8px}.pref-row select{max-width:52%;font-size:11px}}
+
 </style></head>
 <body class="day"><main class="wrap">
 <div class="top"><span id="date" data-ar="صحافة واضحة · معرفة أعمق" data-fr="Une information claire · Une lecture approfondie">صحافة واضحة · معرفة أعمق</span><span>ALHIDAA / DIGITAL</span></div>
@@ -495,7 +532,128 @@ document.getElementById("language").onclick=()=>{lang=lang==="ar"?"fr":"ar";docu
 const heroFlip=document.getElementById("heroFlip");heroFlip.addEventListener("click",()=>{heroFlip.classList.toggle("is-flipped");const flipped=heroFlip.classList.contains("is-flipped");heroFlip.setAttribute("aria-label",flipped?"Retourner en arabe":"اقلب الواجهة إلى الفرنسية")});
 document.getElementById("theme").onclick=()=>{document.body.classList.toggle("day");try{localStorage.setItem("alhidaa_theme",document.body.classList.contains("day")?"day":"night")}catch(e){}document.getElementById("theme").textContent=document.body.classList.contains("day")?(lang==="ar"?"◑ نهاري":"◑ Clair"):(lang==="ar"?"◐ ليلي":"◐ Sombre");document.querySelector('meta[name="theme-color"]').content=document.body.classList.contains("day")?"#e2e4ff":"#090a18"};
 const hubPanel=document.getElementById("hubPanel");
-document.querySelectorAll(".hub-tile").forEach(btn=>btn.addEventListener("click",()=>{const p=btn.dataset.panel;hubPanel.hidden=false;if(p==="settings"){hubPanel.innerHTML=lang==="ar"?"<strong>الضبط والإعدادات</strong><p>اختر مظهر الصحيفة أو لغة العرض.</p><button id='hubTheme'>تبديل الوضع النهاري / الليلي</button><button id='hubLang'>العربية / Français</button>":"<strong>Réglages</strong><p>Choisissez le thème et la langue.</p><button id='hubTheme'>Changer le thème</button><button id='hubLang'>العربية / Français</button>";document.getElementById("hubTheme").onclick=()=>document.getElementById("theme").click();document.getElementById("hubLang").onclick=()=>document.getElementById("language").click()}else if(p==="articles"){hubPanel.innerHTML=lang==="ar"?"<strong>المقالات</strong><p>قراءة أرشيفية: موريتانيا في سجل السيارات سنة 1956.</p><a href='./essay-1956.html'>اقرأ المقال ↗</a><button id='goNews'>تصفح الأخبار</button>":"<strong>Articles</strong><p>Lecture d’archives : le parc automobile mauritanien en 1956.</p><a href='./essay-1956.html'>Lire l’article ↗</a><button id='goNews'>Voir les actualités</button>";document.getElementById("goNews").onclick=()=>document.getElementById("news").scrollIntoView({behavior:"smooth"})}else if(p==="podcast"){hubPanel.innerHTML=lang==="ar"?"<strong>البودكاست</strong><p>مساحة البودكاست جاهزة للتطوير. لم تُنشر حلقات بعد.</p>":"<strong>Podcasts</strong><p>Espace prêt à accueillir les épisodes. Aucun épisode publié pour le moment.</p>"}else{
+const preferenceKey="alhidaa_preferences_v1";
+function readPreferences(){try{return JSON.parse(localStorage.getItem(preferenceKey)||"{}")}catch(e){return {}}}
+function savePreferences(p){try{localStorage.setItem(preferenceKey,JSON.stringify(p))}catch(e){}}
+function applyReaderPreferences(p){
+ const root=document.documentElement;
+ const sizes={small:"15px",medium:"17px",large:"19px",xlarge:"21px"};
+ root.style.setProperty("--reader-size",sizes[p.fontSize||"medium"]);
+ root.style.setProperty("--reader-line",p.lineSpacing||"1.9");
+ root.style.setProperty("--reader-width",p.columnWidth||"850px");
+ if(p.fontFamily==="naskh")document.body.style.fontFamily='"Noto Naskh Arabic",serif';
+ else if(p.fontFamily==="plex")document.body.style.fontFamily='"IBM Plex Sans Arabic",sans-serif';
+ else document.body.style.fontFamily="";
+ document.body.classList.toggle("high-contrast",!!p.highContrast);
+ document.body.classList.toggle("reduce-motion",!!p.reduceMotion);
+}
+function renderSettings(){
+ const p=readPreferences();
+ const groups=[
+  {title:"الذكاء الاصطناعي",items:[
+   ["aiSummary","تشغيل ملخصات الخبر في 3 نقاط","toggle",true],
+   ["aiThirty","الخبر في 30 ثانية · نصاً وصوتاً","toggle",true],
+   ["aiTranslate","الترجمة الآلية بين العربية والفرنسية والإنجليزية","toggle",false],
+   ["aiDigest","إعداد نشرة «ماذا حدث اليوم؟» للمراجعة التحريرية","toggle",false],
+   ["aiDisclosure","إظهار وسم المساعدة بالذكاء الاصطناعي والمراجعة التحريرية","toggle",true],
+   ["aiRecommendations","التخصيص الذكي للمختارات","toggle",false]
+  ]},
+  {title:"المقالات والكتّاب",items:[
+   ["followAuthors","متابعة الكتّاب","toggle",true],
+   ["weeklyEssay","إبراز مقال الأسبوع","toggle",true],
+   ["readingTime","إظهار زمن القراءة","toggle",true],
+   ["articleAudio","إتاحة الاستماع إلى المقالات","toggle",true],
+   ["comments","التعليقات المنظّمة على المقالات الفكرية","toggle",false],
+   ["aiDraftOnly","قصر استخدام الذكاء الاصطناعي على المساعدة التحريرية والمسودات","toggle",true]
+  ]},
+  {title:"الأرشيف الذكي",items:[
+   ["semanticSearch","البحث بالمعنى","toggle",false],
+   ["storyTimeline","الخط الزمني للقضايا","toggle",false],
+   ["onThisDay","في مثل هذا اليوم","toggle",true],
+   ["relatedCoverage","ربط الخبر الجديد بالتغطيات السابقة","toggle",false]
+  ]},
+  {title:"المختارات والتحقق",items:[
+   ["forYou","مختارات لك","toggle",false],
+   ["editorPicks","مختارات المحرر","toggle",true],
+   ["mostRead","الأكثر قراءة","toggle",true],
+   ["mostDiscussed","الأكثر نقاشاً","toggle",false],
+   ["factCheck","قسم التحقق من الأخبار والصور","toggle",true],
+   ["hideTopics","إخفاء موضوعات لا أرغب بها","toggle",false]
+  ]},
+  {title:"الصوت والفيديو والنشرات",items:[
+   ["shortVideo","تقارير الفيديو العمودية","toggle",true],
+   ["newspaperAudio","استمع إلى الصحيفة","toggle",true],
+   ["podcastDaily","بودكاست يومي أو أسبوعي","toggle",false],
+   ["newsletter","النشرة البريدية أو عبر واتساب","toggle",false],
+   ["specialFiles","الملفات والتحقيقات الخاصة","toggle",true]
+  ]},
+  {title:"المظهر والقراءة",items:[
+   ["themeMode","المظهر","select",[["auto","تلقائي"],["day","فاتح"],["night","داكن"]]],
+   ["glassOpacity","شدة شفافية الزجاج","range",["0","100","5"]],
+   ["glassBlur","شدة التمويه","range",["0","40","1"]],
+   ["fontSize","حجم الخط","select",[["small","صغير"],["medium","متوسط"],["large","كبير"],["xlarge","كبير جداً"]]],
+   ["fontFamily","الخط العربي","select",[["plex","IBM Plex Sans Arabic"],["naskh","Noto Naskh Arabic"]]],
+   ["lineSpacing","تباعد الأسطر","select",[["1.6","مضغوط"],["1.9","متوازن"],["2.2","واسع"]]],
+   ["columnWidth","عرض عمود القراءة","select",[["680px","ضيّق"],["850px","متوسط"],["1040px","واسع"]]],
+   ["languagePref","لغة الواجهة","select",[["ar","العربية"],["fr","Français"],["en","English · قريباً"]]]
+  ]},
+  {title:"الإشعارات والمتابعة",items:[
+   ["breakingAlerts","تنبيهات الأخبار العاجلة","toggle",false],
+   ["dailyBrief","الملخص اليومي","toggle",false],
+   ["topicAlerts","تنبيهات الموضوعات التي أتابعها","toggle",false],
+   ["quietHours","ساعات الهدوء","toggle",true],
+   ["followCases","متابعة قضية أو وسم","toggle",false]
+  ]},
+  {title:"إمكانية الوصول والخصوصية",items:[
+   ["saveForLater","الحفظ والقراءة لاحقاً","toggle",true],
+   ["offlineReading","القراءة دون اتصال","toggle",true],
+   ["dataSaver","توفير البيانات وتقليل تحميل الصور","toggle",false],
+   ["autoVideo","التشغيل التلقائي للفيديو","toggle",false],
+   ["autoAudio","التشغيل التلقائي للصوت","toggle",false],
+   ["reduceMotion","تقليل الحركة والانتقالات","toggle",false],
+   ["highContrast","تباين عالٍ","toggle",false],
+   ["screenReader","تحسين دعم قارئ الشاشة","toggle",true],
+   ["cookieControl","التحكم في ملفات تعريف الارتباط والتتبع","toggle",false],
+   ["clearHistory","مسح سجل القراءة وإعادة ضبط التوصيات","action",null],
+   ["exportData","تحميل بيانات الحساب","action",null],
+   ["deleteAccount","حذف الحساب","action",null],
+   ["guestMode","القراءة دون حساب","toggle",true]
+  ]}
+ ];
+ const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+ const control=(item)=>{
+  const [key,label,type,meta]=item;
+  if(type==="toggle")return '<label class="pref-row"><span>'+esc(label)+'</span><input type="checkbox" data-pref="'+key+'" '+((p[key]??meta)?"checked":"")+'><i aria-hidden="true"></i></label>';
+  if(type==="select")return '<label class="pref-row pref-select"><span>'+esc(label)+'</span><select data-pref="'+key+'">'+meta.map(([v,t])=>'<option value="'+esc(v)+'" '+((p[key]??(key==="fontSize"?"medium":key==="fontFamily"?"plex":key==="lineSpacing"?"1.9":key==="columnWidth"?"850px":key==="themeMode"?"auto":"ar"))===v?"selected":"")+'>'+esc(t)+'</option>').join("")+'</select></label>';
+  if(type==="range")return '<label class="pref-row pref-range"><span>'+esc(label)+'</span><input type="range" data-pref="'+key+'" min="'+meta[0]+'" max="'+meta[1]+'" step="'+meta[2]+'" value="'+(p[key]??(key==="glassOpacity"?70:24))+'"><output>'+ (p[key]??(key==="glassOpacity"?70:24)) +'</output></label>';
+  return '<div class="pref-row"><span>'+esc(label)+'</span><button type="button" class="pref-action" data-action="'+key+'">'+(key==="clearHistory"?"تنفيذ":key==="exportData"?"تنزيل":"إدارة")+'</button></div>';
+ };
+ hubPanel.innerHTML='<div class="settings-head"><strong>لوحة الضبط</strong><button type="button" id="closeSettings" aria-label="إغلاق">×</button></div><p class="settings-intro">اضبط تجربة القراءة والمحتوى والخصوصية.</p><div class="settings-groups">'+groups.map((g,i)=>'<details class="settings-group" '+(i===0?'open':'')+'><summary>'+esc(g.title)+'<span>⌄</span></summary><div class="settings-options">'+g.items.map(control).join("")+'</div></details>').join("")+'</div>';
+ hubPanel.querySelector("#closeSettings").onclick=()=>{hubPanel.hidden=true};
+ hubPanel.querySelectorAll("[data-pref]").forEach(el=>{
+  const key=el.dataset.pref;
+  const update=()=>{
+   const prefs=readPreferences();
+   prefs[key]=el.type==="checkbox"?el.checked:el.value;
+   savePreferences(prefs);
+   if(el.type==="range")el.parentElement.querySelector("output").textContent=el.value;
+   applyReaderPreferences(prefs);
+   if(key==="themeMode"){if(el.value==="day")document.body.classList.add("day");else if(el.value==="night")document.body.classList.remove("day");else{try{document.body.classList.toggle("day",!matchMedia("(prefers-color-scheme: dark)").matches)}catch(e){}}}
+   if(key==="languagePref"&&el.value!=="en"&&el.value!==lang)document.getElementById("language").click();
+   if(key==="glassOpacity")document.documentElement.style.setProperty("--settings-glass-opacity",Number(el.value)/100);
+   if(key==="glassBlur")document.documentElement.style.setProperty("--settings-glass-blur",el.value+"px");
+  };
+  el.addEventListener("change",update);if(el.type==="range")el.addEventListener("input",update);
+ });
+ hubPanel.querySelectorAll("[data-action]").forEach(btn=>btn.onclick=()=>{
+  const action=btn.dataset.action;
+  if(action==="clearHistory"){try{localStorage.removeItem("alhidaa_weekly_visits_v1");localStorage.removeItem("alhidaa_votes_v1");localStorage.removeItem("alhidaa_preferences_v1");hubPanel.querySelectorAll("[data-pref]").forEach(el=>{if(el.type==="checkbox")el.checked=false});alert("مُسحت التفضيلات والبيانات المحلية المتاحة على هذا الجهاز.")}catch(e){}}
+  else if(action==="exportData"){const data=JSON.stringify({preferences:readPreferences(),weeklyVisits:safeRead("alhidaa_weekly_visits_v1"),ratings:safeRead("alhidaa_votes_v1")},null,2);const a=document.createElement("a");a.href=URL.createObjectURL(new Blob([data],{type:"application/json"}));a.download="alhidaa-reader-data.json";a.click();URL.revokeObjectURL(a.href)}
+  else if(action==="deleteAccount")alert("لا يوجد نظام حسابات مفعّل في هذه النسخة.");
+ });
+ applyReaderPreferences(p);
+}
+document.querySelectorAll(".hub-tile").forEach(btn=>btn.addEventListener("click",()=>{const p=btn.dataset.panel;hubPanel.hidden=false;if(p==="settings"){renderSettings()}else if(p==="articles"){hubPanel.innerHTML=lang==="ar"?"<strong>المقالات</strong><p>قراءة أرشيفية: موريتانيا في سجل السيارات سنة 1956.</p><a href='./essay-1956.html'>اقرأ المقال ↗</a><button id='goNews'>تصفح الأخبار</button>":"<strong>Articles</strong><p>Lecture d’archives : le parc automobile mauritanien en 1956.</p><a href='./essay-1956.html'>Lire l’article ↗</a><button id='goNews'>Voir les actualités</button>";document.getElementById("goNews").onclick=()=>document.getElementById("news").scrollIntoView({behavior:"smooth"})}else if(p==="podcast"){hubPanel.innerHTML=lang==="ar"?"<strong>البودكاست</strong><p>مساحة البودكاست جاهزة للتطوير. لم تُنشر حلقات بعد.</p>":"<strong>Podcasts</strong><p>Espace prêt à accueillir les épisodes. Aucun épisode publié pour le moment.</p>"}else{
 hubPanel.innerHTML=lang==="ar"
 ?"<strong>استوديو الحِداء الصوتي</strong><p>اختر صوتًا نسائيًا متاحًا على جهازك، واستمع إلى الخبر المختار أو موجز الأخبار المنشورة.</p><div class='voice-controls'><label for='voiceChoice'>الصوت</label><select id='voiceChoice'></select><label for='voiceSpeed'>سرعة القراءة</label><select id='voiceSpeed'><option value='1.12'>هادئة · 1.12×</option><option value='1.22' selected>متوازنة · 1.22×</option><option value='1.32'>سريعة · 1.32×</option></select></div><div class='voice-actions'><button id='speakNews' class='play-glass'><span class='play-symbol'>▶</span> استمع إلى الخبر المختار</button><button id='speakDigest' class='play-glass'><span class='play-symbol'>▶</span> موجز أهم الأخبار</button><button id='previewVoice' class='stop-glass'>جرّب الصوت</button><button id='stopNews' class='stop-glass'>إيقاف</button></div><p class='voice-status' id='voiceStatus'>تُستخدم الأصوات المثبتة على جهازك، وقد تختلف جودتها وتوفرها.</p>"
 :"<strong>Studio audio Alhidaa</strong><p>Choisissez une voix féminine disponible sur votre appareil. Écoutez l’article sélectionné ou le résumé des actualités.</p><div class='voice-controls'><label for='voiceChoice'>Voix</label><select id='voiceChoice'></select><label for='voiceSpeed'>Vitesse</label><select id='voiceSpeed'><option value='1.12'>Posée · 1,12×</option><option value='1.22' selected>Équilibrée · 1,22×</option><option value='1.32'>Rapide · 1,32×</option></select></div><div class='voice-actions'><button id='speakNews' class='play-glass'><span class='play-symbol'>▶</span> Écouter l’article choisi</button><button id='speakDigest' class='play-glass'><span class='play-symbol'>▶</span> Résumé des actualités</button><button id='previewVoice' class='stop-glass'>Tester la voix</button><button id='stopNews' class='stop-glass'>Arrêter</button></div><p class='voice-status' id='voiceStatus'>Les voix installées sur votre appareil sont utilisées. Leur disponibilité dépend d’iOS et du navigateur.</p>";
