@@ -560,3 +560,48 @@ document.getElementById("stopNews").onclick=()=>{synth.cancel();document.getElem
 if("serviceWorker" in navigator && location.protocol.startsWith("http"))window.addEventListener("load",()=>navigator.serviceWorker.getRegistrations().then(regs=>Promise.all(regs.map(reg=>reg.unregister()))).then(()=>("caches" in window)?caches.keys().then(keys=>Promise.all(keys.map(key=>caches.delete(key)))):null).catch(()=>{}));
 render();animateIntro();function focusCardsOnOpen(){requestAnimationFrame(()=>{const top=stage.getBoundingClientRect().top+window.scrollY-92;window.scrollTo({top:Math.max(0,top),left:0,behavior:"auto"});document.body.classList.add("is-ready")})}focusCardsOnOpen();window.addEventListener("pageshow",focusCardsOnOpen);window.addEventListener("load",focusCardsOnOpen,{once:true});window.addEventListener("scroll",()=>document.body.classList.toggle("scrolled",window.scrollY>24),{passive:true});stage.addEventListener("pointermove",e=>{const r=e.target.closest(".card");if(!r)return;const b=r.getBoundingClientRect();r.style.setProperty("--light-x",((e.clientX-b.left)/b.width*100)+"%");r.style.setProperty("--light-y",((e.clientY-b.top)/b.height*100)+"%")},{passive:true});
 </script></body></html>
+
+/* FINAL POLISH — restore fluid carousel motion, improve French headlines,
+   and prevent accidental double-tap page zoom without disabling pinch zoom. */
+html,body{touch-action:manipulation}
+.stage{touch-action:pan-y pinch-zoom}
+.card{
+  transition:transform .72s cubic-bezier(.16,1,.3,1),
+             opacity .48s ease,filter .48s ease,
+             box-shadow .48s ease!important;
+}
+@media(max-width:680px){
+  .card{transition:transform .72s cubic-bezier(.16,1,.3,1),
+        opacity .48s ease,filter .48s ease!important}
+}
+html[lang="fr"] .card .copy{
+  direction:ltr;
+  text-align:center;
+  padding:13px 17px 15px;
+}
+html[lang="fr"] .card>img{
+  height:60%;
+  flex-basis:60%;
+  object-fit:cover;
+}
+html[lang="fr"] .card .copy h3{
+  font-family:Manrope,"IBM Plex Sans Arabic",sans-serif;
+  font-size:clamp(17px,2.25vw,23px);
+  font-weight:700;
+  line-height:1.38;
+  letter-spacing:-.25px;
+  display:-webkit-box;
+  -webkit-line-clamp:4;
+  -webkit-box-orient:vertical;
+  overflow:hidden;
+  overflow-wrap:break-word;
+  hyphens:auto;
+  text-align:center;
+}
+@media(max-width:680px){
+  html[lang="fr"] .card .copy{padding:12px 14px 13px}
+  html[lang="fr"] .card .copy h3{font-size:clamp(16px,4.6vw,20px);line-height:1.35;-webkit-line-clamp:4}
+}
+@media(prefers-reduced-motion:reduce){
+  .card{transition:none!important}
+}
