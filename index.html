@@ -451,6 +451,9 @@ body.day .card{box-shadow:0 28px 70px rgba(40,43,100,.28),inset 0 1px 0 rgba(255
 
 
 
+
+/* FIX: glass surfaces must not override the carousel cards' absolute positioning */
+.stage>.card{position:absolute!important;inset-block-start:50%;inset-inline-start:50%;margin:0;}
 </style></head>
 <body class="day"><main class="wrap">
 <div class="top"><span id="date" data-ar="صحافة واضحة · معرفة أعمق" data-fr="Une information claire · Une lecture approfondie">صحافة واضحة · معرفة أعمق</span><span>ALHIDAA / DIGITAL</span></div>
