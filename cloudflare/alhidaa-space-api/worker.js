@@ -13,8 +13,13 @@ const tag = (block, name) => {
   return decodeXml((block.match(re)||[])[1] || "");
 };
 const itemLink = block => {
-  const atom = block.match(/<link\b[^>]*href=["']([^"']+)["'][^>]*>/i);
-  if (atom) return decodeXml(atom[1]);
+  // Atom: prefer the article's alternate link; never mistake rel="self" for the story URL.
+  const links = [...block.matchAll(/<link\b([^>]*)\/?\s*>/gi)].map(m => m[1]);
+  for (const attrs of links) {
+    const href = attrs.match(/\bhref=["']([^"']+)["']/i)?.[1];
+    const rel = attrs.match(/\brel=["']([^"']+)["']/i)?.[1]?.toLowerCase();
+    if (href && (!rel || rel === "alternate")) return decodeXml(href);
+  }
   return tag(block,"link");
 };
 const hash = s => {
