@@ -14,15 +14,18 @@ Status: backend foundation deployed to a dedicated Cloudflare Worker; V4 fronten
 - V3 and V4 production frontend are untouched.
 
 ## Current ingestion scope
-Two official RSS/Atom feeds are enabled, both as candidate-only intake:
+Three official RSS/Atom feeds are enabled as candidate-only intake:
 - RSF Mauritania: `https://rsf.org/en/rss/afrique/mauritania/feed.xml`
 - CPJ Africa: `https://cpj.org/africa/atom.xml`
+- CPJ Middle East & North Africa: `https://cpj.org/mideast/atom.xml`
 
-The organizations' official feed directories identify these regional feeds. Feed retrieval has not yet been observed in a completed scheduled run; `sources.checked_at` is still null as of the latest database inspection on 2026-12-20. The Atom link-selection parser was hardened on the feature branch, but that change has not yet been deployed or exercised against a live feed. Do not describe ingestion as operational until a scheduled run updates the source checks and inserts candidate items.
+The latest successful scheduled source check recorded at 2026-12-20 09:00 UTC shows 10 candidate items from CPJ Africa, 10 from CPJ MENA, and 0 from RSF Mauritania. A non-null `checked_at` confirms feed retrieval completed, but RSF's zero imported items still needs investigation (empty feed, parser incompatibility, or entries excluded by validation/age rules). This is evidence of partial ingestion, not proof that every source is healthy.
 
 ## Worker behavior
 - Scheduled ingestion fetches enabled feeds with per-feed timeout, response-size bound, and per-source failure isolation.
-- RSS/Atom entries are normalized into title, canonical URL, summary, publication date, source and region. Atom parsing prefers `rel=alternate` (or an unqualified alternate link) rather than accidentally selecting a feed's `rel=self` link.
+- RSS/Atom entries are normalized into title, canonical URL, summary, publication date, source and region. Atom entry extraction now matches each opening `item` or `entry` tag to its corresponding closing tag; Atom link parsing prefers the alternate link rather than the feed's `rel=self` link.
+- Topic classification uses title and summary context, prioritizing press-freedom incidents involving journalists and media workers before general digital-media, broadcast, education, or industry topics.
+- Ingestion failures are recorded in Worker logs with source and feed context.
 - Old, future-dated, malformed, or URL-less entries are skipped.
 - Items are inserted as `candidate`, never automatically approved or published.
 - Duplicate canonical URLs and normalized-title hashes are ignored.
@@ -38,7 +41,7 @@ The organizations' official feed directories identify these regional feeds. Feed
 - Do not fabricate readership, interaction, or trend metrics. Public rankings require server-recorded events and a stated comparison window.
 
 ## Remaining gates before V4 integration
-1. Observe a scheduled feed run and inspect actual RSS/Atom parse results and source health.
+1. Diagnose why the RSF Mauritania feed yielded zero candidate records despite a successful fetch.
 2. Verify `/api/health` and `/api/space` from an external client; the current connector environment cannot directly fetch arbitrary Worker URLs.
 3. Add authenticated editorial actions for candidate review, approval/rejection, and daily-photo selection. Cloudflare Access is the intended identity gate; do not expose write routes until the Access application and explicit editor identity policy are configured. Public API remains read-only.
 4. Add privacy-safe first-party event collection and minimum-volume thresholds before exposing popularity rankings.
