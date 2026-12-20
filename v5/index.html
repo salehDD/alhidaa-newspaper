@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#101735">
+<meta name="description" content="الحِداء — صحيفة رقمية، معلومات واضحة وقراءة معمقة.">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="الحِداء">
+<title>الحِداء | ALHIDAA V5</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&family=Noto+Naskh+Arabic:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--ink:#f8f7ff;--muted:#c4c7e2;--line:#ffffff35;--glass:linear-gradient(135deg,#ffffff25,#ffffff0b 56%,#8d9aff18);--violet:#a99bff;--blue:#5688ff;--deep:#080d25;--shadow:0 24px 70px #02061c80}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;min-height:100vh;color:var(--ink);font-family:"IBM Plex Sans Arabic",sans-serif;background:radial-gradient(ellipse at 16% 5%,#51478a 0,transparent 33%),radial-gradient(ellipse at 92% 22%,#174b9c 0,transparent 36%),linear-gradient(145deg,#10122f 0%,#111c48 48%,#07132f 100%);background-attachment:fixed;padding:env(safe-area-inset-top) 0 env(safe-area-inset-bottom)}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.2;background-image:radial-gradient(#fff 0.55px,transparent .55px);background-size:5px 5px;mask-image:linear-gradient(120deg,#000,transparent 65%);z-index:-1}
+button,input{font:inherit}
+button{color:inherit}
+.shell{width:min(100% - 28px,760px);margin:auto;padding:16px 0 108px}
+.glass{background:var(--glass);border:1px solid var(--line);box-shadow:var(--shadow),inset 0 1px 0 #ffffff65;backdrop-filter:blur(26px) saturate(155%);-webkit-backdrop-filter:blur(26px) saturate(155%)}
+.topline{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:3px 4px 13px;color:#d4d5ef;font:500 11px Manrope,sans-serif;letter-spacing:.08em}
+.topline .edition{opacity:.85}
+.masthead{position:relative;display:grid;grid-template-columns:76px 1fr auto;align-items:center;gap:14px;padding:17px;border-radius:30px;overflow:hidden}
+.masthead:after{content:"";position:absolute;width:210px;height:210px;left:-95px;top:-130px;background:#a99bff55;filter:blur(38px);pointer-events:none}
+.brandmark{width:70px;height:70px;display:grid;place-items:center;border-radius:23px;border:1px solid #ffffff9c;background:linear-gradient(145deg,#c3baffaa,#5478e6aa 70%,#263f9e);box-shadow:0 10px 35px #8b7aff66,inset 0 1px 0 #fff9;font:700 53px/1 "Noto Naskh Arabic";color:#fff}
+.brandcopy{min-width:0}
+.brandname{font:700 37px/1.2 "Noto Naskh Arabic";margin:0 0 2px}
+.tagline{font:500 10px/1.6 Manrope,sans-serif;letter-spacing:.045em;color:#e1e2ff}
+.branddesc{font-size:11px;color:#d0d2ed;line-height:1.7;margin:7px 0 0}
+.actions{display:flex;flex-direction:column;gap:8px;align-items:center}
+.round{width:43px;height:43px;border:1px solid #ffffff60;border-radius:50%;background:#ffffff20;display:grid;place-items:center;cursor:pointer;box-shadow:inset 0 1px 0 #fff6}
+.round svg{width:18px;height:18px}
+.nav{display:flex;gap:9px;overflow-x:auto;scrollbar-width:none;margin:14px 0 24px;padding:4px 1px 8px}
+.nav::-webkit-scrollbar{display:none}
+.nav button{white-space:nowrap;border:1px solid #ffffff55;border-radius:999px;padding:10px 19px;background:linear-gradient(145deg,#ffffff28,#ffffff0d);backdrop-filter:blur(16px);font-size:14px;cursor:pointer;transition:.2s}
+.nav button.active{background:linear-gradient(135deg,#b7aaffaa,#4d79e8aa);border-color:#ffffffaa;box-shadow:0 8px 25px #6174ff40}
+.section-kicker{display:flex;align-items:center;gap:9px;color:#e0defc;font-size:12px;margin:0 3px 12px}
+.section-kicker:before{content:"";width:8px;height:8px;border-radius:50%;background:#b69cff;box-shadow:0 0 14px #c1aaff}
+.hero{position:relative;overflow:hidden;border-radius:30px;padding:12px;margin-bottom:25px}
+.hero-image{height:clamp(210px,58vw,350px);position:relative;overflow:hidden;border-radius:22px;background:linear-gradient(140deg,#263d80,#a18bdb 55%,#172b63)}
+.hero-image img{width:100%;height:100%;object-fit:cover;display:block;filter:saturate(.85)}
+.hero-image:after{content:"";position:absolute;inset:20% 0 0;background:linear-gradient(transparent,#080d25dd)}
+.hero-meta{position:absolute;z-index:1;right:18px;left:18px;bottom:16px}
+.pill{display:inline-flex;align-items:center;border:1px solid #ffffff66;background:#ffffff24;backdrop-filter:blur(14px);border-radius:999px;padding:5px 11px;font-size:10px;margin-bottom:8px}
+.hero h1{font-size:clamp(21px,5vw,30px);line-height:1.55;margin:0 0 5px;font-weight:700}
+.hero p{font-size:11px;color:#e1e4fa;margin:0}
+.hero-footer{display:flex;align-items:center;justify-content:space-between;padding:12px 7px 2px;font-size:10px;color:var(--muted)}
+.read-link{border:0;background:transparent;color:#fff;font-size:11px;cursor:pointer}
+.grid-head{display:flex;justify-content:space-between;align-items:center;margin:0 3px 12px}
+.grid-head h2{font-size:17px;margin:0}
+.grid-head a{color:#d7d2ff;text-decoration:none;font-size:11px}
+.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.story{border-radius:22px;overflow:hidden;min-width:0}
+.story .thumb{height:132px;position:relative;background:linear-gradient(135deg,#3c4e9c,#8e7ac7)}
+.story img{width:100%;height:100%;object-fit:cover;display:block}
+.story .story-body{padding:12px}
+.story .category{font-size:9px;color:#d4ccff}
+.story h3{font-size:13px;line-height:1.7;margin:5px 0 8px}
+.story .date{font:10px Manrope,sans-serif;color:#c1c4df}
+.briefing{margin-top:24px;border-radius:24px;padding:16px;display:flex;align-items:center;gap:14px}
+.audio-icon{width:48px;height:48px;flex:none;border-radius:17px;display:grid;place-items:center;background:linear-gradient(145deg,#b9aaff,#4b72dc);border:1px solid #ffffff80}
+.audio-icon svg{width:22px;height:22px}
+.briefing h2{font-size:14px;margin:0 0 3px}
+.briefing p{font-size:10px;color:var(--muted);margin:0;line-height:1.7}
+.play{margin-right:auto;border:1px solid #ffffff66;border-radius:50%;width:38px;height:38px;background:#ffffff20;cursor:pointer}
+.bottomnav{position:fixed;z-index:5;bottom:max(12px,env(safe-area-inset-bottom));left:50%;transform:translateX(-50%);width:min(calc(100% - 34px),520px);display:flex;justify-content:space-around;align-items:center;padding:8px 10px;border-radius:26px;background:#18295ccc;border:1px solid #ffffff5c;box-shadow:0 15px 45px #0008,inset 0 1px 0 #fff8;backdrop-filter:blur(26px) saturate(170%);-webkit-backdrop-filter:blur(26px) saturate(170%)}
+.bottomnav button{display:grid;gap:3px;justify-items:center;min-width:48px;border:0;background:transparent;color:#d2d5f0;font-size:9px;cursor:pointer;padding:4px 8px}
+.bottomnav svg{width:19px;height:19px}
+.bottomnav button.active{color:#fff}
+.bottomnav button.active svg{filter:drop-shadow(0 0 7px #c3b4ff)}
+.search-wrap{display:none;margin:0 0 18px}
+.search-wrap.show{display:block}
+.search-wrap input{width:100%;border:1px solid #ffffff55;border-radius:18px;padding:13px 16px;background:#ffffff18;color:#fff;outline:none}
+.search-wrap input::placeholder{color:#d2d2e8}
+.empty{display:none;text-align:center;padding:24px;color:#e0defc;font-size:13px}
+body.light{color-scheme:light;--ink:#222447;--muted:#565b7d;--line:#5c62a044;--glass:linear-gradient(135deg,#ffffffc9,#ffffff72 56%,#c6ceff80);background:radial-gradient(ellipse at 16% 5%,#d7cfff 0,transparent 38%),radial-gradient(ellipse at 92% 22%,#a9c6ff 0,transparent 40%),linear-gradient(145deg,#e9eaff,#d6defb 55%,#c6d6f4)}
+body.light .topline,body.light .section-kicker,body.light .hero p,body.light .hero h1,body.light .read-link{color:#fff}
+body.light .nav button{color:#29294e}
+body.light .nav button.active{color:#fff}
+body.light .story h3{color:#242747}
+body.light .story .date,body.light .story .category{color:#555b85}
+body.light .bottomnav{background:#dfe5ffdb;color:#26264b;border-color:#777dc477}
+body.light .bottomnav button{color:#34365d}
+body.light .search-wrap input{color:#25264b}
+body.light .search-wrap input::placeholder{color:#60648a}
+@media(min-width:650px){.shell{padding-top:28px}.cards{grid-template-columns:repeat(3,minmax(0,1fr))}.story .thumb{height:150px}.masthead{grid-template-columns:82px 1fr auto;padding:22px}.brandmark{width:76px;height:76px}}
+@media(max-width:390px){.shell{width:calc(100% - 20px)}.masthead{grid-template-columns:60px 1fr auto;gap:10px;padding:13px;border-radius:25px}.brandmark{width:58px;height:58px;font-size:44px;border-radius:19px}.brandname{font-size:30px}.branddesc{font-size:9px}.round{width:37px;height:37px}.nav button{padding:9px 15px}.cards{gap:9px}.story .thumb{height:112px}.story .story-body{padding:9px}.story h3{font-size:12px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important}}
+</style>
+</head>
+<body>
+<div class="shell">
+  <div class="topline"><span class="edition">UNE INFORMATION CLAIRE · UNE LECTURE APPROFONDIE</span><span>ALHIDAA / V5</span></div>
+  <header class="masthead glass">
+    <div class="brandmark" aria-label="شعار الحِداء">ح</div>
+    <div class="brandcopy">
+      <h1 class="brandname">الحِداء</h1>
+      <div class="tagline">Une information claire. Une lecture approfondie.</div>
+      <p class="branddesc">صحافة موثوقة. سهولة الوصول إلى الخبر.</p>
+    </div>
+    <div class="actions">
+      <button class="round" id="langBtn" type="button" aria-label="تغيير اللغة" title="العربية / Français">ع</button>
+      <button class="round" id="themeBtn" type="button" aria-label="تغيير المظهر" title="الوضع الفاتح والداكن"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3a9 9 0 1 0 9 9 7 7 0 0 1-9-9Z"/></svg></button>
+    </div>
+  </header>
+
+  <nav class="nav" aria-label="الأقسام">
+    <button class="active" data-filter="all">الرئيسية</button>
+    <button data-filter="mauritania">موريتانيا</button>
+    <button data-filter="world">العالم</button>
+    <button data-filter="politics">سياسة</button>
+    <button data-filter="economy">اقتصاد</button>
+    <button data-filter="culture">ثقافة</button>
+  </nav>
+
+  <div class="search-wrap" id="searchWrap"><input id="searchInput" type="search" placeholder="ابحث في الأخبار..." aria-label="البحث في الأخبار"></div>
+
+  <div class="section-kicker">اختيارات الحِداء · À LA UNE</div>
+  <section class="hero glass" aria-label="الخبر الرئيسي">
+    <div class="hero-image">
+      <img src="https://images.unsplash.com/photo-152910_cast_placeholder" alt="" onerror="this.style.display='none'">
+      <div class="hero-meta">
+        <span class="pill">الخبر الرئيسي</span>
+        <h1>الخبر الأبرز يظهر هنا بعنوان واضح ومباشر</h1>
+        <p>ملخص تحريري موجز يعرّف القارئ بأهم ما في الخبر.</p>
+      </div>
+    </div>
+    <div class="hero-footer"><span>قسم الأخبار · مادة تجريبية للتصميم</span><button class="read-link" type="button">اقرأ التفاصيل ←</button></div>
+  </section>
+
+  <div class="grid-head"><h2>آخر الأخبار</h2><a href="#latest">عرض الكل</a></div>
+  <section class="cards" id="latest">
+    <article class="story glass" data-category="mauritania" data-search="موريتانيا نواكشوط خبر محلي">
+      <div class="thumb"><img src="https://images.unsplash.com/photo-1519608487953-e999c86e7455?auto=format&fit=crop&w=700&q=80" alt="" loading="lazy"></div>
+      <div class="story-body"><span class="category">موريتانيا</span><h3>مساحة الخبر المحلي: عنوان صحفي موجز وواضح</h3><span class="date">قسم تجريبي · نموذج عرض</span></div>
+    </article>
+    <article class="story glass" data-category="world" data-search="العالم دولي دبلوماسية">
+      <div class="thumb"><img src="https://images.unsplash.com/photo-1529107386315-e1a2ed48a620?auto=format&fit=crop&w=700&q=80" alt="" loading="lazy"></div>
+      <div class="story-body"><span class="category">العالم</span><h3>تغطية دولية: مساحة مخصصة لأهم التطورات</h3><span class="date">قسم تجريبي · نموذج عرض</span></div>
+    </article>
+    <article class="story glass" data-category="politics" data-search="سياسة مؤسسات">
+      <div class="thumb"><img src="https://images.unsplash.com/photo-1520869562399-e772f042f422?auto=format&fit=crop&w=700&q=80" alt="" loading="lazy"></div>
+      <div class="story-body"><span class="category">سياسة</span><h3>عنوان سياسي يقدّم المعلومة الأساسية دون تهويل</h3><span class="date">قسم تجريبي · نموذج عرض</span></div>
+    </article>
+    <article class="story glass" data-category="economy" data-search="اقتصاد أسواق أعمال">
+      <div class="thumb"><img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=700&q=80" alt="" loading="lazy"></div>
+      <div class="story-body"><span class="category">اقتصاد</span><h3>قراءة في المؤشرات الاقتصادية والتحولات</h3><span class="date">قسم تجريبي · نموذج عرض</span></div>
+    </article>
+    <article class="story glass" data-category="culture" data-search="ثقافة فنون كتب">
+      <div class="thumb"><img src="https://images.unsplash.com/photo-1513475382585-d06e58bcb0e0?auto=format&fit=crop&w=700&q=80" alt="" loading="lazy"></div>
+      <div class="story-body"><span class="category">ثقافة</span><h3>الثقافة والمعرفة في متابعة تحريرية معمقة</h3><span class="date">قسم تجريبي · نموذج عرض</span></div>
+    </article>
+    <article class="story glass" data-category="world" data-search="العالم تكنولوجيا علوم">
+      <div class="thumb"><img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=700&q=80" alt="" loading="lazy"></div>
+      <div class="story-body"><span class="category">علوم وتكنولوجيا</span><h3>نافذة على الابتكار والتحولات الرقمية</h3><span class="date">قسم تجريبي · نموذج عرض</span></div>
+    </article>
+  </section>
+  <p class="empty" id="emptyState">لا توجد نتائج مطابقة.</p>
+
+  <section class="briefing glass">
+    <div class="audio-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 2v20M8 7v10M4 10v4M16 6v12M20 9v6"/></svg></div>
+    <div><h2>الحِداء في دقيقة</h2><p>موجز صوتي للأخبار — مساحة مخصصة للملخصات اليومية.</p></div>
+    <button class="play" type="button" aria-label="تشغيل الموجز">▶</button>
+  </section>
+</div>
+
+<nav class="bottomnav" aria-label="التنقل الرئيسي">
+  <button class="active" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1h-5v-7H9v7H4a1 1 0 0 1-1-1Z"/></svg><span>الرئيسية</span></button>
+  <button id="bottomSearch" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 5 5"/></svg><span>بحث</span></button>
+  <button type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M6 3h12a2 2 0 0 1 2 2v16l-8-5-8 5V5a2 2 0 0 1 2-2Z"/></svg><span>المحفوظات</span></button>
+  <button type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="9" r="3"/><path d="M6.5 19a6 6 0 0 1 11 0"/></svg><span>حسابي</span></button>
+</nav>
+<script>
+(function(){
+ const body=document.body, theme=document.getElementById('themeBtn'), lang=document.getElementById('langBtn');
+ const key='alhidaa_v5_theme';
+ let saved='night'; try{saved=localStorage.getItem(key)||'night'}catch(e){}
+ function setTheme(v){body.classList.toggle('light',v==='light');theme.setAttribute('aria-label',v==='light'?'تفعيل الوضع الداكن':'تفعيل الوضع الفاتح');document.querySelector('meta[name="theme-color"]').content=v==='light'?'#dfe5ff':'#101735'}
+ setTheme(saved);
+ theme.addEventListener('click',()=>{const v=body.classList.contains('light')?'night':'light';try{localStorage.setItem(key,v)}catch(e){}setTheme(v)});
+ lang.addEventListener('click',()=>{const ar=document.documentElement.lang==='ar';document.documentElement.lang=ar?'fr':'ar';document.documentElement.dir=ar?'ltr':'rtl';lang.textContent=ar?'FR':'ع';});
+ const chips=[...document.querySelectorAll('.nav button')], cards=[...document.querySelectorAll('.story')], searchWrap=document.getElementById('searchWrap'), searchInput=document.getElementById('searchInput'), empty=document.getElementById('emptyState');
+ let category='all';
+ function filter(){const q=(searchInput.value||'').trim().toLowerCase();let count=0;cards.forEach(card=>{const okCat=category==='all'||card.dataset.category===category;const okText=!q||(card.dataset.search+' '+card.innerText).toLowerCase().includes(q);card.style.display=okCat&&okText?'':'none';if(okCat&&okText)count++});empty.style.display=count?'none':'block'}
+ chips.forEach(chip=>chip.addEventListener('click',()=>{chips.forEach(x=>x.classList.remove('active'));chip.classList.add('active');category=chip.dataset.filter;filter()}));
+ document.getElementById('bottomSearch').addEventListener('click',()=>{searchWrap.classList.toggle('show');if(searchWrap.classList.contains('show'))searchInput.focus()});
+ searchInput.addEventListener('input',filter);
+})();
+</script>
+</body>
+</html>
