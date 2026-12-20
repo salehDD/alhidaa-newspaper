@@ -17,7 +17,10 @@
       "source": "وكالة أسوشيتد برس",
       "sourceUrl": "https://apnews.com/article/01e64230ab21398794be81725bae3c84",
       "credit": "صورة توضيحية / Adresseavisen",
-      "id": "story-1"
+      "id": "story-1",
+      "titleEn": "Israeli strikes kill eight in Gaza amid escalation in the West Bank",
+      "descEn": "Associated Press reported that eight Palestinians were killed in strikes on the Gaza Strip, while the Israeli military reinforced its forces in the West Bank and closed roads during security operations.",
+      "catEn": "Middle East"
     },
     {
       "section": "world",
@@ -34,7 +37,10 @@
       "source": "رويترز",
       "sourceUrl": "https://www.reuters.com/world/americas/colombias-congress-passes-watered-down-tax-reform-bill-2026-12-19/",
       "credit": "صورة أرشيفية / EL PAÍS",
-      "id": "story-2"
+      "id": "story-2",
+      "titleEn": "Colombian Congress passes diluted tax reform",
+      "descEn": "Colombia’s Congress approved a softened tax package expected to raise about 50 trillion pesos, amid warnings that it may not be enough to ensure sustainable public finances.",
+      "catEn": "Latin America"
     },
     {
       "image": "https://www.kankossatoday.info/sites/default/files/styles/large/public/FB_IMG_1797595369340.jpg?itok=CBq4uCE9",
@@ -51,7 +57,10 @@
       "sourceUrl": "https://www.kankossatoday.info/node/11012",
       "credit": "كنكوصة اليوم",
       "section": "world",
-      "id": "story-3"
+      "id": "story-3",
+      "titleEn": "FIFA president Gianni Infantino arrives in Nouakchott",
+      "descEn": "FIFA President Gianni Infantino arrived in Nouakchott on Friday, 18 December 2026, for a friendship and working visit that includes high-level meetings.",
+      "catEn": "International football"
     },
     {
       "image": "https://www.ajnet.me/wp-content/uploads/2026/12/image-1797543995.jpg?quality=80&resize=730%2C410",
@@ -68,7 +77,10 @@
       "sourceUrl": "https://www.ajnet.me/politics/2026/12/18/%D8%A7%D8%AD%D8%AA%D8%AC%D8%A7%D8%AC%D8%A7%D8%AA-%D9%88%D8%A7%D8%B3%D8%B9%D8%A9-%D9%84%D9%85%D8%B9%D9%84%D9%85%D9%8A-%D9%85%D9%88%D8%B1%D9%8A%D8%AA%D8%A7%D9%86%D9%8A%D8%A7",
       "credit": "الجزيرة",
       "section": "mauritania",
-      "id": "story-4"
+      "id": "story-4",
+      "titleEn": "Mauritanian teachers protest, demanding better pay",
+      "descEn": "Protests were held in Nouakchott and several regions at the call of education unions, opposing salary deductions and demanding a review of wages and allowances.",
+      "catEn": "Education & Society"
     },
     {
       "image": "https://ami.mr/_img?u=https%3A%2F%2Fami.mr%2Fsecure%2Fapi%2Fpublic%2Fimages%2Fnews%2F5bcb8c39fc61457f9ad31abf5ac45466.webp&w=1000",
@@ -85,7 +97,10 @@
       "sourceUrl": "https://ami.mr/category/%D8%A3%D9%86%D8%B4%D8%B7%D8%A9-%D8%AD%D9%83%D9%88%D9%85%D9%8A%D8%A9/article/209443-%D9%88%D8%B2%D9%8A%D8%B1-%D8%A7%D9%84%D8%AF%D8%A7%D8%AE%D9%84%D9%8A%D8%A9-%D9%8A%D8%B4%D8%B1%D9%81-%D8%B9%D9%84%D9%89-%D8%AA%D8%AF%D8%B4%D9%8A%D9%86-%D9%85%D9%86%D8%B4%D8%A2%D8%AA-%D9%88%D9%85%D8%B1%D8%A7%D9%81%D9%82-%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9-%D9%84%D9%84%D8%B4%D8%B1%D8%B7%D8%A9-%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A%D8%A9",
       "credit": "الوكالة الموريتانية للأنباء",
       "section": "politics",
-      "id": "story-5"
+      "id": "story-5",
+      "titleEn": "New National Police facilities inaugurated in Nouakchott",
+      "descEn": "Authorities inaugurated two police stations in Tevragh Zeina and Ksar, as well as a police officers’ club, as part of National Police Day activities.",
+      "catEn": "News"
     },
     {
       "image": "https://ami.mr/_img?u=https%3A%2F%2Fami.mr%2Fsecure%2Fapi%2Fpublic%2Fimages%2Fnews%2F957d8216003749c88c23de8ad514d77f.webp&w=1000",
@@ -102,7 +117,10 @@
       "sourceUrl": "https://ami.mr/category/%D8%B3%D9%8A%D8%A7%D8%B3%D8%A9/article/209457-%D8%A7%D9%84%D8%B3%D9%81%D8%A7%D8%B1%D8%A9-%D8%A7%D9%84%D9%82%D8%B7%D8%B1%D9%8A%D8%A9-%D9%81%D9%8A-%D9%86%D9%88%D8%A7%D9%83%D8%B4%D9%88%D8%B7-%D8%AA%D8%AD%D8%AA%D9%81%D9%8A-%D8%A8%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A-%D9%84%D8%A8%D9%84%D8%A7%D8%AF%D9%87%D8%A7",
       "credit": "الوكالة الموريتانية للأنباء",
       "section": "world",
-      "id": "story-6"
+      "id": "story-6",
+      "titleEn": "Qatari Embassy marks National Day in Nouakchott",
+      "descEn": "The Qatari Embassy hosted a reception in Nouakchott, with officials highlighting the development of bilateral relations and cooperation projects.",
+      "catEn": "News"
     },
     {
       "image": "https://alwiam.info/sites/default/files/IMG-20241224-WA0014.jpg",
@@ -119,7 +137,10 @@
       "source": "African Street Journal نقلًا عن الوكالة الموريتانية للأنباء",
       "sourceUrl": "https://africanstreetjournal.com/mr/mauritania-s-president-presses-justice-bodies-to-speed-300553/",
       "credit": "صورة أرشيفية · الوئام",
-      "id": "story-7"
+      "id": "story-7",
+      "titleEn": "Ghazouani calls for faster reform of the justice system",
+      "descEn": "President Mohamed Ould Cheikh El Ghazouani called for faster implementation of the justice reform and development document during a meeting of the Supreme Council of the Judiciary.",
+      "catEn": "News"
     },
     {
       "image": "https://media.licdn.com/dms/image/v2/D4E22AQEZSL6oTHm6xA/feedshare-shrink_800/B4EZ1pt_ToIsAc-/0/1775595157134?e=2147483647&t=3avH5bcIyk1rLeSBCnsGqjqqtrVHfC2WZ4ZsZygAjbY&v=beta",
@@ -136,7 +157,10 @@
       "source": "الوكالة الموريتانية للأنباء · Madar",
       "sourceUrl": "https://ami.mr/category/Activit%C3%A9s-gouvernementales/article/209120-Le-ministre-des-Affaires-%C3%A9conomiques-pr%C3%A9side-l%E2%80%99ouverture-du-Forum-mauritanien-po",
       "credit": "وكالة ترقية الاستثمارات · صورة توضيحية من نشاط سابق",
-      "id": "story-8"
+      "id": "story-8",
+      "titleEn": "Investment opportunities map launched as 17 projects presented in Mauritania",
+      "descEn": "The Sustainable Investment Forum in Nouakchott launched an investment-opportunities map and presented around 17 projects in priority sectors.",
+      "catEn": "News"
     },
     {
       "image": "https://mithak.com/sites/default/files/FB_IMG_1764635824610.jpg",
@@ -153,7 +177,10 @@
       "source": "Madar نقلًا عن الوكالة الموريتانية للأنباء",
       "sourceUrl": "https://eng.madar.mr/maghreb/mauritania/mauritania-culture-minister-ould-bebana-launches-arabic-language-month-1448-20261201",
       "credit": "صورة أرشيفية · ميثاق",
-      "id": "story-9"
+      "id": "story-9",
+      "titleEn": "Arabic Language Month begins in Mauritania",
+      "descEn": "The Ministry of Culture launched activities for the 1448 AH Arabic Language Month in Nouakchott, with participation from cultural and educational institutions.",
+      "catEn": "News"
     },
     {
       "image": "https://lana.gov.ly/images/src/355237.jpg",
@@ -170,7 +197,10 @@
       "source": "Rimsport عبر Cridem",
       "sourceUrl": "https://ad.cridem.org/C_InfoConCat.php?tt_news_cat=15",
       "credit": "صورة أرشيفية · Cridem",
-      "id": "story-10"
+      "id": "story-10",
+      "titleEn": "Inzeidan Atar appoints Taleb Ould Lemrabet as head coach",
+      "descEn": "Inzeidan Atar announced the appointment of national coach Taleb Ould Lemrabet as head coach of the first team for two seasons.",
+      "catEn": "News"
     },
     {
       "section": "world",
@@ -187,7 +217,10 @@
       "source": "رويترز",
       "sourceUrl": "https://www.reuters.com/world/asia-pacific/britains-miliband-visit-berlin-friday-iran-talks-2026-12-18/",
       "credit": "صورة أرشيفية لمؤتمر صحفي في برلين · رويترز",
-      "id": "story-11"
+      "id": "story-11",
+      "titleEn": "Eight countries discuss protection of maritime routes in Berlin",
+      "descEn": "Foreign ministers from eight countries met to discuss threats to shipping in the Black Sea, Strait of Hormuz and Red Sea, amid implications for trade, energy and food prices.",
+      "catEn": "News"
     },
     {
       "section": "world",
@@ -204,7 +237,10 @@
       "source": "رويترز",
       "sourceUrl": "https://www.thestar.com.my/news/world/",
       "credit": "صورة أرشيفية لعملية إنقاذ في وسط المتوسط · سبتمبر 2026",
-      "id": "story-12"
+      "id": "story-12",
+      "titleEn": "Migrants die in boat incident off Italy’s Lampedusa",
+      "descEn": "Reuters reported an incident involving an inflatable boat near the Italian island of Lampedusa, where several passengers were rescued.",
+      "catEn": "News"
     },
     {
       "section": "world",
@@ -221,7 +257,10 @@
       "source": "رويترز",
       "sourceUrl": "https://www.reuters.com/business/energy/oil-slips-middle-east-tanker-attacks-reboot-risk-premium-2026-12-18/",
       "credit": "صورة أرشيفية لناقلة نفط تعرضت لهجوم قرب دبي · مارس 2026",
-      "id": "story-13"
+      "id": "story-13",
+      "titleEn": "Attacks on oil tankers push crude prices higher",
+      "descEn": "Oil prices were steady but headed for weekly gains after attacks on tankers in the region intensified, Reuters reported.",
+      "catEn": "Middle East"
     },
     {
       "section": "world",
@@ -238,7 +277,10 @@
       "source": "رويترز",
       "sourceUrl": "https://theprint.in/world/thousands-protest-in-tunisia-as-pressure-builds-on-saied/3129518/",
       "credit": "حقوق الصورة: Thomson Reuters",
-      "id": "story-14"
+      "id": "story-14",
+      "titleEn": "Protests in Tunisia focus on economic conditions and freedoms",
+      "descEn": "A demonstration in Tunis brought together civil, union and professional groups protesting economic conditions and calling for the release of political prisoners, Reuters reported.",
+      "catEn": "News"
     },
     {
       "section": "world",
@@ -255,7 +297,10 @@
       "source": "فرانس برس",
       "sourceUrl": "https://www.nampa.org/text/23092428",
       "credit": "صورة أرشيفية لاجتماع الدبيبة وأردوغان في منتدى أنطاليا · أبريل 2026",
-      "id": "story-15"
+      "id": "story-15",
+      "titleEn": "Libyan prime minister blames institutional confusion for Turkey-Africa summit delay",
+      "descEn": "Abdul Hamid Dbeibah said overlapping powers and confusion among state institutions contributed to the postponement of the summit that had been scheduled to take place in Libya.",
+      "catEn": "News"
     },
     {
       "section": "mauritania",
@@ -272,7 +317,10 @@
       "source": "الوكالة الموريتانية للأنباء",
       "sourceUrl": "https://ami.mr/category/%D8%AC%D9%87%D9%88%D9%8A%D8%A7%D8%AA/article/209518-%D9%86%D9%88%D8%A7%D8%B0%D9%8A%D8%A8%D9%88:-%D8%A7%D8%B3%D8%AA%D8%A6%D9%86%D8%A7%D9%81-%D8%A3%D9%86%D8%B4%D8%B7%D8%A9-%D8%A7%D9%84%D8%B5%D9%8A%D8%AF-%D8%A7%D9%84%D8%AA%D9%82%D9%84%D9%8A%D8%AF%D9%8A-%D8%A8%D9%85%D9%8A%D9%86%D8%A7%D8%A1-%D8%AE%D9%84%D9%8A%D8%AC-%D8%A7%D9%84%D8%B1%D8%A7%D8%AD%D8%A9",
       "credit": "الوكالة الموريتانية للأنباء",
-      "id": "story-16"
+      "id": "story-16",
+      "titleEn": "Traditional fishing resumes at Nouadhibou’s Baie de Repos port",
+      "descEn": "Traditional fishing activities resumed at Baie de Repos port after a biological rest period of more than two months, with calls for fishers to observe maritime safety rules.",
+      "catEn": "News"
     },
     {
       "section": "mauritania",
@@ -289,7 +337,10 @@
       "source": "الوكالة الموريتانية للأنباء",
       "sourceUrl": "https://ami.mr/category/%D8%A3%D9%86%D8%B4%D8%B7%D8%A9-%D8%AD%D9%83%D9%88%D9%85%D9%8A%D8%A9/article/209536-%D8%A7%D9%86%D8%B7%D9%84%D8%A7%D9%82-%D9%81%D8%B9%D8%A7%D9%84%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D9%88%D8%B3%D9%85-%D8%A7%D9%84%D8%B3%D9%8A%D8%A7%D8%AD%D9%8A-%D8%B9%D9%84%D9%89-%D9%85%D8%B3%D8%AA%D9%88%D9%89-%D9%88%D9%84%D8%A7%D9%8A%D8%A9-%D8%A2%D8%AF%D8%B1%D8%A7%D8%B1",
       "credit": "الوكالة الموريتانية للأنباء",
-      "id": "story-17"
+      "id": "story-17",
+      "titleEn": "Adrar tourist season opens with arrival of flight from Paris",
+      "descEn": "Atar received a tourist flight from Paris carrying 90 visitors, marking the start of the 2026–2027 tourist season in the Adrar region.",
+      "catEn": "News"
     },
     {
       "section": "mauritania",
@@ -306,7 +357,10 @@
       "source": "الوكالة الموريتانية للأنباء",
       "sourceUrl": "https://ami.mr/category/%D8%AC%D9%87%D9%88%D9%8A%D8%A7%D8%AA/article/209534-%D9%86%D9%88%D8%A7%D8%B0%D9%8A%D8%A8%D9%88:-%D8%AA%D9%88%D8%B2%D9%8A%D8%B9-%D8%B3%D9%8A%D8%A7%D8%B1%D8%A7%D8%AA-%D8%AB%D9%84%D8%A7%D8%AB%D9%8A%D8%A9-%D8%A7%D9%84%D8%B9%D8%AC%D9%84%D8%A7%D8%AA-%D9%88%D8%A3%D8%AF%D9%88%D8%A7%D8%AA-%D9%85%D8%AA%D9%86%D9%88%D8%B9%D8%A9-%D8%B9%D9%84%D9%89-%D9%85%D8%A4%D8%B3%D8%B3%D8%A7%D8%AA-%D8%B5%D8%BA%D9%8A%D8%B1%D8%A9-%D9%84%D8%AC%D9%85%D8%B9-%D8%A7%D9%84%D9%82%D9%85%D8%A7%D9%85%D8%A9",
       "credit": "الوكالة الموريتانية للأنباء",
-      "id": "story-18"
+      "id": "story-18",
+      "titleEn": "Nouadhibou supports small businesses with waste-collection equipment",
+      "descEn": "Authorities in Nouadhibou distributed ten three-wheeled vehicles, equipment and financial assistance to small businesses involved in household waste collection.",
+      "catEn": "News"
     },
     {
       "section": "mauritania",
@@ -324,7 +378,10 @@
       "source": "مادار، نقلاً عن منشور للفريق وصحراء ميديا",
       "sourceUrl": "https://eng.madar.mr/maghreb/mauritania/mauritania-team-0xmr-13th-global-coding-championship-cybersecurity-dubai-20261220",
       "credit": "مادار",
-      "id": "story-19"
+      "id": "story-19",
+      "titleEn": "Mauritanian team finishes 13th at global cybersecurity championship in Dubai",
+      "descEn": "The Mauritanian team 0xMR placed 13th among 20 national teams in its first global programming and cybersecurity championship in Dubai, according to Madar, citing a team post.",
+      "catEn": "News"
     },
     {
       "section": "mauritania",
@@ -342,7 +399,10 @@
       "source": "مادار، استناداً إلى ملحق مشروع ميزانية وزارة المالية",
       "sourceUrl": "https://eng.madar.mr/maghreb/mauritania/mauritania-2027-investment-budget-abu-dhabi-fund-three-projects-kiffa-water-applied-sciences-faculty-3-38-billion-ouguiyas-20261220",
       "credit": "مادار",
-      "id": "story-20"
+      "id": "story-20",
+      "titleEn": "Abu Dhabi Fund for Development contributes about 3.38 billion ouguiyas to three projects in Mauritania",
+      "descEn": "Data in the 2027 consolidated investment budget annex show the fund contributing to three projects: a faculty of applied sciences, the Kiffa water project and hybrid power stations.",
+      "catEn": "News"
     },
     {
       "section": "mauritania",
@@ -360,7 +420,10 @@
       "source": "الوكالة الموريتانية للأنباء، نقلاً عن مادار",
       "sourceUrl": "https://eng.madar.mr/maghreb/mauritania/mauritania-tagant-wali-launches-firebreaks-bushfire-campaign-tidjikja-tentemelel-20261220",
       "credit": "الوكالة الموريتانية للأنباء / مادار",
-      "id": "story-21"
+      "id": "story-21",
+      "titleEn": "Work begins on firebreaks to protect pastures in Tagant",
+      "descEn": "Authorities in Tagant launched work on firebreaks in the Tentemelle area of Tidjikja district as part of the national campaign to protect vegetation from fires.",
+      "catEn": "News"
     },
     {
       "section": "mauritania",
@@ -378,7 +441,10 @@
       "source": "Freshuelva، نقلاً عن أوروبا برس ومادار",
       "sourceUrl": "https://eng.madar.mr/maghreb/mauritania/mauritania-freshuelva-huelva-berry-harvest-33-new-workers-techghil-circular-migration-20261219",
       "credit": "Freshuelva / مادار",
-      "id": "story-22"
+      "id": "story-22",
+      "titleEn": "33 Mauritanian workers selected for jobs on Spanish farms in Huelva in 2027",
+      "descEn": "Spain’s Freshuelva association selected 33 Mauritanian workers to join member farms in February and March 2027, adding to 50 workers who took part in the previous season.",
+      "catEn": "News"
     },
     {
       "section": "mauritania",
@@ -396,7 +462,10 @@
       "source": "الصحراء 24، نقلاً عن صحراء ميديا ومادار",
       "sourceUrl": "https://eng.madar.mr/maghreb/mauritania/nouakchott-traditional-tent-restaurants-resume-next-week-after-licensing-dar-naim-mayor-20261220",
       "credit": "مادار",
-      "id": "story-23"
+      "id": "story-23",
+      "titleEn": "Dar Naim mayor: traditional restaurants in Nouakchott may reopen next week after licensing",
+      "descEn": "The mayor of Dar Naim said owners of traditional tent restaurants may resume operations next week after regularising their status and obtaining the required permits, following the removal of several tents.",
+      "catEn": "News"
     }
   ]
 }
