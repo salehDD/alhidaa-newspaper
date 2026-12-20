@@ -1,6 +1,6 @@
 # ALHIDAA V4 — Space Automation Foundation
 
-Status: backend foundation deployed to a dedicated Cloudflare Worker; V4 frontend is not yet connected.
+Status: backend foundation is deployed to a dedicated Cloudflare Worker. The Space frontend and navigation are implemented on the feature branch; production publication remains gated by external API and device-level visual checks.
 
 ## Implemented resources
 - Cloudflare Worker: `alhidaa-space-api`.
@@ -11,15 +11,17 @@ Status: backend foundation deployed to a dedicated Cloudflare Worker; V4 fronten
 - D1 binding: `DB`.
 - Public worker hostname: `https://alhidaa-space-api.salehmedlemin125.workers.dev`.
 - Existing audio and research AI Workers are untouched.
-- V3 and V4 production frontend are untouched.
+- V3 and the published V4 frontend remain untouched; proposed V4 changes are isolated on `v4-space-automation-foundation`.
 
 ## Current ingestion scope
-Three official RSS/Atom feeds are enabled as candidate-only intake:
+Five official RSS/Atom feeds are enabled as candidate-only intake:
 - RSF Mauritania: `https://rsf.org/en/rss/afrique/mauritania/feed.xml`
+- RSF Africa regional feed: `https://rsf.org/en/rss/afrique/feed.xml`
+- RSF Middle East & North Africa regional feed: `https://rsf.org/en/rss/maghreb-moyen-orient/feed.xml`
 - CPJ Africa: `https://cpj.org/africa/atom.xml`
 - CPJ Middle East & North Africa: `https://cpj.org/mideast/atom.xml`
 
-The source snapshot recorded at 2026-12-20 09:00 UTC shows 10 candidate items from CPJ Africa, 10 from CPJ MENA, and 0 from RSF Mauritania. RSF's official country page currently shows its latest listed Mauritania item dated 2026-04-22, so the 45-day ingestion window may explain the zero count; this is not yet proven against the live feed response. The worker was redeployed at 2026-12-20 09:34 UTC with structured per-feed success diagnostics to distinguish an empty/old feed from a parsing or response-format issue on the next scheduled run.
+RSF's official RSS directory lists the Mauritania, Africa regional, and Middle East & North Africa feeds. The initial database snapshot showed 10 candidate items each from CPJ Africa and CPJ MENA, and no items from the Mauritania-specific RSF feed. RSF's official country page lists its latest Mauritania article as 2026-04-22; the empty country feed is consistent with the 45-day ingestion window, but a direct live feed response has not been verified. The two regional RSF feeds were added to widen coverage; their first scheduled ingestion remains pending.
 
 ## Worker behavior
 - Scheduled ingestion fetches enabled feeds with per-feed timeout, response-size bound, and per-source failure isolation.
@@ -41,10 +43,10 @@ The source snapshot recorded at 2026-12-20 09:00 UTC shows 10 candidate items fr
 - The daily photo is selected by the editor; its item-specific “Why?” rationale is approved by the editor and expires after 24 hours.
 - Do not fabricate readership, interaction, or trend metrics. Public rankings require server-recorded events and a stated comparison window.
 
-## Remaining gates before V4 integration
-1. Inspect the next scheduled RSF feed diagnostic record and confirm whether the official feed contains no recent entries or whether parsing/validation excludes them.
-2. Verify `/api/health` and `/api/space` from an external client; the current connector environment cannot directly fetch arbitrary Worker URLs.
-3. Add authenticated editorial actions for candidate review, approval/rejection, and daily-photo selection. Cloudflare Access is the intended identity gate; do not expose write routes until the Access application and explicit editor identity policy are configured. Public API remains read-only.
-4. Add privacy-safe first-party event collection and minimum-volume thresholds before exposing popularity rankings.
-5. Build the V4 Space interface with asynchronous loading, graceful fallback, theme parity, and mobile testing.
-6. Keep all work on this feature branch until the above checks pass; do not alter V3 or the stable V4 experience.
+## Remaining gates before production publication
+1. Inspect the next scheduled diagnostics and verify the two new RSF regional feeds ingest expected entries; diagnose the Mauritania-specific feed if it remains empty.
+2. Verify `/api/health` and `/api/space` from an external browser/client. The current connector environment can inspect Cloudflare configuration and telemetry but cannot directly fetch arbitrary Worker URLs.
+3. Run visual checks on iPhone Safari in Arabic/French and light/dark modes, including navigation between the home page and Space.
+4. Configure Cloudflare Access and explicit editor identity before implementing candidate approval/rejection or daily-photo write actions. Do not expose public write routes; the public API remains read-only.
+5. Add privacy-safe first-party event collection and minimum-volume thresholds before exposing popularity rankings.
+6. Keep this work on the feature branch until the above checks pass; do not alter V3 or the stable V4 experience.
