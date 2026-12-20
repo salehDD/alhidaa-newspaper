@@ -90,6 +90,22 @@ body.light .search-wrap input::placeholder{color:#60648a}
 @media(min-width:650px){.shell{padding-top:28px}.cards{grid-template-columns:repeat(3,minmax(0,1fr))}.story .thumb{height:150px}.masthead{grid-template-columns:82px 1fr auto;padding:22px}.brandmark{width:76px;height:76px}}
 @media(max-width:390px){.shell{width:calc(100% - 20px)}.masthead{grid-template-columns:60px 1fr auto;gap:10px;padding:13px;border-radius:25px}.brandmark{width:58px;height:58px;font-size:44px;border-radius:19px}.brandname{font-size:30px}.branddesc{font-size:9px}.round{width:37px;height:37px}.nav button{padding:9px 15px}.cards{gap:9px}.story .thumb{height:112px}.story .story-body{padding:9px}.story h3{font-size:12px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important}}
+
+.article-overlay{position:fixed;inset:0;z-index:20;display:none;align-items:flex-end;justify-content:center;padding:14px;background:#050817aa;backdrop-filter:blur(12px)}
+.article-overlay.open{display:flex}
+.article-panel{width:min(100%,680px);max-height:min(88vh,850px);overflow:auto;border-radius:28px;padding:15px;background:linear-gradient(145deg,#25376fdc,#111a43f2);border:1px solid #ffffff70;box-shadow:0 30px 90px #0009}
+.article-panel img{width:100%;height:clamp(180px,42vh,310px);object-fit:cover;border-radius:20px}
+.article-panel h2{font-size:22px;line-height:1.55;margin:12px 3px 7px}
+.article-panel p{font-size:13px;line-height:1.9;color:#e0e3fa;margin:8px 3px}
+.article-actions{display:flex;gap:9px;margin-top:15px}
+.article-actions button{flex:1;border:1px solid #ffffff60;border-radius:15px;padding:11px;background:#ffffff1c;color:#fff}
+.article-close{float:left;width:38px;height:38px;border-radius:50%;border:1px solid #ffffff65;background:#ffffff20;color:#fff;font-size:22px}
+.story{cursor:pointer;transition:transform .2s ease,border-color .2s ease}
+.story:active{transform:scale(.985)}
+.story:focus-visible,.nav button:focus-visible,.bottomnav button:focus-visible{outline:2px solid #d6caff;outline-offset:3px}
+.saved-empty{padding:25px;text-align:center;color:var(--muted);font-size:13px}
+@media(min-width:650px){.article-overlay{align-items:center}}
+
 </style>
 </head>
 <body>
@@ -168,27 +184,55 @@ body.light .search-wrap input::placeholder{color:#60648a}
   </section>
 </div>
 
+<div class="article-overlay" id="articleOverlay" role="dialog" aria-modal="true" aria-labelledby="articleTitle">
+  <article class="article-panel glass">
+    <button class="article-close" id="closeArticle" type="button" aria-label="إغلاق">×</button>
+    <img id="articleImage" alt="">
+    <span class="pill" id="articleCategory">قسم الأخبار</span>
+    <h2 id="articleTitle">عنوان الخبر</h2>
+    <p id="articleDescription">هذه مساحة تجريبية لعرض تفاصيل المادة الصحفية. ستُربط لاحقاً ببيانات الأخبار المنشورة.</p>
+    <p id="articleDate">مادة تجريبية للتصميم</p>
+    <div class="article-actions">
+      <button id="saveArticle" type="button">♡ حفظ الخبر</button>
+      <button id="shareArticle" type="button">مشاركة</button>
+    </div>
+  </article>
+</div>
+
 <nav class="bottomnav" aria-label="التنقل الرئيسي">
   <button class="active" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1h-5v-7H9v7H4a1 1 0 0 1-1-1Z"/></svg><span>الرئيسية</span></button>
   <button id="bottomSearch" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 5 5"/></svg><span>بحث</span></button>
-  <button type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M6 3h12a2 2 0 0 1 2 2v16l-8-5-8 5V5a2 2 0 0 1 2-2Z"/></svg><span>المحفوظات</span></button>
+  <button id="bottomSaved" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M6 3h12a2 2 0 0 1 2 2v16l-8-5-8 5V5a2 2 0 0 1 2-2Z"/></svg><span>المحفوظات</span></button>
   <button type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="9" r="3"/><path d="M6.5 19a6 6 0 0 1 11 0"/></svg><span>حسابي</span></button>
 </nav>
 <script>
 (function(){
- const body=document.body, theme=document.getElementById('themeBtn'), lang=document.getElementById('langBtn');
- const key='alhidaa_v5_theme';
- let saved='night'; try{saved=localStorage.getItem(key)||'night'}catch(e){}
+ const body=document.body,theme=document.getElementById('themeBtn'),lang=document.getElementById('langBtn');
+ const themeKey='alhidaa_v5_theme',savedKey='alhidaa_v5_saved';
+ let themeValue='night';try{themeValue=localStorage.getItem(themeKey)||'night'}catch(e){}
  function setTheme(v){body.classList.toggle('light',v==='light');theme.setAttribute('aria-label',v==='light'?'تفعيل الوضع الداكن':'تفعيل الوضع الفاتح');document.querySelector('meta[name="theme-color"]').content=v==='light'?'#dfe5ff':'#101735'}
- setTheme(saved);
- theme.addEventListener('click',()=>{const v=body.classList.contains('light')?'night':'light';try{localStorage.setItem(key,v)}catch(e){}setTheme(v)});
- lang.addEventListener('click',()=>{const ar=document.documentElement.lang==='ar';document.documentElement.lang=ar?'fr':'ar';document.documentElement.dir=ar?'ltr':'rtl';lang.textContent=ar?'FR':'ع';});
- const chips=[...document.querySelectorAll('.nav button')], cards=[...document.querySelectorAll('.story')], searchWrap=document.getElementById('searchWrap'), searchInput=document.getElementById('searchInput'), empty=document.getElementById('emptyState');
- let category='all';
+ setTheme(themeValue);
+ theme.addEventListener('click',()=>{const v=body.classList.contains('light')?'night':'light';try{localStorage.setItem(themeKey,v)}catch(e){}setTheme(v)});
+ lang.addEventListener('click',()=>{alert('تبديل اللغة العربية والفرنسية والإنجليزية سيُفعّل بعد ربط ملفات الترجمة.');});
+ const chips=[...document.querySelectorAll('.nav button')],cards=[...document.querySelectorAll('.story')],searchWrap=document.getElementById('searchWrap'),searchInput=document.getElementById('searchInput'),empty=document.getElementById('emptyState');
+ let category='all',currentCard=null,saved=[];
+ try{saved=JSON.parse(localStorage.getItem(savedKey)||'[]')}catch(e){saved=[]}
+ const overlay=document.getElementById('articleOverlay'),articleImage=document.getElementById('articleImage'),articleTitle=document.getElementById('articleTitle'),articleCategory=document.getElementById('articleCategory'),articleDate=document.getElementById('articleDate'),saveBtn=document.getElementById('saveArticle');
+ function cardData(card){return {title:card.querySelector('h3')?.innerText||'الخبر الرئيسي',category:card.querySelector('.category')?.innerText||'الخبر الرئيسي',date:card.querySelector('.date')?.innerText||'مادة تجريبية للتصميم',image:card.querySelector('img')?.src||'',description:'هذه مساحة تجريبية لعرض تفاصيل المادة الصحفية. ستُربط لاحقاً ببيانات الأخبار المنشورة ومحتواها التحريري.'}}
+ function openArticle(card){currentCard=card;const d=cardData(card);articleTitle.textContent=d.title;articleCategory.textContent=d.category;articleDate.textContent=d.date;articleImage.src=d.image;articleImage.alt=d.title;saveBtn.textContent=saved.some(x=>x.title===d.title)?'♥ أزل من المحفوظات':'♡ حفظ الخبر';overlay.classList.add('open');body.style.overflow='hidden'}
+ function closeArticle(){overlay.classList.remove('open');body.style.overflow=''}
+ cards.forEach(card=>{card.tabIndex=0;card.setAttribute('role','button');card.setAttribute('aria-label','قراءة: '+(card.querySelector('h3')?.innerText||'خبر'));card.addEventListener('click',()=>openArticle(card));card.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();openArticle(card)}})});
+ document.querySelector('.hero .read-link').addEventListener('click',()=>openArticle(document.querySelector('.hero')));
+ document.getElementById('closeArticle').addEventListener('click',closeArticle);
+ overlay.addEventListener('click',e=>{if(e.target===overlay)closeArticle()});
+ document.addEventListener('keydown',e=>{if(e.key==='Escape'&&overlay.classList.contains('open'))closeArticle()});
+ saveBtn.addEventListener('click',()=>{if(!currentCard)return;const d=cardData(currentCard);const i=saved.findIndex(x=>x.title===d.title);if(i>=0)saved.splice(i,1);else saved.push(d);try{localStorage.setItem(savedKey,JSON.stringify(saved))}catch(e){}saveBtn.textContent=saved.some(x=>x.title===d.title)?'♥ أزل من المحفوظات':'♡ حفظ الخبر'});
+ document.getElementById('shareArticle').addEventListener('click',async()=>{const title=articleTitle.textContent;try{if(navigator.share)await navigator.share({title,text:title,url:location.href});else if(navigator.clipboard)await navigator.clipboard.writeText(title)}catch(e){}});
  function filter(){const q=(searchInput.value||'').trim().toLowerCase();let count=0;cards.forEach(card=>{const okCat=category==='all'||card.dataset.category===category;const okText=!q||(card.dataset.search+' '+card.innerText).toLowerCase().includes(q);card.style.display=okCat&&okText?'':'none';if(okCat&&okText)count++});empty.style.display=count?'none':'block'}
  chips.forEach(chip=>chip.addEventListener('click',()=>{chips.forEach(x=>x.classList.remove('active'));chip.classList.add('active');category=chip.dataset.filter;filter()}));
  document.getElementById('bottomSearch').addEventListener('click',()=>{searchWrap.classList.toggle('show');if(searchWrap.classList.contains('show'))searchInput.focus()});
  searchInput.addEventListener('input',filter);
+ document.getElementById('bottomSaved').addEventListener('click',()=>{const list=saved.map(x=>x.title).join('\n');alert(saved.length?'الأخبار المحفوظة:\n'+list:'لا توجد أخبار محفوظة بعد.')});
 })();
 </script>
 </body>
