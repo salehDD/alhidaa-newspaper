@@ -18,11 +18,11 @@ Two official RSS/Atom feeds are enabled, both as candidate-only intake:
 - RSF Mauritania: `https://rsf.org/en/rss/afrique/mauritania/feed.xml`
 - CPJ Africa: `https://cpj.org/africa/atom.xml`
 
-The organizations' official feed directories identify these regional feeds. Feed retrieval has not yet been observed in a completed scheduled run; `sources.checked_at` is still null as of the last database inspection. Do not describe ingestion as operational until a scheduled run updates the source checks and inserts candidate items.
+The organizations' official feed directories identify these regional feeds. Feed retrieval has not yet been observed in a completed scheduled run; `sources.checked_at` is still null as of the latest database inspection on 2026-12-20. The Atom link-selection parser was hardened on the feature branch, but that change has not yet been deployed or exercised against a live feed. Do not describe ingestion as operational until a scheduled run updates the source checks and inserts candidate items.
 
 ## Worker behavior
 - Scheduled ingestion fetches enabled feeds with per-feed timeout, response-size bound, and per-source failure isolation.
-- RSS/Atom entries are normalized into title, canonical URL, summary, publication date, source and region.
+- RSS/Atom entries are normalized into title, canonical URL, summary, publication date, source and region. Atom parsing prefers `rel=alternate` (or an unqualified alternate link) rather than accidentally selecting a feed's `rel=self` link.
 - Old, future-dated, malformed, or URL-less entries are skipped.
 - Items are inserted as `candidate`, never automatically approved or published.
 - Duplicate canonical URLs and normalized-title hashes are ignored.
@@ -40,7 +40,7 @@ The organizations' official feed directories identify these regional feeds. Feed
 ## Remaining gates before V4 integration
 1. Observe a scheduled feed run and inspect actual RSS/Atom parse results and source health.
 2. Verify `/api/health` and `/api/space` from an external client; the current connector environment cannot directly fetch arbitrary Worker URLs.
-3. Add authenticated editorial actions for candidate review, approval/rejection, and daily-photo selection. Public API remains read-only.
+3. Add authenticated editorial actions for candidate review, approval/rejection, and daily-photo selection. Cloudflare Access is the intended identity gate; do not expose write routes until the Access application and explicit editor identity policy are configured. Public API remains read-only.
 4. Add privacy-safe first-party event collection and minimum-volume thresholds before exposing popularity rankings.
 5. Build the V4 Space interface with asynchronous loading, graceful fallback, theme parity, and mobile testing.
 6. Keep all work on this feature branch until the above checks pass; do not alter V3 or the stable V4 experience.
