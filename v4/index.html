@@ -602,7 +602,7 @@ if(dailyPhotoStory){
 }
 
 let active=0,lang="ar",activeFilter="all";const stage=document.getElementById("stage"),allStories=stories.slice().sort((a,b)=>(b.dateISO||"").localeCompare(a.dateISO||""));const archiveStories=allStories.splice(10);
-stories[0].section="world";stories[1].section="world";stories[2].section="sports";stories[3].section="mauritania";stories[4].section="politics";stories[5].section="world";
+
 function openArticle(s){try{sessionStorage.setItem("alhidaa_current_story",JSON.stringify(s))}catch(e){}location.href="./article.html?lang="+lang+"&story="+encodeURIComponent(s.title)}
 function filteredStories(){return activeFilter==="all"?allStories:allStories.filter(s=>s.section===activeFilter)}
 function renderLead(){const s=allStories[0];if(!s)return;const image=document.getElementById("leadImage"),title=document.getElementById("leadTitle"),description=document.getElementById("leadDescription"),date=document.getElementById("leadDate"),card=document.getElementById("leadStory"),read=document.getElementById("leadRead");if(!image||!title||!description||!date||!card||!read)return;const ar=lang==="ar";image.src=s.image||"";image.alt=ar?s.title:s.titleFr;title.textContent=ar?s.title:s.titleFr;description.textContent=ar?s.desc:s.descFr;description.dir=ar?"rtl":"ltr";date.textContent=(ar?"تاريخ النشر: ":"Publié le : ")+(formatPublicationDate(s.date)||(ar?"غير محدد":"Non précisée"));card.setAttribute("aria-label",(ar?"الخبر الرئيسي: ":"À la une : ")+(ar?s.title:s.titleFr));card.dir=ar?"rtl":"ltr";title.dir=ar?"rtl":"ltr";read.setAttribute("aria-label",ar?"اقرأ التفاصيل":"Lire les détails");read.title=ar?"اقرأ التفاصيل":"Lire les détails";read.onclick=e=>{e.stopPropagation();openArticle(s)};card.onclick=()=>openArticle(s)}
