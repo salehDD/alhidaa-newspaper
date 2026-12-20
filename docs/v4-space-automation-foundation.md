@@ -14,14 +14,12 @@ Status: backend foundation is deployed to a dedicated Cloudflare Worker. The Spa
 - V3 and the published V4 frontend remain untouched; proposed V4 changes are isolated on `v4-space-automation-foundation`.
 
 ## Current ingestion scope
-Five official RSS/Atom feeds are enabled as candidate-only intake:
+Three official RSS/Atom feeds remain enabled as candidate-only intake:
 - RSF Mauritania: `https://rsf.org/en/rss/afrique/mauritania/feed.xml`
-- RSF Africa regional feed: `https://rsf.org/en/rss/afrique/feed.xml`
-- RSF Middle East & North Africa regional feed: `https://rsf.org/en/rss/maghreb-moyen-orient/feed.xml`
 - CPJ Africa: `https://cpj.org/africa/atom.xml`
 - CPJ Middle East & North Africa: `https://cpj.org/mideast/atom.xml`
 
-RSF's official RSS directory lists the Mauritania, Africa regional, and Middle East & North Africa feeds. The initial database snapshot showed 10 candidate items each from CPJ Africa and CPJ MENA, and no items from the Mauritania-specific RSF feed. RSF's official country page lists its latest Mauritania article as 2026-04-22; the empty country feed is consistent with the 45-day ingestion window, but a direct live feed response has not been verified. The two regional RSF feeds were added to widen coverage; their first scheduled ingestion remains pending.
+RSF's official RSS directory links to the Africa and Middle East & North Africa regional feed URLs, but the first live scheduled ingestion returned HTTP 404 for both. Those two endpoints have therefore been disabled in D1 rather than left to fail hourly. The Mauritania-specific RSF feed returned HTTP 200 but yielded no entries passing the 45-day/date validation window in the observed run. CPJ Africa and CPJ MENA both returned HTTP 200 and valid Atom entries.
 
 ## Worker behavior
 - Scheduled ingestion fetches enabled feeds with per-feed timeout, response-size bound, and per-source failure isolation.
@@ -44,7 +42,7 @@ RSF's official RSS directory lists the Mauritania, Africa regional, and Middle E
 - Do not fabricate readership, interaction, or trend metrics. Public rankings require server-recorded events and a stated comparison window.
 
 ## Remaining gates before production publication
-1. Inspect the next scheduled diagnostics and verify the two new RSF regional feeds ingest expected entries; diagnose the Mauritania-specific feed if it remains empty.
+1. Find and validate replacement RSF regional feed endpoints before re-enabling regional RSF intake; diagnose the Mauritania-specific feed if it remains empty.
 2. Verify `/api/health` and `/api/space` from an external browser/client. The current connector environment can inspect Cloudflare configuration and telemetry but cannot directly fetch arbitrary Worker URLs.
 3. Run visual checks on iPhone Safari in Arabic/French and light/dark modes, including navigation between the home page and Space.
 4. Configure Cloudflare Access and explicit editor identity before implementing candidate approval/rejection or daily-photo write actions. Do not expose public write routes; the public API remains read-only.
