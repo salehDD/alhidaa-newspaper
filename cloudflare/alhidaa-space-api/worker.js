@@ -28,10 +28,11 @@ const hash = s => {
 };
 const classify = (title, summary = "") => {
   const t = (title + " " + summary).toLowerCase();
-  if (/press freedom|journalis[mt]|reporter|newsroom|media worker|media freedom|freedom of the press|journalist|newspaper|editor|correspondent|detain|arrest|prison|jailed|kidnap|attack|killed|threat|censor|ban|sentenc|assault|tortur|拘/.test(t)) return "press_freedom";
+  const journalismContext = /journalis[mt]|journalist|reporter|correspondent|editor|newsroom|press|media worker|news outlet|newspaper|broadcaster/.test(t);
+  if (/press freedom|media freedom|freedom of the press|censor(ship)?|media ban|journalist.{0,35}(detain|arrest|prison|jailed|kidnap|attack|threat|assault|tortur)|((detain|arrest|prison|jailed|kidnap|attack|threat|assault|tortur).{0,35}(journalist|reporter|editor|correspondent))/.test(t) || (journalismContext && /detain|arrest|prison|jailed|kidnap|attack|threat|assault|tortur/.test(t))) return "press_freedom";
+  if (/training|journalism school|media education|university|fellowship|scholarship/.test(t)) return "media_education";
   if (/artificial intelligence|\bai\b|algorithm|platform|social media|digital|cyber|internet/.test(t)) return "digital_media";
   if (/broadcast|radio|television|\btv\b|podcast/.test(t)) return "broadcast";
-  if (/training|journalism school|education|university|fellowship|scholarship/.test(t)) return "media_education";
   return "media_industry";
 };
 async function ingest(env) {
@@ -47,7 +48,7 @@ async function ingest(env) {
       if (!res.ok) throw new Error("feed_http_" + res.status);
       const xml = await res.text();
       if (xml.length > 1500000) throw new Error("feed_too_large");
-      const blocks = [...xml.matchAll(/<(item|entry)\b[^>]*>[\s\S]*?<\/(?:item|entry)\s*>/gi)].map(m=>m[0]).slice(0,30);
+      const blocks = [...xml.matchAll(/<(item|entry)\b[^>]*>[\s\S]*?<\/\1\s*>/gi)].map(m=>m[0]).slice(0,30);
       let inserted = 0, valid = 0;
       for (const b of blocks) {
         const title = tag(b,"title");
