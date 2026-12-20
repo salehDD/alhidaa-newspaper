@@ -19,13 +19,14 @@ Three official RSS/Atom feeds are enabled as candidate-only intake:
 - CPJ Africa: `https://cpj.org/africa/atom.xml`
 - CPJ Middle East & North Africa: `https://cpj.org/mideast/atom.xml`
 
-The latest successful scheduled source check recorded at 2026-12-20 09:00 UTC shows 10 candidate items from CPJ Africa, 10 from CPJ MENA, and 0 from RSF Mauritania. A non-null `checked_at` confirms feed retrieval completed, but RSF's zero imported items still needs investigation (empty feed, parser incompatibility, or entries excluded by validation/age rules). This is evidence of partial ingestion, not proof that every source is healthy.
+The source snapshot recorded at 2026-12-20 09:00 UTC shows 10 candidate items from CPJ Africa, 10 from CPJ MENA, and 0 from RSF Mauritania. RSF's official country page currently shows its latest listed Mauritania item dated 2026-04-22, so the 45-day ingestion window may explain the zero count; this is not yet proven against the live feed response. The worker was redeployed at 2026-12-20 09:34 UTC with structured per-feed success diagnostics to distinguish an empty/old feed from a parsing or response-format issue on the next scheduled run.
 
 ## Worker behavior
 - Scheduled ingestion fetches enabled feeds with per-feed timeout, response-size bound, and per-source failure isolation.
 - RSS/Atom entries are normalized into title, canonical URL, summary, publication date, source and region. Atom entry extraction now matches each opening `item` or `entry` tag to its corresponding closing tag; Atom link parsing prefers the alternate link rather than the feed's `rel=self` link.
 - Topic classification uses title and summary context, prioritizing press-freedom incidents involving journalists and media workers before general digital-media, broadcast, education, or industry topics.
-- Ingestion failures are recorded in Worker logs with source and feed context.
+- Each scheduled pass refreshes the topic of existing candidate rows as well as inserting new rows, so classifier improvements do not leave older candidates permanently misclassified.
+- Successful feed checks now emit structured diagnostics: HTTP status, content type, response bytes, extracted entries, valid entries, and newly inserted rows. Ingestion failures are recorded in Worker logs with source and feed context.
 - Old, future-dated, malformed, or URL-less entries are skipped.
 - Items are inserted as `candidate`, never automatically approved or published.
 - Duplicate canonical URLs and normalized-title hashes are ignored.
@@ -41,7 +42,7 @@ The latest successful scheduled source check recorded at 2026-12-20 09:00 UTC sh
 - Do not fabricate readership, interaction, or trend metrics. Public rankings require server-recorded events and a stated comparison window.
 
 ## Remaining gates before V4 integration
-1. Diagnose why the RSF Mauritania feed yielded zero candidate records despite a successful fetch.
+1. Inspect the next scheduled RSF feed diagnostic record and confirm whether the official feed contains no recent entries or whether parsing/validation excludes them.
 2. Verify `/api/health` and `/api/space` from an external client; the current connector environment cannot directly fetch arbitrary Worker URLs.
 3. Add authenticated editorial actions for candidate review, approval/rejection, and daily-photo selection. Cloudflare Access is the intended identity gate; do not expose write routes until the Access application and explicit editor identity policy are configured. Public API remains read-only.
 4. Add privacy-safe first-party event collection and minimum-volume thresholds before exposing popularity rankings.
