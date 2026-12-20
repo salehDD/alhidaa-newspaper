@@ -29,10 +29,13 @@ const hash = s => {
 const classify = (title, summary = "") => {
   const t = (title + " " + summary).toLowerCase();
   const journalismContext = /journalis[mt]|journalist|reporter|correspondent|editor|newsroom|press|media worker|news outlet|newspaper|broadcaster/.test(t);
-  if (/press freedom|media freedom|freedom of the press|censor(ship)?|media ban|journalist.{0,35}(detain|arrest|prison|jailed|kidnap|attack|threat|assault|tortur)|((detain|arrest|prison|jailed|kidnap|attack|threat|assault|tortur).{0,35}(journalist|reporter|editor|correspondent))/.test(t) || (journalismContext && /detain|arrest|prison|jailed|kidnap|attack|threat|assault|tortur/.test(t))) return "press_freedom";
+  const coerciveLegalContext = /detain|arrest|prison|jailed|kidnap|attack|threat|assault|tortur|charge[sd]?|prosecut|sentenc|convict|trial|court|bail|criminali[sz]|legislation|decree.?law|legal proceedings|referred to trial/.test(t);
+  if (/press freedom|media freedom|freedom of the press|censor(ship)?|media ban/.test(t) ||
+      (journalismContext && coerciveLegalContext) ||
+      /journalist.{0,45}(detain|arrest|prison|jailed|kidnap|attack|threat|assault|tortur|charge|prosecut|sentenc|convict|trial)|((detain|arrest|prison|jailed|kidnap|attack|threat|assault|tortur|charge|prosecut|sentenc|convict|trial).{0,45}(journalist|reporter|editor|correspondent))/.test(t)) return "press_freedom";
   if (/training|journalism school|media education|university|fellowship|scholarship/.test(t)) return "media_education";
-  if (/artificial intelligence|\bai\b|algorithm|platform|social media|digital|cyber|internet/.test(t)) return "digital_media";
   if (/broadcast|radio|television|\btv\b|podcast/.test(t)) return "broadcast";
+  if (/artificial intelligence|\bai\b|algorithm|platform|social media|digital|cyber|internet/.test(t)) return "digital_media";
   return "media_industry";
 };
 async function ingest(env) {
