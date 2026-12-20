@@ -219,7 +219,7 @@ body.light .search-wrap input::placeholder{color:#60648a}
  fr:{tag:'UNE INFORMATION CLAIRE · UNE LECTURE APPROFONDIE',brand:'Journalisme fiable. L’information à portée de tous.',nav:['Accueil','Mauritanie','Monde','Politique','Économie','Culture'],kicker:'La sélection ALHIDAA · À LA UNE',heroLabel:'À LA UNE',heroFoot:'La rédaction d’ALHIDAA',read:'Lire la suite ←',latest:'Dernières actualités',all:'Tout voir',search:'Rechercher dans les actualités…',empty:'Aucun article correspondant.',briefTitle:'ALHIDAA en une minute',briefDesc:'Écoutez un résumé des dernières publications.',bottom:['Accueil','Recherche','Enregistrés','Profil'],save:'♡ Enregistrer',unsave:'♥ Retirer des enregistrés',savedEmpty:'Aucun article enregistré.',savedTitle:'Articles enregistrés',source:'Source :',date:'Publié le :',digest:'Le résumé des dernières actualités publiées. ',noSpeech:'La lecture audio n’est pas disponible dans ce navigateur.'},
  en:{tag:'CLEAR INFORMATION · IN-DEPTH READING',brand:'Reliable journalism. News made accessible.',nav:['Home','Mauritania','World','Politics','Economy','Culture'],kicker:'ALHIDAA selection · TOP STORY',heroLabel:'TOP STORY',heroFoot:'ALHIDAA Newsroom',read:'Read the story ←',latest:'Latest stories',all:'View all',search:'Search the news…',empty:'No matching stories.',briefTitle:'ALHIDAA in a minute',briefDesc:'Listen to a summary of the latest published stories.',bottom:['Home','Search','Saved','Profile'],save:'♡ Save story',unsave:'♥ Remove from saved',savedEmpty:'No saved stories yet.',savedTitle:'Saved stories',source:'Source:',date:'Published:',digest:'A summary of the latest published news. ',noSpeech:'Audio reading is not available in this browser.'}
  };
- let language='ar',stories=[],savedIds=[];
+ let language='ar',stories=[],savedIds=[],heroStory=null;
  let activeFilter='all',showSaved=false,currentStory=null;
  try{savedIds=JSON.parse(localStorage.getItem(savedKey)||'[]')}catch(e){savedIds=[]}
  let themeValue='night';try{themeValue=localStorage.getItem(themeKey)||'night'}catch(e){}
@@ -248,7 +248,7 @@ body.light .search-wrap input::placeholder{color:#60648a}
   updateHero();render();
  }
  function updateHero(){
-  const s=stories[0];if(!s)return;heroImage.src=s.image;heroImage.alt=titleOf(s);heroTitle.textContent=titleOf(s);heroDesc.textContent=descOf(s);heroPill.textContent=ui[language].heroLabel;heroFoot.textContent=ui[language].date+' '+(s.date||'');heroRead.textContent=ui[language].read;
+  const s=stories.find(x=>activeFilter==='all'||x.section===activeFilter)||stories[0];if(!s)return;heroStory=s;heroImage.src=s.image;heroImage.alt=titleOf(s);heroTitle.textContent=titleOf(s);heroDesc.textContent=descOf(s);heroPill.textContent=ui[language].heroLabel;heroFoot.textContent=ui[language].date+' '+(s.date||'');heroRead.textContent=ui[language].read;
  }
  function fillArticle(s){
   currentStory=s;articleImage.src=s.image||'';articleImage.alt=titleOf(s);articleTitle.textContent=titleOf(s);articleCategory.textContent=catOf(s);articleDate.textContent=ui[language].date+' '+(s.date||'');articleDescription.textContent=descOf(s);articleFull.textContent=fullOf(s);saveBtn.textContent=isSaved(s)?ui[language].unsave:ui[language].save;
@@ -263,21 +263,21 @@ body.light .search-wrap input::placeholder{color:#60648a}
   card.addEventListener('click',()=>openArticle(s));card.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();openArticle(s)}});return card;
  }
  function render(){
-  const q=(searchInput.value||'').trim().toLowerCase();grid.innerHTML='';let list=stories.filter(s=>(activeFilter==='all'||s.section===activeFilter)&&(!showSaved||isSaved(s))&&(!q||[s.title,s.titleFr,s.desc,s.descFr,s.source,s.cat].join(' ').toLowerCase().includes(q)));
+  const q=(searchInput.value||'').trim().toLowerCase();grid.innerHTML='';let list=stories.filter(s=>(showSaved||!heroStory||s.id!==heroStory.id)&&(activeFilter==='all'||s.section===activeFilter)&&(!showSaved||isSaved(s))&&(!q||[s.title,s.titleFr,s.desc,s.descFr,s.source,s.cat].join(' ').toLowerCase().includes(q)));
   list.forEach(s=>grid.appendChild(createCard(s)));empty.style.display=list.length?'none':'block';empty.textContent=list.length?'':(showSaved?ui[language].savedEmpty:ui[language].empty);document.querySelector('.grid-head h2').textContent=showSaved?ui[language].savedTitle:ui[language].latest;
  }
  function loadNews(){
   fetch('./news.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw new Error('HTTP '+r.status);return r.json()}).then(data=>{stories=Array.isArray(data.stories)?data.stories:[];updateHero();render()}).catch(()=>{empty.style.display='block';empty.textContent='تعذّر تحميل الأخبار. أعد تحميل الصفحة.'});
  }
  langBtn.addEventListener('click',()=>{language=language==='ar'?'fr':language==='fr'?'en':'ar';applyLanguage()});
- heroRead.addEventListener('click',()=>{if(stories[0])openArticle(stories[0])});
+ heroRead.addEventListener('click',()=>{if(heroStory)openArticle(heroStory)});
  document.getElementById('closeArticle').addEventListener('click',closeArticle);overlay.addEventListener('click',e=>{if(e.target===overlay)closeArticle()});document.addEventListener('keydown',e=>{if(e.key==='Escape'&&overlay.classList.contains('open'))closeArticle()});
  saveBtn.addEventListener('click',()=>{if(!currentStory)return;const i=savedIds.indexOf(currentStory.id);if(i>=0)savedIds.splice(i,1);else savedIds.push(currentStory.id);persist();fillArticle(currentStory);render()});
  document.getElementById('shareArticle').addEventListener('click',async()=>{if(!currentStory)return;try{if(navigator.share)await navigator.share({title:titleOf(currentStory),text:descOf(currentStory),url:currentStory.sourceUrl||location.href});else if(navigator.clipboard)await navigator.clipboard.writeText(currentStory.sourceUrl||titleOf(currentStory))}catch(e){}});
- chips.forEach(chip=>chip.addEventListener('click',()=>{chips.forEach(x=>x.classList.remove('active'));chip.classList.add('active');activeFilter=chip.dataset.filter;showSaved=false;render()}));
+ chips.forEach(chip=>chip.addEventListener('click',()=>{chips.forEach(x=>x.classList.remove('active'));chip.classList.add('active');activeFilter=chip.dataset.filter;showSaved=false;updateHero();render()}));
  document.getElementById('bottomSearch').addEventListener('click',()=>{showSaved=false;render();searchWrap.classList.toggle('show');if(searchWrap.classList.contains('show'))searchInput.focus()});
  searchInput.addEventListener('input',render);
- document.getElementById('bottomSaved').addEventListener('click',()=>{showSaved=!showSaved;activeFilter='all';chips.forEach(x=>x.classList.toggle('active',x.dataset.filter==='all'));render();grid.scrollIntoView({behavior:'smooth',block:'start'})});
+ document.getElementById('bottomSaved').addEventListener('click',()=>{showSaved=!showSaved;activeFilter='all';chips.forEach(x=>x.classList.toggle('active',x.dataset.filter==='all'));updateHero();render();grid.scrollIntoView({behavior:'smooth',block:'start'})});
  document.querySelector('.play').addEventListener('click',()=>{if(!('speechSynthesis'in window)){alert(ui[language].noSpeech);return}const text=ui[language].digest+stories.slice(0,5).map((s,i)=>(i+1)+'. '+titleOf(s)+'. '+descOf(s)).join('. ');speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(text);u.lang=language==='ar'?'ar-SA':language==='fr'?'fr-FR':'en-US';speechSynthesis.speak(u)});
  document.querySelector('.bottomnav button:last-child').disabled=true;document.querySelector('.bottomnav button:last-child').style.opacity='.55';
  applyLanguage();loadNews();
