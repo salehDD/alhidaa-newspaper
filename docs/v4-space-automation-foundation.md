@@ -1,52 +1,46 @@
 # ALHIDAA V4 — Space Automation Foundation
 
-Status: implementation specification; no production resources or deployments created.
+Status: backend foundation deployed to a dedicated Cloudflare Worker; V4 frontend is not yet connected.
 
-## Goals
-- Preserve V3 and the current V4 visual system and interactions.
-- Keep the editorial daily photo explicitly selected and approved by an editor.
-- Separate newsroom-owned stories from external media-monitoring items.
-- Generate the Space overview from verified, normalized data rather than hard-coded content or browser-local counters.
-- Keep the public page payload small and cacheable.
+## Implemented resources
+- Cloudflare Worker: `alhidaa-space-api`.
+- D1 database: `alhidaa-space`.
+- D1 tables: `sources`, `external_items`, `editorial_daily_photo`, `story_events`, `space_snapshots`.
+- Worker API routes: `GET /api/health`, `GET /api/space`; non-GET requests are rejected.
+- Cron trigger: hourly.
+- D1 binding: `DB`.
+- Public worker hostname: `https://alhidaa-space-api.salehmedlemin125.workers.dev`.
+- Existing audio and research AI Workers are untouched.
+- V3 and V4 production frontend are untouched.
 
-## Proposed architecture
-1. A dedicated Cloudflare Worker API, separate from `alhidaa-audio` and `alhidaa-research-ai`.
-2. A scheduled ingestion job that retrieves only approved RSS/Atom feeds and official newsroom endpoints.
-3. D1 for normalized story metadata, source provenance, deduplication keys, editorial status, and aggregate event counts.
-4. KV only if measured read caching is useful; do not introduce it before a performance need is demonstrated.
-5. R2 is not required for the first iteration; image URLs remain source-attributed and are not copied unless licensing and storage needs are established.
-6. A lightweight public API returns a compact Space payload. The V4 page consumes that payload asynchronously and retains a graceful static fallback.
+## Current ingestion scope
+Two official RSS/Atom feeds are enabled, both as candidate-only intake:
+- RSF Mauritania: `https://rsf.org/en/rss/afrique/mauritania/feed.xml`
+- CPJ Africa: `https://cpj.org/africa/atom.xml`
 
-## Data model (proposed)
-- `sources`: id, name, canonical_url, feed_url, category, region, trust_tier, enabled, checked_at.
-- `external_items`: id, source_id, source_item_id, canonical_url, title, summary, published_at, fetched_at, language, region, topic, dedupe_hash, status.
-- `editorial_daily_photo`: id, story_id or external_item_id, image_url, image_credit, why_ar, why_fr, approved_by, approved_at, expires_at, status.
-- `story_events`: event_id, story_id, event_type, occurred_at, privacy-safe session hash.
-- `space_snapshots`: generated_at, payload_version, payload_json.
+The organizations' official feed directories identify these regional feeds. Feed retrieval has not yet been observed in a completed scheduled run; `sources.checked_at` is still null as of the last database inspection. Do not describe ingestion as operational until a scheduled run updates the source checks and inserts candidate items.
+
+## Worker behavior
+- Scheduled ingestion fetches enabled feeds with per-feed timeout, response-size bound, and per-source failure isolation.
+- RSS/Atom entries are normalized into title, canonical URL, summary, publication date, source and region.
+- Old, future-dated, malformed, or URL-less entries are skipped.
+- Items are inserted as `candidate`, never automatically approved or published.
+- Duplicate canonical URLs and normalized-title hashes are ignored.
+- Candidate records older than 45 days are archived.
+- Approved daily photo expiry is enforced by the hourly scheduled handler.
+- Public API returns approved external items only, plus the approved non-expired daily photo and first-party event aggregates.
 
 ## Editorial and trust rules
-- External items are never represented as stories published by ALHIDAA.
-- Store the original source name, canonical URL, and publication timestamp.
-- Reject missing or implausible publication dates; deduplicate by canonical URL and normalized title.
-- External monitoring items remain clearly labeled and do not auto-publish as ALHIDAA reporting.
-- The daily photo is displayed only while approved and before `expires_at`; the editor chooses the image and supplies/approves the item-specific “Why?” rationale.
+- External items are not represented as stories published by ALHIDAA.
+- Keep original source attribution, canonical URL, and publication timestamp.
+- The editor must review and approve external items before public display.
+- The daily photo is selected by the editor; its item-specific “Why?” rationale is approved by the editor and expires after 24 hours.
 - Do not fabricate readership, interaction, or trend metrics. Public rankings require server-recorded events and a stated comparison window.
 
-## Space sections
-- Internal readership/engagement trend: calculated from real first-party events, with the period and comparison baseline stated.
-- Journalism and media topics: curated from approved sources, deduplicated and grouped by topic/region.
-- Media experiences and innovation: separate editorial category, not mixed into breaking news.
-- Press freedom and solidarity: separate category with source attribution and dates.
-
-## Performance and resilience
-- Do not fetch external feeds from the visitor's browser.
-- Use scheduled ingestion and bounded feed limits, timeouts, and per-source failure isolation.
-- Cache the compact public payload at the edge with a short TTL and serve stale data on temporary upstream failure.
-- Load the Space payload after the main headline content; never block first paint.
-- Preserve light/dark theme behavior, Arabic/French labels, and responsive Liquid Glass styling.
-
-## Deployment gates
-- First inspect the account's plan and permissions; D1 and Worker usage must remain within an explicitly accepted cost boundary.
-- Create only the dedicated resources required for the approved design.
-- Test feed parsing, deduplication, source attribution, expiry, API response size, theme parity, and mobile behavior.
-- Deploy to a preview/staging target first. Production merge/deployment follows review and verification.
+## Remaining gates before V4 integration
+1. Observe a scheduled feed run and inspect actual RSS/Atom parse results and source health.
+2. Verify `/api/health` and `/api/space` from an external client; the current connector environment cannot directly fetch arbitrary Worker URLs.
+3. Add authenticated editorial actions for candidate review, approval/rejection, and daily-photo selection. Public API remains read-only.
+4. Add privacy-safe first-party event collection and minimum-volume thresholds before exposing popularity rankings.
+5. Build the V4 Space interface with asynchronous loading, graceful fallback, theme parity, and mobile testing.
+6. Keep all work on this feature branch until the above checks pass; do not alter V3 or the stable V4 experience.
