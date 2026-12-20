@@ -57,9 +57,13 @@ button{color:inherit}
 .grid-head h2{font-size:17px;margin:0}
 .grid-head a{color:#d7d2ff;text-decoration:none;font-size:11px}
 .cards{display:grid;grid-template-columns:minmax(0,1fr);gap:27px}
-.story{position:relative;border-radius:29px;overflow:visible;min-width:0;padding:0 0 2px;background:transparent;border:0;box-shadow:none;isolation:isolate;cursor:pointer}
-.story:before{content:"";position:absolute;z-index:-1;inset:0 13px 54px 13px;transform:translateY(-9px);border-radius:30px;background:linear-gradient(115deg,#20a7df,#d55bbd 48%,#566ff0);opacity:.92;box-shadow:0 10px 30px #111b4a55}
-.story .thumb{height:clamp(330px,104vw,470px);position:relative;overflow:hidden;border-radius:30px;background:linear-gradient(135deg,#3c4e9c,#8e7ac7);border:1px solid #ffffffa0;box-shadow:0 16px 40px #080d2b55,inset 0 1px 0 #ffffffa8}
+.story{position:relative;border-radius:29px;overflow:visible;min-width:0;padding:27px 0 2px;background:transparent;border:0;box-shadow:none;isolation:isolate;cursor:pointer}
+.story-stack{position:absolute;z-index:0;left:0;right:0;top:0;height:calc(clamp(330px,104vw,470px) - 1px);pointer-events:none}
+.story-stack .stack-layer{position:absolute;top:0;height:100%;border-radius:30px;border:1px solid #ffffff75;box-shadow:0 9px 24px #080d2b35,inset 0 1px 0 #ffffffa0;backdrop-filter:blur(18px) saturate(150%);-webkit-backdrop-filter:blur(18px) saturate(150%)}
+.story-stack .stack-layer:nth-child(1){left:5%;right:5%;transform:translateY(-15px) rotate(-1.4deg);background:linear-gradient(125deg,#28b8e8bb,#b66bd5a8 48%,#5e7df0bb)}
+.story-stack .stack-layer:nth-child(2){left:2.5%;right:2.5%;transform:translateY(-8px) rotate(1deg);background:linear-gradient(120deg,#8a77e8c9,#5b80e9b8 55%,#22b8d4a8)}
+.story-stack .stack-layer:nth-child(3){left:1%;right:1%;transform:translateY(-2px);background:linear-gradient(120deg,#ffffff55,#9a8bff66 50%,#4a8de777)}
+.story .thumb{height:clamp(330px,104vw,470px);position:relative;z-index:1;overflow:hidden;border-radius:30px;background:linear-gradient(135deg,#3c4e9c,#8e7ac7);border:1px solid #ffffffb5;box-shadow:0 16px 40px #080d2b55,inset 0 1px 0 #ffffffc9}
 .story .thumb:after{content:"";position:absolute;inset:28% 0 0;background:linear-gradient(180deg,transparent 0%,#070b1a28 30%,#070b1ae8 100%);pointer-events:none}
 .story img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .45s ease;filter:saturate(.92)}
 .story:hover img{transform:scale(1.035)}
@@ -270,6 +274,7 @@ body.light .search-wrap input::placeholder{color:#60648a}
  function closeArticle(){overlay.classList.remove('open');body.style.overflow='';if(currentStory){const el=document.querySelector('[data-story-id="'+CSS.escape(currentStory.id)+'"]');if(el)el.focus()}}
  function createCard(s){
   const card=document.createElement('article');card.className='story';card.dataset.storyId=s.id;card.dataset.category=s.section||'world';card.tabIndex=0;card.setAttribute('role','button');card.setAttribute('aria-label',titleOf(s));
+  const stack=document.createElement('div');stack.className='story-stack';stack.setAttribute('aria-hidden','true');for(let i=0;i<3;i++){const layer=document.createElement('span');layer.className='stack-layer';stack.appendChild(layer)}card.appendChild(stack);
   const thumb=document.createElement('div');thumb.className='thumb';const img=document.createElement('img');img.src=s.image||'';img.alt=titleOf(s);img.loading='lazy';img.decoding='async';thumb.appendChild(img);
   const tools=document.createElement('div');tools.className='story-tools';
   const share=document.createElement('button');share.className='story-tool';share.type='button';share.setAttribute('aria-label',language==='ar'?'مشاركة الخبر':'Share story');share.innerHTML='<svg viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></svg>';
