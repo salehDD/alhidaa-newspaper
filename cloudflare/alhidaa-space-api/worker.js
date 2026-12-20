@@ -68,9 +68,16 @@ async function ingest(env) {
         const dedupe = hash(title.toLowerCase().replace(/[^\p{L}\p{N}]+/gu," ").trim());
         const result = await env.DB.prepare("INSERT OR IGNORE INTO external_items (id,source_id,source_item_id,canonical_url,title,summary,published_at,fetched_at,language,region,topic,dedupe_hash,status) VALUES (?,?,?,?,?,?,?,?,?,?,?,?, 'candidate')").bind(id,s.id,itemId,canonicalUrl,title.slice(0,300),summary,published.toISOString(),new Date().toISOString(),"en",s.region,classify(title,summary),dedupe).run();
         inserted += result.meta?.changes || 0;
+        // Refresh classification for existing candidate rows as the classifier evolves.
+        await env.DB.prepare("UPDATE external_items SET topic=? WHERE id=? AND status='candidate'").bind(classify(title,summary),id).run();
         valid++;
       }
       await env.DB.prepare("UPDATE sources SET checked_at=? WHERE id=?").bind(new Date().toISOString(),s.id).run();
+      console.info("space_feed_ingest_complete", {
+        source:s.id, feed:s.feed_url, httpStatus:res.status,
+        contentType:res.headers.get("content-type") || "",
+        bytes:xml.length, entries:blocks.length, valid, inserted
+      });
       report.push({source:s.id,items:blocks.length,valid,inserted,ok:true});
     } catch (e) {
       if (timer) clearTimeout(timer);
