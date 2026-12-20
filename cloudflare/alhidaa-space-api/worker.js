@@ -7,17 +7,16 @@ const headers = {
   "access-control-allow-headers": "Content-Type"
 };
 const json = (data, status = 200) => new Response(JSON.stringify(data), { status, headers });
-const decodeXml = (s = "") => s.replace(/<!\[CDATA\[([\s\S]*?)\]\]>/g, "$1").replace(/&amp;/g,"&").replace(/&lt;/g,"<").replace(/&gt;/g,">").replace(/&quot;/g,'"').replace(/&#39;|&apos;/g,"'").replace(/&#(\d+);/g,(_,n)=>String.fromCodePoint(Number(n))).replace(/&#x([\da-f]+);/gi,(_,n)=>String.fromCodePoint(parseInt(n,16))).replace(/<[^>]*>/g," ").replace(/\s+/g," ").trim();
+const decodeXml = (s = "") => s.replace(/<!\\[CDATA\\[([\\s\\S]*?)\\]\\]>/g, "$1").replace(/&amp;/g,"&").replace(/&lt;/g,"<").replace(/&gt;/g,">").replace(/&quot;/g,'"').replace(/&#39;|&apos;/g,"'").replace(/&#(\\d+);/g,(_,n)=>String.fromCodePoint(Number(n))).replace(/&#x([\\da-f]+);/gi,(_,n)=>String.fromCodePoint(parseInt(n,16))).replace(/<[^>]*>/g," ").replace(/\\s+/g," ").trim();
 const tag = (block, name) => {
-  const re = new RegExp("<(?:[\\w.-]+:)?" + name + "\\b[^>]*>([\\s\\S]*?)<\\/(?:[\\w.-]+:)?" + name + "\\s*>","i");
+  const re = new RegExp("<(?:[\\\\w.-]+:)?" + name + "\\\\b[^>]*>([\\\\s\\\\S]*?)<\\\\/(?:[\\\\w.-]+:)?" + name + "\\\\s*>","i");
   return decodeXml((block.match(re)||[])[1] || "");
 };
 const itemLink = block => {
-  // Atom: prefer the article's alternate link; never mistake rel="self" for the story URL.
-  const links = [...block.matchAll(/<link\b([^>]*)\/?\s*>/gi)].map(m => m[1]);
+  const links = [...block.matchAll(/<link\\b([^>]*)\\/?\\s*>/gi)].map(m => m[1]);
   for (const attrs of links) {
-    const href = attrs.match(/\bhref=["']([^"']+)["']/i)?.[1];
-    const rel = attrs.match(/\brel=["']([^"']+)["']/i)?.[1]?.toLowerCase();
+    const href = attrs.match(/\\bhref=["']([^"']+)["']/i)?.[1];
+    const rel = attrs.match(/\\brel=["']([^"']+)["']/i)?.[1]?.toLowerCase();
     if (href && (!rel || rel === "alternate")) return decodeXml(href);
   }
   return tag(block,"link");
@@ -27,34 +26,35 @@ const hash = s => {
   for (let i=0;i<s.length;i++) { h ^= s.charCodeAt(i); h = Math.imul(h,16777619); }
   return (h>>>0).toString(16).padStart(8,"0");
 };
-const classify = title => {
-  const t = title.toLowerCase();
-  if (/detain|arrest|prison|jailed|kidnap|attack|killed|threat|censor|ban/.test(t)) return "press_freedom";
-  if (/artificial intelligence|\bai\b|algorithm|platform|social media|digital/.test(t)) return "digital_media";
-  if (/broadcast|radio|television|tv\b|podcast/.test(t)) return "broadcast";
-  if (/training|journalism school|education|university/.test(t)) return "media_education";
+const classify = (title, summary = "") => {
+  const t = (title + " " + summary).toLowerCase();
+  if (/press freedom|journalis[mt]|reporter|newsroom|media worker|media freedom|freedom of the press|journalist|newspaper|editor|correspondent|detain|arrest|prison|jailed|kidnap|attack|killed|threat|censor|ban|sentenc|assault|tortur|拘/.test(t)) return "press_freedom";
+  if (/artificial intelligence|\\bai\\b|algorithm|platform|social media|digital|cyber|internet/.test(t)) return "digital_media";
+  if (/broadcast|radio|television|\\btv\\b|podcast/.test(t)) return "broadcast";
+  if (/training|journalism school|education|university|fellowship|scholarship/.test(t)) return "media_education";
   return "media_industry";
 };
 async function ingest(env) {
   const sources = await env.DB.prepare("SELECT id,name,feed_url,region FROM sources WHERE enabled=1 ORDER BY trust_tier DESC LIMIT 12").all();
   const report = [];
   for (const s of sources.results || []) {
+    let timer;
     try {
       const controller = new AbortController();
-      const timer = setTimeout(() => controller.abort(), 9000);
+      timer = setTimeout(() => controller.abort(), 9000);
       const res = await fetch(s.feed_url, { signal: controller.signal, headers: { "user-agent":"ALHIDAA-SpaceBot/1.0 (+https://salehdd.github.io/)", "accept":"application/atom+xml, application/rss+xml, application/xml, text/xml" } });
       clearTimeout(timer);
       if (!res.ok) throw new Error("feed_http_" + res.status);
       const xml = await res.text();
       if (xml.length > 1500000) throw new Error("feed_too_large");
-      const blocks = [...xml.matchAll(/<(item|entry)\b[^>]*>[\s\S]*?<\/(?:item|entry)\s*>/gi)].map(m=>m[0]).slice(0,30);
-      let inserted = 0;
+      const blocks = [...xml.matchAll(/<(item|entry)\\b[^>]*>[\\s\\S]*?<\\/(?:item|entry)\\s*>/gi)].map(m=>m[0]).slice(0,30);
+      let inserted = 0, valid = 0;
       for (const b of blocks) {
         const title = tag(b,"title");
         const link = itemLink(b);
         const dateRaw = tag(b,"published") || tag(b,"updated") || tag(b,"pubDate") || tag(b,"date");
         const published = dateRaw ? new Date(dateRaw) : null;
-        if (!title || !link || !/^https?:\/\//i.test(link) || !published || !Number.isFinite(published.getTime())) continue;
+        if (!title || !link || !/^https?:\\/\\//i.test(link) || !published || !Number.isFinite(published.getTime())) continue;
         const age = Date.now() - published.getTime();
         if (age < -86400000 || age > 45*86400000) continue;
         const canonical = new URL(link);
@@ -64,13 +64,16 @@ async function ingest(env) {
         const summary = (tag(b,"summary") || tag(b,"description") || tag(b,"content")).slice(0,900);
         const itemId = tag(b,"id") || tag(b,"guid") || canonicalUrl;
         const id = hash(s.id + "|" + itemId);
-        const dedupe = hash(title.toLowerCase().replace(/[^\p{L}\p{N}]+/gu," ").trim());
-        const result = await env.DB.prepare("INSERT OR IGNORE INTO external_items (id,source_id,source_item_id,canonical_url,title,summary,published_at,fetched_at,language,region,topic,dedupe_hash,status) VALUES (?,?,?,?,?,?,?,?,?,?,?,?, 'candidate')").bind(id,s.id,itemId,canonicalUrl,title.slice(0,300),summary,published.toISOString(),new Date().toISOString(),"en",s.region,classify(title),dedupe).run();
+        const dedupe = hash(title.toLowerCase().replace(/[^\\p{L}\\p{N}]+/gu," ").trim());
+        const result = await env.DB.prepare("INSERT OR IGNORE INTO external_items (id,source_id,source_item_id,canonical_url,title,summary,published_at,fetched_at,language,region,topic,dedupe_hash,status) VALUES (?,?,?,?,?,?,?,?,?,?,?,?, 'candidate')").bind(id,s.id,itemId,canonicalUrl,title.slice(0,300),summary,published.toISOString(),new Date().toISOString(),"en",s.region,classify(title,summary),dedupe).run();
         inserted += result.meta?.changes || 0;
+        valid++;
       }
       await env.DB.prepare("UPDATE sources SET checked_at=? WHERE id=?").bind(new Date().toISOString(),s.id).run();
-      report.push({source:s.id,items:blocks.length,inserted,ok:true});
+      report.push({source:s.id,items:blocks.length,valid,inserted,ok:true});
     } catch (e) {
+      if (timer) clearTimeout(timer);
+      console.error("space_feed_ingest_failed", {source:s.id,feed:s.feed_url,error:String(e).slice(0,240)});
       report.push({source:s.id,ok:false,error:String(e).slice(0,120)});
     }
   }
