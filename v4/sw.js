@@ -1,5 +1,5 @@
-const CACHE="alhidaa-v4-glass-10";
-const ASSETS=["./","./index.html","./article.html","./research.html","./manifest.webmanifest","./icon.svg"];
+const CACHE="alhidaa-v4-glass-11";
+const ASSETS=["./","./index.html","./article.html","./research.html","./manifest.webmanifest","./icon.svg","./news-2026-12-21.js","./space.html","./space-nav.js","./essay-1956.html"];
 
 self.addEventListener("install",event=>{
   event.waitUntil(caches.open(CACHE).then(cache=>cache.addAll(ASSETS)).then(()=>self.skipWaiting()));
@@ -14,7 +14,7 @@ self.addEventListener("activate",event=>{
 self.addEventListener("fetch",event=>{
   if(event.request.method!=="GET")return;
   const url=new URL(event.request.url);
-  if(url.origin!==self.location.origin)return;
+  if(url.origin!==self.location.origin || url.pathname.startsWith("/api/"))return;
   const navigation=event.request.mode==="navigate";
   if(navigation){
     event.respondWith(fetch(event.request,{cache:"no-cache"}).then(response=>{

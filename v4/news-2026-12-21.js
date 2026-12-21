@@ -66,5 +66,98 @@ const alhidaaDec21Cards = [
     "publishedAt": "2026-12-21T19:53:09.119Z",
     "dateISO": "2026-12-21",
     "date": "21 ديسمبر 2026"
+  },
+  {
+    "id": "alhidaa-news-are-telecom-20261221",
+    "section": "mauritania",
+    "cat": "موريتانيا · الاتصالات",
+    "catFr": "Mauritanie · Télécoms",
+    "title": "الاتصالات تحت الإنذار",
+    "titleFr": "Télécoms sous pression",
+    "desc": "منحت سلطة التنظيم موريتل وماتل وشنقيتل مهلة 30 يومًا لتصحيح اختلالات خدمات الصوت والبيانات، بعد رقابة شملت نواكشوط ونواذيبو والطريق الرابط بينهما.",
+    "descFr": "L’Autorité de régulation accorde 30 jours à Mauritel, Mattel et Chinguitel pour corriger les insuffisances des services voix et données, après un contrôle à Nouakchott, à Nouadhibou et sur l’axe routier reliant les deux villes.",
+    "full": "أنذرت سلطة التنظيم، في بيان نشرته مساء الاثنين 21 ديسمبر 2026، مشغلي الاتصالات الثلاثة موريتل وماتل وشنقيتل، وألزمتهم بتصحيح أوجه القصور التي رصدتها في جودة الخدمات المقدمة للمشتركين.\n\nوجاء الإجراء في أعقاب مهمة ميدانية امتدت من 9 نوفمبر إلى 15 ديسمبر، وشملت خدمات المكالمات ونقل البيانات عبر شبكات الجيل الثاني والثالث والرابع في نواكشوط ونواذيبو، وعلى الطريق الواصل بينهما. وخلصت السلطة إلى وجود اختلالات لدى كل مشغل في الوفاء بمعايير الجودة الواردة في دفاتر التزاماته.\n\nويبدأ احتساب المهلة، ومدتها ثلاثون يومًا تقويميًا، من تاريخ تسلم كل شركة إنذارها، لا بالضرورة من تاريخ نشر البيان. وبعد انقضائها ستتحقق السلطة من معالجة الاختلالات، وقد تتخذ عقوبات إضافية وفق التشريعات المنظمة للقطاع. ولم يعلن البيان فرض غرامة مالية جديدة اليوم.",
+    "fullFr": "Dans un communiqué publié lundi 21 décembre 2026 en fin d’après-midi, l’Autorité de régulation a mis en demeure Mauritel, Mattel et Chinguitel de corriger les insuffisances constatées dans les prestations fournies aux abonnés.\n\nCette mesure fait suite à une campagne de contrôle menée du 9 novembre au 15 décembre sur les services d’appels et de données des réseaux 2G, 3G et 4G à Nouakchott, à Nouadhibou et sur l’axe routier reliant les deux villes. Pour chacun des opérateurs, l’Autorité a relevé des écarts par rapport aux obligations de qualité définies dans son cahier des charges.\n\nLe délai est de trente jours calendaires à compter de la réception de la mise en demeure par chaque entreprise, et non nécessairement de la publication du communiqué. À son terme, le régulateur vérifiera si les écarts ont été corrigés et pourra prendre de nouvelles sanctions. Le communiqué n’annonce aucune nouvelle amende à ce stade.",
+    "detailFacts": [
+      {
+        "value": "30 يومًا",
+        "label": "مهلة التصحيح لكل شركة [1]",
+        "valueFr": "30 jours",
+        "labelFr": "Délai de mise en conformité [1]"
+      },
+      {
+        "value": "3",
+        "label": "مشغلون شملهم الإنذار [1]",
+        "valueFr": "3",
+        "labelFr": "Opérateurs mis en demeure [1]"
+      },
+      {
+        "value": "2G / 3G / 4G",
+        "label": "الشبكات التي شملتها الرقابة [1]",
+        "valueFr": "2G / 3G / 4G",
+        "labelFr": "Réseaux contrôlés [1]"
+      },
+      {
+        "value": "421.26 مليون",
+        "label": "إجمالي غرامات نوفمبر بالأوقية الجديدة [2]",
+        "valueFr": "421,26 millions",
+        "labelFr": "Total des amendes de novembre en MRU [2]"
+      }
+    ],
+    "detailSections": [
+      {
+        "heading": "غرامات سابقة لم تُغلق الملف",
+        "headingFr": "Des sanctions antérieures, un dossier toujours ouvert",
+        "text": "سبق للمجلس الوطني للتنظيم أن فرض عقوبات مالية على الشركات ذاتها في مطلع نوفمبر. وفي 17 نوفمبر، رفض تظلماتها وأبقى الغرامات عند 3% من رقم أعمال كل مشغل: 262,097,118 أوقية جديدة على موريتل، و108,791,401 على ماتل، و50,371,238 على شنقيتل؛ بإجمالي 421,259,757 أوقية جديدة، أي نحو 4.21 مليارات أوقية قديمة. وأوضح المجلس أن المبالغ تُستوفى لصالح الخزينة العامة. [2]",
+        "textFr": "Début novembre, le Conseil national de régulation avait sanctionné les mêmes entreprises. Le 17 novembre, il a rejeté leurs recours et maintenu des amendes représentant 3 % du chiffre d’affaires de chaque opérateur : 262 097 118 MRU pour Mauritel, 108 791 401 pour Mattel et 50 371 238 pour Chinguitel. Le total atteint 421 259 757 MRU, destinés au Trésor public. [2]"
+      },
+      {
+        "heading": "من الرقابة إلى الالتزام",
+        "headingFr": "Du contrôle à la mise en conformité",
+        "text": "يعود مسار الرقابة السابق إلى صيف 2025، حين شمل القياس 62 مدينة وتجمعًا سكنيًا و11 محورًا طرقيًا. وبعد إنذار سبتمبر 2025 وتمديد المهلة بطلب الشركات، رصدت مهمة تحقق بين فبراير ومارس 2026 استمرار اختلالات. وأعلنت السلطة في نوفمبر اعتزامها تدقيق الشبكات فنيًا وماليًا، وإرساء متابعة مستمرة لمؤشرات الإتاحة والجودة. [3]",
+        "textFr": "Le précédent cycle de contrôle remonte à l’été 2025 : 62 villes et localités et 11 axes routiers avaient été examinés. Après une mise en demeure en septembre 2025 et un délai supplémentaire demandé par les opérateurs, une vérification menée en février et mars 2026 a constaté la persistance de manquements. En novembre, le régulateur avait annoncé un audit technique et financier des réseaux et un suivi continu des indicateurs de disponibilité et de qualité. [3]"
+      },
+      {
+        "heading": "ما الذي يعنيه القرار للمشترك؟",
+        "headingFr": "Que signifie la décision pour l’abonné ?",
+        "text": "ينصب القرار على جودة الخدمة القائمة، لا على مجرد توسيع رقعة التغطية. ومن منظور المشترك، تكمن أهمية المتابعة في التحقق من استقرار المكالمات والاتصال بالإنترنت ضمن المعايير الملزمة للمشغلين. ولا يتضمن بيان اليوم نتائج رقمية مفصلة لكل شركة، ولا يثبت بمفرده تحسنًا في الشبكات أو تراجعًا في أسعار الباقات.",
+        "textFr": "La décision porte sur la qualité du service existant, et non sur la seule extension de la couverture. Pour les abonnés, l’enjeu consiste à vérifier la stabilité des appels et de l’accès à Internet au regard des exigences imposées aux opérateurs. Le communiqué ne publie pas de résultats chiffrés par entreprise et n’établit ni amélioration déjà acquise ni baisse des tarifs."
+      },
+      {
+        "heading": "الاختبار المقبل",
+        "headingFr": "La prochaine vérification",
+        "text": "بعد انتهاء آجال الإنذار، ينتقل الملف إلى مرحلة قياس الالتزام من جديد. وتبقى الأسئلة المطروحة: ما المؤشرات التي ستنشرها السلطة؟ وما حجم التحسن الفعلي لكل مشغل؟ وهل ستؤدي الإجراءات إلى جودة ملموسة في الاستخدام اليومي؟ لم يتضمن بيان 21 ديسمبر موعدًا موحدًا لنهاية المهلة أو ردود الشركات على الإنذارات الجديدة، كما لم تشمل المهمة المعلنة شبكة الجيل الخامس.",
+        "textFr": "À l’échéance des mises en demeure, le dossier passera à une nouvelle phase de vérification. Quelles mesures le régulateur publiera-t-il ? Quels progrès chaque opérateur aura-t-il réalisés ? Les abonnés constateront-ils une amélioration au quotidien ? Le communiqué du 21 décembre ne fixe pas d’échéance commune, ne présente pas les réponses des opérateurs aux nouveaux avertissements et ne mentionne pas de contrôle de la 5G."
+      }
+    ],
+    "detailSources": [
+      {
+        "label": "[1] سلطة التنظيم — بيان الإنذارات الجديدة، 21 ديسمبر 2026",
+        "labelFr": "[1] ARE — Mises en demeure, 21 décembre 2026",
+        "url": "https://www.are.mr/index.php/l-autorite/189-publications/1515-lare-met-en-demeure-les-operateurs-mobiles"
+      },
+      {
+        "label": "[2] سلطة التنظيم — تثبيت العقوبات المالية، 17 نوفمبر 2026",
+        "labelFr": "[2] ARE — Confirmation des sanctions, 17 novembre 2026",
+        "url": "https://www.are.mr/index.php/l-autorite/189-publications/1507-lautorite-de-regulation-confirme-les-sanctions-pecuniaires-infligees-aux-trois-operateurs-de-communications-electroniques-mattel-mauritel-et-chinguitel"
+      },
+      {
+        "label": "[3] سلطة التنظيم — بيان العقوبات ومسار الرقابة، 5 نوفمبر 2026",
+        "labelFr": "[3] ARE — Sanctions et historique des contrôles, 5 novembre 2026",
+        "url": "https://www.are.mr/index.php/l-autorite/189-publications/1502-communique-du-05-11-2026-qualite-des-services-lautorite-de-regulation-sanctionne-mattel-mauritel-et-chinguitel"
+      }
+    ],
+    "detailMethod": "تحرير الحِداء استنادًا إلى ثلاثة بيانات رسمية لسلطة التنظيم. الفصل بين قرار اليوم والعقوبات السابقة، وبين المعلومات المؤكدة والأسئلة التي تتطلب متابعة. لم تُجرَ مقابلات ميدانية مستقلة لهذه المادة.",
+    "detailMethodFr": "Rédaction Alhidaa à partir de trois communiqués officiels de l’ARE. La décision du jour est distinguée des sanctions précédentes, ainsi que les faits confirmés des questions à suivre. Aucun entretien indépendant sur le terrain n’a été réalisé pour cet article.",
+    "source": "سلطة التنظيم الموريتانية",
+    "sourceFr": "Autorité de régulation de Mauritanie",
+    "sourceUrl": "https://www.are.mr/index.php/l-autorite/189-publications/1515-lare-met-en-demeure-les-operateurs-mobiles",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/1/10/Mobile_telephone_antennas_tower.jpg",
+    "credit": "صورة توضيحية لأبراج الاتصالات؛ لا توثق موقعًا موريتانيًا بعينه · Leon Brooks / Wikimedia Commons · ملكية عامة",
+    "creditFr": "Image d’illustration d’antennes de téléphonie, sans localisation mauritanienne établie · Leon Brooks / Wikimedia Commons · domaine public",
+    "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Mobile_telephone_antennas_tower.jpg",
+    "publishedAt": "2026-12-21T21:00:59.562Z",
+    "dateISO": "2026-12-21",
+    "date": "21 ديسمبر 2026"
   }
 ];

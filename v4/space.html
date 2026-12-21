@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#e2e4ff">
+<meta name="description" content="مساحة الحِداء: صحافة وإعلام وحرية صحافة وتجارب إعلامية.">
+<title>المساحة | الحِداء</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Manrope:wght@500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--fg:#f5f3ff;--muted:#b9b6d0;--edge:#ffffff38;--violet:#a99cff;--panel:linear-gradient(135deg,#ffffff20,#ffffff08 58%,#8e83ff14);--shadow:0 22px 65px #0005}
+*{box-sizing:border-box}body{margin:0;min-height:100vh;color:var(--fg);font-family:"IBM Plex Sans Arabic",sans-serif;background:radial-gradient(ellipse at 12% 5%,#5545a955,transparent 34%),radial-gradient(ellipse at 88% 20%,#315bb955,transparent 34%),linear-gradient(145deg,#080916,#10142b 56%,#080916);background-attachment:fixed}body.day{color:#222044;background:radial-gradient(ellipse at 12% 5%,#c3bbff,transparent 35%),radial-gradient(ellipse at 88% 20%,#c6d9ff,transparent 35%),linear-gradient(145deg,#f8f8ff,#e5e8ff 58%,#d7dcfa)}
+a{color:inherit}.wrap{width:min(1120px,calc(100% - 30px));margin:auto;padding:18px 0 42px}.glass{background:var(--panel);border:1px solid var(--edge);box-shadow:var(--shadow),inset 0 1px 0 #ffffff70;backdrop-filter:blur(28px) saturate(175%);-webkit-backdrop-filter:blur(28px) saturate(175%)}
+header{display:flex;justify-content:space-between;align-items:center;gap:15px;padding:17px 21px;border-radius:25px}.brand{display:flex;align-items:center;gap:12px;text-decoration:none}.mark{width:48px;height:48px;display:grid;place-items:center;border-radius:16px;background:linear-gradient(145deg,#b7aaff,#526fca);font-size:30px;font-weight:700;box-shadow:0 10px 28px #8176ff55}.brand strong{font-size:25px}.brand small{display:block;color:var(--muted);font-size:10px}.tools{display:flex;gap:8px}button{font:inherit;cursor:pointer}.tool{border:1px solid var(--edge);border-radius:99px;padding:9px 13px;color:inherit;background:#ffffff15;font-size:12px}
+nav{display:flex;gap:7px;overflow:auto;padding:9px;margin:13px 0;border-radius:18px;white-space:nowrap}nav a{padding:9px 15px;border-radius:12px;text-decoration:none;font-size:12px;color:var(--muted)}nav a.active{background:#968aff40;color:var(--fg)}
+.hero{padding:30px 28px;border-radius:28px;margin:16px 0 18px}.eyebrow{font:700 10px Manrope;letter-spacing:3px;color:var(--violet)}h1{font-size:clamp(34px,6vw,58px);margin:8px 0 3px;line-height:1.4}.hero p{color:var(--muted);margin:0;font-size:13px;line-height:1.9}
+.section-head{display:flex;justify-content:space-between;align-items:end;gap:12px;margin:26px 2px 12px}.section-head h2{margin:0;font-size:20px}.section-head p{margin:4px 0 0;color:var(--muted);font-size:11px}.status{font-size:10px;color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px}.panel{border-radius:22px;padding:20px}.panel h3{margin:0 0 8px;font-size:17px}.panel p{color:var(--muted);font-size:12px;line-height:1.9;margin:0}.metric{min-height:155px;display:flex;flex-direction:column;justify-content:space-between}.metric .value{font:800 35px Manrope;color:var(--violet)}.metric .sub{font-size:10px;color:var(--muted)}
+.photo{display:grid;grid-template-columns: minmax(130px, .8fr) 1.2fr;gap:18px;align-items:center}.photo img{width:100%;aspect-ratio:4/3;object-fit:contain;border-radius:16px;border:1px solid var(--edge)}.why{border-inline-start:2px solid var(--violet);padding-inline-start:12px;margin-top:12px!important}
+.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px}.item{padding:19px;border-radius:20px;display:flex;flex-direction:column;gap:9px;min-height:190px}.item .topic{font-size:10px;color:var(--violet)}.item h3{font-size:16px;line-height:1.65;margin:0}.item p{font-size:12px;line-height:1.85;color:var(--muted);margin:0}.item .meta{font-size:10px;color:var(--muted);margin-top:auto}.item a{font-size:11px;color:var(--violet);text-decoration:none}
+.empty,.error,.loading{padding:22px;border-radius:18px;color:var(--muted);font-size:12px;line-height:1.9}.error{border-color:#d99b9b66}.footer{border-top:1px solid var(--edge);margin-top:35px;padding-top:18px;display:flex;justify-content:space-between;color:var(--muted);font-size:10px}
+body.day .glass,body.day .panel,body.day nav{background:linear-gradient(135deg,#ffffffdf,#ffffff91 65%,#d9d5ff80);border-color:#7778a944;box-shadow:0 20px 55px #4b50851a,inset 0 1px 0 #fff}body.day .hero p,body.day .panel p,body.day .section-head p,body.day .status,body.day .item p,body.day .item .meta,body.day .empty,body.day .error,body.day .loading,body.day .footer,body.day .brand small{color:#555675}body.day .tool{background:#ffffffa8;color:#28244d;border-color:#7778a955}
+body.day{color-scheme:light;--fg:#222044;--muted:#555675;--edge:#7778a955;--violet:#5145a9}
+body.day nav a.active{color:#28244d;background:#d9d5ff}
+@media(max-width:650px){.wrap{width:calc(100% - 20px);padding-top:10px}header{padding:13px;border-radius:21px}.mark{width:42px;height:42px;font-size:26px}.brand strong{font-size:21px}.hero{padding:23px 19px}.grid,.cards{grid-template-columns:1fr}.photo{grid-template-columns:1fr}.photo img{max-height:220px}.panel{padding:17px}.section-head h2{font-size:18px}.footer{flex-direction:column;gap:7px}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
+</style>
+</head>
+<body class="day">
+<main class="wrap">
+<header class="glass">
+<a class="brand" id="homeBrand" href="./index.html"><span class="mark">حِ</span><span><strong>الحِداء</strong><small id="brandCaption">المساحة · ALHIDAA SPACE</small></span></a>
+<div class="tools"><button class="tool" id="language" type="button">FR</button><button class="tool" id="theme" type="button">◐ ليلي</button></div>
+</header>
+<nav class="glass" id="spaceNav" aria-label="التنقل"><a id="homeLink" href="./index.html">الرئيسية</a><a class="active" id="spaceLink" href="./space.html" aria-current="page">المساحة</a><a id="researchLink" href="./research.html">البحث</a></nav>
+<section class="hero glass"><div class="eyebrow">ALHIDAA · MEDIA SPACE</div><h1 id="heroTitle">مساحة الصحافة والإعلام</h1><p id="heroDesc">قراءة في حرية الصحافة، وتحولات الإعلام، والتجارب المهنية؛ بمصادر واضحة وتمييز صريح بين مواد الحِداء والمصادر الخارجية.</p></section>
+<div class="section-head"><div><h2 id="pulseTitle">نبض الحِداء</h2><p id="pulseDesc">مؤشرات داخلية مسجلة خلال الأيام السبعة الأخيرة</p></div><span class="status" id="updated" role="status" aria-live="polite">جارٍ الاتصال…</span></div>
+<section class="grid" id="metrics"><div class="panel glass metric"><h3>القراءة والتفاعل</h3><div class="value">—</div><div class="sub">لا تعرض أرقام قبل توافر بيانات موثوقة</div></div><div class="panel glass metric"><h3>المواد المعتمدة خارجياً</h3><div class="value">—</div><div class="sub">لا تُعرض المواد المرشحة قبل اعتمادها</div></div></section>
+<div class="section-head"><div><h2 id="photoTitle">الصورة اليومية</h2><p id="photoDesc">اختيار تحريري معتمد لمدة محددة</p></div></div>
+<section id="dailyPhoto"><div class="loading glass">جارٍ تحميل الصورة اليومية…</div></section>
+<div class="section-head"><div><h2 id="freedomTitle">حرية الصحافة</h2><p id="freedomDesc">متابعة من مؤسسات متخصصة ومصادرها الأصلية</p></div></div>
+<section class="cards" id="freedom"><div class="loading glass">جارٍ تحميل المواد المعتمدة…</div></section>
+<div class="section-head"><div><h2 id="mediaTitle">الإعلام والتجارب المهنية</h2><p id="mediaDesc">التعليم الإعلامي، والتحول الرقمي، والصناعة الإعلامية</p></div></div>
+<section class="cards" id="media"><div class="loading glass">جارٍ تحميل المواد المعتمدة…</div></section>
+<footer class="footer"><span>© 2026 ALHIDAA · SPACE</span><span id="footNote">المواد الخارجية لا تمثل بالضرورة مواد منشورة في الحِداء.</span></footer>
+</main>
+<script>
+const API = "https://alhidaa-space-api.salehmedlemin125.workers.dev/api/space";
+let lang = new URLSearchParams(location.search).get("lang") === "fr" ? "fr" : "ar";
+let payload = null, loadError = false, loading = false, photoExpiryTimer;
+let selectedTheme = "day";
+try { selectedTheme = localStorage.getItem("alhidaa_theme") === "night" ? "night" : "day"; } catch {}
+const $ = id => document.getElementById(id);
+const tr = (ar, fr) => lang === "ar" ? ar : fr;
+const esc = value => String(value ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const safeUrl = (value, httpsOnly = false) => {
+  try {
+    const u = new URL(value);
+    return (httpsOnly ? u.protocol === "https:" : ["https:", "http:"].includes(u.protocol)) && !u.username && !u.password ? u.href : "";
+  } catch { return ""; }
+};
+const dateLabel = value => {
+  const d = new Date(value);
+  if (!value || !Number.isFinite(d.getTime())) return "";
+  return new Intl.DateTimeFormat(tr("ar-MR", "fr-FR"), {dateStyle:"medium",timeStyle:"short",timeZone:"UTC"}).format(d) + " UTC";
+};
+function theme() {
+  document.body.classList.toggle("day", selectedTheme !== "night");
+  $("theme").textContent = selectedTheme === "night" ? tr("☼ نهاري", "☼ Clair") : tr("◐ ليلي", "◐ Sombre");
+  document.querySelector('meta[name="theme-color"]').content = selectedTheme === "night" ? "#090a18" : "#e2e4ff";
+}
+function syncTheme() {
+  try { selectedTheme = localStorage.getItem("alhidaa_theme") === "night" ? "night" : "day"; } catch {}
+  theme();
+}
+function toggleTheme() {
+  selectedTheme = selectedTheme === "day" ? "night" : "day";
+  try { localStorage.setItem("alhidaa_theme", selectedTheme); } catch {}
+  theme();
+}
+function text(id, ar, fr) { $(id).textContent = tr(ar, fr); }
+function placeholder(message, kind = "empty") {
+  return '<div class="' + kind + ' glass">' + esc(message) + '</div>';
+}
+function renderMetrics() {
+  const host = $("metrics");
+  const summary = payload?.internalSummary;
+  const valid = summary && Number.isSafeInteger(summary.total) && Number.isSafeInteger(summary.stories) && summary.total >= summary.stories && summary.stories >= 0;
+  const hasEvents = valid && summary.total > 0 && summary.stories > 0;
+  const note = loadError ? tr("تعذر تحميل المؤشرات", "Indicateurs indisponibles")
+    : loading && !payload ? tr("جارٍ تحميل المؤشرات…", "Chargement des indicateurs…")
+    : !valid ? tr("المؤشرات الموثوقة غير متاحة حالياً", "Indicateurs vérifiés indisponibles")
+    : tr("لا توجد أحداث داخلية مسجلة", "Aucun événement interne enregistré");
+  const num = n => n.toLocaleString(tr("ar-MR","fr-FR"));
+  host.innerHTML = '<div class="panel glass metric"><h3>' + tr("أحداث القراءة والتفاعل المسجلة","Événements de lecture et d’interaction") + '</h3><div class="value">' +
+    (hasEvents ? num(summary.total) : "—") + '</div><div class="sub">' + esc(hasEvents ? tr("إجمالي الأحداث المسجلة خلال 7 أيام","Total enregistré sur 7 jours") : note) +
+    '</div></div><div class="panel glass metric"><h3>' + tr("مواد الحِداء ذات التفاعل المسجل","Articles Alhidaa avec interaction") + '</h3><div class="value">' +
+    (hasEvents ? num(summary.stories) : "—") + '</div><div class="sub">' + esc(hasEvents ? tr("عدد المعرفات التي سجلت أحداثاً","Nombre d’identifiants ayant des événements") : tr("لا تُعرض أرقام تقديرية","Aucune estimation n’est affichée")) + '</div></div>';
+}
+const topics = {
+  press_freedom:["حرية الصحافة","Liberté de la presse"],
+  media_education:["التعليم الإعلامي","Formation aux médias"],
+  digital_media:["الإعلام الرقمي","Médias numériques"],
+  broadcast:["البث والإذاعة والتلفزيون","Audiovisuel"],
+  media_industry:["الصناعة الإعلامية","Industrie des médias"]
+};
+function itemCard(x) {
+  const label = Object.hasOwn(topics, x.topic) ? topics[x.topic] : topics.media_industry;
+  const url = safeUrl(x.canonical_url);
+  return '<article class="item glass"><span class="topic">' + esc(tr(...label)) + '</span><h3 dir="auto">' + esc(x.title) + '</h3>' +
+    (x.summary ? '<p dir="auto">' + esc(x.summary) + '</p>' : '') + '<div class="meta">' + esc(x.source_name) + ' · ' +
+    esc(dateLabel(x.published_at)) + ' · ' + esc(x.region || "") + '</div><a href="' + esc(url) +
+    '" target="_blank" rel="noopener noreferrer">' + tr("قراءة في المصدر الأصلي ↗","Lire la source originale ↗") + '</a></article>';
+}
+function renderItems() {
+  const rows = (payload?.externalItems || []).filter(x => x && typeof x.title === "string" && x.title.trim() && typeof x.source_name === "string" && x.source_name.trim() && dateLabel(x.published_at) && new Date(x.published_at).getTime() <= Date.now() && safeUrl(x.canonical_url));
+  const freedom = rows.filter(x => x.topic === "press_freedom");
+  const media = rows.filter(x => x.topic !== "press_freedom");
+  for (const [id, items] of [["freedom", freedom], ["media", media]]) {
+    $(id).innerHTML = items.length ? items.map(itemCard).join("") : placeholder(tr("لا توجد حالياً مواد خارجية معتمدة في هذا القسم.","Aucun contenu externe approuvé pour le moment."));
+  }
+}
+function renderPhoto() {
+  clearTimeout(photoExpiryTimer);
+  const host = $("dailyPhoto"), p = payload?.dailyPhoto;
+  const approved = Date.parse(p?.approved_at), expires = Date.parse(p?.expires_at), now = Date.now();
+  const noPhoto = () => { host.innerHTML = placeholder(tr("لم يعتمد المحرر صورة يومية سارية حالياً.","Aucune photo du jour valide n’a été approuvée.")); };
+  if (!p || !Number.isFinite(approved) || !Number.isFinite(expires) || approved > now || expires <= now || expires - approved > 86400000) return noPhoto();
+  const imageUrl = safeUrl(p.image_url, true);
+  if (!imageUrl) { host.innerHTML = placeholder(tr("رابط الصورة اليومية غير صالح.","L’URL de la photo du jour est invalide.")); return; }
+  const why = tr(p.why_ar, p.why_fr);
+  const explanation = why ? '<p class="why" dir="auto">' + esc(why) + '</p>' : '<p class="why">' + tr("التعليل غير متاح بهذه اللغة.","Justification indisponible dans cette langue.") + '</p>';
+  host.innerHTML = '<article class="panel glass photo"><img id="dailyPhotoImage" src="' + esc(imageUrl) + '" alt="' + tr("الصورة اليومية المعتمدة","Photo du jour validée") +
+    '" loading="lazy" referrerpolicy="no-referrer"><div><h3>' + esc(tr(p.title_ar || "اختيار الحِداء اليوم",p.title_fr || "Le choix du jour")) + '</h3><p dir="auto">' +
+    esc(tr(p.image_credit,p.image_credit_fr || p.image_credit)) + '</p>' + (safeUrl(p.source_url, true) ? '<p><a href="' + esc(safeUrl(p.source_url, true)) + '" target="_blank" rel="noopener noreferrer">' + tr("المصدر الأصلي","Source originale") + '</a></p>' : "") + explanation + '<p class="sub">' + tr("صالحة حتى","Valable jusqu’au") + ' ' + esc(dateLabel(p.expires_at)) + '</p></div></article>';
+  $("dailyPhotoImage")?.addEventListener("error", () => {
+    host.innerHTML = placeholder(tr("تعذر تحميل ملف الصورة المعتمدة.","Le fichier de la photo validée est indisponible."), "error");
+  }, {once:true});
+  photoExpiryTimer = setTimeout(noPhoto, Math.max(1, expires - now));
+}
+function renderUpdated() {
+  $("updated").textContent = loadError ? tr("تعذر الاتصال بالخدمة","Service indisponible") : payload ? tr("تحديث البيانات: ","Données actualisées : ") + dateLabel(payload.generatedAt) : tr("جارٍ الاتصال…","Connexion en cours…");
+}
+function render() {
+  document.documentElement.lang = lang;
+  document.documentElement.dir = lang === "ar" ? "rtl" : "ltr";
+  document.title = tr("المساحة | الحِداء", "Espace | Alhidaa");
+  text("brandCaption", "المساحة · ALHIDAA SPACE", "Espace · ALHIDAA SPACE");
+  text("homeLink","الرئيسية","Accueil"); text("spaceLink","المساحة","Espace"); text("researchLink","البحث","Recherche");
+  $("spaceNav").setAttribute("aria-label", tr("التنقل","Navigation"));
+  $("homeBrand").href = $("homeLink").href = "./index.html" + (lang === "fr" ? "?lang=fr" : "");
+  $("spaceLink").href = "./space.html" + (lang === "fr" ? "?lang=fr" : "");
+  text("heroTitle","مساحة الصحافة والإعلام","L’espace de la presse et des médias");
+  text("heroDesc","قراءة في حرية الصحافة، وتحولات الإعلام، والتجارب المهنية؛ بمصادر واضحة وتمييز صريح بين مواد الحِداء والمصادر الخارجية.","Liberté de la presse, mutations des médias et expériences professionnelles, avec des sources identifiées et une distinction claire entre Alhidaa et les sources externes.");
+  text("pulseTitle","نبض الحِداء","Le pouls d’Alhidaa");
+  text("pulseDesc","مؤشرات داخلية مسجلة خلال الأيام السبعة الأخيرة","Indicateurs internes enregistrés au cours des sept derniers jours");
+  text("photoTitle","الصورة اليومية","La photo du jour");
+  text("photoDesc","اختيار تحريري معتمد لمدة محددة","Sélection éditoriale validée pour une durée définie");
+  text("freedomTitle","حرية الصحافة","Liberté de la presse");
+  text("freedomDesc","متابعة من مؤسسات متخصصة ومصادرها الأصلية","Suivi par des organisations spécialisées et leurs sources originales");
+  text("mediaTitle","الإعلام والتجارب المهنية","Médias et expériences professionnelles");
+  text("mediaDesc","التعليم الإعلامي، والتحول الرقمي، والصناعة الإعلامية","Formation, transformation numérique et industrie des médias");
+  text("footNote","المواد الخارجية ليست أخباراً منشورة من الحِداء.","Les contenus externes ne sont pas des articles publiés par Alhidaa.");
+  $("language").textContent = lang === "ar" ? "FR" : "عربي";
+  theme(); renderUpdated(); renderMetrics();
+  if (!payload) {
+    clearTimeout(photoExpiryTimer);
+    const msg = loadError ? tr("تعذر تحميل البيانات الآن. حاول تحديث الصفحة لاحقاً.","Impossible de charger les données. Réessayez plus tard.") : tr("جارٍ تحميل البيانات…","Chargement des données…");
+    for (const id of ["dailyPhoto","freedom","media"]) $(id).innerHTML = placeholder(msg, loadError ? "error" : "loading");
+  } else { renderPhoto(); renderItems(); }
+}
+async function load() {
+  if (loading) return;
+  loading = true;
+  if (!payload && !loadError) render();
+  const controller = new AbortController();
+  const timer = setTimeout(() => controller.abort(), 12000);
+  try {
+    const res = await fetch(API, {headers:{accept:"application/json"},cache:"no-store",signal:controller.signal});
+    if (!res.ok) throw new Error("HTTP " + res.status);
+    const data = await res.json();
+    if (!data || data.version !== 2 || !dateLabel(data.generatedAt) || !Array.isArray(data.externalItems) || !Array.isArray(data.internalMetrics)) throw new Error("Invalid response");
+    payload = data;
+    loadError = false;
+  } catch { payload = null; loadError = true; }
+  finally { clearTimeout(timer); loading = false; render(); }
+}
+$("theme").addEventListener("click", toggleTheme);
+$("language").addEventListener("click", () => {
+  lang = lang === "ar" ? "fr" : "ar";
+  try {
+    const u = new URL(location.href);
+    if (lang === "fr") u.searchParams.set("lang", "fr"); else u.searchParams.delete("lang");
+    history.replaceState(null, "", u);
+  } catch {}
+  render();
+});
+window.addEventListener("storage", e => { if (e.key === "alhidaa_theme") syncTheme(); });
+window.addEventListener("pageshow", e => { syncTheme(); if (e.persisted) { render(); load(); } });
+document.addEventListener("visibilitychange", () => { if (!document.hidden) { render(); load(); } });
+render();
+load();
+setInterval(() => { if (!document.hidden) load(); }, 60000);
+</script>
+</body></html>

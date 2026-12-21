@@ -1,43 +1,71 @@
-name: V4 JavaScript syntax check
+name: V4 regression checks
 on:
   push:
+    branches: [v4-dynamic-foundation, v4-space-automation-foundation]
+    paths:
+      - 'v4/**'
+      - 'cloudflare/alhidaa-space-api/**'
+      - 'tests/v4-space*'
+      - '.github/workflows/v4-js-check.yml'
+  pull_request:
     branches: [v4-dynamic-foundation]
     paths:
-      - 'v4/index.html'
+      - 'v4/**'
+      - 'cloudflare/alhidaa-space-api/**'
+      - 'tests/v4-space*'
       - '.github/workflows/v4-js-check.yml'
   workflow_dispatch:
 permissions:
   contents: read
 jobs:
-  syntax:
+  validate:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
-      - name: Fetch V4 HTML through GitHub API
+      - name: Download the exact tested revision
         env:
           GH_TOKEN: ${{ github.token }}
+          SOURCE_SHA: ${{ github.event.pull_request.head.sha || github.sha }}
+          SOURCE_BRANCH: ${{ github.event.pull_request.head.ref || github.ref_name }}
+        shell: bash
         run: |
-          curl --fail --silent --show-error \
-            -H "Authorization: Bearer $GH_TOKEN" \
-            -H "Accept: application/vnd.github.raw+json" \
-            "https://api.github.com/repos/salehDD/alhidaa-newspaper/contents/v4/index.html?ref=v4-dynamic-foundation" \
-            -o /tmp/v4-index.html
-          test -s /tmp/v4-index.html
-      - name: Extract and check inline scripts
+          set -euo pipefail
+          api="$GITHUB_API_URL/repos/$GITHUB_REPOSITORY"
+          auth=(-H "Authorization: Bearer $GH_TOKEN")
+          raw=(-H "Accept: application/vnd.github.raw+json")
+          files=(
+            v4/index.html v4/article.html v4/research.html v4/essay-1956.html
+            v4/space.html v4/space-nav.js v4/sw.js v4/news-2026-12-21.js
+            cloudflare/alhidaa-space-api/worker.js
+            cloudflare/alhidaa-space-api/schema.sql
+            cloudflare/alhidaa-space-api/002_daily_photo_metadata.sql
+            tests/v4-js-syntax.mjs tests/v4-space.test.mjs tests/v4-space-sql.py
+          )
+          ref="$SOURCE_SHA"
+          branch_sha() {
+            curl --fail --silent --show-error "${auth[@]}" "$api/branches/$SOURCE_BRANCH" |
+              python3 -c 'import json,sys; print(json.load(sys.stdin)["commit"]["sha"])'
+          }
+          mkdir -p v4
+          if ! curl --fail --silent --show-error "${auth[@]}" "${raw[@]}" "$api/contents/v4/index.html?ref=$ref" -o v4/index.html; then
+            test "$(branch_sha)" = "$SOURCE_SHA"
+            ref="$SOURCE_BRANCH"
+          fi
+          for path in "${files[@]}"; do
+            mkdir -p "$(dirname "$path")"
+            curl --fail --silent --show-error --retry 2 "${auth[@]}" "${raw[@]}" "$api/contents/$path?ref=$ref" -o "$path"
+            test -s "$path"
+          done
+          if [ "$ref" = "$SOURCE_BRANCH" ]; then
+            test "$(branch_sha)" = "$SOURCE_SHA"
+          fi
+          echo "Validated source revision: $SOURCE_SHA"
+      - name: Check every V4 inline and external script
         run: |
-          node <<'NODE'
-          const fs = require('node:fs');
-          const html = fs.readFileSync('/tmp/v4-index.html', 'utf8');
-          const lower = html.toLowerCase();
-          const start = lower.indexOf('<script');
-          const openEnd = lower.indexOf('>', start);
-          const end = lower.indexOf('</script>', openEnd);
-          if (start < 0 || openEnd < 0 || end < 0) throw new Error('Inline script block not found');
-          const script = html.slice(openEnd + 1, end);
-          const file = '/tmp/v4-inline.js';
-          fs.writeFileSync(file, script);
-          console.log(`Checking ${file} (${script.length} chars)`);
-          require('node:child_process').execFileSync(process.execPath, ['--check', file], {stdio:'inherit'});
-          NODE
+          node tests/v4-js-syntax.mjs
+      - name: Space regression checks
+        run: |
+          node --test tests/v4-space.test.mjs
+          python3 tests/v4-space-sql.py
