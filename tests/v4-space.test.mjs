@@ -98,12 +98,14 @@ test("Space front end syntax, localized navigation, safe URL, exact metrics and 
 });
 test("home navigation integration and service-worker assets are scoped", () => {
   const home=read("v4/index.html");
-  assert.match(home,/src="\.\/space-nav\.js" defer/);
-  assert.doesNotMatch(home,/href="\.\/space\.html" data-ar=/);
+  assert.match(home,/src="\.\/space-nav\.js\?v=20261221-2" defer/);
+  assert.match(home,/id="spaceNavLink" href="\.\/space\.html" data-ar=/);
+  assert.match(home,/updateViaCache:"none"/);
+  assert.match(read("v4/_headers"),/Cache-Control: no-store/);
   new vm.Script(read("v4/space-nav.js"));
   const sw=read("v4/sw.js");
   assert.match(sw,/"\.\/space\.html"/);
-  assert.match(sw,/"\.\/space-nav\.js"/);
+  assert.match(sw,/"\.\/space-nav\.js\?v=20261221-2"/);
   new vm.Script(sw);
 });
 
@@ -131,4 +133,39 @@ test("Home daily-photo normalizer rejects stale approvals and unsafe image URLs"
  for(const bad of [{...valid,image_url:"http://bad.invalid/photo"},{...valid,expires_at:new Date(Date.now()-1).toISOString()},{...valid,expires_at:new Date(Date.now()+90000000).toISOString()}]){
   ctx.photo=bad;assert.equal(vm.runInContext("normalizeDailyPhoto(photo)",ctx),null);
  }
+});
+
+test("V4 service worker prefers network, uses exact offline URLs, and ignores other services",async()=>{
+  const handlers={};
+  const own=new Map();
+  const deleted=[];
+  let mode="online",claimed=false,skipped=false,cacheWriteFailure=false,networkOptions;
+  const scope="https://example.org/v4/";
+  const key=req=>typeof req==="string"?req:req.url;
+  const cache={async match(req){return own.get(key(req))?.clone()},async put(req,res){if(cacheWriteFailure)throw Error("quota");own.set(key(req),res.clone())}};
+  const ctx=vm.createContext({
+    URL,Request,Response,
+    self:{registration:{scope},addEventListener(type,fn){handlers[type]=fn},async skipWaiting(){skipped=true},clients:{async claim(){claimed=true}}},
+    caches:{async open(){return cache},async keys(){return ["alhidaa-v4-glass-11","alhidaa-v4-glass-12","alhidaa-v3-glass","other"]},async delete(name){deleted.push(name)}},
+    async fetch(req,opts){networkOptions=opts;if(mode==="offline")throw Error("offline");if(mode==="404")return new Response("not found",{status:404});return new Response("fresh "+key(req))}
+  });
+  vm.runInContext(read("v4/sw.js"),ctx);
+  let work;
+  handlers.install({waitUntil(p){work=p}});await work;assert(skipped);
+  handlers.activate({waitUntil(p){work=p}});await work;assert(claimed);assert.deepEqual(deleted,["alhidaa-v4-glass-11"]);
+  const url=scope+"space-nav.js?v=20261221-2";
+  own.set(url,new Response("stale"));
+  const request=path=>new Request(path);
+  const respond=req=>{let promise;handlers.fetch({request:req,respondWith(p){promise=p}});return promise};
+  assert.equal(await (await respond(request(url))).text(),"fresh "+url);
+  assert.equal(networkOptions.cache,"no-store");
+  cacheWriteFailure=true;assert.equal(await (await respond(request(url))).text(),"fresh "+url);cacheWriteFailure=false;
+  mode="404";assert.equal((await respond(request(url))).status,404);
+  mode="offline";assert.equal(await (await respond(request(url))).text(),"fresh "+url);
+  assert.equal((await respond(request(scope+"missing.js"))).status,503);
+  assert.equal(respond(request("https://example.org/v3/index.html")),undefined);
+  assert.equal(respond(request("https://example.org/v4/api/space")),undefined);
+  assert.equal(respond(request("https://example.org/api/space")),undefined);
+  assert.equal(respond(request("https://elsewhere.example/image.jpg")),undefined);
+  assert.equal(respond(new Request(scope+"index.html",{method:"POST"})),undefined);
 });
