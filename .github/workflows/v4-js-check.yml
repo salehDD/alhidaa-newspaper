@@ -21,10 +21,47 @@ jobs:
   validate:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
+      - name: Download the exact tested revision
+        env:
+          GH_TOKEN: ${{ github.token }}
+          SOURCE_SHA: ${{ github.event.pull_request.head.sha || github.sha }}
+          SOURCE_BRANCH: ${{ github.event.pull_request.head.ref || github.ref_name }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          api="$GITHUB_API_URL/repos/$GITHUB_REPOSITORY"
+          auth=(-H "Authorization: Bearer $GH_TOKEN")
+          raw=(-H "Accept: application/vnd.github.raw+json")
+          files=(
+            v4/index.html v4/article.html v4/research.html v4/essay-1956.html
+            v4/space.html v4/space-nav.js v4/sw.js v4/news-2026-12-21.js
+            cloudflare/alhidaa-space-api/worker.js
+            cloudflare/alhidaa-space-api/schema.sql
+            cloudflare/alhidaa-space-api/002_daily_photo_metadata.sql
+            tests/v4-js-syntax.mjs tests/v4-space.test.mjs tests/v4-space-sql.py
+          )
+          ref="$SOURCE_SHA"
+          branch_sha() {
+            curl --fail --silent --show-error "${auth[@]}" "$api/branches/$SOURCE_BRANCH" |
+              python3 -c 'import json,sys; print(json.load(sys.stdin)["commit"]["sha"])'
+          }
+          mkdir -p v4
+          if ! curl --fail --silent --show-error "${auth[@]}" "${raw[@]}" "$api/contents/v4/index.html?ref=$ref" -o v4/index.html; then
+            test "$(branch_sha)" = "$SOURCE_SHA"
+            ref="$SOURCE_BRANCH"
+          fi
+          for path in "${files[@]}"; do
+            mkdir -p "$(dirname "$path")"
+            curl --fail --silent --show-error --retry 2 "${auth[@]}" "${raw[@]}" "$api/contents/$path?ref=$ref" -o "$path"
+            test -s "$path"
+          done
+          if [ "$ref" = "$SOURCE_BRANCH" ]; then
+            test "$(branch_sha)" = "$SOURCE_SHA"
+          fi
+          echo "Validated source revision: $SOURCE_SHA"
       - name: Check every V4 inline and external script
         run: |
           node tests/v4-js-syntax.mjs
