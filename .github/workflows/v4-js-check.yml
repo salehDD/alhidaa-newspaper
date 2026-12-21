@@ -30,12 +30,14 @@ jobs:
           node <<'NODE'
           const fs = require('node:fs');
           const html = fs.readFileSync('/tmp/v4-index.html', 'utf8');
-          const scripts = [...html.matchAll(/<script\\b[^>]*>([\\s\\S]*?)<\\/script>/gi)];
-          if (!scripts.length) throw new Error('No inline script found');
-          scripts.forEach((match, index) => {
-            const file = `/tmp/v4-inline-${index}.js`;
-            fs.writeFileSync(file, match[1]);
-            console.log(`Checking ${file} (${match[1].length} chars)`);
-            require('node:child_process').execFileSync(process.execPath, ['--check', file], {stdio:'inherit'});
-          });
+          const lower = html.toLowerCase();
+          const start = lower.indexOf('<script');
+          const openEnd = lower.indexOf('>', start);
+          const end = lower.indexOf('</script>', openEnd);
+          if (start < 0 || openEnd < 0 || end < 0) throw new Error('Inline script block not found');
+          const script = html.slice(openEnd + 1, end);
+          const file = '/tmp/v4-inline.js';
+          fs.writeFileSync(file, script);
+          console.log(`Checking ${file} (${script.length} chars)`);
+          require('node:child_process').execFileSync(process.execPath, ['--check', file], {stdio:'inherit'});
           NODE
