@@ -1,12 +1,16 @@
 const ORIGIN = "https://salehdd.github.io";
-const headers = {
-  "content-type": "application/json; charset=utf-8",
-  "cache-control": "no-store",
-  "access-control-allow-origin": ORIGIN,
-  "access-control-allow-methods": "GET, OPTIONS",
-  "access-control-allow-headers": "Content-Type"
+const allowedOrigin = origin => {
+  if (!origin) return ORIGIN;
+  try {
+    const url = new URL(origin);
+    if (url.origin !== origin || url.protocol !== "https:" || url.port || url.username || url.password) return null;
+    return origin === ORIGIN || url.hostname === "alhidaa-v4.pages.dev" || url.hostname.endsWith(".alhidaa-v4.pages.dev") ? origin : null;
+  } catch { return null; }
 };
-const json = (data, status = 200) => new Response(JSON.stringify(data), { status, headers });
+const responseHeaders = request => {
+  const origin = allowedOrigin(request.headers.get("Origin"));
+  return {"content-type":"application/json; charset=utf-8","cache-control":"no-store","vary":"Origin",...(origin?{"access-control-allow-origin":origin}:{}),"access-control-allow-methods":"GET, OPTIONS","access-control-allow-headers":"Content-Type"};
+};
 const xmlCodePoint = value => Number.isInteger(value) && value >= 0 && value <= 0x10ffff && !(value >= 0xd800 && value <= 0xdfff) ? String.fromCodePoint(value) : "\uFFFD";
 const safeUrl = (value, httpsOnly = false) => {
   try {
@@ -124,6 +128,8 @@ async function ingest(env) {
 export default {
   async fetch(request, env) {
     const url = new URL(request.url);
+    const headers = responseHeaders(request);
+    const json = (data,status=200) => new Response(JSON.stringify(data),{status,headers});
     if (request.method === "OPTIONS") return new Response(null, { status: 204, headers: { ...headers, "access-control-max-age": "86400" } });
     if (request.method !== "GET") return json({ error: "method_not_allowed" }, 405);
     if (url.pathname === "/api/health") {
@@ -133,7 +139,7 @@ export default {
     if (url.pathname !== "/api/space") return json({ error: "not_found" }, 404);
     try {
       const now = new Date().toISOString();
-      const dailyPhoto = await env.DB.prepare("SELECT id, story_id, external_item_id, image_url, image_credit, why_ar, why_fr, approved_at, expires_at FROM editorial_daily_photo WHERE status = 'approved' AND trim(approved_by) <> '' AND trim(why_ar) <> '' AND julianday(approved_at) <= julianday(?) AND julianday(expires_at) > julianday(?) AND julianday(expires_at) <= julianday(approved_at, '+1 day') ORDER BY julianday(approved_at) DESC LIMIT 1").bind(now, now).first();
+      const dailyPhoto = await env.DB.prepare("SELECT id, story_id, external_item_id, image_url, image_credit, why_ar, why_fr, title_ar, title_fr, image_credit_fr, source_url, approved_at, expires_at FROM editorial_daily_photo WHERE status = 'approved' AND trim(approved_by) <> '' AND trim(why_ar) <> '' AND julianday(approved_at) <= julianday(?) AND julianday(expires_at) > julianday(?) AND julianday(expires_at) <= julianday(approved_at, '+1 day') ORDER BY julianday(approved_at) DESC LIMIT 1").bind(now, now).first();
       const external = await env.DB.prepare("SELECT e.id, e.title, e.summary, e.canonical_url, e.published_at, e.language, e.region, e.topic, s.name AS source_name, s.category AS source_category FROM external_items e JOIN sources s ON s.id = e.source_id WHERE e.status = 'approved' AND julianday(e.published_at) <= julianday(?) ORDER BY julianday(e.published_at) DESC LIMIT 18").bind(now).all();
       const metrics = await env.DB.prepare("SELECT story_id, event_type, COUNT(*) AS total FROM story_events WHERE julianday(occurred_at) >= julianday(?, '-7 days') AND julianday(occurred_at) <= julianday(?) GROUP BY story_id, event_type ORDER BY total DESC LIMIT 30").bind(now, now).all();
       const internalSummary = await env.DB.prepare("SELECT COUNT(*) AS total, COUNT(DISTINCT story_id) AS stories FROM story_events WHERE julianday(occurred_at) >= julianday(?, '-7 days') AND julianday(occurred_at) <= julianday(?)").bind(now, now).first();

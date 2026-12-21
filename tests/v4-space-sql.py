@@ -7,6 +7,7 @@ root = pathlib.Path(__file__).resolve().parents[1]
 worker = (root / "cloudflare/alhidaa-space-api/worker.js").read_text()
 db = sqlite3.connect(":memory:")
 db.executescript((root / "cloudflare/alhidaa-space-api/schema.sql").read_text())
+db.executescript((root / "cloudflare/alhidaa-space-api/002_daily_photo_metadata.sql").read_text())
 db.row_factory = sqlite3.Row
 now = "2026-12-21T12:00:00.000Z"
 

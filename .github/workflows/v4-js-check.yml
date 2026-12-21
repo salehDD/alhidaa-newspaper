@@ -1,0 +1,34 @@
+name: V4 regression checks
+on:
+  push:
+    branches: [v4-dynamic-foundation, v4-space-automation-foundation]
+    paths:
+      - 'v4/**'
+      - 'cloudflare/alhidaa-space-api/**'
+      - 'tests/v4-space*'
+      - '.github/workflows/v4-js-check.yml'
+  pull_request:
+    branches: [v4-dynamic-foundation]
+    paths:
+      - 'v4/**'
+      - 'cloudflare/alhidaa-space-api/**'
+      - 'tests/v4-space*'
+      - '.github/workflows/v4-js-check.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Check every V4 inline and external script
+        run: |
+          node tests/v4-js-syntax.mjs
+      - name: Space regression checks
+        run: |
+          node --test tests/v4-space.test.mjs
+          python3 tests/v4-space-sql.py

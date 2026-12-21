@@ -106,3 +106,29 @@ test("home navigation integration and service-worker assets are scoped", () => {
   assert.match(sw,/"\.\/space-nav\.js"/);
   new vm.Script(sw);
 });
+
+
+test("Space CORS allows only official V4 origins and V4 Pages previews", async () => {
+ const {DB}=fakeDb();
+ for(const origin of ["https://salehdd.github.io","https://alhidaa-v4.pages.dev","https://v4-dynamic-foundation.alhidaa-v4.pages.dev","https://1234.alhidaa-v4.pages.dev"]){
+  const res=await worker.fetch(new Request("https://worker.invalid/api/health",{headers:{Origin:origin}}),{DB});
+  assert.equal(res.headers.get("access-control-allow-origin"),origin);
+  assert.equal(res.headers.get("vary"),"Origin");
+ }
+ for(const origin of ["https://alhidaa-v5.pages.dev","https://alhidaa-v4.pages.dev.attacker.invalid","https://evil.invalid","http://alhidaa-v4.pages.dev","null"]){
+  const res=await worker.fetch(new Request("https://worker.invalid/api/health",{headers:{Origin:origin}}),{DB});
+  assert.equal(res.headers.get("access-control-allow-origin"),null);
+ }
+});
+test("Home daily-photo normalizer rejects stale approvals and unsafe image URLs",()=>{
+ const html=read("v4/index.html");
+ const start=html.indexOf("const dailyPhotoHttps="), end=html.indexOf("async function loadEditorialDailyPhoto()",start);
+ assert(start>=0&&end>start);
+ const ctx=vm.createContext({URL,Date});
+ vm.runInContext(html.slice(start,end),ctx);
+ const valid={image_url:"https://example.org/photo.jpg",approved_at:new Date(Date.now()-1000).toISOString(),expires_at:new Date(Date.now()+60000).toISOString(),title_ar:"صورة",source_url:"https://example.org/source"};
+ ctx.photo=valid;assert.equal(vm.runInContext("normalizeDailyPhoto(photo).title",ctx),"صورة");
+ for(const bad of [{...valid,image_url:"http://bad.invalid/photo"},{...valid,expires_at:new Date(Date.now()-1).toISOString()},{...valid,expires_at:new Date(Date.now()+90000000).toISOString()}]){
+  ctx.photo=bad;assert.equal(vm.runInContext("normalizeDailyPhoto(photo)",ctx),null);
+ }
+});
