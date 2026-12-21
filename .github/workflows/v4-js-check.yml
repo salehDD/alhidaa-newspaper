@@ -1,0 +1,30 @@
+name: V4 JavaScript syntax check
+on:
+  push:
+    branches: [v4-dynamic-foundation]
+    paths:
+      - 'v4/index.html'
+      - '.github/workflows/v4-js-check.yml'
+  workflow_dispatch:
+jobs:
+  syntax:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Extract and check inline scripts
+        run: |
+          node <<'NODE'
+          const fs = require('node:fs');
+          const html = fs.readFileSync('v4/index.html', 'utf8');
+          const scripts = [...html.matchAll(/<script\\b[^>]*>([\\s\\S]*?)<\\/script>/gi)];
+          if (!scripts.length) throw new Error('No inline script found');
+          scripts.forEach((match, index) => {
+            const file = `/tmp/v4-inline-${index}.js`;
+            fs.writeFileSync(file, match[1]);
+            console.log(`Checking ${file} (${match[1].length} chars)`);
+            require('node:child_process').execFileSync(process.execPath, ['--check', file], {stdio:'inherit'});
+          });
+          NODE
