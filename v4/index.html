@@ -608,7 +608,7 @@ const legacyArchiveCutoff=releaseAnchor-86400000;
 const pinnedLead=sortedStories.find(s=>storyPublishedAt(s)>=legacyArchiveCutoff)||sortedStories[0]||null;
 const archiveStories=sortedStories.filter(s=>s!==pinnedLead&&storyPublishedAt(s)<legacyArchiveCutoff);
 const visibleForFifteenHours=(published,now)=>published<=now&&now-published<15*3600000;
-function cardTime(s,now){return s.publishedAt?storyPublishedAt(s):Math.min(storyPublishedAt(s),now)}
+function cardTime(s,now){if(s.publishedAt)return Date.parse(s.publishedAt);if(!/^\d{4}-\d{2}-\d{2}$/.test(s.dateISO||""))return NaN;const day=Date.parse(s.dateISO+"T00:00:00Z");return day<=now?Math.min(day+86399999,now):day}
 function currentCards(now=Date.now()){
   const recent=releaseCards.concat(sortedStories).filter(s=>s!==pinnedLead&&visibleForFifteenHours(cardTime(s,now),now));
   recent.sort((a,b)=>Number(releaseCards.includes(b))-Number(releaseCards.includes(a))||cardTime(b,now)-cardTime(a,now));
@@ -639,7 +639,7 @@ function update(haptic){let shown=filteredStories(),n=shown.length;if(!n)return;
 function move(d){let n=filteredStories().length;if(!n)return;active=(active+d+n)%n;update(true)}
 document.querySelectorAll("#categoryNav [data-filter]").forEach(b=>b.addEventListener("click",()=>{activeFilter=b.dataset.filter;active=0;document.querySelectorAll("#categoryNav button").forEach(x=>x.classList.toggle("active",x===b));render();document.getElementById("stage").scrollIntoView({behavior:"smooth",block:"start"})}));
 document.getElementById("next").onclick=()=>move(1);document.getElementById("prev").onclick=()=>move(-1);
-let sx=0,drag=false,suppressCardClick=false;stage.addEventListener("pointerdown",e=>{sx=e.clientX;drag=true;stage.setPointerCapture(e.pointerId)});stage.addEventListener("pointerup",e=>{if(!drag)return;let dx=e.clientX-sx;if(Math.abs(dx)>35){suppressCardClick=true;move(dx<0?1:-1);setTimeout(()=>suppressCardClick=false,420)}drag=false});stage.addEventListener("pointercancel",()=>drag=false);
+let sx=0,drag=false,suppressCardClick=false;stage.addEventListener("pointerdown",e=>{if(!e.isPrimary)return;sx=e.clientX;drag=true;suppressCardClick=false});stage.addEventListener("pointermove",e=>{if(drag&&e.isPrimary&&Math.abs(e.clientX-sx)>35&&!stage.hasPointerCapture(e.pointerId)){try{stage.setPointerCapture(e.pointerId)}catch(_) {}}});stage.addEventListener("pointerleave",e=>{if(e.pointerType==="mouse"&&!stage.hasPointerCapture(e.pointerId))drag=false});stage.addEventListener("pointerup",e=>{if(!drag)return;let dx=e.clientX-sx;if(Math.abs(dx)>35){suppressCardClick=true;move(dx<0?1:-1);setTimeout(()=>suppressCardClick=false,420)}drag=false});stage.addEventListener("pointercancel",()=>drag=false);
 document.addEventListener("keydown",e=>{if(e.key==="ArrowRight")move(-1);if(e.key==="ArrowLeft")move(1)});
 document.getElementById("language").onclick=()=>{lang=lang==="ar"?"fr":"ar";document.documentElement.lang=lang;document.documentElement.dir=lang==="ar"?"rtl":"ltr";document.querySelectorAll("[data-ar]").forEach(e=>e.textContent=e.dataset[lang]||e.dataset.ar);document.querySelectorAll("[data-ar-label]").forEach(e=>e.setAttribute("aria-label",e.dataset[lang+"Label"]||e.dataset.arLabel));document.getElementById("theme").textContent=document.body.classList.contains("day")?(lang==="ar"?"◑ نهاري":"◑ Clair"):(lang==="ar"?"◐ ليلي":"◐ Sombre");document.getElementById("language").textContent=lang==="ar"?"FR":"عربي";renderLead();render();renderArchive();renderWeekly()};
 
