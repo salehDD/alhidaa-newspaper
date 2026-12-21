@@ -6,21 +6,30 @@ on:
       - 'v4/index.html'
       - '.github/workflows/v4-js-check.yml'
   workflow_dispatch:
+permissions:
+  contents: read
 jobs:
   syntax:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-        with:
-          ref: v4-dynamic-foundation
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
+      - name: Fetch V4 HTML through GitHub API
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          curl --fail --silent --show-error \
+            -H "Authorization: Bearer $GH_TOKEN" \
+            -H "Accept: application/vnd.github.raw+json" \
+            "https://api.github.com/repos/salehDD/alhidaa-newspaper/contents/v4/index.html?ref=v4-dynamic-foundation" \
+            -o /tmp/v4-index.html
+          test -s /tmp/v4-index.html
       - name: Extract and check inline scripts
         run: |
           node <<'NODE'
           const fs = require('node:fs');
-          const html = fs.readFileSync('v4/index.html', 'utf8');
+          const html = fs.readFileSync('/tmp/v4-index.html', 'utf8');
           const scripts = [...html.matchAll(/<script\\b[^>]*>([\\s\\S]*?)<\\/script>/gi)];
           if (!scripts.length) throw new Error('No inline script found');
           scripts.forEach((match, index) => {
