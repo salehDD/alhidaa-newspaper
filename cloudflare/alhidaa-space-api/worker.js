@@ -1,13 +1,43 @@
 const ORIGIN = "https://salehdd.github.io";
 const headers = {
   "content-type": "application/json; charset=utf-8",
-  "cache-control": "public, max-age=60, s-maxage=120, stale-while-revalidate=300",
+  "cache-control": "no-store",
   "access-control-allow-origin": ORIGIN,
   "access-control-allow-methods": "GET, OPTIONS",
   "access-control-allow-headers": "Content-Type"
 };
 const json = (data, status = 200) => new Response(JSON.stringify(data), { status, headers });
-const decodeXml = (s = "") => s.replace(/<!\[CDATA\[([\s\S]*?)\]\]>/g, "$1").replace(/&amp;/g,"&").replace(/&lt;/g,"<").replace(/&gt;/g,">").replace(/&quot;/g,'"').replace(/&#39;|&apos;/g,"'").replace(/&#(\d+);/g,(_,n)=>String.fromCodePoint(Number(n))).replace(/&#x([\da-f]+);/gi,(_,n)=>String.fromCodePoint(parseInt(n,16))).replace(/<[^>]*>/g," ").replace(/\s+/g," ").trim();
+const xmlCodePoint = value => Number.isInteger(value) && value >= 0 && value <= 0x10ffff && !(value >= 0xd800 && value <= 0xdfff) ? String.fromCodePoint(value) : "\uFFFD";
+const safeUrl = (value, httpsOnly = false) => {
+  try {
+    const url = new URL(value);
+    return (httpsOnly ? url.protocol === "https:" : ["http:", "https:"].includes(url.protocol)) && !url.username && !url.password ? url : null;
+  } catch { return null; }
+};
+async function readFeed(response) {
+  const max = 1500000;
+  if (Number(response.headers.get("content-length")) > max) throw new Error("feed_too_large");
+  if (!response.body) throw new Error("feed_empty_body");
+  const reader = response.body.getReader();
+  const decoder = new TextDecoder();
+  let bytes = 0, xml = "", done = false;
+  try {
+    while (true) {
+      const chunk = await reader.read();
+      if (chunk.done) { done = true; break; }
+      bytes += chunk.value.byteLength;
+      if (bytes > max) throw new Error("feed_too_large");
+      xml += decoder.decode(chunk.value, { stream: true });
+    }
+    xml += decoder.decode();
+    if (!/<(?:[\w.-]+:)?(?:rss|feed|RDF)\b/i.test(xml) || /<html\b/i.test(xml.slice(0, 1000))) throw new Error("feed_invalid_xml");
+    return { xml, bytes };
+  } finally {
+    if (!done) await reader.cancel().catch(() => {});
+    reader.releaseLock();
+  }
+}
+const decodeXml = (s = "") => s.replace(/<!\[CDATA\[([\s\S]*?)\]\]>/g, "$1").replace(/&amp;/g,"&").replace(/&lt;/g,"<").replace(/&gt;/g,">").replace(/&quot;/g,'"').replace(/&#39;|&apos;/g,"'").replace(/&#(\d+);/g,(_,n)=>xmlCodePoint(Number(n))).replace(/&#x([\da-f]+);/gi,(_,n)=>xmlCodePoint(parseInt(n,16))).replace(/<[^>]*>/g," ").replace(/\s+/g," ").trim();
 const tag = (block, name) => {
   const re = new RegExp("<(?:[\\w.-]+:)?" + name + "\\b[^>]*>([\\s\\S]*?)<\\/(?:[\\w.-]+:)?" + name + "\\s*>","i");
   return decodeXml((block.match(re)||[])[1] || "");
@@ -47,21 +77,20 @@ async function ingest(env) {
       const controller = new AbortController();
       timer = setTimeout(() => controller.abort(), 9000);
       const res = await fetch(s.feed_url, { signal: controller.signal, headers: { "user-agent":"ALHIDAA-SpaceBot/1.0 (+https://salehdd.github.io/)", "accept":"application/atom+xml, application/rss+xml, application/xml, text/xml" } });
-      clearTimeout(timer);
       if (!res.ok) throw new Error("feed_http_" + res.status);
-      const xml = await res.text();
-      if (xml.length > 1500000) throw new Error("feed_too_large");
+      const { xml, bytes } = await readFeed(res);
+      clearTimeout(timer);
       const blocks = [...xml.matchAll(/<(item|entry)\b[^>]*>[\s\S]*?<\/\1\s*>/gi)].map(m=>m[0]).slice(0,30);
-      let inserted = 0, valid = 0;
+      let inserted = 0, valid = 0, invalid = 0, outsideWindow = 0;
       for (const b of blocks) {
         const title = tag(b,"title");
         const link = itemLink(b);
         const dateRaw = tag(b,"published") || tag(b,"updated") || tag(b,"pubDate") || tag(b,"date");
         const published = dateRaw ? new Date(dateRaw) : null;
-        if (!title || !link || !/^https?:\/\//i.test(link) || !published || !Number.isFinite(published.getTime())) continue;
+        const canonical = safeUrl(link);
+        if (!title || !canonical || !published || !Number.isFinite(published.getTime())) { invalid++; continue; }
         const age = Date.now() - published.getTime();
-        if (age < -86400000 || age > 45*86400000) continue;
-        const canonical = new URL(link);
+        if (age < -86400000 || age > 45*86400000) { outsideWindow++; continue; }
         canonical.hash = "";
         for (const k of [...canonical.searchParams.keys()]) if (/^(utm_|fbclid|gclid)/i.test(k)) canonical.searchParams.delete(k);
         const canonicalUrl = canonical.toString();
@@ -72,24 +101,24 @@ async function ingest(env) {
         const result = await env.DB.prepare("INSERT OR IGNORE INTO external_items (id,source_id,source_item_id,canonical_url,title,summary,published_at,fetched_at,language,region,topic,dedupe_hash,status) VALUES (?,?,?,?,?,?,?,?,?,?,?,?, 'candidate')").bind(id,s.id,itemId,canonicalUrl,title.slice(0,300),summary,published.toISOString(),new Date().toISOString(),"en",s.region,classify(title,summary),dedupe).run();
         inserted += result.meta?.changes || 0;
         // Refresh classification for existing candidate rows as the classifier evolves.
-        await env.DB.prepare("UPDATE external_items SET topic=? WHERE id=? AND status='candidate'").bind(classify(title,summary),id).run();
+        await env.DB.prepare("UPDATE external_items SET topic=? WHERE canonical_url=? AND status='candidate'").bind(classify(title,summary),canonicalUrl).run();
         valid++;
       }
       await env.DB.prepare("UPDATE sources SET checked_at=? WHERE id=?").bind(new Date().toISOString(),s.id).run();
       console.info("space_feed_ingest_complete", {
         source:s.id, feed:s.feed_url, httpStatus:res.status,
         contentType:res.headers.get("content-type") || "",
-        bytes:xml.length, entries:blocks.length, valid, inserted
+        bytes, entries:blocks.length, valid, inserted, invalid, outsideWindow
       });
-      report.push({source:s.id,items:blocks.length,valid,inserted,ok:true});
+      report.push({source:s.id,items:blocks.length,valid,inserted,invalid,outsideWindow,ok:true});
     } catch (e) {
       if (timer) clearTimeout(timer);
       console.error("space_feed_ingest_failed", {source:s.id,feed:s.feed_url,error:String(e).slice(0,240)});
       report.push({source:s.id,ok:false,error:String(e).slice(0,120)});
     }
   }
-  await env.DB.prepare("UPDATE external_items SET status='archived' WHERE status='candidate' AND published_at < datetime('now','-45 days')").run();
-  await env.DB.prepare("UPDATE editorial_daily_photo SET status='expired' WHERE status='approved' AND expires_at <= ?").bind(new Date().toISOString()).run();
+  await env.DB.prepare("UPDATE external_items SET status='archived' WHERE status='candidate' AND julianday(published_at) < julianday('now','-45 days')").run();
+  await env.DB.prepare("UPDATE editorial_daily_photo SET status='expired' WHERE status='approved' AND julianday(expires_at) <= julianday(?)").bind(new Date().toISOString()).run();
   return report;
 }
 export default {
@@ -104,11 +133,12 @@ export default {
     if (url.pathname !== "/api/space") return json({ error: "not_found" }, 404);
     try {
       const now = new Date().toISOString();
-      const dailyPhoto = await env.DB.prepare("SELECT id, story_id, external_item_id, image_url, image_credit, why_ar, why_fr, approved_at, expires_at FROM editorial_daily_photo WHERE status = 'approved' AND expires_at > ? ORDER BY approved_at DESC LIMIT 1").bind(now).first();
-      const external = await env.DB.prepare("SELECT e.id, e.title, e.summary, e.canonical_url, e.published_at, e.language, e.region, e.topic, s.name AS source_name, s.category AS source_category FROM external_items e JOIN sources s ON s.id = e.source_id WHERE e.status = 'approved' AND e.published_at IS NOT NULL ORDER BY e.published_at DESC LIMIT 18").all();
-      const metrics = await env.DB.prepare("SELECT story_id, event_type, COUNT(*) AS total FROM story_events WHERE occurred_at >= datetime('now', '-7 days') GROUP BY story_id, event_type ORDER BY total DESC LIMIT 30").all();
-      return json({ version:2, generatedAt:now, dailyPhoto:dailyPhoto||null, externalItems:external.results||[], internalMetrics:metrics.results||[], notice:"External monitoring items are not ALHIDAA-published stories. Metrics include only recorded first-party events." });
-    } catch { return json({ error:"space_unavailable", message:"Space data is temporarily unavailable." },503); }
+      const dailyPhoto = await env.DB.prepare("SELECT id, story_id, external_item_id, image_url, image_credit, why_ar, why_fr, approved_at, expires_at FROM editorial_daily_photo WHERE status = 'approved' AND trim(approved_by) <> '' AND trim(why_ar) <> '' AND julianday(approved_at) <= julianday(?) AND julianday(expires_at) > julianday(?) AND julianday(expires_at) <= julianday(approved_at, '+1 day') ORDER BY julianday(approved_at) DESC LIMIT 1").bind(now, now).first();
+      const external = await env.DB.prepare("SELECT e.id, e.title, e.summary, e.canonical_url, e.published_at, e.language, e.region, e.topic, s.name AS source_name, s.category AS source_category FROM external_items e JOIN sources s ON s.id = e.source_id WHERE e.status = 'approved' AND julianday(e.published_at) <= julianday(?) ORDER BY julianday(e.published_at) DESC LIMIT 18").bind(now).all();
+      const metrics = await env.DB.prepare("SELECT story_id, event_type, COUNT(*) AS total FROM story_events WHERE julianday(occurred_at) >= julianday(?, '-7 days') AND julianday(occurred_at) <= julianday(?) GROUP BY story_id, event_type ORDER BY total DESC LIMIT 30").bind(now, now).all();
+      const internalSummary = await env.DB.prepare("SELECT COUNT(*) AS total, COUNT(DISTINCT story_id) AS stories FROM story_events WHERE julianday(occurred_at) >= julianday(?, '-7 days') AND julianday(occurred_at) <= julianday(?)").bind(now, now).first();
+      return json({ version:2, generatedAt:now, dailyPhoto:dailyPhoto && safeUrl(dailyPhoto.image_url, true) ? dailyPhoto : null, externalItems:(external.results||[]).filter(item => safeUrl(item.canonical_url)), internalMetrics:metrics.results||[], internalSummary:internalSummary || {total:0,stories:0}, notice:"External monitoring items are not ALHIDAA-published stories. Metrics include only recorded first-party events." });
+    } catch (error) { console.error("space_request_failed", { error:String(error).slice(0,240) }); return json({ error:"space_unavailable", message:"Space data is temporarily unavailable." },503); }
   },
   async scheduled(event, env, ctx) {
     ctx.waitUntil(ingest(env));

@@ -1,5 +1,5 @@
-const CACHE="alhidaa-v4-glass-2";
-const ASSETS=["./","./index.html","./article.html","./research.html","./manifest.webmanifest","./icon.svg"];
+const CACHE="alhidaa-v4-glass-3";
+const ASSETS=["./","./index.html","./article.html","./research.html","./space.html","./space-nav.js","./manifest.webmanifest","./icon.svg"];
 
 self.addEventListener("install",event=>{
   event.waitUntil(caches.open(CACHE).then(cache=>cache.addAll(ASSETS)).then(()=>self.skipWaiting()));
@@ -20,7 +20,7 @@ self.addEventListener("fetch",event=>{
     event.respondWith(fetch(event.request,{cache:"no-cache"}).then(response=>{
       if(response.ok){const copy=response.clone();caches.open(CACHE).then(cache=>cache.put(event.request,copy));}
       return response;
-    }).catch(()=>caches.match(event.request).then(cached=>cached||caches.match("./index.html"))));
+    }).catch(()=>caches.match(event.request).then(cached=>cached||caches.match(event.request,{ignoreSearch:true})).then(cached=>cached||new Response("ALHIDAA — Offline / Hors connexion",{status:503,headers:{"content-type":"text/plain; charset=utf-8"}}))));
     return;
   }
   event.respondWith(caches.match(event.request).then(cached=>{

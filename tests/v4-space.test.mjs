@@ -1,0 +1,108 @@
+import assert from "node:assert/strict";
+import {readFileSync} from "node:fs";
+import {test} from "node:test";
+import vm from "node:vm";
+const root = new URL("../", import.meta.url);
+const read = path => readFileSync(new URL(path, root), "utf8");
+const source = read("cloudflare/alhidaa-space-api/worker.js");
+const worker = (await import("data:text/javascript;base64," + Buffer.from(source).toString("base64"))).default;
+const fakeDb = ({external=[], dailyPhoto=null, total=41, stories=31, sources=[]} = {}) => {
+  const calls = [];
+  return {calls, DB:{prepare(sql) {
+    let values = [];
+    const statement = {bind(...args){values=args;return statement;},
+      async first(){calls.push({sql, values});if(sql.includes("COUNT(DISTINCT"))return {total,stories};if(sql.includes("editorial_daily_photo"))return dailyPhoto;return {ok:1};},
+      async all(){calls.push({sql, values});if(sql.includes("FROM sources WHERE"))return {results:sources};if(sql.includes("JOIN sources"))return {results:external};return {results:Array.from({length:30},(_,i)=>({story_id:"s"+i,event_type:"view",total:1}))};},
+      async run(){calls.push({sql, values});return {meta:{changes:1}};}};
+    return statement;
+  }}};
+};
+test("read-only API, CORS and no stale HTTP cache", async () => {
+  const {DB,calls} = fakeDb();
+  const url = "https://worker.invalid";
+  const health = await worker.fetch(new Request(url+"/api/health"),{DB});
+  assert.equal(health.status,200);
+  assert.equal((await health.json()).database,"connected");
+  assert.equal(health.headers.get("access-control-allow-origin"),"https://salehdd.github.io");
+  assert.equal(health.headers.get("cache-control"),"no-store");
+  for(const method of ["POST","PUT","PATCH","DELETE"]){
+    assert.equal((await worker.fetch(new Request(url+"/api/space",{method}),{DB})).status,405);
+  }
+  assert.equal((await worker.fetch(new Request(url+"/api/space",{method:"OPTIONS"}),{DB})).status,204);
+  assert.equal((await worker.fetch(new Request(url+"/unknown"),{DB})).status,404);
+  assert.equal(calls.length,1);
+});
+test("public Space response filters unsafe URLs and returns exact aggregate", async () => {
+  const {DB,calls} = fakeDb({external:[{canonical_url:"https://example.org/story"},{canonical_url:"javascript:alert(1)"}],dailyPhoto:{image_url:"http://example.org/photo"}});
+  const res=await worker.fetch(new Request("https://worker.invalid/api/space"),{DB});
+  assert.equal(res.status,200);
+  const data=await res.json();
+  assert.equal(data.dailyPhoto,null);
+  assert.equal(data.externalItems.length,1);
+  assert.deepEqual(data.internalSummary,{total:41,stories:31});
+  assert.equal(data.internalMetrics.length,30);
+  assert(calls.some(x=>x.sql.includes("e.status = 'approved'")));
+  assert(calls.some(x=>x.sql.includes("julianday(approved_at, '+1 day')")));
+  assert(calls.some(x=>x.sql.includes("COUNT(DISTINCT story_id)")));
+});
+test("ingestion rejects malformed URLs and entities, continues to valid items", async () => {
+  const {DB,calls} = fakeDb({sources:[{id:"fixture",feed_url:"https://example.org/atom",region:"Africa"}]});
+  const actualFetch=globalThis.fetch;
+  const now=new Date().toISOString();
+  const xml='<feed><entry><title>Bad</title><link href="https://["/><updated>'+now+'</updated></entry><entry><title>Journalist sentenced &#99999999;</title><link rel="self" href="https://example.org/self"/><link rel="alternate" href="https://example.org/story?utm_source=test"/><updated>'+now+'</updated><id>valid</id></entry></feed>';
+  globalThis.fetch=async()=>new Response(xml);
+  try {
+    let run;worker.scheduled({}, {DB},{waitUntil(p){run=p;}});
+    const result=await run;
+    assert.equal(result[0].valid,1);
+    assert.equal(result[0].invalid,1);
+    const insert=calls.find(x=>x.sql.startsWith("INSERT OR IGNORE"));
+    assert(insert.sql.includes("'candidate'"));
+    assert.equal(insert.values[3],"https://example.org/story");
+    assert.equal(insert.values[10],"press_freedom");
+    assert(calls.some(x=>x.sql.includes("canonical_url=?")&&x.sql.includes("status='candidate'")));
+  } finally {globalThis.fetch=actualFetch;}
+});
+test("bounded feed read rejects oversize response", async () => {
+  const {DB,calls} = fakeDb({sources:[{id:"large",feed_url:"https://example.org/large",region:"Africa"}]});
+  const actualFetch=globalThis.fetch;
+  globalThis.fetch=async()=>new Response("<rss>"+"a".repeat(1500000)+"</rss>");
+  try {
+    let run;worker.scheduled({}, {DB},{waitUntil(p){run=p;}});
+    const result=await run;
+    assert.equal(result[0].ok,false);
+    assert.match(result[0].error,/feed_too_large/);
+    assert(!calls.some(x=>x.sql.startsWith("INSERT")));
+  } finally {globalThis.fetch=actualFetch;}
+});
+test("Space front end syntax, localized navigation, safe URL, exact metrics and expiry", async () => {
+  const html=read("v4/space.html");
+  const script=html.match(/<script>([\s\S]*?)<\/script>/)[1];
+  const ids=[...html.matchAll(/\bid="([^"]+)"/g)].map(x=>x[1]);
+  assert.equal(new Set(ids).size,ids.length);
+  const elements=Object.fromEntries([...ids,"dailyPhotoImage"].map(id=>[id,{innerHTML:"",textContent:"",setAttribute(){},addEventListener(){}}]));
+  const ctx=vm.createContext({URL,URLSearchParams,Intl,Date,AbortController,console,location:{search:"?lang=fr",href:"https://example.org/v4/space.html?lang=fr"},history:{replaceState(){}},localStorage:{getItem(){return "night";}},document:{hidden:false,documentElement:{},body:{classList:{toggle(){}}},getElementById(id){return elements[id]},querySelector(){return {}},addEventListener(){}},window:{addEventListener(){}},fetch:()=>new Promise(()=>{}),setTimeout:()=>1,clearTimeout(){},setInterval(){}});
+  vm.runInContext(script,ctx);
+  assert.equal(elements.homeLink.textContent,"Accueil");
+  assert.equal(elements.homeLink.href,"./index.html?lang=fr");
+  assert.equal(vm.runInContext('safeUrl("javascript:alert(1)")',ctx),"");
+  assert.equal(vm.runInContext('safeUrl("http://example.org/image",true)',ctx),"");
+  vm.runInContext('payload={internalSummary:{total:41,stories:31},externalItems:[],generatedAt:new Date().toISOString()};render()',ctx);
+  assert.match(elements.metrics.innerHTML,/41/);
+  assert.match(elements.metrics.innerHTML,/31/);
+  vm.runInContext('payload={internalMetrics:[{total:30}],externalItems:[],generatedAt:new Date().toISOString(),dailyPhoto:{image_url:"https://example.org/photo",approved_at:new Date(Date.now()-90000000).toISOString(),expires_at:new Date(Date.now()-1000).toISOString()}};render()',ctx);
+  assert(!elements.metrics.innerHTML.includes('>30<'));
+  assert(!elements.dailyPhoto.innerHTML.includes("<img"));
+  vm.runInContext('payload.externalItems=[{title:"unsafe",source_name:"Fixture",published_at:new Date().toISOString(),canonical_url:"javascript:alert(1)"}];renderItems()',ctx);
+  assert(!elements.media.innerHTML.includes("unsafe"));
+});
+test("home navigation integration and service-worker assets are scoped", () => {
+  const home=read("v4/index.html");
+  assert.match(home,/src="\.\/space-nav\.js" defer/);
+  assert.doesNotMatch(home,/href="\.\/space\.html" data-ar=/);
+  new vm.Script(read("v4/space-nav.js"));
+  const sw=read("v4/sw.js");
+  assert.match(sw,/"\.\/space\.html"/);
+  assert.match(sw,/"\.\/space-nav\.js"/);
+  new vm.Script(sw);
+});

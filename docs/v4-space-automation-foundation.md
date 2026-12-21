@@ -1,6 +1,6 @@
 # ALHIDAA V4 — Space Automation Foundation
 
-Status: backend foundation is deployed to a dedicated Cloudflare Worker. The Space frontend and navigation are implemented on the feature branch; production publication remains gated by external API and device-level visual checks.
+Status: backend foundation is deployed to a dedicated Cloudflare Worker. The Space frontend and navigation are implemented on the feature branch; proposed hardening has not been deployed. Production publication remains gated by external API, branch integration and device-level visual checks.
 
 ## Implemented resources
 - Cloudflare Worker: `alhidaa-space-api`.
@@ -48,3 +48,12 @@ RSF's official RSS directory links to the Africa and Middle East & North Africa 
 4. Configure Cloudflare Access and explicit editor identity before implementing candidate approval/rejection or daily-photo write actions. Do not expose public write routes; the public API remains read-only.
 5. Add privacy-safe first-party event collection and minimum-volume thresholds before exposing popularity rankings.
 6. Keep this work on the feature branch until the above checks pass; do not alter V3 or the stable V4 experience.
+
+
+## Branch hardening and regression checks (21 December 2026)
+- Space navigation is injected by a deferred, isolated script so the news navigation markup and current main-branch news-card edits need not be replaced. The Home ↔ Space links preserve the selected Arabic/French language. The shared theme key stays `alhidaa_theme`.
+- API responses are non-cacheable to avoid showing expired approvals. The dashboard displays the exact seven-day aggregate from `internalSummary`, not the sum of the top 30 grouped rows. If the deployed API does not yet return that aggregate, the UI shows no estimated count.
+- Feed reads are bounded before buffering and the timeout covers the response body. Invalid links and date-window exclusions are counted separately. SQLite time comparisons use `julianday()` to compare actual timestamps rather than ISO versus SQL text formats.
+- The API and front end enforce a maximum 24-hour approval window for the daily photo; the front end also checks source/image URL protocols and hides failed images. No approval, ingestion or analytics write route was added.
+- Run `node --test tests/v4-space.test.mjs` and `python3 tests/v4-space-sql.py` against the feature branch. These are local regression checks, not proof of production configuration or physical Safari rendering.
+- Before release, review the current main-branch integration result, the failed audio Worker check, and the live API, D1 data, cron logs, source health, offline PWA behavior and iPhone Safari. Do not infer deployment success from these local tests.
