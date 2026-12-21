@@ -63,7 +63,8 @@ export default {
   if (request.method === "OPTIONS") return new Response(null,{status:204,headers});
   const url = new URL(request.url), path = url.pathname.replace(/\/$/,"") || "/";
   try {
-   if (path === "/health") return response({ok:true,service:"alhidaa-v4-api"},200,headers);\n   if ((path === "/admin" || path === "/admin/index.html") && request.method === "GET") return new Response(ADMIN_HTML,{headers:{...headers,"content-type":"text/html; charset=utf-8","cache-control":"no-store"}});
+   if (path === "/health") return response({ok:true,service:"alhidaa-v4-api"},200,headers);
+   if ((path === "/admin" || path === "/admin/index.html") && request.method === "GET") return new Response(ADMIN_HTML,{headers:{...headers,"content-type":"text/html; charset=utf-8","cache-control":"no-store"}});
    if (path === "/api/categories" && request.method === "GET") {
     const rows=await env.DB.prepare("SELECT slug,name_ar,name_fr FROM categories WHERE is_active=1 ORDER BY sort_order").all();
     return response({categories:rows.results},200,headers);
