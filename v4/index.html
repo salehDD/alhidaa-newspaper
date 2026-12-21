@@ -800,3 +800,4 @@ document.getElementById("stopNews").onclick=()=>{synth.cancel();document.getElem
 if("serviceWorker" in navigator && location.protocol.startsWith("http"))window.addEventListener("load",()=>navigator.serviceWorker.register("./sw.js").catch(()=>{}));
 renderLead();render();renderArchive();loadPublishedArticles();window.scrollTo(0,0);requestAnimationFrame(()=>{window.scrollTo(0,0);requestAnimationFrame(()=>{window.scrollTo(0,0);document.body.classList.add("is-ready")})});window.addEventListener("scroll",()=>document.body.classList.toggle("scrolled",window.scrollY>24),{passive:true});stage.addEventListener("pointermove",e=>{const r=e.target.closest(".card");if(!r)return;const b=r.getBoundingClientRect();r.style.setProperty("--light-x",((e.clientX-b.left)/b.width*100)+"%");r.style.setProperty("--light-y",((e.clientY-b.top)/b.height*100)+"%")},{passive:true});
 </script></body></html>
+<!-- V4 Pages path-filter verification -->
