@@ -116,7 +116,7 @@ export default {
      if(file.size<1 || file.size>8*1024*1024)return response({error:"image_too_large_max_8mb"},413,headers);
      const key="covers/"+new Date().toISOString().slice(0,10)+"/"+id()+"."+ext;
      await env.MEDIA.put(key,await file.arrayBuffer(),{httpMetadata:{contentType:file.type,cacheControl:"public, max-age=86400"}});
-     await env.DB.prepare("INSERT INTO media(id,storage_key,mime_type,size_bytes,uploaded_by,created_at) VALUES(?,?,?,?,?,CURRENT_TIMESTAMP)").bind(id(),key,file.type,file.size,user.id).run();
+     await env.DB.prepare("INSERT INTO media(id,object_key,original_name,content_type,byte_size,uploaded_by,created_at) VALUES(?,?,?,?,?,?,CURRENT_TIMESTAMP)").bind(id(),key,file.name||"image."+ext,file.type,file.size,user.id).run();
      await env.DB.prepare("INSERT INTO audit_log(id,actor_id,action,entity_type,entity_id) VALUES(?,?,?,?,?)").bind(id(),user.id,"media.upload","media",key).run();
      return response({ok:true,key,url:"/media/"+encodeURIComponent(key),size:file.size,type:file.type},201,headers);
     }
