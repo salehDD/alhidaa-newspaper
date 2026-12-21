@@ -603,20 +603,52 @@ if(dailyPhotoStory){
 
 let active=0,lang="ar",activeFilter="all";const stage=document.getElementById("stage");let sortedStories=[],archiveStories=[],allStories=[];function storyPublishedAt(s){if(s.publishedAt){const t=Date.parse(s.publishedAt);if(Number.isFinite(t))return t}if(s.dateISO&&/^\d{4}-\d{2}-\d{2}$/.test(s.dateISO))return Date.parse(s.dateISO+"T23:59:59Z");return Date.now()}function rebuildStoryCollections(){sortedStories=stories.slice().sort((a,b)=>(Number(!!b.featured)-Number(!!a.featured))||((b.dateISO||"").localeCompare(a.dateISO||"")));const archiveCutoff=Date.now()-86400000;archiveStories=sortedStories.filter(s=>archiveCutoff>storyPublishedAt(s));allStories=sortedStories.filter(s=>archiveCutoff<=storyPublishedAt(s))}rebuildStoryCollections();
 
+let liveArticlesLastSuccess=0,liveArticlesRequest=null;
 async function loadPublishedArticles(){
- try{
-  const r=await fetch("https://alhidaa-v4-api.salehmedlemin125.workers.dev/api/articles?limit=50",{headers:{accept:"application/json"},cache:"no-store"});
-  if(!r.ok)throw new Error("API "+r.status);
-  const data=await r.json();
-  const dynamic=(data.articles||[]).map(a=>{
-   const rawDate=String(a.published_at||"");const normalizedDate=rawDate?(rawDate.includes(" ")?rawDate.replace(" ","T")+"Z":rawDate):new Date().toISOString();const dt=new Date(normalizedDate);if(!Number.isFinite(dt.getTime()))throw new Error("Invalid publication date for article "+(a.id||"unknown"));
-   const date=new Intl.DateTimeFormat("ar-MR",{dateStyle:"long",timeZone:"Africa/Nouakchott"}).format(dt);
-   return {id:a.id,slug:a.slug,featured:!!a.featured,section:a.category||"mauritania",image:a.cover_image_url||"",cat:a.category_ar||"أخبار",catFr:a.category_fr||"Actualités",title:a.title_ar||a.title||"",titleFr:a.title_fr||a.title_ar||a.title||"",desc:a.excerpt_ar||"",descFr:a.excerpt_fr||"",full:a.body_ar||"",fullFr:a.body_fr||"",date,dateISO:dt.toISOString().slice(0,10),publishedAt:dt.toISOString(),source:a.source_name||"",sourceUrl:a.source_url||"",credit:a.cover_image_alt_ar||""};
-  });
-  const legacy=stories.filter(s=>!s.id);
-  stories=dynamic.concat(legacy);
-  rebuildStoryCollections();active=0;renderLead();render();renderArchive();renderWeekly();
- }catch(e){console.warn("Alhidaa live news API unavailable; keeping the local edition.",e)}
+ if(liveArticlesRequest)return liveArticlesRequest;
+ liveArticlesRequest=(async()=>{
+  try{
+   const endpoint="https://alhidaa-v4-api.salehmedlemin125.workers.dev/api/articles?limit=100&_="+Date.now();
+   const response=await fetch(endpoint,{headers:{accept:"application/json","cache-control":"no-cache"},cache:"no-store"});
+   if(!response.ok)throw new Error("Public articles API returned HTTP "+response.status);
+   const payload=await response.json();
+   if(!payload||!Array.isArray(payload.articles))throw new Error("Public articles API response has no articles array");
+   const dynamic=[];
+   for(const a of payload.articles){
+    try{
+     if(!a||!(a.title_ar||a.title))continue;
+     const rawDate=String(a.published_at||"").trim();
+     const normalizedDate=rawDate?(rawDate.includes(" ")&&!rawDate.includes("T")?rawDate.replace(" ","T")+"Z":rawDate):new Date().toISOString();
+     const dt=new Date(normalizedDate);
+     if(!Number.isFinite(dt.getTime())){console.warn("Skipping article with invalid published_at:",a.id,rawDate);continue}
+     const date=new Intl.DateTimeFormat("ar-MR",{dateStyle:"long",timeZone:"Africa/Nouakchott"}).format(dt);
+     dynamic.push({id:a.id,slug:a.slug,featured:a.featured===true||a.featured===1||a.featured==="1",section:a.category||"mauritania",image:a.cover_image_url||"",cat:a.category_ar||"أخبار",catFr:a.category_fr||"Actualités",title:a.title_ar||a.title||"",titleFr:a.title_fr||a.title_ar||a.title||"",desc:a.excerpt_ar||"",descFr:a.excerpt_fr||"",full:a.body_ar||"",fullFr:a.body_fr||"",date,dateISO:dt.toISOString().slice(0,10),publishedAt:dt.toISOString(),source:a.source_name||"",sourceUrl:a.source_url||"",credit:a.cover_image_alt_ar||""});
+    }catch(articleError){console.warn("Skipping malformed live article:",a&&a.id,articleError)}
+   }
+   const legacy=stories.filter(s=>!s.id);
+   stories=dynamic.concat(legacy);
+   rebuildStoryCollections();
+   active=Math.min(active,Math.max(0,filteredStories().length-1));
+   renderLead();render();renderArchive();renderWeekly();
+   liveArticlesLastSuccess=Date.now();
+   document.documentElement.dataset.liveArticles="ok";
+   document.documentElement.dataset.liveArticlesCount=String(dynamic.length);
+   return dynamic.length;
+  }catch(error){
+   document.documentElement.dataset.liveArticles="error";
+   console.error("Alhidaa live articles sync failed:",error);
+   return null;
+  }finally{liveArticlesRequest=null}
+ })();
+ return liveArticlesRequest;
+}
+let liveArticlesPoll=null;
+function startLiveArticlesSync(){
+ if(liveArticlesPoll)return;
+ loadPublishedArticles();
+ liveArticlesPoll=setInterval(()=>{if(document.visibilityState==="visible")loadPublishedArticles()},15000);
+ document.addEventListener("visibilitychange",()=>{if(document.visibilityState==="visible"&&Date.now()-liveArticlesLastSuccess>5000)loadPublishedArticles()});
+ window.addEventListener("focus",()=>{if(Date.now()-liveArticlesLastSuccess>5000)loadPublishedArticles()});
 }
 function openArticle(s){try{sessionStorage.setItem("alhidaa_current_story",JSON.stringify(s))}catch(e){}location.href="./article.html?lang="+lang+"&story="+encodeURIComponent(s.title)}
 function filteredStories(){return activeFilter==="all"?allStories:allStories.filter(s=>s.section===activeFilter)}
@@ -798,6 +830,6 @@ document.getElementById("stopNews").onclick=()=>{synth.cancel();document.getElem
 }
 }hubPanel.scrollIntoView({behavior:"smooth",block:"nearest"})}));
 if("serviceWorker" in navigator && location.protocol.startsWith("http"))window.addEventListener("load",()=>navigator.serviceWorker.register("./sw.js").catch(()=>{}));
-renderLead();render();renderArchive();loadPublishedArticles();window.scrollTo(0,0);requestAnimationFrame(()=>{window.scrollTo(0,0);requestAnimationFrame(()=>{window.scrollTo(0,0);document.body.classList.add("is-ready")})});window.addEventListener("scroll",()=>document.body.classList.toggle("scrolled",window.scrollY>24),{passive:true});stage.addEventListener("pointermove",e=>{const r=e.target.closest(".card");if(!r)return;const b=r.getBoundingClientRect();r.style.setProperty("--light-x",((e.clientX-b.left)/b.width*100)+"%");r.style.setProperty("--light-y",((e.clientY-b.top)/b.height*100)+"%")},{passive:true});
+renderLead();render();renderArchive();startLiveArticlesSync();window.scrollTo(0,0);requestAnimationFrame(()=>{window.scrollTo(0,0);requestAnimationFrame(()=>{window.scrollTo(0,0);document.body.classList.add("is-ready")})});window.addEventListener("scroll",()=>document.body.classList.toggle("scrolled",window.scrollY>24),{passive:true});stage.addEventListener("pointermove",e=>{const r=e.target.closest(".card");if(!r)return;const b=r.getBoundingClientRect();r.style.setProperty("--light-x",((e.clientX-b.left)/b.width*100)+"%");r.style.setProperty("--light-y",((e.clientY-b.top)/b.height*100)+"%")},{passive:true});
 </script></body></html>
 <!-- V4 Pages path-filter verification -->
