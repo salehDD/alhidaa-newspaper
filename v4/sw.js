@@ -1,4 +1,4 @@
-const CACHE="alhidaa-v4-glass-4";
+const CACHE="alhidaa-v4-glass-5";
 const ASSETS=["./","./index.html","./article.html","./research.html","./manifest.webmanifest","./icon.svg"];
 
 self.addEventListener("install",event=>{
