@@ -54,7 +54,7 @@ const publicArticle = a => ({
   excerpt:a.excerpt_ar, excerpt_ar:a.excerpt_ar, excerpt_fr:a.excerpt_fr,
   body_ar:a.body_ar, body_fr:a.body_fr, category:a.category_slug,
   category_ar:a.category_ar, category_fr:a.category_fr, featured:!!a.featured,
-  cover_image_url:a.cover_image_key ? (/^https?:\\/\\//i.test(a.cover_image_key) ? a.cover_image_key : "/media/"+encodeURIComponent(a.cover_image_key)) : null,
+  cover_image_url:a.cover_image_key ? ((a.cover_image_key.startsWith("https://") || a.cover_image_key.startsWith("http://")) ? a.cover_image_key : "/media/"+encodeURIComponent(a.cover_image_key)) : null,
   cover_image_alt_ar:a.cover_image_alt_ar, cover_image_alt_fr:a.cover_image_alt_fr,
   source_name:a.source_name, source_url:a.source_url, published_at:a.published_at
 });
