@@ -1,6 +1,6 @@
 # ALHIDAA V4 — Space Automation Foundation
 
-Status: backend foundation is deployed to a dedicated Cloudflare Worker. The Space frontend and navigation are implemented on the feature branch; proposed hardening has not been deployed. Production publication remains gated by external API, branch integration and device-level visual checks.
+Status: backend foundation is deployed to a dedicated Cloudflare Worker. The Space frontend and navigation are implemented on the feature branch; the API hardening is deployed; frontend publication remains gated. Production publication remains gated by external API, branch integration and device-level visual checks.
 
 ## Implemented resources
 - Cloudflare Worker: `alhidaa-space-api`.
@@ -57,3 +57,15 @@ RSF's official RSS directory links to the Africa and Middle East & North Africa 
 - The API and front end enforce a maximum 24-hour approval window for the daily photo; the front end also checks source/image URL protocols and hides failed images. No approval, ingestion or analytics write route was added.
 - Run `node --test tests/v4-space.test.mjs` and `python3 tests/v4-space-sql.py` against the feature branch. These are local regression checks, not proof of production configuration or physical Safari rendering.
 - Before release, review the current main-branch integration result, the failed audio Worker check, and the live API, D1 data, cron logs, source health, offline PWA behavior and iPhone Safari. Do not infer deployment success from these local tests.
+
+
+## Release verification — 21 December 2026, 20:04 UTC
+- Worker version 5 (`3540d01a-775a-4606-a394-f7c2629f5b16`) was uploaded from commit `d32074b`, then deployed after the regression tests passed. Previous version 4 (`48f4512b-4e1f-4e87-977a-3ef5ebece0a2`) remains available for rollback.
+- Public `/api/health` and `/api/space` were opened in an external browser; health confirmed a connected database and Space returned `internalSummary: {total: 0, stories: 0}`. No approved external items or daily photo existed at verification time.
+- The original D1 binding and hourly schedule were rechecked after deployment and remained unchanged. No editorial records were approved and no story events were invented.
+- V5 Cloudflare Pages preview branch controls now exclude `main`, `v4`, `v4-*` and `v4/*`; its production branch is still `v5`. The audio Worker build watch paths exclude only the V4 Space paths and associated documentation/tests. These are isolation changes, not V5 or audio source/deployment changes.
+- A three-way simulation against the latest main snapshot (`b42a1fe`) merged the V4 homepage without conflict; only the Space navigation styling and deferred script differed from main. The six Node regression tests and SQLite test passed again on that simulated result.
+- RSF regional feeds remain disabled; RSF Mauritania remains enabled but has not yielded recent valid items. CPJ Africa and CPJ MENA have 12 candidate items each. New/failed feeds cannot grant publication approval. Before activating any replacement source, validate its official URL and contents.
+- Physical iPhone Safari verification remains outstanding. The local graphical browser was unavailable; Node DOM fixtures and SQLite tests are not a substitute for physical-device testing. Do not claim it passed.
+
+- An isolated temporary Worker review site (`alhidaa-v4-pr13-review`) serves the simulated main+PR frontend, with a read-only service binding proxy to Space; no production site routing or database writes were added by the preview. Desktop Chrome verified the news navigation, French and Arabic, theme persistence and current live empty states. A physical iPhone Safari test and production-origin cross-origin browser confirmation remain outstanding. The editor requested to review the temporary page before merge.
