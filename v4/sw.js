@@ -1,33 +1,60 @@
-const CACHE="alhidaa-v4-glass-11";
-const ASSETS=["./","./index.html","./article.html","./research.html","./manifest.webmanifest","./icon.svg","./news-2026-12-21.js","./space.html","./space-nav.js","./essay-1956.html"];
+const CACHE="alhidaa-v4-glass-12";
+const scope=new URL(self.registration.scope);
+const assets=["./","./index.html","./article.html","./research.html","./manifest.webmanifest","./icon.svg","./news-2026-12-21.js?v=20261221-2","./space.html","./space-nav.js?v=20261221-2","./essay-1956.html"];
 
+// Refresh each asset without trusting the browser's old HTTP cache. An optional
+// asset failure must not prevent the updated worker from replacing its predecessor.
 self.addEventListener("install",event=>{
-  event.waitUntil(caches.open(CACHE).then(cache=>cache.addAll(ASSETS)).then(()=>self.skipWaiting()));
+  event.waitUntil((async()=>{
+    try{
+      const cache=await caches.open(CACHE);
+      await Promise.allSettled(assets.map(async path=>{
+        const request=new Request(new URL(path,scope),{cache:"reload"});
+        const response=await fetch(request);
+        if(response.ok)await cache.put(request,response);
+      }));
+    }catch{}
+    await self.skipWaiting();
+  })());
 });
 
 self.addEventListener("activate",event=>{
-  event.waitUntil(caches.keys().then(keys=>Promise.all(
-    keys.filter(key=>key.startsWith("alhidaa-v4-")&&key!==CACHE).map(key=>caches.delete(key))
-  )).then(()=>self.clients.claim()));
+  event.waitUntil((async()=>{
+    try{
+      const keys=await caches.keys();
+      await Promise.all(keys.filter(key=>key.startsWith("alhidaa-v4-")&&key!==CACHE).map(key=>caches.delete(key)));
+    }catch{}
+    await self.clients.claim();
+  })());
 });
 
+async function storeFresh(request,response){
+  // Cache Storage can fail even when the network is healthy (e.g. quota).
+  if(response.ok)try{const cache=await caches.open(CACHE);await cache.put(request,response.clone());}catch{}
+}
+async function offlineExact(request){
+  try{
+    const cache=await caches.open(CACHE);
+    const cached=await cache.match(request);
+    if(cached)return cached;
+  }catch{}
+  // Never substitute the homepage for a missing article, image or script.
+  return new Response("Offline — contenu indisponible / المحتوى غير متاح دون اتصال",{status:503,headers:{"Content-Type":"text/plain; charset=utf-8","Cache-Control":"no-store"}});
+}
 self.addEventListener("fetch",event=>{
-  if(event.request.method!=="GET")return;
-  const url=new URL(event.request.url);
-  if(url.origin!==self.location.origin || url.pathname.startsWith("/api/"))return;
-  const navigation=event.request.mode==="navigate";
-  if(navigation){
-    event.respondWith(fetch(event.request,{cache:"no-cache"}).then(response=>{
-      if(response.ok){const copy=response.clone();caches.open(CACHE).then(cache=>cache.put(event.request,copy));}
+  const request=event.request;
+  if(request.method!=="GET")return;
+  const url=new URL(request.url);
+  if(url.origin!==scope.origin||!url.pathname.startsWith(scope.pathname)||
+     url.pathname.startsWith("/api/")||url.pathname.startsWith(new URL("./api/",scope).pathname))return;
+  // Network first for all V4 assets, especially HTML and JavaScript. The current
+  // release's exact cached URL is used only if the network request fails.
+  // API responses and cross-origin images are not intercepted.
+  event.respondWith((async()=>{
+    try{
+      const response=await fetch(request,{cache:"no-store"});
+      await storeFresh(request,response);
       return response;
-    }).catch(()=>caches.match(event.request).then(cached=>cached||caches.match("./index.html"))));
-    return;
-  }
-  event.respondWith(caches.match(event.request).then(cached=>{
-    const fresh=fetch(event.request).then(response=>{
-      if(response.ok){const copy=response.clone();caches.open(CACHE).then(cache=>cache.put(event.request,copy));}
-      return response;
-    }).catch(()=>cached);
-    return cached||fresh;
-  }));
+    }catch{return offlineExact(request);}
+  })());
 });
