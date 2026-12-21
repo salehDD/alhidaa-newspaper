@@ -653,7 +653,10 @@ async function loadPublishedArticles(){
    stories=dynamic.concat(legacy);
    rebuildStoryCollections();
    active=Math.min(active,Math.max(0,filteredStories().length-1));
-   renderLead();render();renderArchive();renderWeekly();
+   safeRenderSection("lead",renderLead);
+   safeRenderSection("cards",render);
+   safeRenderSection("archive",renderArchive);
+   safeRenderSection("weekly",renderWeekly);
    liveArticlesLastSuccess=Date.now();
    document.documentElement.dataset.liveArticles="ok";
    document.documentElement.dataset.liveArticlesCount=String(dynamic.length);
@@ -904,6 +907,28 @@ document.getElementById("stopNews").onclick=()=>{synth.cancel();document.getElem
 }
 }hubPanel.scrollIntoView({behavior:"smooth",block:"nearest"})}));
 if("serviceWorker" in navigator && location.protocol.startsWith("http"))window.addEventListener("load",()=>navigator.serviceWorker.register("./sw.js").catch(()=>{}));
-renderLead();render();renderArchive();startLiveArticlesSync();window.scrollTo(0,0);requestAnimationFrame(()=>{window.scrollTo(0,0);requestAnimationFrame(()=>{window.scrollTo(0,0);document.body.classList.add("is-ready")})});window.addEventListener("scroll",()=>document.body.classList.toggle("scrolled",window.scrollY>24),{passive:true});stage.addEventListener("pointermove",e=>{const r=e.target.closest(".card");if(!r)return;const b=r.getBoundingClientRect();r.style.setProperty("--light-x",((e.clientX-b.left)/b.width*100)+"%");r.style.setProperty("--light-y",((e.clientY-b.top)/b.height*100)+"%")},{passive:true});
+// Each page region is initialized independently: one broken widget must not blank the newspaper.
+function safeRenderSection(name,fn){
+ try{fn();document.documentElement.dataset["render"+name.charAt(0).toUpperCase()+name.slice(1)]="ok";return true}
+ catch(error){document.documentElement.dataset["render"+name.charAt(0).toUpperCase()+name.slice(1)]="error";console.error("Alhidaa render failure ["+name+"]:",error);return false}
+}
+window.addEventListener("error",event=>{
+ document.documentElement.dataset.runtimeError="1";
+ console.error("Alhidaa uncaught runtime error:",event.message,event.filename,event.lineno,event.colno);
+ requestAnimationFrame(()=>document.body.classList.add("is-ready"));
+});
+window.addEventListener("unhandledrejection",event=>{
+ document.documentElement.dataset.asyncError="1";
+ console.error("Alhidaa unhandled async error:",event.reason);
+});
+safeRenderSection("lead",renderLead);
+safeRenderSection("cards",render);
+safeRenderSection("archive",renderArchive);
+safeRenderSection("weekly",renderWeekly);
+try{startLiveArticlesSync()}catch(error){console.error("Alhidaa live sync initialization failed:",error);document.documentElement.dataset.liveArticles="error"}
+window.scrollTo(0,0);
+requestAnimationFrame(()=>{window.scrollTo(0,0);requestAnimationFrame(()=>{window.scrollTo(0,0);document.body.classList.add("is-ready")})});
+window.addEventListener("scroll",()=>document.body.classList.toggle("scrolled",window.scrollY>24),{passive:true});
+if(stage)stage.addEventListener("pointermove",e=>{const r=e.target.closest(".card");if(!r)return;const b=r.getBoundingClientRect();if(!b.width||!b.height)return;r.style.setProperty("--light-x",((e.clientX-b.left)/b.width*100)+"%");r.style.setProperty("--light-y",((e.clientY-b.top)/b.height*100)+"%")},{passive:true});
 </script></body></html>
 <!-- V4 Pages path-filter verification -->
