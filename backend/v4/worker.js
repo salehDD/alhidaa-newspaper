@@ -85,7 +85,7 @@ export default {
    }
    const articleMatch=path.match(/^\/api\/articles\/([^/]+)$/);
    if(articleMatch && request.method==="GET"){
-    const row=await env.DB.prepare(articleSelect+" WHERE a.slug=? AND a.status='published'").bind(articleMatch[1]).first();
+    const row=await env.DB.prepare(articleSelect+" WHERE a.slug=? AND a.status='published'").bind(decodeURIComponent(articleMatch[1])).first();
     return row?response({article:publicArticle(row)},200,headers):response({error:"not_found"},404,headers);
    }
    if(path.startsWith("/api/admin/")){
