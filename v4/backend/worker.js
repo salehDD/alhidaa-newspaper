@@ -1,9 +1,9 @@
 const JSON_HEADERS = { "content-type": "application/json; charset=utf-8", "cache-control": "no-store" };
 const cors = (request, env) => {
   const origin = request.headers.get("Origin") || "";
-  const allowed = env.PUBLIC_ORIGIN || "";
+  const allowedOrigins = (env.PUBLIC_ORIGIN || "").split(",").map(x=>x.trim()).filter(Boolean);\n  const allowed = allowedOrigins.includes(origin) || origin.endsWith(".alhidaa-v4.pages.dev");
   return {
-    "access-control-allow-origin": allowed && origin === allowed ? origin : allowed,
+    "access-control-allow-origin": allowed ? origin : "",
     "access-control-allow-methods": "GET,POST,PUT,DELETE,OPTIONS",
     "access-control-allow-headers": "Content-Type",
     "vary": "Origin"
