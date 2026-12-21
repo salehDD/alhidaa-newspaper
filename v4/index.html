@@ -601,7 +601,7 @@ if(dailyPhotoStory){
  dailyPhotoStory.editorialPhotoWhyFr="Parce que la reprise de la pêche artisanale concerne les moyens de subsistance des travailleurs et les chaînes d’approvisionnement locales, tout en illustrant l’effet des décisions saisonnières sur l’économie et la sécurité maritime. La photo provient du contenu publié par l’Agence mauritanienne d’information.";
 }
 
-let active=0,lang="ar",activeFilter="all";const stage=document.getElementById("stage");let sortedStories=[],archiveStories=[],allStories=[];function storyPublishedAt(s){if(s.publishedAt){const t=Date.parse(s.publishedAt);if(Number.isFinite(t))return t}if(s.dateISO&&/^\d{4}-\d{2}-\d{2}$/.test(s.dateISO))return Date.parse(s.dateISO+"T23:59:59Z");return Date.now()}function rebuildStoryCollections(){sortedStories=stories.slice().sort((a,b)=>(b.dateISO||"").localeCompare(a.dateISO||""));const archiveCutoff=Date.now()-86400000;archiveStories=sortedStories.filter(s=>archiveCutoff>storyPublishedAt(s));allStories=sortedStories.filter(s=>archiveCutoff<=storyPublishedAt(s))}rebuildStoryCollections();
+let active=0,lang="ar",activeFilter="all";const stage=document.getElementById("stage");let sortedStories=[],archiveStories=[],allStories=[];function storyPublishedAt(s){if(s.publishedAt){const t=Date.parse(s.publishedAt);if(Number.isFinite(t))return t}if(s.dateISO&&/^\d{4}-\d{2}-\d{2}$/.test(s.dateISO))return Date.parse(s.dateISO+"T23:59:59Z");return Date.now()}function rebuildStoryCollections(){sortedStories=stories.slice().sort((a,b)=>(Number(!!b.featured)-Number(!!a.featured))||((b.dateISO||"").localeCompare(a.dateISO||"")));const archiveCutoff=Date.now()-86400000;archiveStories=sortedStories.filter(s=>archiveCutoff>storyPublishedAt(s));allStories=sortedStories.filter(s=>archiveCutoff<=storyPublishedAt(s))}rebuildStoryCollections();
 
 async function loadPublishedArticles(){
  try{
@@ -611,7 +611,7 @@ async function loadPublishedArticles(){
   const dynamic=(data.articles||[]).map(a=>{
    const rawDate=String(a.published_at||"");const normalizedDate=rawDate?(rawDate.includes(" ")?rawDate.replace(" ","T")+"Z":rawDate):new Date().toISOString();const dt=new Date(normalizedDate);if(!Number.isFinite(dt.getTime()))throw new Error("Invalid publication date for article "+(a.id||"unknown"));
    const date=new Intl.DateTimeFormat("ar-MR",{dateStyle:"long",timeZone:"Africa/Nouakchott"}).format(dt);
-   return {id:a.id,slug:a.slug,section:a.category||"mauritania",image:a.cover_image_url||"",cat:a.category_ar||"أخبار",catFr:a.category_fr||"Actualités",title:a.title_ar||a.title||"",titleFr:a.title_fr||a.title_ar||a.title||"",desc:a.excerpt_ar||"",descFr:a.excerpt_fr||"",full:a.body_ar||"",fullFr:a.body_fr||"",date,dateISO:dt.toISOString().slice(0,10),publishedAt:dt.toISOString(),source:a.source_name||"",sourceUrl:a.source_url||"",credit:a.cover_image_alt_ar||""};
+   return {id:a.id,slug:a.slug,featured:!!a.featured,section:a.category||"mauritania",image:a.cover_image_url||"",cat:a.category_ar||"أخبار",catFr:a.category_fr||"Actualités",title:a.title_ar||a.title||"",titleFr:a.title_fr||a.title_ar||a.title||"",desc:a.excerpt_ar||"",descFr:a.excerpt_fr||"",full:a.body_ar||"",fullFr:a.body_fr||"",date,dateISO:dt.toISOString().slice(0,10),publishedAt:dt.toISOString(),source:a.source_name||"",sourceUrl:a.source_url||"",credit:a.cover_image_alt_ar||""};
   });
   const legacy=stories.filter(s=>!s.id);
   stories=dynamic.concat(legacy);
