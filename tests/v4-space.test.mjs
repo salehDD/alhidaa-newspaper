@@ -1,4 +1,5 @@
 import assert from "node:assert/strict";
+import {createHash} from "node:crypto";
 import {readFileSync} from "node:fs";
 import {test} from "node:test";
 import vm from "node:vm";
@@ -146,13 +147,13 @@ test("V4 service worker prefers network, uses exact offline URLs, and ignores ot
   const ctx=vm.createContext({
     URL,Request,Response,
     self:{registration:{scope},addEventListener(type,fn){handlers[type]=fn},async skipWaiting(){skipped=true},clients:{async claim(){claimed=true}}},
-    caches:{async open(){return cache},async keys(){return ["alhidaa-v4-glass-11","alhidaa-v4-glass-12","alhidaa-v4-glass-13","alhidaa-v4-glass-14","alhidaa-v3-glass","other"]},async delete(name){deleted.push(name)}},
+    caches:{async open(){return cache},async keys(){return ["alhidaa-v4-glass-11","alhidaa-v4-glass-12","alhidaa-v4-glass-13","alhidaa-v4-glass-14","alhidaa-v4-glass-15","alhidaa-v4-glass-16","alhidaa-v4-glass-17","alhidaa-v3-glass","other"]},async delete(name){deleted.push(name)}},
     async fetch(req,opts){networkOptions=opts;if(mode==="offline")throw Error("offline");if(mode==="404")return new Response("not found",{status:404});return new Response("fresh "+key(req))}
   });
   vm.runInContext(read("v4/sw.js"),ctx);
   let work;
   handlers.install({waitUntil(p){work=p}});await work;assert(skipped);
-  handlers.activate({waitUntil(p){work=p}});await work;assert(claimed);assert.deepEqual(deleted,["alhidaa-v4-glass-11","alhidaa-v4-glass-12","alhidaa-v4-glass-13"]);
+  handlers.activate({waitUntil(p){work=p}});await work;assert(claimed);assert.deepEqual(deleted,["alhidaa-v4-glass-11","alhidaa-v4-glass-12","alhidaa-v4-glass-13","alhidaa-v4-glass-14","alhidaa-v4-glass-15","alhidaa-v4-glass-16"]);
   const url=scope+"space-nav.js?v=20261221-2";
   own.set(url,new Response("stale"));
   const request=path=>new Request(path);
@@ -168,6 +169,8 @@ test("V4 service worker prefers network, uses exact offline URLs, and ignores ot
   assert.equal(respond(request("https://example.org/api/space")),undefined);
   assert.equal(respond(request("https://elsewhere.example/image.jpg")),undefined);
   assert.equal(respond(new Request(scope+"index.html",{method:"POST"})),undefined);
+  assert.equal(respond(request(scope+"bulletin-20261222-lamia.mp3")),undefined);
+  assert.equal(respond(new Request(scope+"bulletin-20261222-lamia.mp3",{headers:{Range:"bytes=0-1"}})),undefined);
 });
 
 test("Editorial cards expire at 20 hours; institutional reports and the selected lead stay until explicit instruction",()=>{
@@ -201,4 +204,107 @@ test("Editorial cards expire at 20 hours; institutional reports and the selected
  assert.equal(selected[0],"e2a6d6fa-31a3-4df7-827f-5f00bbaf85a0");
  assert.equal(selected.filter(id=>typeof id==="string"&&id.startsWith("alhidaa-report-")).length,7);
  assert.equal(selected.length,8);
+});
+
+test("Audio bulletin chooses the selected lead and newest published summaries, never full texts or stale releases",()=>{
+ const context=vm.createContext({Date});
+ vm.runInContext(read("v4/bulletin-player.js"),context);
+ const now=Date.parse("2026-12-22T02:00:00Z");
+ const mk=(id,age,report=false)=>({id,title:id,titleFr:"FR "+id,desc:"Résumé "+id,descFr:"Texte "+id,full:"DO NOT READ FULL ARTICLE",time:now-age*3600000,report});
+ context.now=now;context.lead=mk("lead",200);
+ context.source=[context.lead,mk("old",21),mk("future",-1),mk("report",1,true),mk("fresh-3",3),mk("fresh-1",1),mk("fresh-2",2)];
+ const ar=JSON.parse(vm.runInContext('JSON.stringify(makeBulletinItems(source,lead,"ar",now,s=>s.time,s=>s.report))',context));
+ assert.deepEqual(ar.map(x=>x.title),["lead","fresh-1","fresh-2","fresh-3"]);
+ assert(ar.every(x=>!x.text.includes("DO NOT READ")));
+ const fr=JSON.parse(vm.runInContext('JSON.stringify(makeBulletinItems(source,lead,"fr",now,s=>s.time,s=>s.report))',context));
+ assert(fr.every(x=>x.title.startsWith("FR ")));
+ assert.equal(vm.runInContext('makeBulletinItems([],null,"ar",now,s=>s.time,s=>s.report).length',context),0);
+});
+test("Audio bulletin is opt-in, tracks speech, pauses and resumes, stops, localizes and handles unsupported voices",()=>{
+ const elements=new Map();function element(){return {attrs:{},dataset:{},style:{setProperty(k,v){this[k]=v}},handlers:{},textContent:"",setAttribute(k,v){this.attrs[k]=v},addEventListener(k,fn){this.handlers[k]=fn},click(){this.handlers.click?.()},getBoundingClientRect(){return {left:0,width:100}}}}
+ const root=element();root.querySelector=selector=>{if(!elements.has(selector))elements.set(selector,element());return elements.get(selector)};
+ const calls=[],utterances=[],timers=new Map();let seq=0,language="ar";
+ const engine={speak(u){calls.push("speak");utterances.push(u)},cancel(){calls.push("cancel")},pause(){calls.push("pause")},resume(){calls.push("resume")},getVoices(){return [{name:"Mariam",lang:"ar-SA"},{name:"French",lang:"fr-FR"}]}};
+ class Utterance{constructor(text){this.text=text}}
+ const context=vm.createContext({root,engine,Utterance,options:{language:()=>language,items:l=>[{title:"1",text:l+" first"},{title:"2",text:l+" second"}]},setTimeout(fn){const id=++seq;timers.set(id,fn);return id},clearTimeout(id){timers.delete(id)}});
+ vm.runInContext(read("v4/bulletin-player.js"),context);
+ const player=vm.runInContext("initBulletinPlayer(root,{...options,engine,Utterance})",context);
+ const play=root.querySelector("[data-bulletin-toggle]"),stop=root.querySelector("[data-bulletin-stop]"),progress=root.querySelector("[data-bulletin-progress]");
+ assert.equal(root.dataset.state,"idle");assert.deepEqual(calls,[]);assert(stop.disabled);
+ play.click();assert.equal(root.dataset.state,"loading");assert.equal(utterances.length,1);assert.equal(utterances[0].voice.lang,"ar-SA");
+ utterances[0].onstart();assert.equal(root.dataset.state,"playing");
+ utterances[0].onboundary({charIndex:8});assert(Number(progress.attrs["aria-valuenow"])>0);
+ play.click();assert.equal(root.dataset.state,"paused");assert.equal(calls.at(-1),"pause");
+ play.click();assert.equal(root.dataset.state,"playing");assert.equal(calls.at(-1),"resume");
+ utterances[0].onend();assert.equal(utterances.length,2);utterances[1].onstart();utterances[1].onend();assert.equal(root.dataset.state,"done");assert.equal(progress.attrs["aria-valuenow"],"100");
+ play.click();const stale=utterances.at(-1).onend;stop.click();assert.equal(root.dataset.state,"idle");stale();assert.equal(root.dataset.state,"idle");
+ language="fr";player.refreshLanguage();assert.equal(play.attrs["aria-label"],"Écouter le résumé");play.click();assert.equal(utterances.at(-1).voice.lang,"fr-FR");
+ utterances.at(-1).onerror();assert.equal(root.dataset.state,"error");assert.equal(timers.size,0);
+ vm.runInContext("initBulletinPlayer(root,{...options,engine:null,Utterance:null})",context);assert.equal(root.dataset.state,"unavailable");assert(play.disabled);
+});
+
+test("Recorded edition is valid only for the exact current language, items and publication window",()=>{
+ const context=vm.createContext({Date});
+ vm.runInContext(read("v4/bulletin-player.js")+"\n"+read("v4/bulletin-recordings.js"),context);
+ const track=vm.runInContext("bulletinEditions[0]",context);
+ context.items=Array.from(track.items,text=>({text}));
+ context.now=Date.parse("2026-12-22T01:30:00Z");
+ assert.equal(vm.runInContext('availableBulletinRecordings(bulletinEditions,"ar",items,now).length',context),1);
+ assert.equal(vm.runInContext('availableBulletinRecordings(bulletinEditions,"fr",items,now).length',context),0);
+ assert.equal(vm.runInContext('availableBulletinRecordings(bulletinEditions,"ar",items,Date.parse("2026-12-21")).length',context),0);
+ assert.equal(vm.runInContext('availableBulletinRecordings(bulletinEditions,"ar",items,Date.parse(bulletinEditions[0].expiresAt)).length',context),0);
+ context.items[1].text+=" updated";
+ assert.equal(vm.runInContext('availableBulletinRecordings(bulletinEditions,"ar",items,now).length',context),0);
+ const audio=readFileSync(new URL("v4/bulletin-20261222-lamia.mp3",root));
+ assert.equal(createHash("sha256").update(audio).digest("hex"),"803b2bdef91d1e3302083c0c0451f0565140887494f805401d11a0c6f5d8308e");
+});
+test("Recorded bulletin plays, pauses, resumes and switches to real installed male and female voices",()=>{
+ const elements=new Map();function element(){return {attrs:{},dataset:{},style:{setProperty(k,v){this[k]=v}},handlers:{},textContent:"",setAttribute(k,v){this.attrs[k]=v},addEventListener(k,fn){this.handlers[k]=fn},click(){this.handlers.click?.()},getBoundingClientRect(){return {left:0,width:100}}}}
+ const root=element();root.querySelector=selector=>{if(!elements.has(selector))elements.set(selector,element());return elements.get(selector)};
+ let time=Date.parse("2026-12-22T01:30:00Z"),plays=0,pauses=0,utterances=[];
+ const selector=Object.assign(element(),{replaceChildren(...options){this.options=options},append(option){this.options.push(option)}});
+ const engine={getVoices(){return [{name:"Maged",lang:"ar-EG"},{name:"Mariam",lang:"ar-SA"},{name:"Other",lang:"en-US"}]},cancel(){},speak(u){utterances.push(u)},pause(){},resume(){}};
+ const audio={duration:77.71425,currentTime:0,play(){plays++;return Promise.resolve()},pause(){pauses++},removeAttribute(name){delete this[name]},load(){}};
+ class Utterance{constructor(text){this.text=text}}
+ const context=vm.createContext({root,engine,Utterance,selector,audio,Date,now:()=>time,makeOption:element,setTimeout:()=>1,clearTimeout(){}});
+ vm.runInContext(read("v4/bulletin-player.js")+"\n"+read("v4/bulletin-recordings.js"),context);
+ const player=vm.runInContext('initBulletinPlayer(root,{engine,Utterance,voiceSelector:selector,audio,recordings:bulletinEditions,language:()=>"ar",items:()=>bulletinEditions[0].items.map(text=>({text})),now,makeOption})',context);
+ const play=root.querySelector("[data-bulletin-toggle]"),stop=root.querySelector("[data-bulletin-stop]"),progress=root.querySelector("[data-bulletin-progress]");
+ assert.equal(selector.value,"recorded:lamia-20261222");assert.equal(plays,0);
+ assert(selector.options.some(o=>o.value==="device:Maged"&&o.textContent.includes("رجالي")));
+ assert(selector.options.some(o=>o.value==="device:Mariam"&&o.textContent.includes("نسائي")));
+ assert(!selector.options.some(o=>o.value==="device:Other"));
+ play.click();assert.equal(plays,1);assert.equal(root.dataset.audioMode,"recorded");assert.equal(root.dataset.state,"loading");assert.equal(audio.src,"./bulletin-20261222-lamia.mp3");
+ audio.onplaying();assert.equal(root.dataset.state,"playing");
+ audio.currentTime=38;audio.ontimeupdate();assert.equal(progress.attrs["aria-valuenow"],"49");
+ play.click();assert.equal(root.dataset.state,"paused");assert.equal(pauses,1);
+ play.click();audio.onplaying();assert.equal(plays,2);assert.equal(root.dataset.state,"playing");
+ audio.onended();assert.equal(root.dataset.state,"done");assert.equal(progress.attrs["aria-valuenow"],"100");
+ selector.value="device:Maged";selector.handlers.change();play.click();
+ assert.equal(root.dataset.audioMode,"device");assert.equal(utterances.at(-1).voice.name,"Maged");
+ stop.click();assert.equal(root.dataset.state,"idle");assert(!audio.src);
+ time=Date.parse("2026-12-22T16:00:00Z");player.refreshAvailable();
+ assert(!selector.options.some(o=>o.value.startsWith("recorded:")));
+});
+
+test("Earlier edition is distinctly labeled, separate from current news and expires on time",()=>{
+ const elements=new Map();function element(){return {attrs:{},dataset:{},style:{setProperty(k,v){this[k]=v}},handlers:{},textContent:"",setAttribute(k,v){this.attrs[k]=v},addEventListener(k,fn){this.handlers[k]=fn},click(){this.handlers.click?.()},getBoundingClientRect(){return {left:0,width:100}}}}
+ const root=element();root.querySelector=selector=>{if(!elements.has(selector))elements.set(selector,element());return elements.get(selector)};
+ let time=Date.parse("2026-12-22T10:00:00Z"),withVoices=true,plays=0;
+ const selector=Object.assign(element(),{replaceChildren(...options){this.options=options},append(option){this.options.push(option)}});
+ const engine={getVoices(){return withVoices?[{name:"Mariam",lang:"ar-SA"}]:[]},cancel(){},speak(){},pause(){},resume(){}};
+ const audio={duration:77.71425,currentTime:0,play(){plays++;return Promise.resolve()},pause(){},removeAttribute(name){delete this[name]},load(){}};
+ class Utterance{constructor(text){this.text=text}}
+ const context=vm.createContext({root,engine,Utterance,selector,audio,Date,Intl,now:()=>time,makeOption:element,setTimeout:()=>1,clearTimeout(){}});
+ vm.runInContext(read("v4/bulletin-player.js")+"\n"+read("v4/bulletin-recordings.js"),context);
+ const player=vm.runInContext('initBulletinPlayer(root,{engine,Utterance,voiceSelector:selector,audio,recordings:bulletinEditions,language:()=>"ar",items:()=>[{title:"New",text:"New story"}],now,makeOption})',context);
+ assert.equal(selector.value,"device:Mariam");
+ assert(selector.options.some(o=>o.value==="earlier:lamia-20261222"&&o.textContent.includes("تسجيل سابق")&&o.textContent.includes("لمياء")));
+ assert(!selector.options.some(o=>o.value.startsWith("recorded:")));
+ withVoices=false;player.refreshAvailable();assert.equal(selector.value,"earlier:lamia-20261222");
+ assert(root.querySelector("[data-bulletin-status]").textContent.includes("تسجيل سابق"));
+ root.querySelector("[data-bulletin-toggle]").click();assert.equal(plays,1);
+ audio.onplaying();assert(root.querySelector("[data-bulletin-status]").textContent.includes("تسجيل سابق"));
+ root.querySelector("[data-bulletin-stop]").click();
+ time=Date.parse("2026-12-22T16:00:00Z");player.refreshAvailable();assert(!selector.options.some(o=>o.value.startsWith("earlier:")));
 });
