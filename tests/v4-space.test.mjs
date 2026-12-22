@@ -146,13 +146,13 @@ test("V4 service worker prefers network, uses exact offline URLs, and ignores ot
   const ctx=vm.createContext({
     URL,Request,Response,
     self:{registration:{scope},addEventListener(type,fn){handlers[type]=fn},async skipWaiting(){skipped=true},clients:{async claim(){claimed=true}}},
-    caches:{async open(){return cache},async keys(){return ["alhidaa-v4-glass-11","alhidaa-v4-glass-12","alhidaa-v4-glass-13","alhidaa-v3-glass","other"]},async delete(name){deleted.push(name)}},
+    caches:{async open(){return cache},async keys(){return ["alhidaa-v4-glass-11","alhidaa-v4-glass-12","alhidaa-v4-glass-13","alhidaa-v4-glass-14","alhidaa-v3-glass","other"]},async delete(name){deleted.push(name)}},
     async fetch(req,opts){networkOptions=opts;if(mode==="offline")throw Error("offline");if(mode==="404")return new Response("not found",{status:404});return new Response("fresh "+key(req))}
   });
   vm.runInContext(read("v4/sw.js"),ctx);
   let work;
   handlers.install({waitUntil(p){work=p}});await work;assert(skipped);
-  handlers.activate({waitUntil(p){work=p}});await work;assert(claimed);assert.deepEqual(deleted,["alhidaa-v4-glass-11","alhidaa-v4-glass-12"]);
+  handlers.activate({waitUntil(p){work=p}});await work;assert(claimed);assert.deepEqual(deleted,["alhidaa-v4-glass-11","alhidaa-v4-glass-12","alhidaa-v4-glass-13"]);
   const url=scope+"space-nav.js?v=20261221-2";
   own.set(url,new Response("stale"));
   const request=path=>new Request(path);
@@ -168,4 +168,37 @@ test("V4 service worker prefers network, uses exact offline URLs, and ignores ot
   assert.equal(respond(request("https://example.org/api/space")),undefined);
   assert.equal(respond(request("https://elsewhere.example/image.jpg")),undefined);
   assert.equal(respond(new Request(scope+"index.html",{method:"POST"})),undefined);
+});
+
+test("Editorial cards expire at 20 hours; institutional reports and the selected lead stay until explicit instruction",()=>{
+ const home=read("v4/index.html");
+ const at=home.indexOf("function storyPublishedAt("),end=home.indexOf("function formatRelativePublication(",at);
+ const policyStart=home.indexOf("const editorialCardPolicy="),policyEnd=home.indexOf("function rebuildStoryCollections()",policyStart);
+ assert(at>=0&&end>at&&policyStart>=0&&policyEnd>policyStart);
+ const context=vm.createContext({reviewEditorialId:"lead",Date});
+ vm.runInContext(home.slice(at,end)+"\n"+home.slice(policyStart,policyEnd),context);
+ const now=Date.parse("2026-12-22T01:30:00Z"),hours=h=>new Date(now-h*3600000).toISOString();
+ const entries=[
+ {id:"lead",publishedAt:hours(240),featured:true},
+ {id:"fresh",publishedAt:hours(1),featured:true},
+ {id:"19h59",publishedAt:hours(19.99)},
+ {id:"20h",publishedAt:hours(20)},
+ {id:"old",publishedAt:hours(72)},
+ {id:"alhidaa-report-1",publishedAt:hours(240)},
+ {id:"report-by-category",publishedAt:hours(240),cat:"تقارير صحيفة الحِداء · اقتصاد"},
+ {id:"scheduled",publishedAt:hours(-1)},
+ {id:"alhidaa-report-future",publishedAt:hours(-1)}
+ ];
+ context.entries=entries;context.now=now;
+ const visible=vm.runInContext("JSON.stringify(selectEditorialCards(entries,now).cards.map(s=>s.id))",context);
+ assert.deepEqual(JSON.parse(visible),["lead","fresh","19h59","alhidaa-report-1","report-by-category"]);
+ const manual=vm.runInContext('JSON.stringify(selectEditorialCards(entries,now,{lifetimeHours:20,leadId:"fresh",withdrawnCardKeys:["lead","alhidaa-report-1"]}).cards.map(s=>s.id))',context);
+ assert.deepEqual(JSON.parse(manual),["fresh","19h59","report-by-category"]);
+ const catalog=read("v4/stories-catalog.js");
+ const actual=vm.createContext({Date});
+ vm.runInContext(read("v4/news-2026-12-21.js")+"\n"+catalog+"\n"+home.slice(at,end)+"\n"+home.slice(policyStart,policyEnd),actual);
+ const selected=JSON.parse(vm.runInContext('JSON.stringify(selectEditorialCards(stories,Date.parse("2027-01-01T00:00:00Z")).cards.map(s=>s.id))',actual));
+ assert.equal(selected[0],"e2a6d6fa-31a3-4df7-827f-5f00bbaf85a0");
+ assert.equal(selected.filter(id=>typeof id==="string"&&id.startsWith("alhidaa-report-")).length,7);
+ assert.equal(selected.length,8);
 });

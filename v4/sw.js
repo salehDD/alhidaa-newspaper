@@ -1,4 +1,4 @@
-const CACHE="alhidaa-v4-glass-13";
+const CACHE="alhidaa-v4-glass-14";
 const scope=new URL(self.registration.scope);
 const assets=["./","./index.html","./article.html","./research.html","./manifest.webmanifest","./icon.svg","./news-2026-12-21.js?v=20261221-2","./stories-catalog.js?v=20261222-1","./space.html","./space-nav.js?v=20261221-2","./essay-1956.html"];
 
