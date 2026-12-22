@@ -700,5 +700,228 @@ const alhidaaDec21Cards = [
     "publishedAt": "2026-12-22T10:24:30.169Z",
     "dateISO": "2026-12-22",
     "date": "22 ديسمبر 2026"
+  },
+  {
+    "id": "news-algeria-border-smuggling-20261222",
+    "section": "maghreb",
+    "cat": "المغرب العربي · الجزائر",
+    "catFr": "Maghreb · Algérie",
+    "title": "الجزائر تقر إجراءات مشددة لمكافحة التهريب عبر الحدود",
+    "titleFr": "L’Algérie décide de renforcer la lutte contre la contrebande transfrontalière",
+    "desc": "اجتماع برئاسة عبد المجيد تبون يقر تدابير لمواجهة التهريب الذي تقول الرئاسة إنه يضر بالاقتصاد، دون إعلان تفاصيلها التنفيذية.",
+    "descFr": "Réuni sous la présidence d’Abdelmadjid Tebboune, un conseil décide de renforcer la lutte contre la contrebande, sans préciser les mesures d’application.",
+    "full": "أعلنت الرئاسة الجزائرية مساء الاثنين 21 ديسمبر اتخاذ قرارات لمكافحة التهريب عبر الحدود، في أعقاب اجتماع عمل ترأسه عبد المجيد تبون، وفق بيان نقلته وكالة الأنباء الجزائرية الرسمية مساء أمس.\n\nوتضع الرئاسة الملف في إطار حماية الاقتصاد الوطني، غير أن البيان لم يحدد طبيعة الإجراءات أو المعابر المعنية أو حجم الخسائر الاقتصادية. لذلك لا يمكن الحكم على أثر القرارات في التجارة النظامية عبر الحدود حتى تتضح آليات التنفيذ.\n\nتكتسب متابعة الملف أهمية خاصة في المنطقة المغاربية، حيث تتقاطع مكافحة التجارة غير المشروعة مع تسهيل المبادلات القانونية. وسيكون نشر التدابير التنفيذية وتحديد نطاق تطبيقها المؤشر التالي على تحول القرار إلى سياسة عملية.",
+    "fullFr": "La présidence algérienne a annoncé lundi 21 décembre des décisions visant à combattre la contrebande transfrontalière, à l’issue d’une réunion de travail présidée par Abdelmadjid Tebboune, rapporte l’agence officielle APS.\n\nLa présidence inscrit cette démarche dans la protection de l’économie nationale. Le communiqué ne précise toutefois ni les modalités, ni les points de passage concernés, ni le montant des pertes économiques. Les effets éventuels sur les échanges légaux restent donc à déterminer.\n\nDans le Maghreb, cet enjeu croise la lutte contre le commerce illicite et la facilitation des échanges réguliers. La publication des mesures d’application permettra d’évaluer la portée concrète des décisions.",
+    "source": "وكالة الأنباء الجزائرية · بيان الرئاسة",
+    "sourceFr": "APS · communiqué de la présidence",
+    "sourceUrl": "https://www.aps.dz/presidence-news/mxxk558q-",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Abdelmadjid_Tebboune_%282023%29.jpg/960px-Abdelmadjid_Tebboune_%282023%29.jpg",
+    "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Abdelmadjid_Tebboune_(2023).jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "credit": "عبد المجيد تبون (أرشيف، يونيو 2023) · Duma.gov.ru / Wikimedia Commons · CC BY 4.0",
+    "creditFr": "Abdelmadjid Tebboune (archives, juin 2023) · Duma.gov.ru / Wikimedia Commons · CC BY 4.0",
+    "publishedAt": "2026-12-22T10:52:01.027Z",
+    "dateISO": "2026-12-22",
+    "date": "22 ديسمبر 2026"
+  },
+  {
+    "id": "news-gaza-eisenkot-trump-20261222",
+    "section": "middleeast",
+    "cat": "الشرق الأوسط · فلسطين",
+    "catFr": "Moyen-Orient · Palestine",
+    "title": "غزة وإيران على أجندة أول لقاء بين ترامب وآيزنكوت",
+    "titleFr": "Gaza et l’Iran au programme du premier entretien Trump–Eisenkot",
+    "desc": "يترقب الشرق الأوسط لقاء الرئيس الأمريكي ورئيس الوزراء الإسرائيلي اليوم؛ وملف إدارة غزة وإعادة إعمارها مرتبط بمفاوضات لم تُحسم بعد.",
+    "descFr": "La première rencontre entre Donald Trump et Gadi Eisenkot est attendue ce mardi, sur fond de négociations non résolues sur Gaza et sa reconstruction.",
+    "full": "من المقرر أن يلتقي الرئيس الأمريكي دونالد ترامب ورئيس الوزراء الإسرائيلي غادي آيزنكوت اليوم الثلاثاء 22 ديسمبر، للمرة الأولى وجهاً لوجه منذ تولي الأخير رئاسة الحكومة، وفق رويترز. وتشمل الملفات المنتظرة إيران وغزة وسوريا ولبنان.\n\nوفي السياق الفلسطيني، قال مجلس السلام أمس، عقب لقاء ممثليه بآيزنكوت، إن المسار الدبلوماسي بشأن نزع سلاح حماس سيُمنح فرصة محدودة زمنياً، دون أن يعلن مدة محددة. وذكر أن التحقق من تنفيذ نزع السلاح يرتبط بالانسحاب الإسرائيلي وإعادة الإعمار. وفي اتصال مع آيزنكوت، دعا الرئيس المصري عبد الفتاح السيسي إلى تنفيذ الخطة وإيصال المساعدات وإعادة إعمار غزة، بحسب الرئاسة المصرية كما نقلت رويترز.\n\nوقد أعربت حماس سابقاً عن استعدادها لتسليم الإدارة المدنية، لكن قضايا الأمن والسلاح بقيت موضع خلاف. ولا يعني التحرك الدبلوماسي اتفاقاً نهائياً. وتظل مؤشرات التقدم الفعلي هي التوصل إلى ترتيبات قابلة للتنفيذ، وضمان وصول المساعدات، والانتقال من التفاهمات السياسية إلى إعادة الإعمار.",
+    "fullFr": "Le président américain Donald Trump doit rencontrer ce mardi 22 décembre le Premier ministre israélien Gadi Eisenkot, leur premier entretien en personne depuis l’arrivée de ce dernier au pouvoir, selon Reuters. Les discussions devraient concerner l’Iran, Gaza, la Syrie et le Liban.\n\nLe Conseil de la paix a indiqué lundi, après des échanges avec Eisenkot, que les négociations sur le désarmement du Hamas disposeraient d’un délai limité, sans en annoncer la durée. Selon le Conseil, les retraits israéliens et la reconstruction dépendent de la vérification du désarmement. Lors d’un échange avec Eisenkot, le président égyptien Abdel Fattah al-Sissi a demandé l’application du plan, l’accès de l’aide et la reconstruction, a rapporté Reuters d’après la présidence égyptienne.\n\nLe Hamas a déjà exprimé sa disposition à céder l’administration civile, mais les questions de sécurité et d’armement restent litigieuses. Aucun accord définitif n’est établi. Des arrangements applicables, l’accès humanitaire et le lancement de la reconstruction seront des indicateurs concrets d’avancement.",
+    "source": "رويترز · مجلس السلام · الرئاسة المصرية (كما نقلتها رويترز)",
+    "sourceFr": "Reuters · Conseil de la paix · présidence égyptienne (citée par Reuters)",
+    "sourceUrl": "https://www.reuters.com/world/middle-east/trump-israels-eisenkot-meet-first-time-with-iran-gaza-agenda-2026-12-22/",
+    "detailSources": [
+      {
+        "label": "رويترز — اللقاء المرتقب، 22 ديسمبر",
+        "labelFr": "Reuters — rencontre prévue, 22 décembre",
+        "url": "https://www.reuters.com/world/middle-east/trump-israels-eisenkot-meet-first-time-with-iran-gaza-agenda-2026-12-22/"
+      },
+      {
+        "label": "رويترز — بيان مجلس السلام، 21 ديسمبر",
+        "labelFr": "Reuters — déclaration du Conseil de la paix, 21 décembre",
+        "url": "https://www.reuters.com/world/middle-east/board-peace-says-gaza-demilitarisation-has-chance-succeed-after-eisenkot-meeting-2026-12-21/"
+      }
+    ],
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Gaza%27s_Rubble_in_Wehda_Street_during_Gaza_war_23-25.jpg/960px-Gaza%27s_Rubble_in_Wehda_Street_during_Gaza_war_23-25.jpg",
+    "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Gaza%27s_Rubble_in_Wehda_Street_during_Gaza_war_23-25.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "credit": "آثار الدمار في شارع الوحدة بغزة، 27 فبراير 2025 (أرشيف) · Hla.bashbash / Wikimedia Commons · CC BY 4.0",
+    "creditFr": "Décombres rue Al-Wahda, Gaza, 27 février 2025 (archives) · Hla.bashbash / Wikimedia Commons · CC BY 4.0",
+    "publishedAt": "2026-12-22T10:52:01.028Z",
+    "dateISO": "2026-12-22",
+    "date": "22 ديسمبر 2026"
+  },
+  {
+    "id": "news-egypt-saqqara-discovery-20261222",
+    "section": "middleeast",
+    "cat": "العالم العربي · مصر · ثقافة",
+    "catFr": "Monde arabe · Égypte · Culture",
+    "title": "اكتشاف توابيت مرتبطة بأسرة رمسيس الثاني في سقارة",
+    "titleFr": "Des sarcophages liés à la famille de Ramsès II découverts à Saqqarah",
+    "desc": "كشف أثري في جنوب سقارة يرتبط بالأمير خع إم واست ووالدته إيسة نفرت، ويفتح باباً لدراسة تاريخ الأسرة التاسعة عشرة.",
+    "descFr": "Une découverte dans le sud de Saqqarah concerne le prince Khâemouaset et sa mère Isis-Néféret, ouvrant de nouvelles pistes sur la XIXe dynastie.",
+    "full": "أعلنت وزارة السياحة والآثار المصرية، الاثنين 21 ديسمبر، اكتشاف منشآت جنائزية وتوابيت في منطقة جنوب سقارة بمحافظة الجيزة، مرتبطة بخع إم واست، أحد أبناء الملك رمسيس الثاني، ووالدته الملكة إيسة نفرت. ونقلت وكالة أنباء الإمارات الإعلان وتصريحات رئيس الوزراء مصطفى مدبولي في تقرير نشر ليل الاثنين بتوقيت نواكشوط.\n\nوتحدث وزير السياحة والآثار شريف فتحي، وفق رويترز، عن العثور على توابيت من الغرانيت الوردي تحمل نقوشاً بأسماء الملكة والأمير. وكان خع إم واست يشغل منصباً دينياً بارزاً في منف، وعُرف باهتمامه بترميم الآثار الملكية القديمة.\n\nوتنتمي سقارة إلى جبانة منف التاريخية المسجلة على قائمة التراث العالمي. وتكمن قيمة الاكتشاف في الشواهد الكتابية والسياق الجنائزي اللذين قد يساعدان الباحثين على فهم حياة الأسرة الملكية وممارسات الدفن في تلك الفترة. أما ما إذا كانت الرفات نفسها محفوظة، فلا تحسمه المعلومات التي راجعتها الحِداء. وتبقى الدراسات الأثرية التفصيلية الخطوة التالية.",
+    "fullFr": "Le ministère égyptien du Tourisme et des Antiquités a annoncé lundi 21 décembre la découverte de structures funéraires et de sarcophages au sud de Saqqarah, dans le gouvernorat de Gizeh, associés au prince Khâemouaset, fils de Ramsès II, et à sa mère Isis-Néféret. L’agence émiratie WAM a relayé l’annonce et les déclarations du Premier ministre Mostafa Madbouly lundi soir, heure de Nouakchott.\n\nSelon Reuters, le ministre Chérif Fathy a évoqué des sarcophages en granit rose portant les noms de la reine et du prince. Khâemouaset exerçait d’importantes fonctions religieuses à Memphis et était connu pour la restauration de monuments royaux anciens.\n\nSaqqarah appartient à la nécropole de Memphis, inscrite au patrimoine mondial. Les inscriptions et le contexte funéraire peuvent éclairer l’histoire et les pratiques funéraires de la famille royale. Les informations consultées ne permettent pas de confirmer la conservation des dépouilles elles-mêmes. Des études archéologiques approfondies restent nécessaires.",
+    "source": "وكالة أنباء الإمارات · رويترز · وزارة السياحة والآثار المصرية (كما نقلت الوكالتان)",
+    "sourceFr": "WAM · Reuters · ministère égyptien du Tourisme et des Antiquités (cité par les agences)",
+    "sourceUrl": "https://www.wam.ae/ar/article/17l62qx-%D9%85%D8%B5%D8%B1-%D8%AA%D8%B9%D9%84%D9%86-%D8%A7%D9%83%D8%AA%D8%B4%D8%A7%D9%81-%D8%AA%D8%A7%D8%A8%D9%88%D8%AA-%D8%A7%D8%A8%D9%86-%D8%B1%D9%85%D8%B3%D9%8A%D8%B3-%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A-%D8%A8%D8%AC%D9%86%D9%88%D8%A8",
+    "detailSources": [
+      {
+        "label": "وام — إعلان الكشف الأثري وتصريحات رئيس الوزراء",
+        "labelFr": "WAM — annonce de la découverte et déclarations du Premier ministre",
+        "url": "https://www.wam.ae/ar/article/17l62qx-%D9%85%D8%B5%D8%B1-%D8%AA%D8%B9%D9%84%D9%86-%D8%A7%D9%83%D8%AA%D8%B4%D8%A7%D9%81-%D8%AA%D8%A7%D8%A8%D9%88%D8%AA-%D8%A7%D8%A8%D9%86-%D8%B1%D9%85%D8%B3%D9%8A%D8%B3-%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A-%D8%A8%D8%AC%D9%86%D9%88%D8%A8"
+      },
+      {
+        "label": "رويترز — تفاصيل التوابيت والنقوش",
+        "labelFr": "Reuters — détails sur les sarcophages et inscriptions",
+        "url": "https://www.reuters.com/science/egyptian-archaeologists-find-sarcophagi-linked-prince-who-restored-ancient-2026-12-21/"
+      }
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/0/09/Saqqara_pyramid.jpg",
+    "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Saqqara_pyramid.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "credit": "هرم زوسر في سقارة (صورة أرشيفية للموقع وليست للتوابيت المكتشفة) · Charles J. Sharp / Wikimedia Commons · CC BY-SA 3.0",
+    "creditFr": "Pyramide de Djéser à Saqqarah (archives du site, pas des sarcophages découverts) · Charles J. Sharp / Wikimedia Commons · CC BY-SA 3.0",
+    "publishedAt": "2026-12-22T10:52:01.029Z",
+    "dateISO": "2026-12-22",
+    "date": "22 ديسمبر 2026"
+  },
+  {
+    "id": "news-isdb-vocational-nouakchott-20261222",
+    "section": "mauritania",
+    "cat": "موريتانيا · مؤسسات التنمية · السعودية",
+    "catFr": "Mauritanie · Institutions de développement · Arabie saoudite",
+    "title": "مشروعا تكوين مهني في دار النعيم والميناء: موعد إيداع العروض اليوم",
+    "titleFr": "Formation professionnelle à Dar Naïm et El Mina : dépôt des offres prévu aujourd’hui",
+    "desc": "يحل اليوم موعد إيداع عروض بناء قطب تكنولوجي ومركز للتكوين المهني في نواكشوط، ضمن مشروع ممول من البنك الإسلامي للتنمية ومقره جدة.",
+    "descFr": "Le délai de dépôt des offres pour un technopôle et un centre de formation à Nouakchott est fixé à ce mardi, dans le cadre d’un projet financé par la Banque islamique de développement, basée à Djeddah.",
+    "full": "يحلّ اليوم الثلاثاء 22 ديسمبر، عند الثانية عشرة ظهراً بتوقيت نواكشوط، الموعد المحدد لاستلام وفتح عروض بناء قطب تكنولوجي في دار النعيم ومركز للتكوين المهني في الميناء، بحسب إعلان رسمي نشره البنك الإسلامي للتنمية، ومقره جدة، في 27 أكتوبر الماضي.\n\nوتندرج الأشغال ضمن مشروع تحسين التكوين المهني وقابلية تشغيل الشباب في موريتانيا (MRT 1056)، الذي حصلت الحكومة على تمويل له من البنك. وتتولى إدارة مشاريع التربية والتكوين متابعة المشروع. ويقسم الإعلان الأشغال إلى حصتين: 24 شهراً لبناء القطب التكنولوجي، و18 شهراً للمركز المهني. وتقتصر المناقصة الدولية على الشركات المؤهلة من الدول الأعضاء في البنك، مع السماح بالتقدم لحصة واحدة أو للحصتين.\n\nوتتعلق أهمية المشروع بتوسيع البنية التحتية للتكوين وربط مهارات الشباب باحتياجات سوق العمل. لكن هذه المرحلة تخص المنافسة على تنفيذ الأشغال، ولا تعني بدء البناء أو إسناد العقود. ولم يتضمن الإعلان قيمة العقد النهائي؛ وستكون نتائج المناقصة وأوامر بدء الأشغال ما ينبغي متابعته تالياً.",
+    "fullFr": "Ce mardi 22 décembre, à midi (heure de Nouakchott), correspond à la date prévue pour le dépôt et l’ouverture des offres de construction d’un technopôle à Dar Naïm et d’un centre de formation professionnelle à El Mina, selon l’avis publié le 27 octobre par la Banque islamique de développement (BIsD), dont le siège est à Djeddah.\n\nLes travaux relèvent du projet d’amélioration de la formation professionnelle et de l’employabilité des jeunes (MRT 1056), pour lequel le gouvernement mauritanien a reçu un financement de la BIsD. La Direction des projets éducation-formation assure sa gestion. L’avis distingue deux lots : 24 mois de construction pour le technopôle et 18 mois pour le centre. L’appel d’offres international est réservé aux entreprises éligibles des pays membres de la Banque, avec possibilité de candidater à un lot ou aux deux.\n\nCes équipements visent à élargir les capacités de formation et à rapprocher les compétences des jeunes des besoins du marché du travail. Cette échéance concerne la mise en concurrence, et non l’attribution des contrats ni le démarrage du chantier. L’avis ne fixe pas le montant définitif du marché ; les résultats de la procédure et le lancement effectif des travaux sont les prochaines étapes à suivre.",
+    "source": "البنك الإسلامي للتنمية · إعلان المناقصة الرسمي 27 أكتوبر 2026",
+    "sourceFr": "Banque islamique de développement · avis officiel du 27 octobre 2026",
+    "sourceUrl": "https://www.isdb.org/project-procurement/fr/appels-doffres/2026/spn/travaux-de-construction-dun-technopole-dar-naim-et-dun-centre-de-formation",
+    "detailFacts": [
+      {
+        "value": "24 شهراً",
+        "valueFr": "24 mois",
+        "label": "مدة بناء قطب دار النعيم",
+        "labelFr": "Construction du technopôle de Dar Naïm"
+      },
+      {
+        "value": "18 شهراً",
+        "valueFr": "18 mois",
+        "label": "مدة بناء مركز الميناء",
+        "labelFr": "Construction du centre d’El Mina"
+      },
+      {
+        "value": "22 ديسمبر، 12:00",
+        "valueFr": "22 décembre, 12 h",
+        "label": "موعد الإيداع وفق الإعلان",
+        "labelFr": "Échéance selon l’avis"
+      }
+    ],
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/DSC00030-isl-bank1.JPG/960px-DSC00030-isl-bank1.JPG",
+    "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:DSC00030-isl-bank1.JPG",
+    "credit": "مقر البنك الإسلامي للتنمية في جدة (أرشيف، 2007) · Ammar shaker / Wikimedia Commons · ملكية عامة",
+    "creditFr": "Siège de la BIsD à Djeddah (archives, 2007) · Ammar shaker / Wikimedia Commons · domaine public",
+    "publishedAt": "2026-12-22T10:52:01.030Z",
+    "dateISO": "2026-12-22",
+    "date": "22 ديسمبر 2026"
+  },
+  {
+    "id": "alhidaa-report-abu-dhabi-sanitation-20261222",
+    "section": "economy",
+    "cat": "اقتصاد · موريتانيا والإمارات · تقرير الحِداء",
+    "catFr": "Économie · Mauritanie et Émirats · Rapport ALHIDAA",
+    "title": "17.12 مليار أوقية: ماذا تطلب موريتانيا من صندوق أبوظبي للصرف الصحي؟",
+    "titleFr": "17,12 milliards MRU : que demande la Mauritanie au Fonds d’Abou Dhabi pour l’assainissement ?",
+    "desc": "تكشف قراءة الحِداء لبرنامج الاستثمار العمومي 2027–2029 عن طلبات تمويل لثلاث مدن؛ الأرقام مقترحات قيد البحث وليست قروضاً موقعة.",
+    "descFr": "L’analyse d’ALHIDAA du programme d’investissement public 2027–2029 identifie des demandes de financement pour trois villes, et non des prêts signés.",
+    "full": "إعداد مؤسسة الحِداء | قراءة وثائق — تكشف وثيقة برنامج الاستثمار العمومي الموريتاني 2027–2029، المنشورة على موقع وزارة المالية في نوفمبر 2026، أن ثلاث عمليات للصرف الصحي في نواكشوط ونواذيبو وروصو تتضمن خطوط تمويل مقترحة من صندوق أبوظبي للتنمية تبلغ في مجموعها 17.12061 مليار أوقية جديدة.\n\nالرقم ليس إعلاناً عن قرض إماراتي جديد: إذ تسجل الوثيقة الطلبات الثلاثة في المرحلة الثانية من تعبئة التمويل، أي إن طلب التمويل أُرسل بالفعل إلى الجهة الممولة، لا إن الاتفاق وقع. وتفصل الحِداء بين حجم التمويل المقترح، والإنفاق المبرمج، والتمويل المكتسب.",
+    "fullFr": "Production ALHIDAA | Analyse documentaire — Le programme mauritanien d’investissement public 2027–2029, publié sur le site du ministère des Finances en novembre 2026, inscrit pour trois opérations d’assainissement à Nouakchott, Nouadhibou et Rosso des lignes de financement envisagées auprès du Fonds d’Abou Dhabi pour le développement, totalisant 17,12061 milliards MRU.\n\nCe montant n’est pas l’annonce d’un nouveau prêt émirati. Les trois lignes relèvent du stade 2 de mobilisation : une demande a été transmise au bailleur, sans que cela établisse une signature. ALHIDAA distingue financement recherché, programmation des dépenses et financement acquis.",
+    "detailFacts": [
+      {
+        "value": "17.121 مليار MRU",
+        "valueFr": "17,121 Md MRU",
+        "label": "مجموع التمويل المقترح من صندوق أبوظبي",
+        "labelFr": "Financement total envisagé auprès du Fonds"
+      },
+      {
+        "value": "10.035 مليار",
+        "valueFr": "10,035 Md",
+        "label": "نواكشوط",
+        "labelFr": "Nouakchott"
+      },
+      {
+        "value": "5.660 مليار",
+        "valueFr": "5,660 Md",
+        "label": "نواذيبو",
+        "labelFr": "Nouadhibou"
+      },
+      {
+        "value": "1.426 مليار",
+        "valueFr": "1,426 Md",
+        "label": "روصو",
+        "labelFr": "Rosso"
+      }
+    ],
+    "detailSections": [
+      {
+        "heading": "نواكشوط تستحوذ على نحو 59% من الطلبات الثلاثة",
+        "headingFr": "Nouakchott représente près de 59 % des trois demandes",
+        "text": "تسجل الوثيقة 10,034,700,000 أوقية جديدة كتمويل مطلوب من الصندوق لمشروع العاصمة، مقابل 5,660,070,000 أوقية لنواذيبو و1,425,840,000 أوقية لروصو. ويضاف إلى مشروع نواكشوط وحده بند مستقل من ميزانية الدولة قيمته 6.4 مليارات أوقية مصنف في المرحلة الخامسة، ليبلغ إجمالي كلفة المشروع 16.4347 ملياراً. ولا يدخل بند ميزانية الدولة في مجموع الطلبات من الصندوق.",
+        "textFr": "Le document inscrit 10 034 700 000 MRU recherchés auprès du Fonds pour la capitale, 5 660 070 000 MRU pour Nouadhibou et 1 425 840 000 MRU pour Rosso. Le projet de Nouakchott comprend en outre une ligne distincte de 6,4 milliards MRU au budget de l’État, classée au stade 5, portant son coût total à 16,4347 milliards. Cette ligne nationale est exclue du total demandé au Fonds."
+      },
+      {
+        "heading": "ما المبرمج بين 2027 و2029؟",
+        "headingFr": "Quelle programmation pour 2027–2029 ?",
+        "text": "تبلغ البرمجة ضمن خطوط صندوق أبوظبي الثلاثة نحو 7.262 مليارات أوقية في 2027–2029، منها 2.972 مليار خلال 2027 وحده. وهذا يعادل نحو 42.4% من إجمالي مبالغ التمويل المقترح، وفق حساب الحِداء. فالبرمجة ليست دفعات محققة ولا ضماناً لتنفيذ الجدول الزمني.",
+        "textFr": "Les lignes liées au Fonds totalisent environ 7,262 milliards MRU programmés pour 2027–2029, dont 2,972 milliards pour 2027, soit près de 42,4 % des financements envisagés selon le calcul d’ALHIDAA. Une programmation ne constitue ni un décaissement ni une garantie de calendrier."
+      },
+      {
+        "heading": "ما الذي ينبغي متابعته؟",
+        "headingFr": "Quels jalons suivre ?",
+        "text": "يستحق الملف المتابعة لما يمكن أن تحققه شبكات الصرف من أثر على الخدمات الحضرية والصحة العامة. غير أن الاختبار الحقيقي يبدأ بإعلان موافقة الممول، وتوقيع اتفاقيات التمويل وتحديد شروطها، ثم نشر الصفقات وبدء التنفيذ. ولم تعثر الحِداء حتى إعداد هذا التقرير في 22 ديسمبر على إعلان إماراتي جديد يؤكد الموافقة على هذه الخطوط الثلاثة.",
+        "textFr": "Le dossier mérite une attention particulière pour les effets possibles des réseaux d’assainissement sur les services urbains et la santé publique. Les prochains jalons seront une approbation du bailleur, la signature et les conditions des accords, puis la publication des marchés et l’exécution. À la date de rédaction, le 22 décembre, ALHIDAA n’a pas identifié de nouvelle annonce émiratie confirmant l’approbation des trois lignes."
+      }
+    ],
+    "detailSources": [
+      {
+        "label": "وزارة المالية الموريتانية — برنامج الاستثمار العمومي، جدول الصرف الصحي",
+        "labelFr": "Ministère mauritanien des Finances — tableau de l’assainissement",
+        "url": "https://finances.gov.mr/sites/default/files/2026-11/PROGRAMME%20D%27INVESTISSEMENT%20PUBLIC%202027%20-%202029%20-%20ANNEXE%208.pdf#page=36"
+      },
+      {
+        "label": "الوثيقة نفسها — تعريف مراحل التمويل",
+        "labelFr": "Même document — définition des stades de financement",
+        "url": "https://finances.gov.mr/sites/default/files/2026-11/PROGRAMME%20D%27INVESTISSEMENT%20PUBLIC%202027%20-%202029%20-%20ANNEXE%208.pdf#page=4"
+      },
+      {
+        "label": "الوثيقة نفسها — محفظة التمويل قيد البحث",
+        "labelFr": "Même document — portefeuille à mobiliser",
+        "url": "https://finances.gov.mr/sites/default/files/2026-11/PROGRAMME%20D%27INVESTISSEMENT%20PUBLIC%202027%20-%202029%20-%20ANNEXE%208.pdf#page=9"
+      }
+    ],
+    "detailMethod": "منهجية الحِداء: جمعنا خطوط التمويل الثلاثة (32I87BE، 32I88BE، 32I89BE) المسندة إلى صندوق أبوظبي في وثيقة وزارة المالية المنشورة في نوفمبر 2026، واستبعدنا بند الميزانية الموريتانية. حُسبت المجاميع والنسب من القيم الأصلية بالأوقية الجديدة. هذا تحليل وثائقي حديث لمصدر سابق، وليس خبر اتفاق وقع اليوم؛ لا يتضمن مقابلات حصرية. الصورة أرشيفية من نواكشوط بعد المطر وليست لمشروع الصرف.",
+    "detailMethodFr": "Méthode ALHIDAA : addition des trois lignes (32I87BE, 32I88BE, 32I89BE) attribuées au Fonds d’Abou Dhabi dans le document du ministère des Finances publié en novembre 2026, hors ligne budgétaire mauritanienne. Totaux et ratios calculés à partir des montants en MRU. Analyse documentaire nouvelle d’une source antérieure, et non annonce d’un accord conclu ce jour ; aucun entretien exclusif. Photo d’archives de Nouakchott après la pluie, pas du projet.",
+    "source": "تقرير مؤسسة الحِداء · وزارة المالية الموريتانية",
+    "sourceFr": "Rapport ALHIDAA · ministère mauritanien des Finances",
+    "sourceUrl": "https://finances.gov.mr/sites/default/files/2026-11/PROGRAMME%20D%27INVESTISSEMENT%20PUBLIC%202027%20-%202029%20-%20ANNEXE%208.pdf#page=36",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Nouakchott-1.jpg/500px-Nouakchott-1.jpg",
+    "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Nouakchott-1.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "credit": "نواكشوط بعد هطول الأمطار، 9 سبتمبر 2024 (أرشيف) · Mhaibaa / Wikimedia Commons · CC BY-SA 4.0",
+    "creditFr": "Nouakchott après de fortes pluies, 9 septembre 2024 (archives) · Mhaibaa / Wikimedia Commons · CC BY-SA 4.0",
+    "publishedAt": "2026-12-22T10:52:01.031Z",
+    "dateISO": "2026-12-22",
+    "date": "22 ديسمبر 2026"
   }
 ];
