@@ -202,8 +202,13 @@ test("Editorial cards expire at 20 hours; institutional reports and the selected
  vm.runInContext(read("v4/news-2026-12-21.js")+"\n"+catalog+"\n"+home.slice(at,end)+"\n"+home.slice(policyStart,policyEnd),actual);
  const selected=JSON.parse(vm.runInContext('JSON.stringify(selectEditorialCards(stories,Date.parse("2027-01-01T00:00:00Z")).cards.map(s=>s.id))',actual));
  assert.equal(selected[0],"e2a6d6fa-31a3-4df7-827f-5f00bbaf85a0");
- assert.equal(selected.filter(id=>typeof id==="string"&&id.startsWith("alhidaa-report-")).length,7);
- assert.equal(selected.length,8);
+ // Assert that every published institution report is retained, not a fixed editorial count.
+ const reportIds=JSON.parse(vm.runInContext('JSON.stringify(stories.filter(s=>typeof s.id==="string"&&s.id.startsWith("alhidaa-report-")&&storyPublishedAt(s)>0&&storyPublishedAt(s)<=Date.parse("2027-01-01T00:00:00Z")).map(s=>s.id))',actual));
+ assert(reportIds.length>=7,"Original institutional reports must remain present");
+ assert(reportIds.includes("alhidaa-report-snim-sales-20261222"),"SNIM institutional report must remain present");
+ assert.deepEqual(selected.filter(id=>typeof id==="string"&&id.startsWith("alhidaa-report-")).sort(),reportIds.sort());
+ assert.equal(new Set(selected).size,selected.length);
+ assert.equal(selected.length,reportIds.length+1);
 });
 
 test("Audio bulletin chooses the selected lead and newest published summaries, never full texts or stale releases",()=>{
