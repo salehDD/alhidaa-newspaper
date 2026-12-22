@@ -37,7 +37,7 @@ jobs:
           raw=(-H "Accept: application/vnd.github.raw+json")
           files=(
             v4/index.html v4/article.html v4/research.html v4/essay-1956.html
-            v4/space.html v4/space-nav.js v4/sw.js v4/news-2026-12-21.js v4/stories-catalog.js v4/bulletin-player.js v4/robots.txt v4/sitemap.xml v4/_headers
+            v4/space.html v4/space-nav.js v4/sw.js v4/news-2026-12-21.js v4/stories-catalog.js v4/bulletin-player.js v4/bulletin-recordings.js v4/bulletin-20261222-lamia.mp3 v4/robots.txt v4/sitemap.xml v4/_headers
             cloudflare/alhidaa-space-api/worker.js
             cloudflare/alhidaa-space-api/schema.sql
             cloudflare/alhidaa-space-api/002_daily_photo_metadata.sql

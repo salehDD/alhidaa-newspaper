@@ -1,6 +1,6 @@
-const CACHE="alhidaa-v4-glass-15";
+const CACHE="alhidaa-v4-glass-16";
 const scope=new URL(self.registration.scope);
-const assets=["./","./index.html","./article.html","./research.html","./manifest.webmanifest","./icon.svg","./news-2026-12-21.js?v=20261221-2","./stories-catalog.js?v=20261222-1","./bulletin-player.js?v=20261222-1","./space.html","./space-nav.js?v=20261221-2","./essay-1956.html"];
+const assets=["./","./index.html","./article.html","./research.html","./manifest.webmanifest","./icon.svg","./news-2026-12-21.js?v=20261221-2","./stories-catalog.js?v=20261222-1","./bulletin-recordings.js?v=20261222-1","./bulletin-player.js?v=20261222-2","./space.html","./space-nav.js?v=20261221-2","./essay-1956.html"];
 
 // Refresh each asset without trusting the browser's old HTTP cache. An optional
 // asset failure must not prevent the updated worker from replacing its predecessor.
@@ -43,8 +43,10 @@ async function offlineExact(request){
 }
 self.addEventListener("fetch",event=>{
   const request=event.request;
-  if(request.method!=="GET")return;
+  if(request.method!=="GET"||request.headers.has("range"))return;
   const url=new URL(request.url);
+  // Native audio streaming needs the original HTTP range response, especially on Safari.
+  if(/\/bulletin-[a-z0-9-]+\.mp3$/i.test(url.pathname))return;
   if(url.origin!==scope.origin||!url.pathname.startsWith(scope.pathname)||
      url.pathname.startsWith("/api/")||url.pathname.startsWith(new URL("./api/",scope).pathname))return;
   // Network first for all V4 assets, especially HTML and JavaScript. The current
