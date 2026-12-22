@@ -405,5 +405,136 @@ const alhidaaDec21Cards = [
     "publishedAt": "2026-12-22T01:24:00Z",
     "dateISO": "2026-12-22",
     "date": "22 ديسمبر 2026"
+  },
+  {
+    "id": "alhidaa-report-snim-sales-20261222",
+    "section": "economy",
+    "cat": "اقتصاد · التعدين",
+    "catFr": "Économie · Mines",
+    "title": "سنيم أمام اختبار 15.5 مليون طن",
+    "titleFr": "SNIM : le cap des 15,5 millions de tonnes",
+    "desc": "مع اقتراب نهاية 2026، تتسارع وتيرة توسع سنيم. الحِداء تقارن السجلات الموثقة للمبيعات والأرباح وتبحث ما تعنيه عتبة الإنتاج الحكومية للاقتصاد الموريتاني، وسط تداول حصيلة جديدة لم تؤكدها الشركة بعد.",
+    "descFr": "À l’approche de la fin de 2026, ALHIDAA compare les ventes et les bénéfices documentés de la SNIM et analyse l’objectif de production fixé par le gouvernement, alors qu’un nouveau chiffre circule sans confirmation officielle.",
+    "full": "نواكشوط | تقرير اقتصادي للحِداء\n\nبين مناجم ازويرات والميناء المعدني في نواذيبو، تمتد منظومة سنيم التي تعتمد على خط حديدي يتجاوز 700 كيلومتر. وتستأثر الشركة بدور محوري في الصادرات والإيرادات العمومية؛ لذلك لا تقتصر أهمية أي رقم قياسي جديد على عدد الأطنان، بل تتعداه إلى عائد بيع الخام وكلفة استخراجه ونقله وما يصل إلى الاقتصاد الوطني.\n\nفي السابع عشر من ديسمبر 2026، تحدث وزير المعادن والصناعة ادي ولد الزين، في نواذيبو، عن إمكان تجاوز إنتاج سنيم عتبة 15.5 مليون طن خلال الأيام المقبلة، بحسب الوكالة الموريتانية للأنباء. وهذه عتبة تخص الإنتاج في التصريح الرسمي، لا حصيلة مبيعات نهائية. وبالتزامن، بدأت تتداول وسائل إعلام محلية رقمًا جديدًا للمبيعات منذ 21 ديسمبر، وهو ما استدعى فصل المؤشرات التي وثقتها الشركة عن الحصيلة التي لا تزال بحاجة إلى تأكيد رسمي.\n\nوتكشف حسابات الشركة لعام 2025 مفارقة تستحق الانتباه: حجم المبيعات توسع، بينما تراجعت الأرباح. فالمقياس الاقتصادي للإنجاز لا يكتمل دون مقارنة سعر الطن وتكاليف التشغيل ورقم الأعمال وصافي النتيجة المالية.",
+    "fullFr": "Nouakchott | Reportage économique d’ALHIDAA\n\nDes mines de Zouérate au port minéralier de Nouadhibou, la chaîne industrielle de la SNIM s’appuie sur une voie ferrée de plus de 700 kilomètres. Le poids de l’entreprise dans les exportations et les recettes publiques signifie qu’un nouveau record ne se mesure pas uniquement en tonnes : les prix de vente, les coûts d’extraction et de transport, ainsi que les retombées nationales sont tout aussi déterminants.\n\nLe 17 décembre 2026 à Nouadhibou, le ministre des Mines et de l’Industrie, Dy Ould Zein, a évoqué la possibilité que la production de la SNIM dépasse 15,5 millions de tonnes dans les jours suivants, selon l’Agence mauritanienne d’information. Il s’agit d’un seuil de production dans cette déclaration officielle, non d’un résultat définitif des ventes. Parallèlement, des médias locaux ont relayé un nouveau chiffre de ventes à partir du 21 décembre, qui doit être distingué des données documentées par l’entreprise.\n\nLes comptes de 2025 révèlent un paradoxe : les volumes vendus ont augmenté, mais les bénéfices ont reculé. Il faut donc examiner simultanément les quantités, les prix, les charges d’exploitation, le chiffre d’affaires et le résultat net.",
+    "detailFacts": [
+      {
+        "value": "14.71 مليون طن",
+        "valueFr": "14,71 Mt",
+        "label": "مبيعات 2025 وفق سنيم",
+        "labelFr": "Ventes 2025 selon la SNIM"
+      },
+      {
+        "value": "15.5 مليون طن",
+        "valueFr": "15,5 Mt",
+        "label": "عتبة الإنتاج لعام 2026",
+        "labelFr": "Seuil de production 2026"
+      },
+      {
+        "value": "27%",
+        "valueFr": "27 %",
+        "label": "حصة سنيم من صادرات البلاد في 2025",
+        "labelFr": "Part des exportations nationales en 2025"
+      },
+      {
+        "value": "−24%",
+        "valueFr": "−24 %",
+        "label": "تغير صافي الربح عام 2025",
+        "labelFr": "Évolution du résultat net en 2025"
+      }
+    ],
+    "detailSections": [
+      {
+        "heading": "أربع سنوات من تصاعد المبيعات",
+        "headingFr": "Quatre années de hausse des ventes",
+        "text": "بحسب التقارير السنوية وبيانات مجلس إدارة سنيم، تطورت المبيعات من 13.349 مليون طن في 2022 إلى 14.111 مليونًا في 2023، ثم 14.226 مليونًا في 2024 ونحو 14.71 مليونًا في 2025. بذلك ارتفعت الكميات المبيعة بنحو 1.36 مليون طن بين 2022 و2025، أي قرابة 10.2%. وتوضح أرقام 2023 أيضًا أن الصين اشترت نحو 7.22 ملايين طن (51% من مبيعات السنة)، والجزائر نحو 2.76 مليون طن (19.5%)، ما يكشف أهمية الأسواق الخارجية وتنويعها.",
+        "textFr": "Les rapports annuels et les communiqués du conseil d’administration retracent une hausse des ventes : 13,349 Mt en 2022, 14,111 Mt en 2023, 14,226 Mt en 2024 et environ 14,71 Mt en 2025. La progression entre 2022 et 2025 est d’environ 1,36 Mt, soit 10,2 %. En 2023, la Chine a acheté environ 7,22 Mt (51 % des ventes de l’année) et l’Algérie 2,76 Mt (19,5 %), ce qui illustre le poids des marchés extérieurs et l’enjeu de leur diversification."
+      },
+      {
+        "heading": "الرقم المتداول: ماذا يعني إذا تأكد؟",
+        "headingFr": "Que signifierait le nouveau chiffre s’il était confirmé ?",
+        "text": "تتداول وسائل إعلام محلية أن المبيعات بلغت 14.832 مليون طن في 21 ديسمبر. لم تعثر الحِداء، حتى موعد إعداد هذا التقرير، على بيان مباشر من سنيم يثبت هذه الحصيلة؛ لذا لا نعدها رقمًا مؤكدًا. وإذا ثبتت، فستكون أعلى بنحو 122 ألف طن من الحصيلة الرسمية المنشورة بصورة مقربة لعام 2025، أي قرابة 0.8%. وتفصلها حسابيًا 668 ألف طن عن عتبة 15.5 مليونًا. هذه المقارنة العددية ليست دليلًا على تحقق هدف الإنتاج، ولا على أن عتبة الإنتاج نفسها هدف رسمي للمبيعات. وتبقى الحصيلة السنوية النهائية رهن إعلان الشركة.",
+        "textFr": "Des médias locaux avancent un volume de ventes de 14,832 Mt au 21 décembre. À l’heure de rédaction, ALHIDAA n’a trouvé aucun communiqué direct de la SNIM confirmant ce total ; il n’est donc pas traité comme un fait établi. S’il se confirmait, il dépasserait d’environ 122 000 tonnes le chiffre officiel arrondi de 2025 (près de 0,8 %) et se situerait arithmétiquement à 668 000 tonnes du seuil de 15,5 Mt. Cette comparaison ne démontre ni la réalisation de l’objectif de production, ni l’existence d’un objectif officiel de ventes identique. Le bilan annuel définitif reste attendu."
+      },
+      {
+        "heading": "حين تتزايد الأطنان ولا تتزايد الأرباح",
+        "headingFr": "Lorsque les volumes augmentent sans hausse des bénéfices",
+        "text": "أظهرت نتائج السنة المالية 2025، التي عرضها مجلس الإدارة في 28 أبريل 2026، أن رقم الأعمال بلغ 46.639 مليار أوقية جديدة، بزيادة 2%، فيما بلغ صافي الربح 8.031 مليارات أوقية بانخفاض 24%. وعزا المجلس هذا التراجع إلى انخفاض سعر خام الحديد وارتفاع تكاليف المدخلات، مع استمرار استثمارات بلغت 7.720 مليارات أوقية. والمغزى أن تحقيق سجل كمي لا يكفي لتوقع النتيجة المالية لعام 2026. وفي توقعاته الصادرة في أكتوبر 2026، أشار البنك الدولي إلى أن ضعف البناء في عدة اقتصادات وتباطؤ قطاع الصلب الصيني يضغطان على خام الحديد، رغم قوة الطلب على معادن أخرى.",
+        "textFr": "Les résultats 2025, examinés par le conseil d’administration le 28 avril 2026, font état d’un chiffre d’affaires de 46,639 milliards MRU (+2 %) et d’un résultat net de 8,031 milliards MRU (−24 %). Le conseil a expliqué le recul du bénéfice par la baisse du prix du minerai et le renchérissement des intrants, tandis que les investissements ont atteint 7,720 milliards MRU. Un record de volume ne permet donc pas, à lui seul, d’anticiper le résultat 2026. Dans ses perspectives d’octobre 2026, la Banque mondiale relève que la faiblesse de la construction et du secteur sidérurgique chinois pèse sur le minerai de fer, malgré une demande soutenue pour d’autres métaux."
+      },
+      {
+        "heading": "ماذا تكسب موريتانيا؟",
+        "headingFr": "Quelles retombées pour la Mauritanie ?",
+        "text": "تقول سنيم إن مساهمتها في 2025 بلغت 10% من إيرادات ميزانية الدولة، و6% من الناتج المحلي الإجمالي و27% من حجم صادرات البلاد، إلى جانب 7,003 وظائف مباشرة. وتُظهر هذه المؤشرات أن أثر الشركة يتجاوز القطاع المنجمي إلى موارد الدولة والعملات الأجنبية والوظائف. لكن لا يمكن تقدير الإيرادات الإضافية المترتبة على الأطنان الجديدة دون بيانات أسعار البيع الفعلية والتكاليف والالتزامات المالية.",
+        "textFr": "Selon la SNIM, sa contribution en 2025 représentait 10 % des recettes budgétaires de l’État, 6 % du PIB et 27 % du volume des exportations du pays, avec 7 003 emplois directs. Ces indicateurs montrent que ses performances touchent aux finances publiques, aux devises et à l’emploi. Les recettes supplémentaires ne peuvent toutefois pas être estimées sans les prix effectifs de vente, les coûts et les obligations financières."
+      },
+      {
+        "heading": "شهادات موثقة: الطموح وما يتغير على الأرض",
+        "headingFr": "Déclarations documentées : l’ambition et les projets",
+        "text": "قال وزير المعادن والصناعة ادي ولد الزين في 17 ديسمبر، وفق الوكالة الموريتانية للأنباء، إن الشركة تسعى إلى مضاعفة الطاقة الإنتاجية إلى 30 مليون طن في أفق 2031، مشيرًا إلى مشروعي افديرك والعوج. وفي بيان الشركة في اليوم نفسه، أوضح مديرها العام محمد فال ولد التلميدي أن جهود العمال وراء تطور الأداء وأن برنامج السكن يترجم أولوية تحسين ظروفهم المعيشية. وأكد المدير المالي الهلال ولد باب أن تمويل المقر الجديد سيعتمد على عائدات بيع عمارة الشركة في نواكشوط للحفاظ على قدرتها الاستثمارية. وتُظهر هذه التصريحات، التي صدرت في مناسبة المشاريع الجديدة وليست مقابلات أجرتها الحِداء، كيف ترتبط خطة التوسع بعمال الشركة والتمويل.",
+        "textFr": "Le 17 décembre, selon l’AMI, le ministre des Mines et de l’Industrie, Dy Ould Zein, a présenté l’ambition de porter la capacité de production à 30 Mt à l’horizon 2031, notamment grâce aux projets F’Derick et El Aouj. Dans un communiqué de la SNIM publié le même jour, son directeur général, Mohamed Vall Ould Telmidy, a souligné le rôle des salariés dans les performances et la priorité donnée à leurs conditions de vie par le programme de logements. Le directeur financier El Hilal Ould Baba a expliqué que la vente de l’immeuble de Nouakchott devait financer le nouveau siège, afin de préserver la capacité d’investissement. Ces déclarations publiques, et non des entretiens réalisés par ALHIDAA, éclairent les enjeux sociaux et financiers de l’expansion."
+      },
+      {
+        "heading": "ما المتوقع بعد نهاية السنة؟",
+        "headingFr": "Quelles perspectives après la fin de l’année ?",
+        "text": "في يناير 2026، ربط البرنامج الحكومي هدف الإنتاج بانطلاق منجم افديرك خلال النصف الثاني من العام. لكن بيان سنيم الصادر في 17 ديسمبر وضع بداية إنتاجه في الأشهر الأولى من 2027، وأعلن أن أشغال العوج، الذي تمتلك الشركة 92% منه، ستبدأ في الأسابيع المقبلة. هذا التحول الزمني مهم عند تقييم المستهدفات؛ فزيادة القدرة المنجمية تحتاج أيضًا إلى طاقة معالجة ونقل ومناولة وتسويق متناسبة. وفي قراءة الحِداء، تبقى الأسئلة الحاسمة: ما الحصيلة النهائية للمبيعات والإنتاج كلٌّ على حدة؟ ما متوسط سعر الطن وصافي الربح؟ وهل يدخل افديرك مرحلة الإنتاج وفق الموعد المحدث؟ سننتظر الإفصاحات الرسمية بدل تحويل التوقعات إلى نتائج محققة.",
+        "textFr": "En janvier 2026, le programme gouvernemental liait l’objectif de production au démarrage de F’Derick au second semestre. Mais le communiqué de la SNIM du 17 décembre situe désormais le début de sa production dans les premiers mois de 2027 et le lancement des travaux d’El Aouj, détenu à 92 % par la SNIM, dans les semaines suivantes. Ce décalage mérite d’être suivi : l’expansion minière doit être accompagnée de capacités de traitement, de transport, de manutention et de commercialisation adaptées. Pour ALHIDAA, les questions clés demeurent : quels seront les chiffres définitifs des ventes et de la production, séparément ? Quel sera le prix moyen et le bénéfice net ? F’Derick respectera-t-il le calendrier révisé ? Les résultats officiels seront déterminants."
+      }
+    ],
+    "detailSources": [
+      {
+        "label": "سنيم — التقرير السنوي 2023، جدول تطور المبيعات والأسواق",
+        "labelFr": "SNIM — Rapport annuel 2023 : évolution et marchés des ventes",
+        "url": "https://snim.com/sites/default/files/SNIM-Rapport-Activite-2023_FR.pdf#page=21"
+      },
+      {
+        "label": "سنيم — بيان مجلس الإدارة بشأن نتائج 2024 (29 أبريل 2025)",
+        "labelFr": "SNIM — Conseil d’administration : résultats 2024 (29 avril 2025)",
+        "url": "https://snim.com/ar/byan-ajtma-mjls-aladart"
+      },
+      {
+        "label": "سنيم — بيان النتائج المالية لسنة 2025 (28 أبريل 2026)",
+        "labelFr": "SNIM — Communiqué sur les résultats 2025 (28 avril 2026)",
+        "url": "https://snim.com/sites/default/files/PRESSE-2025-FR.pdf"
+      },
+      {
+        "label": "سنيم — أرقام المساهمة الاقتصادية لعام 2025",
+        "labelFr": "SNIM — Contribution économique en 2025",
+        "url": "https://snim.com/ar/qui-sommes-nous"
+      },
+      {
+        "label": "الوكالة الموريتانية للأنباء — عرض البرنامج الحكومي 2026 (24 يناير، بالفرنسية)",
+        "labelFr": "AMI — Présentation du programme du gouvernement (24 janvier 2026)",
+        "url": "https://ami.mr/category/Divers/article/196930-Le-Premier-ministre%2C-lors-de-la-pr%C3%A9sentation-du-programme-d%E2%80%99action-du-gouverneme"
+      },
+      {
+        "label": "الوكالة الموريتانية للأنباء — تصريحات وزير المعادن في نواذيبو (17 ديسمبر، بالفرنسية)",
+        "labelFr": "AMI — Déclarations du ministre des Mines à Nouadhibou (17 décembre 2026)",
+        "url": "https://ami.mr/category/Activit%C3%A9s-pr%C3%A9sidentielles/article/209459-Le-Pr%C3%A9sident-de-la-R%C3%A9publique-inaugure-de-grands-projets-de-d%C3%A9veloppement-%C3%A0-Noua"
+      },
+      {
+        "label": "سنيم — مشاريع التعدين والإسكان والمقر الجديد (17 ديسمبر 2026)",
+        "labelFr": "SNIM — Projets miniers, logements et siège (17 décembre 2026)",
+        "url": "https://snim.com/index.php/ar/astthmarat-tnahz-19-mlyar-awqyt-jdydt-ltshyyd-252-whdt-sknyt-w-mqr-jdyd-lshrkt-snym-fy-anwadhybw"
+      },
+      {
+        "label": "البنك الدولي — آفاق أسواق السلع، أكتوبر 2026",
+        "labelFr": "Banque mondiale — Perspectives des marchés de matières premières, octobre 2026",
+        "url": "https://blogs.worldbank.org/en/developmenttalk/the-commodity-markets-outlook-in-eight-charts4"
+      }
+    ],
+    "detailMethod": "منهجية الحِداء: استندت الأرقام المثبتة إلى بيانات سنيم والتقارير الرسمية. الحسابات تقريبية بناءً على الأرقام المنشورة. رقم 14.832 مليون طن متداول وغير مؤكد رسميًا وقت التحرير؛ لم نعتمد تفاصيل الشحن أو توقيته لغياب مصدر أولي. النشرة تفرق بين المبيعات والإنتاج والطاقة الإنتاجية، وبين التوقعات والنتائج المحققة.",
+    "detailMethodFr": "Méthode d’ALHIDAA : les données établies proviennent des publications de la SNIM et des sources institutionnelles. Les calculs sont approximatifs. Le chiffre de 14,832 Mt circule sans confirmation officielle à l’heure de rédaction ; les détails du chargement ne sont pas retenus faute de source primaire. Les ventes, la production et la capacité sont distinguées, de même que les projections et les résultats.",
+    "source": "سنيم · الوكالة الموريتانية للأنباء · البنك الدولي",
+    "sourceFr": "SNIM · AMI · Banque mondiale",
+    "sourceUrl": "https://snim.com/sites/default/files/PRESSE-2025-FR.pdf",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/9/96/Mauritanie-Transport_du_minerai_de_fer.jpg",
+    "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Mauritanie-Transport_du_minerai_de_fer.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "credit": "قطار نقل خام الحديد في موريتانيا، صورة من الأرشيف (2009)، لا توثّق شحنات ديسمبر 2026 · stringer_bel / Wikimedia Commons · CC BY 2.0",
+    "creditFr": "Train minéralier mauritanien, photo d’archives (2009), ne représente pas les cargaisons de décembre 2026 · stringer_bel / Wikimedia Commons · CC BY 2.0",
+    "publishedAt": "2026-12-22T10:07:50.544Z",
+    "dateISO": "2026-12-22",
+    "date": "22 ديسمبر 2026"
   }
 ];
