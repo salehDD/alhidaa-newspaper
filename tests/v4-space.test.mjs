@@ -286,3 +286,25 @@ test("Recorded bulletin plays, pauses, resumes and switches to real installed ma
  time=Date.parse("2026-12-22T16:00:00Z");player.refreshAvailable();
  assert(!selector.options.some(o=>o.value.startsWith("recorded:")));
 });
+
+test("Earlier edition is distinctly labeled, separate from current news and expires on time",()=>{
+ const elements=new Map();function element(){return {attrs:{},dataset:{},style:{setProperty(k,v){this[k]=v}},handlers:{},textContent:"",setAttribute(k,v){this.attrs[k]=v},addEventListener(k,fn){this.handlers[k]=fn},click(){this.handlers.click?.()},getBoundingClientRect(){return {left:0,width:100}}}}
+ const root=element();root.querySelector=selector=>{if(!elements.has(selector))elements.set(selector,element());return elements.get(selector)};
+ let time=Date.parse("2026-12-22T10:00:00Z"),withVoices=true,plays=0;
+ const selector=Object.assign(element(),{replaceChildren(...options){this.options=options},append(option){this.options.push(option)}});
+ const engine={getVoices(){return withVoices?[{name:"Mariam",lang:"ar-SA"}]:[]},cancel(){},speak(){},pause(){},resume(){}};
+ const audio={duration:77.71425,currentTime:0,play(){plays++;return Promise.resolve()},pause(){},removeAttribute(name){delete this[name]},load(){}};
+ class Utterance{constructor(text){this.text=text}}
+ const context=vm.createContext({root,engine,Utterance,selector,audio,Date,Intl,now:()=>time,makeOption:element,setTimeout:()=>1,clearTimeout(){}});
+ vm.runInContext(read("v4/bulletin-player.js")+"\n"+read("v4/bulletin-recordings.js"),context);
+ const player=vm.runInContext('initBulletinPlayer(root,{engine,Utterance,voiceSelector:selector,audio,recordings:bulletinEditions,language:()=>"ar",items:()=>[{title:"New",text:"New story"}],now,makeOption})',context);
+ assert.equal(selector.value,"device:Mariam");
+ assert(selector.options.some(o=>o.value==="earlier:lamia-20261222"&&o.textContent.includes("تسجيل سابق")&&o.textContent.includes("لمياء")));
+ assert(!selector.options.some(o=>o.value.startsWith("recorded:")));
+ withVoices=false;player.refreshAvailable();assert.equal(selector.value,"earlier:lamia-20261222");
+ assert(root.querySelector("[data-bulletin-status]").textContent.includes("تسجيل سابق"));
+ root.querySelector("[data-bulletin-toggle]").click();assert.equal(plays,1);
+ audio.onplaying();assert(root.querySelector("[data-bulletin-status]").textContent.includes("تسجيل سابق"));
+ root.querySelector("[data-bulletin-stop]").click();
+ time=Date.parse("2026-12-22T16:00:00Z");player.refreshAvailable();assert(!selector.options.some(o=>o.value.startsWith("earlier:")));
+});

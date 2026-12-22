@@ -15,8 +15,15 @@ function makeBulletinItems(source,lead,language,now,publishedAt,isReport){
  for(const story of recent){if(selected.length>=4)break;add(story)}
  return selected;
 }
+function validBulletinRecording(track,language,now){
+ return track.language===language&&Number.isFinite(Date.parse(track.publishedAt))&&Date.parse(track.publishedAt)<=now&&Number.isFinite(Date.parse(track.expiresAt))&&now<Date.parse(track.expiresAt)&&Array.isArray(track.items)&&track.items.length>0&&/^\.\/bulletin-[a-z0-9-]+\.mp3$/i.test(track.src);
+}
 function availableBulletinRecordings(editions,language,items,now){
- return editions.filter(track=>track.language===language&&Number.isFinite(Date.parse(track.publishedAt))&&Date.parse(track.publishedAt)<=now&&Number.isFinite(Date.parse(track.expiresAt))&&now<Date.parse(track.expiresAt)&&Array.isArray(track.items)&&track.items.length===items.length&&track.items.every((text,i)=>text===items[i].text)&&/^\.\/bulletin-[a-z0-9-]+\.mp3$/i.test(track.src));
+ return editions.filter(track=>validBulletinRecording(track,language,now)&&track.items.length===items.length&&track.items.every((text,i)=>text===items[i].text));
+}
+function earlierBulletinRecordings(editions,language,items,now){
+ const current=new Set(availableBulletinRecordings(editions,language,items,now).map(track=>track.id));
+ return editions.filter(track=>validBulletinRecording(track,language,now)&&!current.has(track.id)).map(track=>({...track,archived:true}));
 }
 function initBulletinPlayer(root,options){
  if(!root)return null;
@@ -28,10 +35,10 @@ function initBulletinPlayer(root,options){
  let language=options.language(),choice="",choices=[],preferences={};
  const now=()=>typeof options.now==="function"?options.now():Date.now();
  const words=()=>language==="fr"?{
-  idle:"Résumé audio · lecture automatique",recorded:"Édition enregistrée",loading:"Préparation…",playing:"Lecture",paused:"En pause",done:"Résumé terminé",error:"Audio indisponible · réessayez",empty:"Aucune actualité disponible",unavailable:"Lecture audio non prise en charge",
+  idle:"Résumé audio · lecture automatique",recorded:"Édition enregistrée",archived:"Édition précédente",loading:"Préparation…",playing:"Lecture",paused:"En pause",done:"Résumé terminé",error:"Audio indisponible · réessayez",empty:"Aucune actualité disponible",unavailable:"Lecture audio non prise en charge",
   play:"Écouter le résumé",pause:"Mettre en pause",resume:"Reprendre la lecture",cancel:"Annuler",stop:"Arrêter",story:"Actualité",voice:"Choisir la voix",device:"Voix de l’appareil",female:"féminine",male:"masculine"
  }:{
-  idle:"ملخص صوتي · قراءة آلية",recorded:"نشرة مسجّلة",loading:"جارٍ التحضير…",playing:"جارٍ الاستماع",paused:"متوقف مؤقتًا",done:"انتهى الموجز",error:"تعذّر الصوت · أعد المحاولة",empty:"لا توجد أخبار متاحة",unavailable:"الصوت غير مدعوم على هذا الجهاز",
+  idle:"ملخص صوتي · قراءة آلية",recorded:"نشرة مسجّلة",archived:"تسجيل سابق",loading:"جارٍ التحضير…",playing:"جارٍ الاستماع",paused:"متوقف مؤقتًا",done:"انتهى الموجز",error:"تعذّر الصوت · أعد المحاولة",empty:"لا توجد أخبار متاحة",unavailable:"الصوت غير مدعوم على هذا الجهاز",
   play:"تشغيل موجز الحِداء",pause:"إيقاف مؤقت",resume:"استئناف الموجز",cancel:"إلغاء التحضير",stop:"إيقاف الموجز",story:"خبر",voice:"اختيار الصوت",device:"صوت الجهاز",female:"نسائي",male:"رجالي"
  };
  const isActive=()=>["loading","playing","paused"].includes(state);
@@ -44,16 +51,24 @@ function initBulletinPlayer(root,options){
   if(/\b(male|man)\b|maged|majed|tarik|tariq|majid|omar|marwan|fouad|bilal|hamed|nabil|thomas|daniel|henri|antoine|tanguy/i.test(n))return n+" · "+w.male;
   return n;
  }
+ function editionLabel(record){
+  const w=words();if(!record.archived)return w.recorded+" · "+record.voiceName;
+  const date=new Date(record.publishedAt),locale=language==="fr"?"fr-FR":"ar-MR";
+  const dateLabel=new Intl.DateTimeFormat(locale,{day:"numeric",month:"short",hour:"2-digit",minute:"2-digit",hourCycle:"h23",timeZone:"Africa/Nouakchott"}).format(date);
+  return w.archived+" · "+dateLabel+" · "+record.voiceName;
+ }
  function refreshChoices(){
   const w=words(),items=options.items(language);
   const records=canAudio?availableBulletinRecordings(options.recordings||[],language,items,now()):[];
-  choices=records.map(r=>({value:"recorded:"+r.id,label:r.voiceName+" · "+(r.gender==="male"?w.male:w.female),track:r}));
-  if(engine&&Utterance){
-   const voices=localVoices();
-   for(const v of voices)choices.push({value:"device:"+v.name,label:localLabel(v),voice:v});
-   choices.push({value:"device:auto",label:w.device});
-  }
-  const desired=preferences[language]||choice;
+  const past=canAudio?earlierBulletinRecordings(options.recordings||[],language,items,now()):[];
+  const recOptions=records.map(r=>({value:"recorded:"+r.id,label:r.voiceName+" · "+(r.gender==="male"?w.male:w.female),track:r}));
+  const pastOptions=past.map(r=>({value:"earlier:"+r.id,label:editionLabel(r),track:r}));
+  const voices=engine&&Utterance?localVoices():[];
+  const deviceOptions=voices.map(v=>({value:"device:"+v.name,label:localLabel(v),voice:v}));
+  if(engine&&Utterance)deviceOptions.push({value:"device:auto",label:w.device});
+  // Prefer the live digest if a compatible installed voice exists; otherwise offer the clearly dated earlier edition first.
+  choices=[...recOptions,...(voices.length?[...deviceOptions,...pastOptions]:[...pastOptions,...deviceOptions])];
+  const desired=preferences[language];
   choice=choices.some(x=>x.value===desired)?desired:(choices[0]?.value||"");
   if(selector){
    selector.setAttribute("aria-label",w.voice);selector.title=w.voice;
@@ -75,8 +90,8 @@ function initBulletinPlayer(root,options){
   toggle.setAttribute("aria-label",action);toggle.title=action;toggle.disabled=state==="unavailable";
   stopButton.setAttribute("aria-label",w.stop);stopButton.title=w.stop;stopButton.disabled=!isActive();
   const record=track||selectedTrack();
-  const initial=record?w.recorded+" · "+record.voiceName:w.idle;
-  const counter=(state==="playing"||state==="paused")?(mode==="recorded"&&record?" · "+record.voiceName:queue.length?" · "+w.story+" "+(part+1)+"/"+queue.length:""):"";
+  const initial=record?editionLabel(record):w.idle;
+  const counter=(state==="playing"||state==="paused")?(mode==="recorded"&&record?" · "+editionLabel(record):queue.length?" · "+w.story+" "+(part+1)+"/"+queue.length:""):"";
   const message=(state==="idle"?initial:w[state]||initial)+counter;if(status.textContent!==message)status.textContent=message;
   const ratio=state==="done"?1:mode==="recorded"?fraction:queue.length?Math.max(0,Math.min(1,(part+fraction)/queue.length)):0;
   progress.setAttribute("aria-valuenow",String(Math.round(Math.max(0,Math.min(1,ratio))*100)));fill.style.setProperty("--bulletin-progress",String(ratio));
