@@ -536,5 +536,169 @@ const alhidaaDec21Cards = [
     "publishedAt": "2026-12-22T10:07:50.544Z",
     "dateISO": "2026-12-22",
     "date": "22 ديسمبر 2026"
+  },
+  {
+    "id": "alhidaa-report-ai-power-20261222",
+    "section": "world",
+    "cat": "تقرير تكنولوجيا",
+    "catFr": "Dossier technologique",
+    "title": "من يملك الذكاء يملك المستقبل؟",
+    "titleFr": "Qui détient l’intelligence détient-il l’avenir ?",
+    "desc": "مع إطلاق GPT-Ada بإتاحة محدودة، تبحث الحِداء بالأرقام والشهادات في تحول الذكاء الاصطناعي من أداة إنتاج إلى مصدر للقوة، وفي خيارات موريتانيا وإفريقيا أمام سباق الحوسبة العالمي.",
+    "descFr": "À l’heure du lancement restreint de GPT-Ada, ALHIDAA examine, chiffres et témoignages à l’appui, l’IA comme source de puissance et les choix de la Mauritanie et de l’Afrique face à la compétition mondiale pour le calcul.",
+    "full": "نواكشوط | تقرير تكنولوجيا من إنتاج مؤسسة الحِداء\n\nعندما تُطوّر آلةٌ البرمجيات التي تُشغّلها، لا يعود أثرها مقتصرًا على الوظائف التي تؤديها اليوم؛ فقد يمتد إلى سرعة تطوير الآلات التي ستأتي بعدها. هذه الإمكانية تضع سباق الذكاء الاصطناعي أمام سؤال يتجاوز الخبر التقني: من يقرر شروط الوصول إلى القدرات الأكثر تقدمًا، ومن يستطيع بناء بدائل مستقلة عنها؟\n\nفي 21 ديسمبر 2026، أعلنت OpenAI برنامج Voyager، الذي يتيح الوصول إلى قدرات حديثة من خلال شراكات منتقاة، وبدأته بنموذج GPT-Ada في معاينة محدودة. وعرضت الشركة نتائج من تصميم المعالجات وتحسين برمجيات الحوسبة، وأعلنت أن باحثين في الفيزياء وصفوا تقدمًا في مسألتين ضمن بحثين أوليين لم يكتمل بالضرورة تحكيمهما العلمي. وبين الإمكانات المعلنة وشروط الوصول إليها تبرز معضلة جديدة: قد يتسارع إنتاج المعرفة، فيما لا تتوزع القدرة على إنتاجها أو الاستفادة منها بالسرعة نفسها.\n\nيتتبع هذا التقرير مؤشرات القوة التقنية والاقتصادية، ويفحص فرضية تسارع الفجوة بين الدول والشركات، انطلاقًا من وثائق مباشرة ودراسات منشورة، مع التمييز بين الأداء المقاس والتوقعات. ولا يفترض أن التاريخ سيكرر نفسه أو أن احتكار الذكاء حتمي.",
+    "fullFr": "Nouakchott | Dossier technologique produit par la rédaction d’ALHIDAA\n\nLorsqu’une machine améliore les logiciels qui la font fonctionner, son effet ne se limite plus aux tâches qu’elle accomplit aujourd’hui ; il peut s’étendre à la vitesse de développement des systèmes suivants. Cette perspective pose une question qui dépasse l’actualité technologique : qui fixe les conditions d’accès aux capacités les plus avancées et qui peut bâtir des alternatives indépendantes ?\n\nLe 21 décembre 2026, OpenAI a lancé Voyager, un programme d’accès à de nouvelles capacités par des partenariats sélectionnés, avec un aperçu limité du modèle GPT-Ada. L’entreprise a présenté des résultats en conception de processeurs et optimisation des logiciels de calcul, et a annoncé que des physiciens décrivaient des progrès sur deux problèmes dans des prépublications dont l’évaluation par les pairs n’est pas nécessairement achevée. Entre capacités annoncées et conditions d’accès, un dilemme apparaît : la production de connaissances peut s’accélérer sans que la capacité de les produire ou d’en bénéficier se diffuse au même rythme.\n\nCe dossier examine les indicateurs de puissance technologique et économique et l’hypothèse d’un écart croissant entre États et entreprises. Il distingue les résultats mesurés des projections à partir de documents directs et de travaux publiés, sans supposer que l’histoire se répétera ni que la concentration de l’intelligence est inévitable.",
+    "detailFacts": [
+      {
+        "value": "285.9 مليار $",
+        "valueFr": "285,9 Md $",
+        "label": "استثمار أمريكي خاص في الذكاء الاصطناعي (2025)",
+        "labelFr": "Investissement privé américain en IA (2025)"
+      },
+      {
+        "value": "12.4 مليار $",
+        "valueFr": "12,4 Md $",
+        "label": "استثمار صيني خاص (2025؛ لا يشمل كامل التمويل العام)",
+        "labelFr": "Investissement privé chinois (2025 ; hors financement public complet)"
+      },
+      {
+        "value": "أكثر من 90%",
+        "valueFr": "Plus de 90 %",
+        "label": "النماذج الحدّية البارزة في 2025 التي أنتجها القطاع الصناعي",
+        "labelFr": "Modèles frontières notables de 2025 produits par l’industrie"
+      },
+      {
+        "value": "4.8 تريليونات $",
+        "valueFr": "4 800 Md $",
+        "label": "توقع الأونكتاد لحجم السوق العالمي في 2033",
+        "labelFr": "Projection du marché mondial en 2033 (CNUCED)"
+      }
+    ],
+    "detailSections": [
+      {
+        "heading": "1945 و2026: تشابه في السؤال لا في النتائج",
+        "headingFr": "1945 et 2026 : une même question, non un même destin",
+        "text": "انتهت الحرب العالمية الثانية بصعود الولايات المتحدة والاتحاد السوفياتي إلى مركز النظام الدولي وتراجع القدرة النسبية للقوتين الاستعماريتين البريطانية والفرنسية. ولم يكن ذلك نتيجة اختراع منفرد؛ فقد تضافرت فيه الموارد الصناعية والمالية، والتحالفات، والخسائر المادية، والقوة العسكرية. وما يجعل هذه المقارنة مفيدة اليوم هو أن امتلاك وسيلة جديدة لإنتاج القوة يمكن أن يغير موقع الدول والمؤسسات حتى لو لم تخسر مواجهة مباشرة. غير أن الذكاء الاصطناعي لا يعيد إنتاج ظروف 1945، ولا توجد أدلة تكفي للجزم بنشوء نظام ثنائي القطبية جديد. فالقدرات الحالية موزعة بين شركات ودول ومختبرات وسلاسل إمداد عابرة للحدود.",
+        "textFr": "À la fin de la Seconde Guerre mondiale, les États-Unis et l’Union soviétique occupent le centre du système international tandis que la puissance relative des empires britannique et français recule. Ce basculement ne résulte pas d’une invention isolée : ressources industrielles et financières, alliances, destructions et puissance militaire y contribuent. L’intérêt de l’analogie est qu’un nouveau moyen de produire de la puissance peut modifier la place des États sans défaite directe. Mais l’IA ne reproduit pas les conditions de 1945, et rien ne permet d’affirmer qu’un nouvel ordre bipolaire est inévitable. Les capacités actuelles sont réparties entre États, entreprises, laboratoires et chaînes d’approvisionnement transnationales."
+      },
+      {
+        "heading": "من إنتاج المحتوى إلى تسريع إنتاج الذكاء",
+        "headingFr": "De la production de contenus à l’accélération de l’intelligence",
+        "text": "لا يقتصر الجديد في GPT-Ada على الإجابة عن الأسئلة. ففي إعلان Voyager، عرضت OpenAI اختبارًا لتصميم معالج وفق بنية RISC-V، حقق فيه 90% من التصاميم عند أعلى إعداد للاستدلال الشروط الثلاثة المحددة للاختبار. وقدّرت الشركة أن متوسط أداء التصاميم الناجحة بلغ خمسة أضعاف أداء المعالج المرجعي، مقابل 2.1 ضعف لـGPT-6.3 Astra. كما أعلنت أن استخدام وكلاء GPT-Ada رفع معدل معالجة GPT-6.3 Astra في Codex بأكثر من 30% مع زمن استجابة مماثل. وهذه نتائج أعلنتها الشركة في اختبارات محددة، وليست قياسًا مستقلًا لأداء رقائق مصنّعة أو ضمانًا للسرعة نفسها في جميع الاستخدامات. ومع ذلك فإنها توضح الآلية التي تستحق الدراسة: برمجيات أكثر كفاءة تعني إمكان إنجاز عمل أكثر بالعتاد نفسه؛ وقد تُستخدم الوفورات في تدريب النماذج أو اختبارها.",
+        "textFr": "La nouveauté de GPT-Ada ne se résume pas aux réponses conversationnelles. Dans Voyager, OpenAI présente un test de conception de processeur RISC-V : avec le réglage de raisonnement maximal, 90 % des conceptions satisfont aux trois critères du test. Selon ses estimations, le débit moyen des conceptions réussies atteint cinq fois celui du cœur de référence, contre 2,1 fois pour GPT-6.3 Astra. Le recours à des agents GPT-Ada aurait aussi augmenté de plus de 30 % le débit de GPT-6.3 Astra dans Codex à latence comparable. Ces résultats sont communiqués par l’entreprise pour des tests précis : ils ne constituent ni une mesure indépendante sur des puces fabriquées ni une garantie de gains universels. Ils éclairent néanmoins un mécanisme : un logiciel plus efficace permet davantage de calcul avec le même matériel, et les économies peuvent servir à entraîner ou évaluer de nouveaux modèles."
+      },
+      {
+        "heading": "هل تتسع الفجوة تلقائيًا مع الزمن؟",
+        "headingFr": "L’écart se creuse-t-il mécaniquement avec le temps ?",
+        "text": "تتابع مؤسسة METR البحثية قدرة وكلاء الذكاء الاصطناعي على إنجاز مهام مستقلة بحسب الوقت الذي يحتاجه إنسان لأداء المهمة نفسها. وأفادت في تحديث منهجيتها في يناير 2026 باستمرار اتجاه النمو السريع في أفق المهام، مع تعديل التقديرات وإبراز حدود القياس. لكن طول المهمة في اختبار برمجي ليس عدد سنوات البحث العلمي التي يستطيع نظام اختصارها. ولو افترضنا جدلًا أن مختبرًا ينجز في ستة أشهر عملًا كان يتطلب ثلاث سنوات، فإن معامل تسريعه سيكون ستة أضعاف في ذلك المثال وحده. والنتيجة الفعلية تتوقف على جودة المخرجات، وكلفة التحقق، ومدة التجارب المادية، وتوافر الطاقة والرقائق والباحثين. وإذا انتشرت التقنيات سريعًا لدى المنافسين فقد تضيق الفجوة بدل أن تتسع. لذا لا نتعامل مع التقدم التراكمي كقانون يضمن احتكارًا دائمًا، بل كخطر يستحق القياس.",
+        "textFr": "L’organisme de recherche METR suit les capacités autonomes des agents d’IA en rapportant la difficulté des tâches au temps nécessaire à un humain pour les accomplir. Sa mise à jour méthodologique de janvier 2026 observe une croissance rapide de l’horizon de tâches, tout en affinant les estimations et leurs limites. La durée d’une tâche logicielle ne mesure toutefois pas les années de recherche qu’un système pourrait économiser. Supposons qu’un laboratoire accomplisse en six mois un travail exigeant auparavant trois ans : le facteur d’accélération serait de six dans ce seul exemple hypothétique. Le résultat réel dépend de la qualité des productions, du coût de leur validation, des expériences physiques, de l’énergie, des puces et des chercheurs disponibles. Si les gains se diffusent chez les concurrents, l’écart peut même se réduire. L’accélération cumulative constitue donc un risque à mesurer, non une loi garantissant un monopole perpétuel."
+      },
+      {
+        "heading": "أمريكا والصين: التفوق المالي لا يساوي تفوقًا مطلقًا",
+        "headingFr": "États-Unis et Chine : l’avance financière n’est pas absolue",
+        "text": "يضع مؤشر ستانفورد للذكاء الاصطناعي لعام 2026 الاستثمار الخاص الأمريكي في القطاع خلال 2025 عند 285.9 مليار دولار، مقابل 12.4 مليارًا للصين، أي نحو 23 ضعفًا. لكن هذه المقارنة لا تحصي كامل التمويل الحكومي الصيني، ولا تقيس وحدها جودة النماذج. وفي مارس 2026، سجل التقرير فارقًا قدره 2.7% بين النموذج الأمريكي المتصدر وأفضل نموذج صيني على مقياس الأداء الذي استخدمه؛ كما وثّق تبادل الصدارة في مراحل سابقة. وبالتوازي، تمثل الصين والولايات المتحدة معًا نحو ثلث المنشورات العلمية في الذكاء الاصطناعي و60% من براءات اختراعه وفق الأونكتاد. وتكشف هذه الأرقام اختلاف خرائط القوة: قد يتصدر بلد في رأس المال وتتصدر دولة أخرى في حجم المعرفة المنشورة. وليست نتائج مارس ترتيبًا لحظيًا للنماذج في ديسمبر، لكنها قرينة ضد تصور فجوة تقنية لا يمكن ردمها.",
+        "textFr": "L’AI Index 2026 de Stanford chiffre l’investissement privé américain dans l’IA à 285,9 milliards de dollars en 2025, contre 12,4 milliards en Chine, soit environ 23 fois plus. La comparaison ne recense cependant pas l’ensemble du financement public chinois et ne mesure pas, à elle seule, la qualité des modèles. En mars 2026, le rapport relevait un écart de 2,7 % entre le meilleur modèle américain et son concurrent chinois sur l’indicateur retenu, ainsi que des alternances antérieures en tête. Selon la CNUCED, les deux pays représentent ensemble environ un tiers des publications et 60 % des brevets d’IA. Les cartes de la puissance ne se recoupent donc pas toujours : avance du capital et volume scientifique sont des dimensions distinctes. Le chiffre de mars n’est pas un classement en temps réel en décembre ; il contredit néanmoins l’idée d’une distance technologique infranchissable."
+      },
+      {
+        "heading": "أوروبا: بين التبعية التقنية وبناء البدائل",
+        "headingFr": "Europe : entre dépendance technologique et construction d’alternatives",
+        "text": "يُظهر اعتماد كثير من مشاريع الذكاء الاصطناعي على معدات ومنصات خارجية أن السيادة ليست مجرد امتلاك نموذج محلي. لكن من غير الدقيق اختزال أوروبا في دور المستهلك. فالصفحة الرسمية للمفوضية الأوروبية تحصي 19 مصنعًا للذكاء الاصطناعي و13 نقطة ملحقة ترتبط بقدرات حوسبة فائقة يجري إنشاؤها ضمن EuroHPC. وأعلنت ميسترال الفرنسية في 17 ديسمبر 2026 نموذجين من عائلة Mistral 5 بأوزان متاحة ضمن ترخيصها، طُوِّرا بالتعاون مع NVIDIA وشركاء آخرين. والتعاون مع شركة أمريكية يكشف أيضًا أن استقلال البحث لا يزيل الاعتماد المتبادل في العتاد. أما القدرة على منافسة أفضل النماذج عالميًا فلا تثبتها بيانات الإطلاق وحدها. المعيار الأهم هو قدرة الجامعات والمقاولات الأوروبية على الوصول إلى الحوسبة وتطوير نظمها وتشغيلها بموجب شروط مستقرة.",
+        "textFr": "La dépendance de nombreuses initiatives aux équipements et plateformes extérieurs rappelle que disposer d’un modèle local ne suffit pas à la souveraineté. Réduire l’Europe au rôle de consommateur serait toutefois inexact. La Commission européenne recense 19 usines d’IA et 13 antennes liées à des capacités de supercalcul en cours de mise en place dans EuroHPC. Le 17 décembre 2026, Mistral AI a annoncé deux modèles de la famille Mistral 5, dont les poids sont proposés sous sa licence, développés avec NVIDIA et d’autres partenaires. Cette coopération américaine illustre aussi l’interdépendance matérielle derrière une capacité européenne de recherche. Les annonces de lancement ne suffisent pas à établir une supériorité mondiale. L’enjeu est de savoir si universités et entreprises européennes disposent d’accès durable au calcul pour développer et exploiter leurs propres systèmes."
+      },
+      {
+        "heading": "احتكار القدرة أم تنظيم المخاطر؟",
+        "headingFr": "Monopole des capacités ou maîtrise des risques ?",
+        "text": "تقول وثيقة السلامة الخاصة بـGPT-Ada إن المعاينة الأولية تتم بدعوة لمؤسسات اجتازت شروط الأهلية وتخضع لقيود إضافية. وتربط OpenAI هذا التدرج بمخاطر إساءة الاستخدام وسلامة النشر؛ وتعلن أنها تنوي نقل بعض القدرات تباعًا إلى نماذج أوسع إتاحة. هذا التبرير لا يعفي الشركات من مساءلة قواعد الاختيار ولا يعني أن الغرض من التقييد هو احتكار سياسي دائم. وتشير بيانات ستانفورد إلى أن القطاع الصناعي أنتج أكثر من 90% من النماذج الحدّية البارزة خلال 2025. هذا قياس لجهة التطوير، لا لنسبة السوق أو ملكية كل البنية التحتية. والسؤال التنظيمي هو كيف تُصمم ضوابط أمان متناسبة مع المخاطر، من دون إعطاء عدد قليل من المزودين سلطة غير خاضعة للرقابة على أسعار الوصول وشروطه؟",
+        "textFr": "La fiche de sécurité de GPT-Ada précise que l’aperçu initial est réservé, sur invitation, aux organisations répondant à des conditions d’éligibilité et à des contraintes supplémentaires. OpenAI justifie cette progressivité par les risques de détournement et la sûreté du déploiement ; elle envisage de rendre certaines capacités accessibles dans des modèles plus largement disponibles. Ce motif n’exonère pas les entreprises de rendre compte de leurs critères de sélection, mais ne prouve pas davantage une volonté de monopole politique permanent. Stanford indique que l’industrie a produit plus de 90 % des modèles frontières notables en 2025. Il s’agit d’un indicateur du lieu de développement, non d’une part de marché ni de la propriété des infrastructures. La question réglementaire est celle de garde-fous proportionnés aux risques, sans conférer à quelques fournisseurs un pouvoir incontrôlé sur les prix et conditions d’accès."
+      },
+      {
+        "heading": "الازدهار والتبعية: شهادات من جانبي التحول",
+        "headingFr": "Prospérité et dépendance : regards documentés",
+        "text": "تقدر الأونكتاد حجم سوق الذكاء الاصطناعي بـ189 مليار دولار في 2023، وتتوقع أن يصل إلى 4.8 تريليونات في 2033. والتوقع مشروط بمسار السوق، ولا يعني أن كل فرد سيحصل على حصة متساوية من المكاسب. وتؤكد أمينتها العامة ريبيكا غرينسبان، في تقديم تقرير التكنولوجيا والابتكار لعام 2025، أن النمو الناجم عن الابتكار لا يكفي لضمان عدالة توزيع الدخل. وفي الاتجاه المقابل، يصف أكسولتان عليمكولوف، المسؤول عن المنتج لدى Higgsfield، في شهادة نشرتها OpenAI في 21 ديسمبر، كيف يتيح النموذج تنفيذ تصورات سينمائية كان تحقيقها يتطلب اختصاصات متعددة. شهادته صادرة عن شريك للشركة، وليست تقييمًا محايدًا؛ وهي توضح فرصة توسيع إنتاجية الأفراد، فيما تبرز شهادة الأونكتاد مسألة توزيع العائد. وقد يجتمع الانتفاع بالأدوات مع ضعف القدرة على تقرير شروط استخدامها، وهما أمران مختلفان. هذه التصريحات منشورة في مصادرها الأصلية وليست مقابلات أجرتها الحِداء.",
+        "textFr": "La CNUCED estime le marché de l’IA à 189 milliards de dollars en 2023 et projette 4 800 milliards en 2033. Cette projection dépend de l’évolution du marché ; elle ne suppose pas un partage égal des gains. Rebeca Grynspan, secrétaire générale de la CNUCED, rappelle dans la présentation du rapport 2025 sur la technologie et l’innovation que la croissance tirée par le progrès ne suffit pas à garantir une répartition équitable des revenus. De son côté, Axultan Alimkulov, responsable produit chez Higgsfield, explique dans un témoignage publié par OpenAI le 21 décembre que le modèle ouvre des possibilités cinématographiques qui exigeaient auparavant plusieurs spécialités. Ce partenaire commercial ne fournit pas une évaluation neutre ; son témoignage illustre une opportunité de productivité, tandis que celui de la CNUCED pose le problème du partage des gains. On peut bénéficier d’outils sans maîtriser les conditions d’accès à ces outils. Ces propos sont issus de leurs publications originales, et non d’entretiens réalisés par ALHIDAA."
+      },
+      {
+        "heading": "موريتانيا وإفريقيا: السيادة تبدأ من الأساسيات",
+        "headingFr": "Mauritanie et Afrique : la souveraineté commence par les fondations",
+        "text": "اعتمد المجلس التنفيذي للاتحاد الإفريقي في يوليو 2024 استراتيجية قارية للذكاء الاصطناعي، تقوم على التعاون ومسار تنموي مسؤول وشامل. ويحدد البنك الدولي أربعة مرتكزات للجاهزية: الاتصال والحوسبة والبيانات والتطبيقات الملائمة للسياق والمهارات، باعتبار البيانات والتطبيقات مرتكزًا واحدًا. وفي تقييم الاقتصاد الرقمي الموريتاني المنشور في 2025، أشار البنك إلى نمو انتشار الإنترنت من 2% في 2012 إلى 80% في 2024 وفق تقديره، مع هشاشة مرتبطة بالاعتماد الكبير على كابل بحري واحد وقت التقييم، وغياب نقاط تبادل الإنترنت آنذاك. ولا ينبغي اعتبار هذا وصفًا آنيًا للبنية في ديسمبر 2026. وفي قراءة الحِداء، تبدأ الأولويات بتأمين اتصال وكهرباء موثوقين، وإتاحة البيانات العامة غير الحساسة بضوابط، وتطوير موارد لغوية بالعربية والحسانية واللغات الوطنية، وتكوين الباحثين وتمكين الجامعات والمقاولات من الحوسبة المشتركة. ليس المطلوب من موريتانيا أن تنافس وحدها في تدريب أكبر نموذج في العالم؛ بل أن تستطيع اختيار التقنية وتكييفها ومراجعتها واستبدال مزودها عند الحاجة.",
+        "textFr": "En juillet 2024, le Conseil exécutif de l’Union africaine a adopté une stratégie continentale de l’IA fondée sur la coopération et un développement responsable et inclusif. La Banque mondiale retient quatre fondations de la préparation à l’IA : connectivité, calcul, contexte (données et applications) et compétences. Dans son évaluation de l’économie numérique mauritanienne publiée en 2025, elle estime que la pénétration d’Internet est passée de 2 % en 2012 à 80 % en 2024, tout en relevant une vulnérabilité liée à la forte dépendance à un seul câble sous-marin à la date du diagnostic et à l’absence alors de points d’échange Internet. Ce n’est pas une photographie actualisée de décembre 2026. Pour ALHIDAA, les priorités commencent par une connectivité et une alimentation fiables, des données publiques non sensibles ouvertes sous garanties, des ressources linguistiques en arabe, hassaniya et langues nationales, ainsi que la formation et l’accès partagé au calcul pour universités et entreprises. La Mauritanie n’a pas besoin d’entraîner seule le plus grand modèle du monde ; elle doit pouvoir choisir, adapter, auditer et remplacer ses fournisseurs."
+      },
+      {
+        "heading": "ثلاثة مسارات ممكنة للسنوات المقبلة",
+        "headingFr": "Trois trajectoires possibles pour les prochaines années",
+        "text": "قد يتجه العالم نحو تركّز أشد إذا بقي الوصول إلى أكثر القدرات تقدمًا محصورًا، وتحولت وفورات التطوير إلى تفوق تراكمي. وقد يتجه إلى منافسة متعددة المراكز إذا استمرت النماذج المفتوحة وتحسنت كفاءة التشغيل وتوسعت الحوسبة العامة والإقليمية. وثمة مسار ثالث هو التعايش بين النمطين: قدرات علمية متخصصة لا تزال شديدة التركّز، وأدوات يومية عالية الجودة تتاح على نطاق واسع. ولتمييز السيناريوهات لا يكفي متابعة ترتيب النماذج: ينبغي مراقبة تكلفة إنجاز مهمة مع التحقق مستقلًا، وانتشار مراكز الحوسبة، وإمكان نقل البيانات والعمل بين المنصات، وعدد المؤسسات التي تطور أنظمة أو تقيّمها دون الاعتماد الكامل على مزود واحد. الخلاصة أن امتلاك الذكاء يتيح نفوذًا، لكنه لا يضمن وحده حكم المستقبل. ما سيحدد حدود هذا النفوذ هو التفاعل بين العلم والأسواق والسياسات العامة وقدرة المجتمعات على بناء بدائل.",
+        "textFr": "Le monde pourrait connaître une concentration accrue si les capacités les plus avancées restent réservées et si les gains de développement se transforment en avance cumulative. Une concurrence multipolaire est aussi possible si les modèles ouverts se diffusent, si les coûts d’exploitation baissent et si le calcul public et régional se développe. Un troisième scénario combine les deux : capacités scientifiques spécialisées très concentrées et outils quotidiens de qualité largement accessibles. Pour distinguer ces trajectoires, un classement de modèles ne suffit pas. Il faut suivre le coût d’une tâche validée indépendamment, la répartition des infrastructures, la portabilité des données et du travail, ainsi que le nombre d’organisations capables de développer ou d’évaluer leurs systèmes sans dépendance intégrale à un fournisseur. Posséder des capacités d’intelligence confère une influence, sans assurer à lui seul la maîtrise de l’avenir. Science, marchés, politiques publiques et capacité des sociétés à bâtir des alternatives en détermineront les limites."
+      }
+    ],
+    "detailSources": [
+      {
+        "label": "OpenAI — إعلان Voyager ونتائج GPT-Ada، 21 ديسمبر 2026",
+        "labelFr": "OpenAI — Annonce de Voyager et résultats GPT-Ada, 21 décembre 2026",
+        "url": "https://openai.com/index/voyager/"
+      },
+      {
+        "label": "OpenAI — بطاقة السلامة وشروط الإتاحة لـGPT-Ada",
+        "labelFr": "OpenAI — Fiche de sécurité et accès à GPT-Ada",
+        "url": "https://deploymentsafety.openai.com/gpt-ada"
+      },
+      {
+        "label": "OpenAI — إعلان النتائج البحثية الأولية في الفيزياء، 21 ديسمبر",
+        "labelFr": "OpenAI — Annonce de résultats préliminaires en physique, 21 décembre",
+        "url": "https://openai.com/news/science/"
+      },
+      {
+        "label": "ستانفورد — مؤشر الذكاء الاصطناعي 2026، الأداء والاستثمار",
+        "labelFr": "Stanford HAI — AI Index 2026, performances et investissements",
+        "url": "https://hai.stanford.edu/ai-index/2026-ai-index-report"
+      },
+      {
+        "label": "METR — تحديث منهجية قياس أفق المهام، 29 يناير 2026",
+        "labelFr": "METR — Mise à jour de la mesure de l’horizon des tâches, 29 janvier 2026",
+        "url": "https://metr.org/blog/2026-01-29-time-horizon-1-1/"
+      },
+      {
+        "label": "المفوضية الأوروبية — مصانع الذكاء الاصطناعي",
+        "labelFr": "Commission européenne — Usines d’IA",
+        "url": "https://digital-strategy.ec.europa.eu/en/policies/ai-factories"
+      },
+      {
+        "label": "ميسترال — إعلان Mistral 5، 17 ديسمبر 2026",
+        "labelFr": "Mistral — Annonce de Mistral 5, 17 décembre 2026",
+        "url": "https://mistral.ai/news/mistral-5/"
+      },
+      {
+        "label": "الأونكتاد — تقرير التكنولوجيا والابتكار 2025 وشهادة ريبيكا غرينسبان",
+        "labelFr": "CNUCED — Rapport 2025 sur la technologie et l’innovation et déclaration de Rebeca Grynspan",
+        "url": "https://unctad.org/publication/technology-and-innovation-report-2025"
+      },
+      {
+        "label": "الاتحاد الإفريقي — الاستراتيجية القارية للذكاء الاصطناعي",
+        "labelFr": "Union africaine — Stratégie continentale de l’IA",
+        "url": "https://au.int/en/documents/20240809/continental-artificial-intelligence-strategy"
+      },
+      {
+        "label": "البنك الدولي — تقرير التقدم والاتجاهات الرقمية 2025",
+        "labelFr": "Banque mondiale — Rapport 2025 sur les progrès et tendances numériques",
+        "url": "https://documents.worldbank.org/en/publication/documents-reports/documentdetail/099112525160593874"
+      },
+      {
+        "label": "البنك الدولي — تقييم الاقتصاد الرقمي الموريتاني، فبراير 2025",
+        "labelFr": "Banque mondiale — Évaluation de l’économie numérique mauritanienne, février 2025",
+        "url": "https://documents1.worldbank.org/curated/en/099062725084035551/pdf/P502279-04508ee8-cc50-4689-a658-d9aa34c3dd1a.pdf#page=12"
+      }
+    ],
+    "detailMethod": "منهجية الحِداء: إعداد وتحليل أصليان مستلهمان من النقاش حول توزيع القوة بعد إطلاق GPT-Ada، بالرجوع إلى 11 وثيقة ومصدرًا مباشرًا. المقارنات الاستثمارية تخص 2025 والرقم الخاص بالأداء الأمريكي والصيني يخص مارس 2026؛ لا يساوي أيّ منهما ترتيبًا لحظيًا. نتائج GPT-Ada المعلنة ذاتيًا من الشركة تُنسب إليها، والبحثان في الفيزياء أوليان. لا توجد مقابلات حصرية أو تنبؤات مؤكدة، والمثال الحسابي افتراضي. حُرر بالعربية والفرنسية مع مساعدة الذكاء الاصطناعي. الصورة أرشيفية توضيحية وليست لمركز بيانات OpenAI.",
+    "detailMethodFr": "Méthode d’ALHIDAA : rédaction et analyse originales inspirées du débat sur la répartition de la puissance après le lancement de GPT-Ada, à partir de 11 documents et sources directes. Les investissements portent sur 2025 et l’écart de performance sur mars 2026 ; aucun ne constitue un classement en temps réel. Les résultats de GPT-Ada sont attribués à OpenAI ; les études de physique sont préliminaires. Aucun entretien exclusif ni prédiction certaine ; l’exemple numérique est hypothétique. Rédaction en arabe et en français avec assistance de l’IA. Photo d’archives illustrative, ne représentant pas un centre de données OpenAI.",
+    "source": "إعداد الحِداء · OpenAI · ستانفورد · METR · الأونكتاد · المفوضية الأوروبية · الاتحاد الإفريقي · البنك الدولي",
+    "sourceFr": "Rédaction ALHIDAA · OpenAI · Stanford · METR · CNUCED · Commission européenne · Union africaine · Banque mondiale",
+    "sourceUrl": "https://hai.stanford.edu/ai-index/2026-ai-index-report",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Datacenter_Server_Racks_%2822370909788%29.jpg/1280px-Datacenter_Server_Racks_%2822370909788%29.jpg",
+    "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Datacenter_Server_Racks_(22370909788).jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "credit": "خوادم مركز بيانات، صورة أرشيفية توضيحية (2015) · Carl Lender / Wikimedia Commons · CC BY 2.0",
+    "creditFr": "Serveurs d’un centre de données, photo d’archives illustrative (2015) · Carl Lender / Wikimedia Commons · CC BY 2.0",
+    "publishedAt": "2026-12-22T10:24:30.169Z",
+    "dateISO": "2026-12-22",
+    "date": "22 ديسمبر 2026"
   }
 ];
