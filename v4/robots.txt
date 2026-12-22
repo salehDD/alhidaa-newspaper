@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://alhidaa-v4.pages.dev/sitemap.xml
