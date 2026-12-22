@@ -147,13 +147,13 @@ test("V4 service worker prefers network, uses exact offline URLs, and ignores ot
   const ctx=vm.createContext({
     URL,Request,Response,
     self:{registration:{scope},addEventListener(type,fn){handlers[type]=fn},async skipWaiting(){skipped=true},clients:{async claim(){claimed=true}}},
-    caches:{async open(){return cache},async keys(){return ["alhidaa-v4-glass-11","alhidaa-v4-glass-12","alhidaa-v4-glass-13","alhidaa-v4-glass-14","alhidaa-v4-glass-15","alhidaa-v4-glass-16","alhidaa-v3-glass","other"]},async delete(name){deleted.push(name)}},
+    caches:{async open(){return cache},async keys(){return ["alhidaa-v4-glass-11","alhidaa-v4-glass-12","alhidaa-v4-glass-13","alhidaa-v4-glass-14","alhidaa-v4-glass-15","alhidaa-v4-glass-16","alhidaa-v4-glass-17","alhidaa-v3-glass","other"]},async delete(name){deleted.push(name)}},
     async fetch(req,opts){networkOptions=opts;if(mode==="offline")throw Error("offline");if(mode==="404")return new Response("not found",{status:404});return new Response("fresh "+key(req))}
   });
   vm.runInContext(read("v4/sw.js"),ctx);
   let work;
   handlers.install({waitUntil(p){work=p}});await work;assert(skipped);
-  handlers.activate({waitUntil(p){work=p}});await work;assert(claimed);assert.deepEqual(deleted,["alhidaa-v4-glass-11","alhidaa-v4-glass-12","alhidaa-v4-glass-13","alhidaa-v4-glass-14","alhidaa-v4-glass-15"]);
+  handlers.activate({waitUntil(p){work=p}});await work;assert(claimed);assert.deepEqual(deleted,["alhidaa-v4-glass-11","alhidaa-v4-glass-12","alhidaa-v4-glass-13","alhidaa-v4-glass-14","alhidaa-v4-glass-15","alhidaa-v4-glass-16"]);
   const url=scope+"space-nav.js?v=20261221-2";
   own.set(url,new Response("stale"));
   const request=path=>new Request(path);
