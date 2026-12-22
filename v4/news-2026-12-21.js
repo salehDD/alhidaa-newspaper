@@ -1396,11 +1396,10 @@ const alhidaaDec21Cards = [
     "source": "وزارة الخارجية الروسية · بيان رسمي",
     "sourceFr": "Ministère russe des Affaires étrangères · Communiqué officiel",
     "sourceUrl": "https://t.me/mfarussia/34165",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/a/a3/%D9%85%D8%AD%D9%85%D8%AF_%D8%B3%D8%A7%D9%84%D9%85_%D9%88%D9%84%D8%AF_%D9%85%D8%B1%D8%B2%D9%88%D9%83_(2021).5.jpg",
-    "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:%D9%85%D8%AD%D9%85%D8%AF_%D8%B3%D8%A7%D9%84%D9%85_%D9%88%D9%84%D8%AF_%D9%85%D8%B1%D8%B2%D9%88%D9%83_(2021).5.jpg",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-    "credit": "محمد سالم ولد مرزوك، سبتمبر 2021 (صورة أرشيفية لا توثق لقاء موسكو) · مدار / Wikimedia Commons · CC BY-SA 3.0",
-    "creditFr": "Mohamed Salem Ould Merzoug, septembre 2021 (archive, hors de la rencontre de Moscou) · Madar / Wikimedia Commons · CC BY-SA 3.0",
+    "image": "https://i.oneme.ru/i?r=BTFjO43w8Yr1OSJ4tcurq5HiigHywqpkg45vhfmzylK4jvy4ePJqkr65xxKnGpLOYvo",
+    "imageCreditUrl": "https://max.ru/MID_Russia/AaKdE7q7Joo",
+    "credit": "محمد سالم ولد مرزوك وسيرغي لافروف خلال جلسة المباحثات في موسكو، 22 ديسمبر 2026 · وزارة الخارجية الروسية (صورة رسمية)",
+    "creditFr": "Mohamed Salem Ould Merzoug et Sergueï Lavrov lors des entretiens à Moscou, le 22 décembre 2026 · Ministère russe des Affaires étrangères (photo officielle)",
     "publishedAt": "2026-12-22T17:40:54.208Z"
   },
   {
