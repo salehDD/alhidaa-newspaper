@@ -8,6 +8,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Noto+Naskh+Arabic:wght@500;600;700&family=Manrope:wght@400;600;700;800&display=swap" rel="stylesheet">
 <title>الحِداء | صحيفة رقمية مستقلة</title>
+<link rel="canonical" href="https://salehdd.github.io/alhidaa-newspaper/v4/index.html">
 <style>
 :root{color-scheme:dark;--bg:#080916;--fg:#f6f4ff;--muted:#b4b2d0;--line:#ffffff30;--violet:#9a8fff;--shadow:0 28px 90px #0009}
 *{box-sizing:border-box}body{margin:0;min-height:100vh;color:var(--fg);font-family:"IBM Plex Sans Arabic",sans-serif;background:radial-gradient(ellipse at 50% 30%,#292653 0,#12142d 42%,#080916 82%);transition:background .3s,color .3s}body.day{color:#1a1a37;background:radial-gradient(ellipse at 50% 25%,#fff,#e2e4ff 60%,#c4c9ef)}button,a{font:inherit}a{color:inherit}.wrap{width:min(1240px,calc(100% - 34px));margin:auto}.glass{background:linear-gradient(135deg,#ffffff20,#ffffff08 52%,#8f86ff12);border:1px solid var(--line);box-shadow:var(--shadow),inset 0 1px 0 #ffffff55;backdrop-filter:blur(28px) saturate(170%);-webkit-backdrop-filter:blur(28px) saturate(170%)}body.day .glass{background:linear-gradient(135deg,#ffffffc9,#ffffff75,#c9c6ff55);border-color:#7778a944;box-shadow:0 22px 60px #454b891f,inset 0 1px 0 #fff}
@@ -528,7 +529,7 @@ body.day .lead-footer{color:#36365f}
 <section class="story glass" id="news"><div class="detail-stack"><small id="detailCategory" data-ar="تفاصيل الخبر" data-fr="Détails de l’actualité">تفاصيل الخبر</small><h3 id="detailTitle" class="headline-marker"></h3><time class="detail-date" id="detailDate"></time><p id="detailText"></p><p id="detailMore" class="detail-full"></p><a class="source" id="readSource" href="#" target="_blank" rel="noopener"><span data-ar="المصدر" data-fr="Source">المصدر</span> <span class="glass-arrow" aria-hidden="true">↗</span></a><p class="meta" id="detailCredit"></p><div class="story-rating" id="storyRating"><span data-ar="قيّم هذا الخبر" data-fr="Évaluez cet article">قيّم هذا الخبر</span><div class="rating-stars" role="group" aria-label="تقييم من نجمة إلى خمس نجوم" data-ar-label="تقييم من نجمة إلى خمس نجوم" data-fr-label="Évaluation de une à cinq étoiles"><button type="button" data-star="1" aria-label="نجمة واحدة" data-ar-label="نجمة واحدة" data-fr-label="Une étoile">★</button><button type="button" data-star="2" aria-label="نجمتان" data-ar-label="نجمتان" data-fr-label="Deux étoiles">★</button><button type="button" data-star="3" aria-label="ثلاث نجوم" data-ar-label="ثلاث نجوم" data-fr-label="Trois étoiles">★</button><button type="button" data-star="4" aria-label="أربع نجوم" data-ar-label="أربع نجوم" data-fr-label="Quatre étoiles">★</button><button type="button" data-star="5" aria-label="خمس نجوم" data-ar-label="خمس نجوم" data-fr-label="Cinq étoiles">★</button></div><small id="ratingNote" data-ar="صوّت من نجمة إلى خمس نجوم" data-fr="Choisissez une note de 1 à 5 étoiles">صوّت من نجمة إلى خمس نجوم</small></div><button class="read" id="openFullArticle" type="button"><span data-ar="قراءة التفاصيل كاملة" data-fr="Lire l’article complet">قراءة التفاصيل كاملة</span></button></div></section>
 <section class="hub glass" id="hub"><div class="hub-head"><span data-ar="مساحة الحِداء" data-fr="Espace Alhidaa">مساحة الحِداء</span><small data-ar="كل أدوات الصحيفة في مكان واحد" data-fr="Tous les outils du journal, au même endroit">كل أدوات الصحيفة في مكان واحد</small></div><div class="weekly-block"><div class="weekly-title"><span data-ar="اختيارات اليوم" data-fr="Sélection du jour">اختيارات اليوم</span><small data-ar="اختيارات تحريرية تتجدد مع الأخبار" data-fr="Sélection éditoriale actualisée avec l’actualité">اختيارات تحريرية تتجدد مع الأخبار</small></div><div class="weekly-grid"><button class="weekly-card" id="weeklyPhoto"><span class="weekly-label" data-ar="الصورة الصحفية اليومية" data-fr="Photo de presse du jour">الصورة الصحفية اليومية</span><img id="weeklyPhotoImg" alt="الصورة الصحفية اليومية" loading="lazy" decoding="async"><strong id="weeklyPhotoTitle"></strong><span class="photo-why-title" data-ar="لماذا؟" data-fr="Pourquoi ?">لماذا؟</span><p class="photo-why" id="weeklyPhotoWhy"></p><small id="weeklyPhotoCredit" class="photo-credit"></small></button><button class="weekly-card" id="weeklyArticle"><span class="weekly-label" data-ar="أفضل مقال هذا الأسبوع" data-fr="Meilleur article de la semaine">أفضل مقال هذا الأسبوع</span><img id="weeklyArticleImg" alt="أفضل مقال هذا الأسبوع"><strong id="weeklyArticleTitle"></strong></button><button class="weekly-card" id="weeklyMost"><span class="weekly-label" data-ar="الأكثر زيارة هذا الأسبوع" data-fr="Le plus consulté cette semaine">الأكثر زيارة هذا الأسبوع</span><img id="weeklyMostImg" alt="الأكثر زيارة هذا الأسبوع"><strong id="weeklyMostTitle"></strong><small id="weeklyMostCount"></small></button></div><p class="weekly-note" data-ar="تُحدَّد الصورة اليومية بقرار تحريري وفق أهمية الحدث وقيمته البصرية وتأثيره وانتشاره وموثوقية الصورة. ويتغير باقي المحتوى تبعًا للأخبار المنشورة." data-fr="La photo du jour est choisie par la rédaction selon l’importance de l’événement, sa portée visuelle, son impact, sa diffusion et la fiabilité de l’image. Les autres contenus évoluent avec l’actualité publiée.">تُحدَّد الصورة اليومية بقرار تحريري وفق أهمية الحدث وقيمته البصرية وتأثيره وانتشاره وموثوقية الصورة. ويتغير باقي المحتوى تبعًا للأخبار المنشورة.</p></div><div class="hub-grid"><button class="hub-tile" data-panel="research"><b>⌕</b><strong data-ar="البحث العلمي الموريتاني" data-fr="Recherche scientifique mauritanienne">البحث العلمي الموريتاني</strong><small data-ar="دراسات وأبحاث أكاديمية" data-fr="Études et travaux académiques">دراسات وأبحاث أكاديمية</small></button><button class="hub-tile" data-panel="articles"><b class="hub-icon article-icon" aria-hidden="true"><svg viewBox="0 0 48 48"><path d="M12 7.5h18l7 7V40H12z"/><path d="M30 7.5V15h7M18 22h13M18 28h13M18 34h9"/></svg></b><strong data-ar="المقالات" data-fr="Articles">المقالات</strong><small data-ar="قراءات وتقارير معمقة" data-fr="Analyses et reportages">قراءات وتقارير معمقة</small></button><button class="hub-tile" data-panel="podcast"><b class="hub-icon podcast-icon" aria-hidden="true"><svg viewBox="0 0 48 48"><rect x="18" y="6" width="12" height="24" rx="6"/><path d="M11 23v2a13 13 0 0 0 26 0v-2M24 38v5M17 43h14"/></svg></b><strong data-ar="البودكاست" data-fr="Podcasts">البودكاست</strong><small data-ar="استمع إلى الحِداء" data-fr="Écoutez Alhidaa">استمع إلى الحِداء</small></button><button class="hub-tile" data-panel="audio"><b class="mic-icon" aria-hidden="true">🎙</b><strong data-ar="الأخبار بصوت AI" data-fr="Actualités en voix IA">الأخبار بصوت AI</strong><small data-ar="استمع إلى الخبر المختار" data-fr="Écoutez l’actualité sélectionnée">استمع إلى الخبر المختار</small></button><button class="hub-tile" data-panel="settings"><b>⚙</b><strong data-ar="الضبط والإعدادات" data-fr="Réglages">الضبط والإعدادات</strong><small data-ar="اللغة والمظهر والتفضيلات" data-fr="Langue, apparence et préférences">اللغة والمظهر والتفضيلات</small></button></div><div class="hub-panel" id="hubPanel" hidden></div><div class="version-line"><span>ALHIDAA DIGITAL</span><span>VERSION 1.2.0 · 18.12.2026</span></div></section><section class="archive-section glass" id="newsArchive" aria-labelledby="archiveTitle"><div class="archive-heading"><div><span class="archive-kicker">ALHIDAA · ARCHIVE</span><h2 id="archiveTitle" data-ar="أرشيف الأخبار" data-fr="Archives des actualités">أرشيف الأخبار</h2><p data-ar="الأخبار التي تجاوزت آخر عشرة أخبار في الواجهة تبقى محفوظة هنا." data-fr="Les articles antérieurs aux dix dernières actualités restent conservés ici.">الأخبار التي تجاوزت آخر عشرة أخبار في الواجهة تبقى محفوظة هنا.</p></div><span class="archive-total" id="archiveCount"></span></div><div class="archive-list" id="archiveList"></div></section><footer class="foot"><span>© 2026 ALHIDAA</span><span data-ar="صحيفة رقمية مستقلة · نموذج أولي قابل للتطوير" data-fr="Média indépendant · Prototype évolutif">صحيفة رقمية مستقلة · نموذج أولي قابل للتطوير</span></footer>
 </main>
-<script>
+<script id="alhidaa-page-code">
 
 /* Respect saved theme; light is the first-visit default. */
 try{const savedTheme=localStorage.getItem("alhidaa_theme");if(savedTheme==="night")document.body.classList.remove("day");else document.body.classList.add("day")}catch(e){document.body.classList.add("day")}
@@ -782,6 +783,74 @@ document.getElementById("speakDigest").onclick=()=>{const items=allStories.map((
 document.getElementById("stopNews").onclick=()=>{synth.cancel();document.getElementById("voiceStatus").textContent=lang==="ar"?"تم إيقاف القراءة.":"Lecture arrêtée."};
 }
 }hubPanel.scrollIntoView({behavior:"smooth",block:"nearest"})}));
-if("serviceWorker" in navigator && location.protocol.startsWith("http"))window.addEventListener("load",()=>navigator.serviceWorker.register("./sw.js").catch(()=>{}));
 renderLead();render();renderArchive();window.scrollTo(0,0);requestAnimationFrame(()=>{window.scrollTo(0,0);requestAnimationFrame(()=>{window.scrollTo(0,0);document.body.classList.add("is-ready")})});window.addEventListener("scroll",()=>document.body.classList.toggle("scrolled",window.scrollY>24),{passive:true});stage.addEventListener("pointermove",e=>{const r=e.target.closest(".card");if(!r)return;const b=r.getBoundingClientRect();r.style.setProperty("--light-x",((e.clientX-b.left)/b.width*100)+"%");r.style.setProperty("--light-y",((e.clientY-b.top)/b.height*100)+"%")},{passive:true});
+</script>
+<script data-alhidaa-freshness>
+// Live publication guard: no manually maintained release number.
+(function(){
+  "use strict";
+  if (!/^https?:$/.test(location.protocol)) return;
+  const param="_alhidaa_fresh", minInterval=60000;
+  const codeId="alhidaa-page-code";
+  function signature(doc){
+    const main=doc.getElementById(codeId);
+    if(!main) return null;
+    return JSON.stringify([main.textContent, ...Array.from(doc.querySelectorAll("style,link[rel=stylesheet],script[data-alhidaa-freshness]")).map(n=>n.tagName==="LINK"?n.getAttribute("href"):n.textContent)]);
+  }
+  const baseline=signature(document);
+  const home=!!document.getElementById("weeklyPhoto");
+  let checking=false, navigating=false, lastCheck=0, reg=null;
+  // Keep the public URL clean, retaining meaningful article/language/hash parameters.
+  try{
+    const clean=new URL(location.href);
+    if(clean.searchParams.has(param)){clean.searchParams.delete(param);history.replaceState(history.state,"",clean.href);}
+  }catch(e){}
+  function freshUrl(){
+    const u=new URL(location.href);
+    u.searchParams.set(param,Date.now().toString(36)+"-"+Math.random().toString(36).slice(2,8));
+    return u;
+  }
+  function busy(){
+    return !!((window.speechSynthesis && window.speechSynthesis.speaking) ||
+      Array.from(document.querySelectorAll("audio,video")).some(m=>!m.paused&&!m.ended) ||
+      document.querySelector("input:focus,textarea:focus,[contenteditable=true]:focus"));
+  }
+  async function check(force){
+    if(checking||navigating||!baseline||document.visibilityState==="hidden"||navigator.onLine===false||busy()) return;
+    if(!force && Date.now()-lastCheck<minInterval) return;
+    checking=true;lastCheck=Date.now();
+    let timer;
+    try{
+      const controller=typeof AbortController==="function"?new AbortController():null;
+      if(controller)timer=setTimeout(()=>controller.abort(),10000);
+      const u=freshUrl();
+      const response=await fetch(u.href,{cache:"no-store",credentials:"same-origin",headers:{Accept:"text/html"},...(controller?{signal:controller.signal}:{})});
+      if(!response.ok || !/text\/html|application\/xhtml\+xml/i.test(response.headers.get("Content-Type")||"")) return;
+      const parsed=new DOMParser().parseFromString(await response.text(),"text/html");
+      const remote=signature(parsed);
+      if(remote && remote!==baseline && !busy() && document.visibilityState!=="hidden"){
+        navigating=true;
+        location.replace(u.href);
+      }
+    }catch(e){ /* A temporary connection failure never triggers a reload loop. */ }
+    finally{if(timer)clearTimeout(timer);checking=false;}
+  }
+  async function ensureWorker(){
+    if(!("serviceWorker" in navigator))return;
+    try{
+      reg=await navigator.serviceWorker.register("./sw.js",{scope:"./",updateViaCache:"none"});
+      await reg.update();
+    }catch(e){ /* Freshness check also works without service workers. */ }
+  }
+  if("serviceWorker" in navigator){
+    navigator.serviceWorker.addEventListener("controllerchange",()=>check(true));
+    ensureWorker();
+  }
+  // Probe on entry; refresh BFCache restores and when the reader returns.
+  setTimeout(()=>check(true),800);
+  window.addEventListener("pageshow",event=>{if(event.persisted){if(reg)reg.update().catch(()=>{});check(true);}});
+  document.addEventListener("visibilitychange",()=>{if(document.visibilityState==="visible"){if(reg)reg.update().catch(()=>{});check(true);}});
+  window.addEventListener("online",()=>check(true));
+  if(home)setInterval(()=>check(false),minInterval);
+})();
 </script></body></html>
