@@ -629,7 +629,7 @@ body.reduce-motion .bulletin-player,body.reduce-motion .bulletin-player .bulleti
 @supports not ((backdrop-filter:blur(4px)) or (-webkit-backdrop-filter:blur(4px))){.bulletin-player{background:#2b3159}body.day .bulletin-player{background:#edf0ff}}
 
 </style><link rel="stylesheet" href="./content-share.css?v=20261222-1"></head>
-<body class="day"><main class="wrap">
+<body class="day"><script src="./theme.js?v=20261222-1"></script><main class="wrap">
 <div class="top"><span id="date" data-ar="صحافة واضحة · معرفة أعمق" data-fr="Une information claire · Une lecture approfondie">صحافة واضحة · معرفة أعمق</span><span>ALHIDAA / DIGITAL</span></div>
 <header class="head glass masthead"><a class="identity" href="./"><span class="mark" aria-label="حِ">حِ</span><span><h1 class="name">الحِداء</h1><span class="tag" data-ar="صحافة واضحة. معرفة أعمق." data-fr="Une information claire. Une lecture approfondie.">صحافة واضحة. معرفة أعمق.</span><span class="brand-motto" data-ar="الحِداء… صوتٌ يُسمع، لا لأنه الأعلى، بل لأنه الأجدر بالإنصات." data-fr="Al-Hidaa… une voix que l’on écoute, non parce qu’elle est la plus forte, mais parce qu’elle mérite d’être entendue.">الحِداء… صوتٌ يُسمع، لا لأنه الأعلى، بل لأنه الأجدر بالإنصات.</span></span></a><div class="actions"><button class="btn" id="language">FR</button><button class="btn" id="theme">◐ ليلي</button></div></header>
 <nav class="nav glass" id="categoryNav"><button class="active" data-filter="all" data-ar="الرئيسية" data-fr="Accueil">الرئيسية</button><button data-filter="mauritania" data-ar="موريتانيا" data-fr="Mauritanie">موريتانيا</button><button data-filter="world" data-ar="العالم" data-fr="Monde">العالم</button><button data-filter="middleeast" data-ar="الشرق الأوسط" data-fr="Moyen-Orient">الشرق الأوسط</button><button data-filter="maghreb" data-ar="المغرب العربي" data-fr="Maghreb">المغرب العربي</button><button data-filter="politics" data-ar="سياسة" data-fr="Politique">سياسة</button><button data-filter="economy" data-ar="اقتصاد" data-fr="Économie">اقتصاد</button><button data-filter="culture" data-ar="ثقافة" data-fr="Culture">ثقافة</button><button data-filter="sports" data-ar="رياضة" data-fr="Sport">رياضة</button><a id="spaceNavLink" href="./space.html" data-ar="المساحة" data-fr="Espace">المساحة</a></nav>
@@ -660,8 +660,7 @@ body.reduce-motion .bulletin-player,body.reduce-motion .bulletin-player .bulleti
 <script src="./bulletin-player.js?v=20261222-4"></script><script src="./alhidaa-qr.js?v=20261222-1"></script><script src="./content-share.js?v=20261222-1"></script>
 <script>
 
-/* Respect saved theme; light is the first-visit default. */
-try{const savedTheme=localStorage.getItem("alhidaa_theme");if(savedTheme==="night")document.body.classList.remove("day");else document.body.classList.add("day")}catch(e){document.body.classList.add("day")}
+/* Theme is initialized before content by the shared appearance controller. */
 try{if("scrollRestoration" in history)history.scrollRestoration="manual"}catch(e){}
 
 function animateIntro(){const h=document.querySelector(".intro h2");if(!h)return;const raw=h.textContent.trim();h.setAttribute("aria-label",raw);h.innerHTML=raw.split(/\s+/).map((w,i)=>'<span class="word" style="--delay:'+(180+i*155)+'ms">'+w+'</span>').join(" ");}
@@ -844,13 +843,13 @@ if(selected&&Math.abs(dx)<8&&Math.abs(dy)<8){suppressCardClick=true;openArticle(
 stage.addEventListener("pointercancel",()=>{drag=false;tapIndex=-1});
 stage.addEventListener("pointerleave",e=>{if(e.pointerType==="mouse"&&!stage.hasPointerCapture(e.pointerId))drag=false});
 document.addEventListener("keydown",e=>{if(e.key==="ArrowRight")move(-1);if(e.key==="ArrowLeft")move(1)});
-document.getElementById("language").onclick=()=>{lang=lang==="ar"?"fr":"ar";document.documentElement.lang=lang;document.documentElement.dir=lang==="ar"?"rtl":"ltr";document.querySelectorAll("[data-ar]").forEach(e=>e.textContent=e.dataset[lang]||e.dataset.ar);const spaceNavLink=document.getElementById("spaceNavLink");if(spaceNavLink)spaceNavLink.href="./space.html"+(lang==="fr"?"?lang=fr":"");document.querySelectorAll("[data-ar-label]").forEach(e=>e.setAttribute("aria-label",e.dataset[lang+"Label"]||e.dataset.arLabel));document.getElementById("theme").textContent=document.body.classList.contains("day")?(lang==="ar"?"◑ نهاري":"◑ Clair"):(lang==="ar"?"◐ ليلي":"◐ Sombre");document.getElementById("language").textContent=lang==="ar"?"FR":"عربي";renderLead();render();renderArchive();renderWeekly();bulletinController?.refreshLanguage()};
+document.getElementById("language").onclick=()=>{lang=lang==="ar"?"fr":"ar";document.documentElement.lang=lang;document.documentElement.dir=lang==="ar"?"rtl":"ltr";document.querySelectorAll("[data-ar]").forEach(e=>e.textContent=e.dataset[lang]||e.dataset.ar);const spaceNavLink=document.getElementById("spaceNavLink");if(spaceNavLink)spaceNavLink.href="./space.html"+(lang==="fr"?"?lang=fr":"");document.querySelectorAll("[data-ar-label]").forEach(e=>e.setAttribute("aria-label",e.dataset[lang+"Label"]||e.dataset.arLabel));window.AlhidaaTheme?.refresh();document.getElementById("language").textContent=lang==="ar"?"FR":"عربي";renderLead();render();renderArchive();renderWeekly();bulletinController?.refreshLanguage()};
 
-document.getElementById("theme").onclick=()=>{document.body.classList.toggle("day");try{localStorage.setItem("alhidaa_theme",document.body.classList.contains("day")?"day":"night")}catch(e){}document.getElementById("theme").textContent=document.body.classList.contains("day")?(lang==="ar"?"◑ نهاري":"◑ Clair"):(lang==="ar"?"◐ ليلي":"◐ Sombre");document.querySelector('meta[name="theme-color"]').content=document.body.classList.contains("day")?"#e2e4ff":"#090a18"};
-window.addEventListener("storage",e=>{if(e.key!=="alhidaa_theme")return;const day=e.newValue!=="night";document.body.classList.toggle("day",day);document.getElementById("theme").textContent=day?(lang==="ar"?"◑ نهاري":"◑ Clair"):(lang==="ar"?"◐ ليلي":"◐ Sombre");document.querySelector('meta[name="theme-color"]').content=day?"#e2e4ff":"#090a18"});
+
+
 const hubPanel=document.getElementById("hubPanel");
 const preferenceKey="alhidaa_preferences_v1";
-function readPreferences(){try{return JSON.parse(localStorage.getItem(preferenceKey)||"{}")}catch(e){return {}}}
+function readPreferences(){let p={};try{const saved=JSON.parse(localStorage.getItem(preferenceKey)||"{}");if(saved&&typeof saved==="object"&&!Array.isArray(saved))p=saved}catch(e){}p.themeMode=window.AlhidaaTheme?.getMode()||p.themeMode||"day";return p}
 function savePreferences(p){try{localStorage.setItem(preferenceKey,JSON.stringify(p))}catch(e){}}
 function applyReaderPreferences(p){
  const root=document.documentElement;
@@ -967,7 +966,7 @@ function renderSettings(){
    savePreferences(prefs);
    if(el.type==="range")el.parentElement.querySelector("output").textContent=el.value;
    applyReaderPreferences(prefs);
-   if(key==="themeMode"){if(el.value==="day")document.body.classList.add("day");else if(el.value==="night")document.body.classList.remove("day");else{try{document.body.classList.toggle("day",!matchMedia("(prefers-color-scheme: dark)").matches)}catch(e){}}}
+   if(key==="themeMode")window.AlhidaaTheme?.setMode(el.value);
    if(key==="languagePref"&&el.value!=="en"&&el.value!==lang)document.getElementById("language").click();
    if(key==="glassOpacity")document.documentElement.style.setProperty("--settings-glass-opacity",Number(el.value)/100);
    if(key==="glassBlur")document.documentElement.style.setProperty("--settings-glass-blur",el.value+"px");
