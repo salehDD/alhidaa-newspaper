@@ -1,6 +1,6 @@
-const CACHE="alhidaa-v4-glass-17";
+const CACHE="alhidaa-v4-glass-18";
 const scope=new URL(self.registration.scope);
-const assets=["./","./index.html","./article.html","./research.html","./manifest.webmanifest","./icon.svg","./news-2026-12-21.js?v=20261221-2","./stories-catalog.js?v=20261222-1","./bulletin-recordings.js?v=20261222-1","./bulletin-player.js?v=20261222-3","./space.html","./space-nav.js?v=20261221-2","./essay-1956.html"];
+const assets=["./","./index.html","./article.html","./research.html","./manifest.webmanifest","./icon.svg","./news-2026-12-21.js?v=20261221-2","./stories-catalog.js?v=20261222-1","./bulletin-recordings.js?v=20261222-1","./bulletin-player.js?v=20261222-3","./space.html","./space-nav.js?v=20261221-2","./essay-1956.html","./content-share.css?v=20261222-1","./alhidaa-qr.js?v=20261222-1","./content-share.js?v=20261222-1"];
 
 // Refresh each asset without trusting the browser's old HTTP cache. An optional
 // asset failure must not prevent the updated worker from replacing its predecessor.

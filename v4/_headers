@@ -1,3 +1,6 @@
 # V4 only: changing editorial pages and scripts must not be reused from HTTP cache.
 /*
   Cache-Control: no-store, max-age=0, must-revalidate
+  X-Content-Type-Options: nosniff
+  X-Frame-Options: SAMEORIGIN
+  Referrer-Policy: strict-origin-when-cross-origin
