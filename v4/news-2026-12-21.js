@@ -923,5 +923,438 @@ const alhidaaDec21Cards = [
     "publishedAt": "2026-12-22T10:52:01.031Z",
     "dateISO": "2026-12-22",
     "date": "22 ديسمبر 2026"
+  },
+  {
+    "id": "news-nouadhibou-deepwater-port-20261222",
+    "section": "mauritania",
+    "cat": "موريتانيا · اقتصاد وبنية تحتية",
+    "catFr": "Mauritanie · Économie et infrastructures",
+    "title": "موريتانيا تعتمد مقترح إسناد صفقة تجهيز وتشغيل ميناء نواذيبو للمياه العميقة",
+    "titleFr": "Nouadhibou : la Mauritanie valide la proposition d’attribution des superstructures du port en eaux profondes",
+    "desc": "صادقت لجنة وزارية برئاسة المختار ولد اجاي على اختيار المتعهد المقترح لتمويل وإنجاز واستغلال وصيانة منشآت البنية الفوقية للميناء، ضمن مسار منفصل عن عقد البنية التحتية.",
+    "descFr": "Le comité ministériel présidé par Mokhtar Ould Djay a validé la proposition de sélection du partenaire chargé du financement, de la réalisation, de l’exploitation et de l’entretien des superstructures du port.",
+    "full": "صادقت اللجنة الوزارية المكلفة بالشراكة بين القطاعين العام والخاص في موريتانيا، مساء الاثنين 21 ديسمبر 2026، على مقترح إسناد عقد منشآت البنية الفوقية لميناء المياه العميقة في نواذيبو. وترأس الاجتماع الوزير الأول المختار ولد اجاي في مقر الوزارة الأولى، وفق إذاعة موريتانيا.\n\nويشمل نطاق الصفقة تمويل المنشآت وإنجازها وتشغيلها وصيانتها. وجاءت الموافقة بعد دراسة العرض الذي قدمته اللجنة الفنية، مع اشتراط إدخال الملاحظات الواردة في توصياتها لحماية المصالح الوطنية. ولم يسمّ الإيجاز الرسمي المنشور المتعهد المقترح أو يكشف القيمة المالية لهذه الصفقة أو مدة الاستغلال.\n\nويأتي القرار في أعقاب توقيع عقد آخر يتعلق بالبنى التحتية البحرية للميناء، تولى توقيعه الطرف الموريتاني وائتلاف شركتي BESIX وJan De Nul البلجيكيتين. وبلغت تكلفة عقد البنية التحتية، وفق الوكالة الموريتانية للأنباء، 260.9 مليون يورو، بما يعادل في التقدير الرسمي نحو 125 مليار أوقية قديمة (12.5 مليار أوقية جديدة). ويشمل العقد الإنجاز والتمويل المصرفي المصاحب وفق صيغة EPC+F. ولا يمثل هذا الرقم تكلفة الصفقة الجديدة أو التكلفة النهائية لجميع أجزاء المشروع.\n\nوتعتزم موريتانيا إقامة ميناء متعدد الاستخدامات لاستقبال السفن الكبيرة ومناولة الحاويات والبضائع والمنتجات السمكية. وتضم الأعمال المعلنة رصيفاً رئيسياً بطول 650 متراً وعمق يصل إلى 16 متراً، ومنصة مينائية بمساحة تقارب 21 هكتاراً، إلى جانب تحسين الطرق وشبكات الخدمات اللازمة للتشغيل.\n\nوتقول السلطات إن المشروع يستهدف تطوير قدرات التصدير والصيد والنقل البحري، وتقليص تكاليف المناولة والانتظار. ومن المقرر أن يكتمل مسار الصفقة الجديدة وفق الإجراءات والتوصيات التي وافقت عليها اللجنة؛ ولم تعلن في إيجازها موعد توقيع العقد النهائي أو بدء تشغيل الميناء.",
+    "fullFr": "Le comité ministériel mauritanien chargé des partenariats public-privé a validé, lundi 21 décembre 2026, la proposition d’attribution du contrat des superstructures du futur port en eaux profondes de Nouadhibou. La réunion, présidée par le Premier ministre Mokhtar Ould Djay, s’est tenue à la Primature, selon Radio Mauritanie.\n\nLe marché porte sur le financement, la réalisation, l’exploitation et l’entretien de ces installations. Le comité a examiné la proposition technique et l’a acceptée sous réserve de la prise en compte de recommandations destinées à préserver les intérêts nationaux. Le communiqué ne précise ni l’identité du candidat retenu, ni le montant du marché, ni la durée d’exploitation.\n\nCette décision succède à la signature d’un contrat distinct, consacré aux infrastructures maritimes. D’après l’Agence mauritanienne d’information, le groupement belge BESIX–Jan De Nul réalisera ces travaux pour 260,9 millions d’euros, soit environ 125 milliards d’anciennes ouguiyas (12,5 milliards de nouvelles ouguiyas) selon l’estimation officielle. Le contrat EPC+F associe réalisation et financement bancaire. Ce montant ne correspond ni au nouveau marché ni au coût définitif de l’ensemble du projet.\n\nLe futur port polyvalent doit accueillir de grands navires, des conteneurs et diverses marchandises, notamment les produits de la pêche. Le programme annoncé comprend un quai principal de 650 mètres, une profondeur maximale de 16 mètres et une plateforme d’environ 21 hectares, ainsi que des aménagements routiers et des réseaux de services.\n\nLes autorités présentent le projet comme un moyen d’accroître les capacités d’exportation et de réduire les coûts et délais logistiques. Le communiqué du 21 décembre n’annonce pas de date de signature définitive du nouveau marché ni de mise en service.",
+    "source": "إذاعة موريتانيا · الوكالة الموريتانية للأنباء",
+    "sourceFr": "Radio Mauritanie · Agence mauritanienne d’information",
+    "sourceUrl": "https://www.radiomauritanie.mr/ar/node/6750",
+    "detailFacts": [
+      {
+        "label": "عقد البنية التحتية",
+        "value": "260.9 مليون يورو",
+        "labelFr": "Contrat d’infrastructure",
+        "valueFr": "260,9 millions €"
+      },
+      {
+        "label": "العمق المعلن",
+        "value": "16 متراً",
+        "labelFr": "Profondeur annoncée",
+        "valueFr": "16 m"
+      },
+      {
+        "label": "طول الرصيف الرئيسي",
+        "value": "650 متراً",
+        "labelFr": "Quai principal",
+        "valueFr": "650 m"
+      }
+    ],
+    "detailSections": [
+      {
+        "heading": "وثيقتان ومرحلتان مختلفتان",
+        "headingFr": "Deux étapes distinctes",
+        "text": "إيجاز 21 ديسمبر يخص البنية الفوقية، أما عقد البنية التحتية السابق فيخص الأعمال البحرية. لا يجوز إسناد قيمة العقد السابق إلى الصفقة الجديدة.",
+        "textFr": "Le communiqué du 21 décembre vise les superstructures. Le contrat antérieur porte sur les infrastructures maritimes ; son montant ne doit pas être attribué au nouveau marché."
+      }
+    ],
+    "detailSources": [
+      {
+        "label": "إذاعة موريتانيا: قرار اللجنة، 21 ديسمبر",
+        "labelFr": "Radio Mauritanie : décision du 21 décembre",
+        "url": "https://www.radiomauritanie.mr/ar/node/6750"
+      },
+      {
+        "label": "الوكالة الموريتانية للأنباء: عقد البنية التحتية وتفاصيل المشروع",
+        "labelFr": "AMI : contrat d’infrastructure et caractéristiques du projet",
+        "url": "https://ami.mr/category/%D8%A3%D9%86%D8%B4%D8%B7%D8%A9-%D8%B1%D8%A6%D8%A7%D8%B3%D9%8A%D8%A9/article/209435-%D8%B1%D8%A6%D9%8A%D8%B3-%D8%A7%D9%84%D8%AC%D9%85%D9%87%D9%88%D8%B1%D9%8A%D8%A9-%D9%8A%D8%B4%D8%B1%D9%81-%D8%B9%D9%84%D9%89-%D8%AA%D9%88%D9%82%D9%8A%D8%B9-%D8%B9%D9%82%D8%AF-%D8%A5%D9%86%D8%B4%D8%A7%D8%A1-%D8%A7%D9%84%D8%A8%D9%86%D9%89-%D8%A7%D9%84%D8%AA%D8%AD%D8%AA%D9%8A%D8%A9-%D8%A7%D9%84%D9%85%D9%8A%D9%86%D8%A7%D8%A6%D9%8A%D8%A9-%D9%84%D9%85%D8%B4%D8%B1%D9%88%D8%B9-%D9%85%D9%8A%D9%86%D8%A7%D8%A1-%D9%86%D9%88%D8%A7"
+      }
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/4/42/Nouadhibou%2CPortArtisanal1.jpg",
+    "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Nouadhibou%2CPortArtisanal1.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "credit": "ميناء الصيد التقليدي في نواذيبو، أكتوبر 2010 (أرشيف؛ ليس الميناء الجديد) · Bertramz / Wikimedia Commons · CC BY-SA 3.0",
+    "creditFr": "Port artisanal de Nouadhibou, octobre 2010 (archives ; pas le nouveau port) · Bertramz / Wikimedia Commons · CC BY-SA 3.0",
+    "publishedAt": "2026-12-22T17:23:52.726Z",
+    "dateISO": "2026-12-22",
+    "date": "22 ديسمبر 2026"
+  },
+  {
+    "id": "news-morocco-inflation-november-20261222",
+    "section": "maghreb",
+    "cat": "المغرب العربي · اقتصاد",
+    "catFr": "Maghreb · Économie",
+    "title": "التضخم في المغرب يبلغ 2.9% خلال نوفمبر والنقل يسجل ارتفاعاً سنوياً بـ12.3%",
+    "titleFr": "Maroc : l’inflation atteint 2,9 % en novembre, les transports bondissent de 12,3 % sur un an",
+    "desc": "تقرير المندوبية السامية للتخطيط يكشف ارتفاع الأسعار بـ0.4% قياساً بأكتوبر، مدفوعاً بزيادة أسعار الغذاء، ولا سيما الخضروات.",
+    "descFr": "Le Haut-Commissariat au Plan indique une hausse mensuelle des prix de 0,4 %, portée notamment par les produits alimentaires et les légumes.",
+    "full": "بلغ معدل التضخم السنوي في المغرب 2.9% خلال نوفمبر 2026، وفق بيانات المندوبية السامية للتخطيط الصادرة يوم الاثنين 21 ديسمبر. وارتفع الرقم الاستدلالي لأسعار الاستهلاك 0.4% مقارنة بأكتوبر.\n\nوعلى أساس سنوي، صعدت أسعار المواد الغذائية 2.4% وأسعار السلع والخدمات غير الغذائية 3.3%. وسجل قطاع النقل زيادة بلغت 12.3% مقارنة بنوفمبر 2025، بينما بلغت الزيادة في الصحة والاتصالات 0.2% لكل منهما.\n\nأما خلال شهر نوفمبر وحده، فارتفعت أسعار الغذاء 0.8%، مقابل 0.2% للمواد غير الغذائية. وتصدرت الخضروات قائمة الزيادات الغذائية الشهرية بنسبة 6.7%، تلتها مجموعة الحليب والأجبان والبيض بنسبة 1.3%. وفي جانب آخر، تراجعت أسعار الفواكه 2.4%، والزيوت والدهنيات 0.3%، واللحوم والأسماك والمأكولات البحرية 0.1% لكل مجموعة. وارتفعت أسعار الوقود 1.1% خلال الشهر.\n\nوتباينت حركة الأسعار بين المدن، إذ سجلت الدار البيضاء زيادة شهرية قدرها 1.1% والحسيمة 0.9% والقنيطرة 0.7%، في حين انخفض المؤشر في بني ملال 0.6% وكلميم 0.5%.\n\nوأوضح التقرير أن مؤشر التضخم الأساسي، الذي يستبعد السلع شديدة التقلب والأسعار المحددة إدارياً، استقر بالمقارنة مع أكتوبر وارتفع 1.4% على مدار عام. ويعني اختلافه عن المؤشر العام أن تغير أسعار السلع المتقلبة والخاضعة للتعرفة يسهم في الفارق بين المقياسين. ولا تقيس هذه النتائج تحول الأسعار في كل أسرة على حدة، وإنما متوسط سلة الاستهلاك التي يتابعها الجهاز الإحصائي.",
+    "fullFr": "L’inflation annuelle au Maroc s’est établie à 2,9 % en novembre 2026, selon les données publiées le lundi 21 décembre par le Haut-Commissariat au Plan (HCP). L’indice des prix à la consommation a progressé de 0,4 % par rapport à octobre.\n\nSur un an, les prix alimentaires ont augmenté de 2,4 % et ceux des produits non alimentaires de 3,3 %. Le poste transports affiche une progression de 12,3 %, tandis que les postes santé et communication augmentent chacun de 0,2 %.\n\nSur le seul mois de novembre, les prix alimentaires ont gagné 0,8 %, contre 0,2 % pour les autres produits. Les légumes ont enregistré une hausse de 6,7 %, et l’ensemble lait, fromage et œufs de 1,3 %. À l’inverse, les fruits ont reculé de 2,4 %, les huiles et graisses de 0,3 %, les viandes ainsi que les poissons et fruits de mer de 0,1 % pour chaque groupe. Les carburants ont augmenté de 1,1 %.\n\nLes évolutions varient selon les villes : +1,1 % à Casablanca, +0,9 % à Al Hoceïma et +0,7 % à Kénitra, contre −0,6 % à Béni Mellal et −0,5 % à Guelmim.\n\nL’inflation sous-jacente, calculée hors produits à prix volatils et tarifs administrés, est restée stable sur un mois et a progressé de 1,4 % sur un an. L’écart avec l’inflation globale reflète notamment les catégories exclues de cet indicateur. Ces statistiques mesurent l’évolution moyenne d’un panier de consommation, et non celle des dépenses de chaque ménage.",
+    "source": "المندوبية السامية للتخطيط – المغرب، 21 ديسمبر",
+    "sourceFr": "Haut-Commissariat au Plan du Maroc, 21 décembre",
+    "sourceUrl": "https://www.hcp.ma/L-Indice-des-prix-a-la-consommation-IPC-du-mois-de-Novembre-2026_a4386.html",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Vegetables_Souk_Inezgane.jpg/960px-Vegetables_Souk_Inezgane.jpg",
+    "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Vegetables_Souk_Inezgane.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "credit": "سوق الخضروات في إنزكان بالمغرب، مارس 2020 (أرشيف) · Abdeaitali / Wikimedia Commons · CC BY-SA 4.0",
+    "creditFr": "Marché de légumes à Inezgane, Maroc, mars 2020 (archives) · Abdeaitali / Wikimedia Commons · CC BY-SA 4.0",
+    "publishedAt": "2026-12-22T17:23:51.926Z",
+    "dateISO": "2026-12-22",
+    "date": "22 ديسمبر 2026"
+  },
+  {
+    "id": "news-tunisia-young-doctors-strike-20261222",
+    "section": "maghreb",
+    "cat": "المغرب العربي · صحة ومجتمع",
+    "catFr": "Maghreb · Santé et société",
+    "title": "إضراب الأطباء الشبان في تونس يدخل يومه الثاني وسط مطالب بتحسين ظروف العمل",
+    "titleFr": "Tunisie : deuxième journée de grève des jeunes médecins pour de meilleures conditions de travail",
+    "desc": "تستمر حركة احتجاج وطنية تشمل الأطباء المقيمين والداخليين والأنشطة الجامعية لطلبة الطب، مع استثناء خدمات الطوارئ والمناوبات المحددة.",
+    "descFr": "Le mouvement national concerne internes, résidents et activités universitaires des étudiants en médecine ; les urgences et certaines gardes restent assurées.",
+    "full": "دخل الإضراب الوطني الذي دعت إليه المنظمة التونسية للأطباء الشبان يومه الثاني الثلاثاء 22 ديسمبر، وفق أجندة وكالة الأناضول، بعد انطلاقه الاثنين احتجاجاً على ظروف العمل والتكوين.\n\nووفق الإذاعة التونسية وإذاعة تونس الدولية، تشمل الحركة الأطباء الداخليين والمقيمين في الأقسام والمستشفيات الجامعية، إضافة إلى تعليق الدروس والتربصات لطلبة الطب في كليات البلاد خلال مدة الإضراب المعلنة.\n\nواستثنت المنظمة من التوقف الأطباء العاملين في أقسام الاستعجالي ومن يتولون المناوبات المشمولة بالاستثناء ابتداءً من العاشرة صباحاً. ودعتهم إلى ارتداء شارة حمراء تعبيراً عن التضامن، مع استمرار تقديم الخدمات اللازمة للمرضى في تلك الأقسام.\n\nوتطالب المنظمة بتحسين الظروف المهنية والتكوين الأكاديمي، وتقول إن مطالب الأطباء الشبان لم تلقَ الاستجابة المطلوبة وإن التزامات سابقة لم تنفذ. وكانت قد أعلنت الدعوة للإضراب في وقت سابق من الشهر، ثم نشرت ترتيباته قبل بدايته.\n\nويأتي تحرك الأطباء في إطار خلاف يتعلق بشروط العمل والتدريب داخل القطاع الصحي العمومي. ولم تتوافر في المصادر التي راجعتها الحِداء حصيلة وطنية لحجم الخدمات التي تعطلت أو اتفاق نهائي ينهي الخلاف حتى إعداد هذا الخبر، ولذلك لا يمكن تحديد مستوى تأثير الإضراب على مختلف المستشفيات.",
+    "fullFr": "La grève nationale appelée par l’Organisation tunisienne des jeunes médecins (OTJM) est entrée dans sa deuxième journée ce mardi 22 décembre, selon l’agenda de l’agence Anadolu. Le mouvement a commencé lundi pour protester contre les conditions de travail et de formation.\n\nD’après la Radio tunisienne et RTCI, il concerne les internes et résidents dans les services et établissements hospitalo-universitaires, ainsi que la suspension des cours et des stages des étudiants en médecine pendant les deux journées annoncées.\n\nLes praticiens des services d’urgence et ceux assurant les gardes visées par l’exception à partir de 10 heures sont appelés à poursuivre leur activité. L’organisation leur a demandé de porter un brassard rouge en signe de solidarité tout en maintenant la prise en charge des patients concernés.\n\nL’OTJM réclame de meilleures conditions professionnelles et de formation. Elle dénonce, de son côté, une réponse insuffisante à ses revendications et l’absence d’application d’engagements antérieurs. Le préavis avait été annoncé plus tôt en décembre avant la publication des modalités du mouvement.\n\nLa mobilisation s’inscrit dans un différend sur les conditions de travail et d’apprentissage dans le secteur public. ALHIDAA n’a trouvé dans les sources consultées ni bilan national des perturbations ni annonce d’un accord définitif à la date de rédaction.",
+    "source": "الإذاعة التونسية · وكالة تونس إفريقيا للأنباء · الأناضول",
+    "sourceFr": "Radio tunisienne/RTCI · TAP · Anadolu",
+    "sourceUrl": "https://www.rtci.tn/article/6b28c850da2f5e5f98416852/les-jeunes-m%C3%A9decins-en-gr%C3%A8ve-nationale-de-deux-jours-les-urgences-maintenues",
+    "detailSections": [
+      {
+        "heading": "استمرار الاستعجالي",
+        "headingFr": "Maintien des urgences",
+        "text": "الاستثناء المعلن يخص خدمات الاستعجالي والمناوبات المحددة؛ لا يعني أن جميع العيادات والأقسام تعمل بصورة اعتيادية.",
+        "textFr": "L’exception concerne les urgences et les gardes définies ; elle ne signifie pas que tous les autres services fonctionnent normalement."
+      }
+    ],
+    "detailSources": [
+      {
+        "label": "إذاعة تونس الدولية: ترتيبات الإضراب",
+        "labelFr": "RTCI : modalités de la grève",
+        "url": "https://www.rtci.tn/article/6b28c850da2f5e5f98416852/les-jeunes-m%C3%A9decins-en-gr%C3%A8ve-nationale-de-deux-jours-les-urgences-maintenues"
+      },
+      {
+        "label": "وكالة تونس إفريقيا للأنباء: الإعلان",
+        "labelFr": "TAP : annonce de la grève",
+        "url": "https://www.tap.info.tn/fr/Portail-Soci%C3%A9t%C3%A9/20934824-sant%C3%A9-gr%C3%A8ve-des"
+      },
+      {
+        "label": "الأناضول: متابعة 22 ديسمبر",
+        "labelFr": "Anadolu : agenda du 22 décembre",
+        "url": "https://m.aa.com.tr/ar/تقارير/الأجندة-اليومية-للنشرة-العربية-الثلاثاء-22-ديسمبر-2026/4166698"
+      }
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Hopital_La_Rabta_%D9%85%D8%B3%D8%AA%D8%B4%D9%81%D9%89_%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B7%D8%A9.jpg",
+    "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Hopital_La_Rabta_%D9%85%D8%B3%D8%AA%D8%B4%D9%81%D9%89_%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B7%D8%A9.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "credit": "مستشفى الرابطة بتونس، ديسمبر 2015 (أرشيف؛ لا توثق الإضراب) · Sami Mlouhi / Wikimedia Commons · CC BY-SA 4.0",
+    "creditFr": "Hôpital La Rabta à Tunis, décembre 2015 (archives ; ne montre pas la grève) · Sami Mlouhi / Wikimedia Commons · CC BY-SA 4.0",
+    "publishedAt": "2026-12-22T17:23:51.726Z",
+    "dateISO": "2026-12-22",
+    "date": "22 ديسمبر 2026"
+  },
+  {
+    "id": "news-saudi-gulf-security-20261222",
+    "section": "middleeast",
+    "cat": "الشرق الأوسط · السعودية والخليج",
+    "catFr": "Moyen-Orient · Arabie saoudite et Golfe",
+    "title": "تصاعد التوتر بين السعودية والحوثيين ومخاوف متجددة على أمن الطاقة في الخليج",
+    "titleFr": "Arabie saoudite et Houthis : l’escalade ravive les inquiétudes pour la sécurité énergétique du Golfe",
+    "desc": "أعلنت جماعة الحوثي استهداف منشآت للطاقة في المملكة، بينما تجددت المخاوف بشأن سلامة الملاحة الإقليمية؛ ولم يصدر تأكيد سعودي فوري لكل الادعاءات.",
+    "descFr": "Les Houthis ont revendiqué des attaques contre des installations énergétiques saoudiennes, alors que les risques pour la navigation régionale s’accentuent. Riyad n’a pas immédiatement confirmé l’ensemble des revendications.",
+    "full": "تجددت المخاوف بشأن أمن منشآت الطاقة والنقل البحري في منطقة الخليج والبحر الأحمر الثلاثاء 22 ديسمبر، إثر إعلان جماعة الحوثي تنفيذ استهدافات ضد منشآت سعودية، بالتزامن مع اضطرابات أمنية في حركة الملاحة الإقليمية، بحسب رويترز.\n\nونقلت الوكالة عن الجماعة قولها إنها استهدفت منشآت مرتبطة بالطاقة في المملكة. ولم ترد السلطات السعودية فوراً على طلب الوكالة التعليق، ولم يتوافر تأكيد مستقل لكل الادعاءات أو بيانات موثقة عن أثرها على الإنتاج والتصدير.\n\nويأتي التصعيد في ظل تجدد القتال بين السعودية والحوثيين بعد فترة من الهدوء النسبي أعقبت الهدنة التي رعتها الأمم المتحدة عام 2022. وفي اليمن، أدت المواجهات المتصاعدة إلى زيادة المخاطر على المدنيين، في ظل أزمة إنسانية ممتدة. وتبادل طرفا النزاع اتهامات بالمسؤولية عن حادث أوقع ضحايا مدنيين في صنعاء، وقالت رويترز إنها لم تتمكن من التحقق المستقل من مصدر الهجوم.\n\nوفي الأسواق الخليجية، أفادت رويترز بأن المخاوف المتعلقة بأمن الشحن والصراع الإقليمي ضغطت على معظم مؤشرات البورصات. ويترقب المستثمرون ما إذا كانت الأوضاع ستؤثر على الإمدادات الفعلية أم ستظل آثارها محصورة في تكاليف المخاطر والتأمين.\n\nولم يتسنّ التحقق من توقف شامل لمنشآت الطاقة السعودية أو الملاحة عبر الخليج. وتظل البيانات الرسمية الخاصة بالإنتاج والصادرات وحركة الشحن ضرورية لتحديد حجم الأثر، بعيداً عن الادعاءات الصادرة عن أطراف النزاع.",
+    "fullFr": "Les inquiétudes entourant la sécurité des infrastructures énergétiques et du transport maritime dans le Golfe et en mer Rouge se sont ravivées mardi 22 décembre, après des revendications des Houthis concernant des installations saoudiennes, sur fond de tensions maritimes régionales, rapporte Reuters.\n\nLes Houthis affirment avoir visé des infrastructures liées à l’énergie dans le royaume. Les autorités saoudiennes n’ont pas immédiatement répondu à la demande de commentaire de Reuters. L’ensemble de ces affirmations, comme leurs effets éventuels sur la production et les exportations, n’a pas été confirmé de manière indépendante.\n\nL’escalade intervient après la reprise des affrontements, à la suite de la période d’accalmie relative ouverte par la trêve négociée par l’ONU en 2022. Au Yémen, elle aggrave les risques pour les populations civiles déjà touchées par une crise humanitaire prolongée. Les parties se sont mutuellement accusées à propos d’un incident ayant fait des victimes civiles à Sanaa ; Reuters indique ne pas avoir pu en vérifier indépendamment l’origine.\n\nSur les marchés du Golfe, Reuters rapporte que la plupart des bourses ont subi la pression des inquiétudes liées au transport maritime et au conflit régional. Les investisseurs surveillent la possibilité de perturbations effectives de l’approvisionnement, au-delà des seules primes de risque et des coûts d’assurance.\n\nLes informations disponibles ne permettent pas d’établir un arrêt général des installations saoudiennes ou de la navigation dans le Golfe. Les données officielles de production, d’exportation et de trafic maritime seront déterminantes pour apprécier la situation.",
+    "source": "رويترز",
+    "sourceFr": "Reuters",
+    "sourceUrl": "https://www.reuters.com/world/middle-east/attack-sanaa-kills-17-houthis-saudi-backed-yemeni-government-trade-blame-2026-12-22/",
+    "detailSections": [
+      {
+        "heading": "المؤكد وما لا يزال محل تحقق",
+        "headingFr": "Informations établies et points non vérifiés",
+        "text": "وردت ادعاءات بشأن استهداف منشآت سعودية؛ لم تؤكد السلطات السعودية فوراً تفاصيلها، ولا توجد في المواد المراجعة أرقام مؤكدة عن تعطل إنتاج النفط السعودي.",
+        "textFr": "Des revendications concernant des installations saoudiennes ont été publiées. Riyad ne les a pas immédiatement confirmées dans le détail ; aucune donnée vérifiée sur un arrêt de production n’a été trouvée."
+      }
+    ],
+    "detailSources": [
+      {
+        "label": "رويترز: التصعيد السعودي اليمني",
+        "labelFr": "Reuters : escalade saoudo-yéménite",
+        "url": "https://www.reuters.com/world/middle-east/attack-sanaa-kills-17-houthis-saudi-backed-yemeni-government-trade-blame-2026-12-22/"
+      },
+      {
+        "label": "رويترز: أسواق الخليج والمخاطر الإقليمية",
+        "labelFr": "Reuters : marchés du Golfe et risques régionaux",
+        "url": "https://www.reuters.com/world/middle-east/most-gulf-bourses-red-investors-grow-wary-maritime-risks-saudi-houthi-conflict-2026-12-22/"
+      }
+    ],
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/With_Flag_from_outside_Masmak_Fortress_Riyadh_Saudi_Arabia.jpg/960px-With_Flag_from_outside_Masmak_Fortress_Riyadh_Saudi_Arabia.jpg",
+    "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:With_Flag_from_outside_Masmak_Fortress_Riyadh_Saudi_Arabia.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "credit": "علم السعودية في الرياض، مارس 2022 (صورة أرشيفية توضيحية) · amanderson2 / Wikimedia Commons · CC BY 2.0",
+    "creditFr": "Drapeau saoudien à Riyad, mars 2022 (illustration d’archives) · amanderson2 / Wikimedia Commons · CC BY 2.0",
+    "publishedAt": "2026-12-22T17:23:52.126Z",
+    "dateISO": "2026-12-22",
+    "date": "22 ديسمبر 2026"
+  },
+  {
+    "id": "news-lebanon-macron-unifil-20261222",
+    "section": "middleeast",
+    "cat": "الشرق الأوسط · لبنان",
+    "catFr": "Moyen-Orient · Liban",
+    "title": "ماكرون يطرح بعثة دولية جديدة لدعم الجيش اللبناني بعد اليونيفيل",
+    "titleFr": "Macron envisage une nouvelle mission internationale au Liban après la FINUL",
+    "desc": "زيارة فرنسية إلى لبنان تتزامن مع اقتراب انتهاء ولاية قوة الأمم المتحدة المؤقتة، وباريس تقترح مواصلة الدعم للجيش اللبناني.",
+    "descFr": "Paris envisage de poursuivre son soutien à l’armée libanaise après l’expiration du mandat de la force onusienne.",
+    "full": "طرح الرئيس الفرنسي إيمانويل ماكرون، خلال زيارة إلى لبنان يومي 21 و22 ديسمبر، إمكانية إنشاء بعثة متعددة الجنسيات لدعم الجيش اللبناني بعد انتهاء ولاية قوة الأمم المتحدة المؤقتة في لبنان (اليونيفيل) في نهاية العام.\n\nوأوضحت الرئاسة الفرنسية أن أي مهمة لاحقة ينبغي أن تستند إلى طلب السلطات اللبنانية واحترام سيادة لبنان وإطار واضح للتنسيق الدولي. وتأتي الزيارة عقب اعتماد مجلس الأمن القرار 2844، الذي يتيح استمرار بعض المهام الأساسية في المرحلة الانتقالية. ولم يعلن عن إنشاء البعثة الجديدة أو تشكيلها النهائي حتى إعداد الخبر.",
+    "fullFr": "Lors de sa visite au Liban les 21 et 22 décembre, le président français Emmanuel Macron a évoqué la possibilité d’une mission multinationale d’appui à l’armée libanaise après l’expiration du mandat de la FINUL à la fin de l’année.\n\nL’Élysée précise qu’une éventuelle mission suppose une demande des autorités libanaises, le respect de la souveraineté du pays et un cadre de coordination clair. La visite suit l’adoption de la résolution 2844 du Conseil de sécurité, permettant de poursuivre certaines tâches essentielles pendant la transition. Aucune nouvelle mission n’a encore été annoncée comme constituée dans les sources consultées.",
+    "source": "الرئاسة الفرنسية · رويترز",
+    "sourceFr": "Présidence française · Reuters",
+    "sourceUrl": "https://www.elysee.fr/emmanuel-macron/2026/12/21/deplacement-aupres-des-forces-francaises-deployees-au-liban",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Emmanuel_Macron_arrives_at_NATO_Summit_2025_venue.jpg/960px-Emmanuel_Macron_arrives_at_NATO_Summit_2025_venue.jpg",
+    "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Emmanuel_Macron_arrives_at_NATO_Summit_2025_venue.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "credit": "إيمانويل ماكرون خلال قمة لاهاي، يونيو 2025 (أرشيف؛ ليست الزيارة اللبنانية) · Floris de Bijl / Wikimedia Commons · CC BY-SA 4.0",
+    "creditFr": "Emmanuel Macron au sommet de La Haye, juin 2025 (archives ; pas la visite au Liban) · Floris de Bijl / Wikimedia Commons · CC BY-SA 4.0",
+    "publishedAt": "2026-12-22T17:23:51.526Z",
+    "dateISO": "2026-12-22",
+    "date": "22 ديسمبر 2026"
+  },
+  {
+    "id": "news-intel-china-ai-chips-20261222",
+    "section": "world",
+    "cat": "العالم · تكنولوجيا",
+    "catFr": "Monde · Technologie",
+    "title": "إنتل تقترب من التزامات شراء محتملة لرقائق الذكاء الاصطناعي في الصين",
+    "titleFr": "Intel obtient des engagements d’achat potentiels pour ses puces d’IA en Chine",
+    "desc": "رويترز: التزامات محتملة بقيمة تتراوح بين 16 و22 مليار دولار لشريحة Crescent Island؛ لم يتأكد تحولها جميعاً إلى عقود نهائية.",
+    "descFr": "Reuters évoque des engagements potentiels de 16 à 22 milliards de dollars pour les puces Crescent Island, sans confirmation de commandes fermes pour l’ensemble.",
+    "full": "أفادت رويترز الثلاثاء 22 ديسمبر، نقلاً عن مصادر مطلعة، بأن شركة إنتل حصلت على التزامات شراء محتملة لرقائق الذكاء الاصطناعي الجديدة في الصين، في وقت تواجه منافستها إنفيديا ضغوطاً تتصل بقيود التصدير الأميركية.\n\nوتقدر إحدى المصادر حجم التزامات الشراء بما يتراوح بين 16 و22 مليار دولار، مع اهتمام شركات تقنية صينية بينها بايت دانس وعلي بابا وتنسنت. ولم تؤكد الشركات المعنية علناً هذه الأرقام، كما لم يتأكد أن الالتزامات تمثل عقوداً نهائية. وقد تتأثر الفرصة التجارية بالتشريعات الأميركية الجديدة الخاصة بتصدير الرقائق، التي ما زال تنفيذها ومدى انطباقها على منتجات إنتل موضع ترقب.",
+    "fullFr": "Selon Reuters, Intel a obtenu en Chine des engagements d’achat potentiels pour ses nouvelles puces d’intelligence artificielle, rapportent mardi 22 décembre des sources proches du dossier, alors que son rival Nvidia fait face aux contraintes américaines à l’exportation.\n\nUne source estime ces engagements entre 16 et 22 milliards de dollars et cite notamment ByteDance, Alibaba et Tencent. Les entreprises concernées n’ont pas confirmé publiquement ces chiffres ; la transformation de tous les engagements en commandes fermes reste incertaine. Le nouveau projet de restrictions américaines sur les exportations pourrait également peser sur ces perspectives.",
+    "source": "رويترز · مصادر مطلعة",
+    "sourceFr": "Reuters · sources proches du dossier",
+    "sourceUrl": "https://www.reuters.com/world/china/intel-wins-major-china-ai-chip-commitments-nvidia-falters-2026-12-22/",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/6d/4th_Generation_Intel%C2%AE_Core%E2%84%A2_Processor_Die_Map.jpg",
+    "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:4th_Generation_Intel%C2%AE_Core%E2%84%A2_Processor_Die_Map.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "credit": "شريحة من معالجات Intel Core، سبتمبر 2013 (صورة توضيحية؛ ليست Crescent Island) · Intel in Deutschland / Wikimedia Commons · CC BY-SA 2.0",
+    "creditFr": "Puce Intel Core, septembre 2013 (illustration d’archives ; pas Crescent Island) · Intel in Deutschland / Wikimedia Commons · CC BY-SA 2.0",
+    "publishedAt": "2026-12-22T17:23:51.326Z",
+    "dateISO": "2026-12-22",
+    "date": "22 ديسمبر 2026"
+  },
+  {
+    "id": "alhidaa-report-senegal-debt-20261222",
+    "section": "africa",
+    "cat": "تقارير صحيفة الحِداء · إفريقيا واقتصاد",
+    "catFr": "Rapports d’ALHIDAA · Afrique et économie",
+    "title": "السنغال أمام اختبار إعادة هيكلة ديونها: ماذا يعني برنامج الملياري دولار لموريتانيا والجوار؟",
+    "titleFr": "Sénégal : le défi de la restructuration de la dette et ses enjeux pour la Mauritanie et la région",
+    "desc": "تقرير الحِداء يرصد حجم الأزمة المالية السنغالية وأسبابها، وما يمكن أن يحققه تمويل صندوق النقد الدولي، وانعكاسات مسار التعافي المحتملة على الجوار.",
+    "descFr": "ALHIDAA décrypte l’ampleur de la crise financière sénégalaise, le rôle du financement du FMI et les enjeux possibles pour la Mauritanie et la région.",
+    "full": "دخلت السنغال مرحلة جديدة من أزمتها المالية بعد إقرار صندوق النقد الدولي مساء الاثنين 21 ديسمبر 2026 برنامج تمويل لثلاث سنوات بقيمة ملياري دولار. ويتيح الاتفاق صرفاً أولياً يبلغ نحو 365.6 مليون دولار لدعم الميزانية، بحسب ما نقلته رويترز عن الصندوق.\n\nلكن التمويل لا يحلّ المشكلة بمفرده. فالتقييم المشترك لصندوق النقد والبنك الدولي، وفق تغطية رويترز الثلاثاء، يقدّر حاجات داكار إلى تخفيف عبء ديونها بنحو 6.55 مليارات دولار بين 2026 و2029، ضمن فجوة تمويلية تبلغ 11.3 مليار دولار. وتصل ديون القطاع العام في نهاية 2025 إلى نحو 49.6 مليار دولار، أي 112.4% من الناتج المحلي الإجمالي. ويُعد هذا رصيداً للديون القائمة وليس مبلغاً واجب السداد فوراً.\n\nوتطرح الحِداء في هذا التقرير سؤالين: هل يسع الاتفاق الجديد أن يعيد للسنغال القدرة على التمويل بشروط قابلة للاستمرار؟ وكيف يمكن أن تمس ظروف نجاحه أو تعثره التعاون الاقتصادي مع موريتانيا ودول الجوار؟",
+    "fullFr": "Le Sénégal a franchi une nouvelle étape dans sa crise financière après l’approbation, lundi 21 décembre 2026, d’un programme triennal du FMI de deux milliards de dollars. L’accord ouvre la voie à un décaissement initial d’environ 365,6 millions de dollars pour le budget, selon Reuters citant l’institution.\n\nCe financement ne suffit toutefois pas à résoudre la crise. D’après les documents du FMI et de la Banque mondiale rapportés mardi par Reuters, Dakar aurait besoin de 6,55 milliards de dollars d’allègement auprès de ses créanciers entre 2026 et 2029, sur un déficit de financement de 11,3 milliards. La dette du secteur public s’élevait fin 2025 à environ 49,6 milliards de dollars, soit 112,4 % du PIB. Il s’agit d’un stock de dette, et non d’une somme à rembourser immédiatement.\n\nALHIDAA examine deux questions : le nouveau programme pourra-t-il rétablir un accès au financement durable ? Et dans quelles conditions son succès ou ses difficultés pourraient-ils affecter les relations économiques avec la Mauritanie et les autres voisins ?",
+    "source": "تقرير من إنتاج الحِداء · رويترز وصندوق النقد الدولي",
+    "sourceFr": "Rapport d’ALHIDAA · Reuters et FMI",
+    "sourceUrl": "https://www.reuters.com/world/africa/imf-world-bank-analysis-finds-senegal-debt-distress-2026-12-22/",
+    "detailFacts": [
+      {
+        "label": "البرنامج الجديد",
+        "value": "2 مليار دولار",
+        "labelFr": "Nouveau programme",
+        "valueFr": "2 Md $"
+      },
+      {
+        "label": "التخفيف المطلوب",
+        "value": "6.55 مليارات دولار",
+        "labelFr": "Allègement nécessaire",
+        "valueFr": "6,55 Md $"
+      },
+      {
+        "label": "فجوة التمويل 2026–2029",
+        "value": "11.3 مليار دولار",
+        "labelFr": "Besoin de financement 2026–2029",
+        "valueFr": "11,3 Md $"
+      },
+      {
+        "label": "دين القطاع العام بنهاية 2025",
+        "value": "112.4% من الناتج",
+        "labelFr": "Dette publique fin 2025",
+        "valueFr": "112,4 % du PIB"
+      }
+    ],
+    "detailSections": [
+      {
+        "heading": "1. من أين بدأت الأزمة؟",
+        "headingFr": "1. Aux origines de la crise",
+        "text": "بدأت المرحلة الحالية بعد تغيير السلطة في 2024، حين كشفت الحكومة الجديدة وجود التزامات لم تكن مدرجة على نحو صحيح في الأرقام السابقة. أدى ذلك إلى تعليق برنامج سابق للصندوق وتدهور تصنيفات الائتمان، فازدادت صعوبة التمويل الدولي. ويؤدي نقص المعلومات الموثوقة عن الدين إلى زيادة المخاطر التي يحسبها المقرضون حتى عندما يكون للاقتصاد نشاط إنتاجي واعد.",
+        "textFr": "La phase actuelle remonte à l’alternance de 2024, lorsque les nouvelles autorités ont révélé des engagements insuffisamment comptabilisés. L’ancien programme du FMI a été suspendu et les notations se sont dégradées, compliquant le financement extérieur. L’incertitude statistique accroît le risque perçu, même si l’économie conserve des perspectives productives."
+      },
+      {
+        "heading": "2. لماذا لا يكفي القرض الجديد؟",
+        "headingFr": "2. Pourquoi le prêt ne suffit pas",
+        "text": "يوفر البرنامج سيولة ويساعد على دعم الثقة وإتاحة تمويل من شركاء آخرين، لكنه لا يلغي الديون السابقة. يتوقف استقرار المالية العامة على تفاهمات مع الدائنين بشأن آجال السداد وكلفة الخدمة وأشكال التخفيف. وقد طلبت السنغال معالجة الديون في إطار مجموعة العشرين. ولم تُحسم بعد شروط إعادة الهيكلة، ولا مقدار الخسائر التي قد يتحملها الدائنون. وتشير الخطة إلى استثناء الدين المحلي لحماية استقرار المصارف، وهو ما يعقّد توزيع أعباء التسوية.",
+        "textFr": "Le programme apporte des liquidités et pourrait faciliter d’autres financements, mais n’efface pas les engagements existants. La viabilité dépendra d’accords avec les créanciers sur les échéances, les coûts et les formes d’allègement. Dakar a sollicité le cadre commun du G20. Les conditions de restructuration restent à négocier ; le projet d’exclure la dette intérieure vise à protéger les banques et complique la répartition des efforts."
+      },
+      {
+        "heading": "3. السياسة والاقتصاد في مسار واحد",
+        "headingFr": "3. Politique et économie : des trajectoires liées",
+        "text": "تزامنت الأزمة مع خلاف بين الرئيس باسيرو ديوماي فاي وعثمان سونكو، الذي أصبح رئيساً للجمعية الوطنية وفق رويترز. وبرز الخلاف خلال مناقشة الأطر المرتبطة بالموازنة وبرنامج الإصلاح، بما في ذلك الإنفاق الاجتماعي ودعم الطاقة. وتزداد أهمية اختيار إجراءات تدريجية وشفافة عندما ترتبط التسويات المالية بتكاليف معيشة السكان. ويشير صندوق النقد إلى أن التشرذم السياسي يمثل أحد مخاطر تنفيذ البرنامج.",
+        "textFr": "La crise coïncide avec la rupture entre le président Bassirou Diomaye Faye et Ousmane Sonko, désormais à la tête de l’Assemblée nationale selon Reuters. Le désaccord s’est accentué autour des budgets et des réformes, notamment des dépenses sociales et des subventions énergétiques. Lorsque les ajustements touchent au coût de la vie, leur transparence et leur rythme deviennent déterminants. Le FMI identifie la fragmentation politique comme un risque pour le programme."
+      },
+      {
+        "heading": "4. لماذا تتابع موريتانيا هذه الأزمة؟",
+        "headingFr": "4. Les enjeux pour la Mauritanie",
+        "text": "تربط البلدين حدود ومبادلات تجارية ومشاريع طاقة ومياه إقليمية؛ من بينها حقل الغاز البحري المشترك «السلحفاة الكبرى آحميم» الذي صدر أولى شحنات الغاز المسال في أبريل 2025، وفق شركة bp، والتعاون في منظمة استثمار نهر السنغال. ويمكن أن يؤثر ضغط المالية العامة في السنغال على وتيرة المشاريع التي تتطلب إنفاقاً أو تمويلاً مشتركاً، كما قد تؤثر ظروف تمويل الشركات وأسعار الطاقة على النشاط التجاري عبر الحدود. لكن هذين المسارين يمثلان احتمالات، لا دليلاً على توقف مشروع موريتاني سنغالي أو تأثره فعلياً. كما أن موريتانيا ليست عضواً في اتحاد غرب إفريقيا الاقتصادي والنقدي وتستخدم الأوقية؛ لذلك لا يجوز افتراض انتقال مخاطر الدين السنغالي آلياً إلى نظامها المالي.",
+        "textFr": "Les deux pays partagent une frontière, des échanges et des projets régionaux dans l’énergie et l’eau, notamment le projet gazier commun Greater Tortue Ahmeyim, dont la première cargaison de GNL a été exportée en avril 2025 selon bp, et la coopération au sein de l’OMVS. Des tensions budgétaires au Sénégal pourraient influer sur le calendrier d’initiatives nécessitant un financement public ou commun. Les conditions de crédit et les prix de l’énergie pourraient également affecter les échanges transfrontaliers. Ce sont des canaux possibles, non la preuve qu’un projet conjoint est déjà perturbé. La Mauritanie, hors UEMOA et dotée de sa propre monnaie, n’est pas automatiquement exposée aux mêmes risques financiers."
+      },
+      {
+        "heading": "5. ما الذي يجب مراقبته في 2027؟",
+        "headingFr": "5. Les indicateurs à suivre en 2027",
+        "text": "أولاً نتائج المفاوضات مع الدائنين وحجم الإعفاء أو إعادة الجدولة المتفق عليه فعلياً. ثانياً تنفيذ البرنامج وصرف شرائحه وتمويل الموازنة. ثالثاً نتائج مراجعات الدين ومدى انتظام نشر الأرقام. وأخيراً قدرة الحكومة على حماية الخدمات الأساسية ومواصلة الاستثمار دون تجديد تراكم الالتزامات الخفية. تحسن هذه المؤشرات قد يساعد داكار على استعادة هامشها المالي؛ أما تأخر التسويات أو تجدد الخلافات فقد يزيد تكلفة الاقتراض ويؤخر التعافي.",
+        "textFr": "Il faudra suivre les accords effectifs avec les créanciers, les décaissements et l’exécution budgétaire, les audits et la publication des statistiques, ainsi que la capacité à protéger les services essentiels et les investissements sans nouvelle accumulation d’engagements non déclarés. Des progrès pourraient restaurer des marges de manœuvre ; des retards dans les négociations ou de nouveaux blocages risqueraient de freiner le redressement."
+      }
+    ],
+    "detailSources": [
+      {
+        "label": "رويترز: تقييم الدين وحاجات التخفيف، 22 ديسمبر",
+        "labelFr": "Reuters : évaluation et allègement, 22 décembre",
+        "url": "https://www.reuters.com/world/africa/imf-world-bank-analysis-finds-senegal-debt-distress-2026-12-22/"
+      },
+      {
+        "label": "رويترز: الموافقة على البرنامج الجديد",
+        "labelFr": "Reuters : approbation du programme",
+        "url": "https://www.reuters.com/world/africa/senegal-presidents-party-says-imf-approves-loan-programme-disburse-365-million-2026-12-21/"
+      },
+      {
+        "label": "رويترز: الخلاف السياسي في السنغال",
+        "labelFr": "Reuters : tensions politiques au Sénégal",
+        "url": "https://www.reuters.com/world/africa/amid-senegal-debt-drama-firebrand-sonko-reprises-role-government-critic-2026-12-22/"
+      },
+      {
+        "label": "صندوق النقد الدولي: أسئلة وأجوبة حول السنغال",
+        "labelFr": "FMI : questions-réponses sur le Sénégal",
+        "url": "https://www.imf.org/en/countries/sen/senegal-qandas"
+      },
+      {
+        "label": "شركة bp: مشروع السلحفاة الكبرى آحميم",
+        "labelFr": "bp : projet Greater Tortue Ahmeyim",
+        "url": "https://www.bp.com/en_mr/mauritania/home/where-we-operate.html"
+      }
+    ],
+    "detailMethod": "تقرير اقتصادي من إعداد صحيفة الحِداء. الأرقام من تغطية رويترز لوثائق صندوق النقد والبنك الدولي؛ أما الروابط الممكنة بموريتانيا والسيناريوهات المستقبلية فهي تحليل تحريري مشروط، وليست آثاراً مثبتة.",
+    "detailMethodFr": "Rapport économique d’ALHIDAA. Les chiffres proviennent de Reuters citant le FMI et la Banque mondiale ; les liens possibles avec la Mauritanie et les scénarios relèvent d’une analyse conditionnelle, non d’effets établis.",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/61/Ville_de_Dakar.jpg",
+    "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Ville_de_Dakar.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "credit": "منظر لمدينة داكار، أكتوبر 2021 (أرشيف) · Babacar Dioum / Wikimedia Commons · CC BY-SA 4.0",
+    "creditFr": "Vue de Dakar, octobre 2021 (archives) · Babacar Dioum / Wikimedia Commons · CC BY-SA 4.0",
+    "publishedAt": "2026-12-22T17:23:52.526Z",
+    "dateISO": "2026-12-22",
+    "date": "22 ديسمبر 2026"
+  },
+  {
+    "id": "alhidaa-report-gulf-energy-risks-20261222",
+    "section": "economy",
+    "cat": "تقارير صحيفة الحِداء · الطاقة والاقتصاد",
+    "catFr": "Rapports d’ALHIDAA · Énergie et économie",
+    "title": "برنت يتجاوز 93 دولاراً: كيف تنتقل مخاطر الطاقة في الخليج إلى اقتصادات موريتانيا والمنطقة؟",
+    "titleFr": "Le Brent franchit 93 dollars : comment les risques énergétiques du Golfe pourraient toucher la Mauritanie et la région",
+    "desc": "تقرير اقتصادي يرصد ارتفاع أسعار النفط بتأثير التوترات في الخليج والبحر الأحمر، ويفصل بين اضطراب الإمدادات وارتفاع كلفة المخاطر وآثارهما المحتملة محلياً.",
+    "descFr": "Une analyse des tensions dans le Golfe et en mer Rouge, des prix du pétrole et de leurs possibles répercussions sur les importateurs et les ménages mauritaniens.",
+    "full": "صعدت أسعار النفط في تعاملات الثلاثاء 22 ديسمبر 2026 وسط تجدد المخاوف من اتساع التوترات المحيطة بمنشآت الطاقة ومسارات الشحن في الخليج والبحر الأحمر. وأفادت رويترز بأن عقود برنت الآجلة بلغت 93.22 دولاراً للبرميل بزيادة 2.9%، فيما بلغ خام غرب تكساس الوسيط 84.27 دولاراً بارتفاع 3.2%، في قراءة عند الساعة 14:29 بتوقيت غرينتش. وهذه أسعار لحظية خلال التداول وليست أسعار إغلاق.\n\nتأتي هذه الزيادة بعد تراجع الأسعار خلال الأسبوع السابق، وتوضح حساسية السوق لأي إشارة إلى خطر قد يقلص المعروض أو يعوق النقل. ولا تعني زيادة سعر البرميل بالضرورة فقدان كمية مماثلة من الإنتاج؛ إذ يتأثر السعر أيضاً بتوقعات المتداولين وكلفة التأمين والبدائل اللوجستية.\n\nويرصد هذا التقرير الفرق بين واقع الإمدادات ومخاطرها المحتملة، ويبحث انتقال الصدمة إلى البلدان المستوردة للمنتجات النفطية، ومنها موريتانيا.",
+    "fullFr": "Les cours du pétrole ont progressé mardi 22 décembre 2026 sur fond d’inquiétudes renouvelées concernant les infrastructures énergétiques et les routes maritimes du Golfe et de la mer Rouge. D’après Reuters, les contrats à terme sur le Brent atteignaient 93,22 dollars le baril (+2,9 %) et le West Texas Intermediate 84,27 dollars (+3,2 %) à 14 h 29 GMT. Il s’agit de cotations en séance, non de cours de clôture.\n\nCette hausse intervient après le recul de la semaine précédente et souligne la sensibilité du marché aux risques pesant sur l’offre et le transport. Une hausse du baril ne signifie pas nécessairement une perte de production correspondante : les anticipations, l’assurance et les solutions logistiques influencent également les prix.\n\nCe rapport distingue les perturbations effectives des risques futurs et examine les canaux de transmission aux importateurs de produits pétroliers, dont la Mauritanie.",
+    "source": "تقرير من إنتاج الحِداء · رويترز وإدارة معلومات الطاقة الأميركية",
+    "sourceFr": "Rapport d’ALHIDAA · Reuters et EIA",
+    "sourceUrl": "https://www.reuters.com/business/energy/oil-holds-steady-middle-east-risks-offset-rising-supply-2026-12-22/",
+    "detailFacts": [
+      {
+        "label": "خام برنت، 14:29 غرينتش",
+        "value": "93.22 دولاراً/برميل",
+        "labelFr": "Brent à 14 h 29 GMT",
+        "valueFr": "93,22 $/baril"
+      },
+      {
+        "label": "غرب تكساس",
+        "value": "84.27 دولاراً/برميل",
+        "labelFr": "WTI",
+        "valueFr": "84,27 $/baril"
+      },
+      {
+        "label": "تدفقات هرمز في الربع الثالث 2026",
+        "value": "9.1 ملايين برميل/يوم",
+        "labelFr": "Flux d’Ormuz au T3 2026",
+        "valueFr": "9,1 millions b/j"
+      },
+      {
+        "label": "الربع الثاني 2026",
+        "value": "5.1 ملايين برميل/يوم",
+        "labelFr": "T2 2026",
+        "valueFr": "5,1 millions b/j"
+      }
+    ],
+    "detailSections": [
+      {
+        "heading": "1. لماذا تتفاعل الأسواق مع الخليج؟",
+        "headingFr": "1. Pourquoi le Golfe pèse sur les marchés",
+        "text": "تتركز في الخليج طاقات إنتاج وتصدير مهمة، وتعتمد حركة التجارة على ممرات بحرية رئيسية. وتكشف بيانات إدارة معلومات الطاقة الأميركية أن تدفقات الخام والمكثفات والمنتجات النفطية عبر هرمز انخفضت من 21.6 مليون برميل يومياً في الربع الأخير من 2025 إلى 5.1 ملايين في الربع الثاني من 2026، قبل ارتفاعها إلى 9.1 ملايين في الربع الثالث. وهي أرقام فصلية تاريخية، وليست قياساً لحركة السفن اليوم. ويعني ذلك أن التعافي المسجل ظل جزئياً مقارنة بمستواه السابق.",
+        "textFr": "Le Golfe concentre des capacités importantes de production et d’exportation, tandis que les échanges dépendent de grands passages maritimes. Les données de l’EIA indiquent que les flux de brut, condensats et produits pétroliers à Ormuz ont chuté de 21,6 millions de barils par jour au T4 2025 à 5,1 millions au T2 2026, puis remonté à 9,1 millions au T3. Ces moyennes trimestrielles ne décrivent pas le trafic du jour. Le redressement constaté demeurait partiel."
+      },
+      {
+        "heading": "2. الإنتاج والمخاطر والتأمين",
+        "headingFr": "2. Production, risques et assurance",
+        "text": "الأسواق لا تنتظر دائماً صدور حصيلة نهائية للضرر. عندما تزيد احتمالات تعطل الإمدادات أو ترتفع كلفة الشحن والتأمين، قد يدفع المشترون أسعاراً أعلى لتغطية المخاطر. لكن إذا بقيت الكميات المتاحة كافية أو ظهرت مسارات وإمدادات بديلة، فقد تتراجع علاوة المخاطر. ومن ثم يجب عدم الخلط بين التصريحات المتعلقة بحوادث أمنية والبيانات المؤكدة عن الكميات المصدرة فعلاً.",
+        "textFr": "Les marchés n’attendent pas toujours un bilan définitif des dommages. Le risque de perturbation, le fret et l’assurance peuvent renchérir les approvisionnements avant toute baisse confirmée de l’offre. À l’inverse, une disponibilité suffisante ou des solutions de remplacement peuvent atténuer cette prime de risque. Il faut donc distinguer les déclarations sur les incidents et les statistiques attestant les volumes réellement exportés."
+      },
+      {
+        "heading": "3. كيف يمكن أن تصل الصدمة إلى موريتانيا؟",
+        "headingFr": "3. Comment le choc pourrait atteindre la Mauritanie",
+        "text": "يمكن ارتفاع تكلفة شراء الوقود المكرر من السوق الدولية، وكذلك أجور النقل البحري والتأمين، أن يضغط على فاتورة الاستيراد. وإذا استمر الضغط ووصل إلى أسعار البيع أو تكاليف التشغيل، فقد تتأثر قطاعات النقل البري والصيد وتوزيع الغذاء. ويعتمد حجم الانتقال على سعر الصرف، ومواعيد عقود التوريد، ومستويات المخزون، والضرائب وآليات تسعير المحروقات. ولا تثبت قراءة برنت الحالية حدوث زيادة فعلية في أسعار المحطات الموريتانية؛ يتطلب ذلك إعلاناً أو بيانات محلية.",
+        "textFr": "Un renchérissement des achats de carburants raffinés, du fret et de l’assurance pourrait peser sur la facture d’importation. Si la hausse persiste et se répercute sur les coûts d’exploitation ou les prix de vente, le transport routier, la pêche et la distribution alimentaire pourraient être concernés. L’ampleur dépend également du change, des contrats d’approvisionnement, des stocks, des taxes et du mécanisme de fixation des prix. La cotation du Brent ne démontre pas une hausse effective à la pompe en Mauritanie, qui nécessiterait des données locales."
+      },
+      {
+        "heading": "4. بين خطرين مختلفين على المنطقة",
+        "headingFr": "4. Deux risques distincts pour la région",
+        "text": "قد تستفيد بعض الاقتصادات المصدرة للطاقة من ارتفاع الأسعار إن استمرت الصادرات، بينما تواجه الدول المستوردة عبئاً أكبر على الموازين التجارية والميزانيات والأسر. وإذا تعطل الشحن أو الإنتاج، فإن ارتفاع السعر لا يضمن زيادة إيرادات المصدرين؛ فالكميات المصدرة وكلفة التشغيل تهمان أيضاً. ويظل الأثر النهائي مختلفاً بين بلد وآخر تبعاً لبنيته الاقتصادية والتزاماته المالية.",
+        "textFr": "Certains exportateurs pourraient bénéficier de prix élevés si leurs ventes se poursuivent, tandis que les importateurs supporteraient une pression accrue sur les comptes extérieurs, les budgets ou les ménages. Une perturbation qui réduit les volumes vendus pourrait cependant neutraliser le bénéfice du prix élevé : les quantités et coûts d’exploitation importent aussi. Les effets varient selon les structures économiques et les engagements financiers de chaque pays."
+      },
+      {
+        "heading": "5. المؤشرات التي نتابعها",
+        "headingFr": "5. Les signaux à surveiller",
+        "text": "تتابع الحِداء خلال الأيام المقبلة أسعار برنت والمنتجات المكررة ومدة استمرار الزيادة، وحجم الإمدادات الفعلية عبر الممرات البحرية في البيانات المتاحة، وتكاليف التأمين والشحن، وأي قرارات رسمية موريتانية بشأن التوريد والمخزون والتسعير. وما لم تظهر هذه البيانات مجتمعة، يبقى الحديث عن زيادة حتمية في فاتورة المواطن سابقاً لأوانه.",
+        "textFr": "ALHIDAA suivra la durée de la hausse du Brent et des produits raffinés, les flux effectivement observés dans les données disponibles, les coûts du fret et de l’assurance, ainsi que les éventuelles décisions mauritaniennes concernant l’approvisionnement, les stocks et les prix. En l’absence de ces éléments, toute affirmation d’une hausse inévitable de la facture des ménages serait prématurée."
+      }
+    ],
+    "detailSources": [
+      {
+        "label": "رويترز: أسعار النفط خلال تداولات 22 ديسمبر",
+        "labelFr": "Reuters : cours du pétrole le 22 décembre",
+        "url": "https://www.reuters.com/business/energy/oil-holds-steady-middle-east-risks-offset-rising-supply-2026-12-22/"
+      },
+      {
+        "label": "إدارة معلومات الطاقة: التدفقات الفصلية عبر الممرات",
+        "labelFr": "EIA : données trimestrielles des passages maritimes",
+        "url": "https://www.eia.gov/outlooks/steo/report/energysecurity/article.php"
+      },
+      {
+        "label": "إدارة معلومات الطاقة: تطورات تدفق النفط في الربع الثالث 2026",
+        "labelFr": "EIA : évolution des flux au troisième trimestre 2026",
+        "url": "https://www.eia.gov/todayinEnergy/detail.php?id=68485"
+      }
+    ],
+    "detailMethod": "تقرير تحليلي من إنتاج صحيفة الحِداء. القراءة السعرية مؤرخة، والبيانات الفصلية ليست معلومات لحظية. الانعكاسات على موريتانيا احتمالات مشروطة وليست تقريراً عن زيادة محلية مؤكدة.",
+    "detailMethodFr": "Analyse produite par ALHIDAA. Les cotations sont datées et les moyennes trimestrielles ne sont pas des données en temps réel. Les effets mauritaniens décrits sont conditionnels et ne constituent pas le constat d’une hausse locale.",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/e/e5/STS_operations_on_suezmax_oil_tanker.jpg",
+    "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:STS_operations_on_suezmax_oil_tanker.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "credit": "عمليات نقل بين ناقلات نفط، مايو 2020 (صورة توضيحية لا توثق أحداث الخليج) · Martian-2007 / Wikimedia Commons · CC BY-SA 4.0",
+    "creditFr": "Opération de transfert entre pétroliers, mai 2020 (illustration ; ne montre pas les incidents du Golfe) · Martian-2007 / Wikimedia Commons · CC BY-SA 4.0",
+    "publishedAt": "2026-12-22T17:23:52.326Z",
+    "dateISO": "2026-12-22",
+    "date": "22 ديسمبر 2026"
   }
 ];
