@@ -1933,5 +1933,99 @@ const alhidaaDec21Cards = [
     "publishedAt": "2026-12-23T10:07:00Z",
     "dateISO": "2026-12-23",
     "date": "23 ديسمبر 2026"
+  },
+  {
+    "id": "news-gaza-humanitarian-health-20261223",
+    "section": "middleeast",
+    "cat": "الشرق الأوسط · فلسطين",
+    "catFr": "Moyen-Orient · Palestine",
+    "title": "غزة تحت وطأة الاحتلال والبرد.. مستشفيات مهددة وأطفال بلا مأوى آمن",
+    "titleFr": "Gaza sous l’occupation et le froid : hôpitaux menacés et enfants sans abri sûr",
+    "desc": "تتفاقم معاناة الفلسطينيين مع استمرار اعتداءات جيش الاحتلال الإسرائيلي وشح الوقود والمساعدات، فيما تحذر اليونيسف من مخاطر الشتاء على حياة الأطفال.",
+    "descFr": "La population palestinienne subit l’aggravation des pénuries, du froid et des violences de l’armée israélienne d’occupation. L’UNICEF alerte sur les risques pour les enfants.",
+    "full": "يتواصل تدهور الأوضاع الإنسانية والصحية في قطاع غزة الأربعاء 23 ديسمبر، في ظل استمرار ضربات جيش الاحتلال الإسرائيلي والقيود على تدفق المساعدات. وأفادت وزارة الصحة الفلسطينية في غزة، وفق رويترز، بمقتل فلسطينيين اليوم، كما أعلنت فقدان اثنين من العاملين لديها خلال اليومين الأخيرين. وقال جيش الاحتلال إن ضرباته استهدفت مسلحين، ولم يرد فورًا على طلب التعليق على اتهامات الوزارة المتعلقة بالعاملين الصحيين.\n\nولا تنحصر مأساة الفلسطينيين في القصف. فقد حذرت اليونيسف في تحديثها المؤرخ في 21 ديسمبر من أن نقص وقود المستشفيات يهدد استمرار رعاية حديثي الولادة والعناية المركزة والطوارئ. وأشارت إلى أن الأمطار والرياح أضرت بمآوي نحو 48 ألف أسرة في 510 مواقع نزوح، وأن نحو 956 ألف شخص يعيشون في مواقع معرضة للفيضانات. وأفادت المنظمة، وفق تقريرها، بوفاة خمسة أطفال بسبب انخفاض حرارة أجسامهم منذ نوفمبر.\n\nوتقول الأمم المتحدة في خطة الاستجابة الإنسانية لعام 2027 إن جميع سكان غزة المقدّر عددهم بنحو 2.12 مليون نسمة يحتاجون إلى المساعدة العاجلة. ولا يمكن فصل هذه الكارثة عن الدمار والنزوح والقيود المفروضة على الإغاثة. إن حماية المدنيين وضمان دخول الغذاء والأدوية والوقود والمأوى الملائم ليستا مسألتين ثانويتين؛ بل هما ضرورة إنسانية عاجلة.",
+    "fullFr": "La situation humanitaire et sanitaire continue de se dégrader dans la bande de Gaza ce mercredi 23 décembre, alors que les frappes de l’armée israélienne d’occupation se poursuivent et que l’accès de l’aide demeure restreint. Selon Reuters, le ministère palestinien de la Santé à Gaza signale de nouvelles victimes et la perte de deux de ses employés au cours des deux derniers jours. L’armée israélienne affirme avoir visé des combattants et n’a pas immédiatement répondu aux accusations du ministère concernant les personnels de santé.\n\nLe froid aggrave cette tragédie. Dans sa mise à jour du 21 décembre, l’UNICEF alerte sur le manque de carburant hospitalier, qui menace les soins néonatals, intensifs et d’urgence. Les pluies et les vents ont endommagé les abris d’environ 48 000 familles sur 510 sites de déplacement ; près de 956 000 personnes vivent sur des sites exposés aux inondations. Selon ce rapport, cinq enfants sont morts d’hypothermie depuis novembre.\n\nLe plan humanitaire de l’ONU pour 2027 estime que la totalité des quelque 2,12 millions d’habitants de Gaza aura besoin d’une assistance immédiate. Cette crise est indissociable des destructions, des déplacements et des restrictions à l’aide. La protection des civils et l’accès à la nourriture, aux médicaments, au carburant et à un abri sûr constituent des impératifs humanitaires.",
+    "detailSections": [
+      {
+        "heading": "الشتاء يضاعف أزمة النزوح",
+        "headingFr": "L’hiver aggrave le déplacement",
+        "text": "تضرر المآوي وتجمع المياه يعرّضان الأطفال، بمن فيهم الأطفال ذوو الإعاقة، لمخاطر صحية إضافية، ويعرقلان الوصول إلى العلاج وفق اليونيسف.",
+        "textFr": "Les abris dégradés et les inondations accroissent les risques sanitaires des enfants, notamment ceux en situation de handicap, et compliquent l’accès aux soins, selon l’UNICEF."
+      },
+      {
+        "heading": "ماذا ينبغي متابعته؟",
+        "headingFr": "Les points à suivre",
+        "text": "دخول الوقود والمستلزمات الطبية، واستمرارية خدمات المستشفيات، والوصول الفعلي للمساعدات إلى النازحين. هذه مؤشرات عملية على حماية السكان، لا مجرد إعلان سياسي.",
+        "textFr": "L’approvisionnement en carburant et en matériel médical, la continuité des soins et l’accès effectif de l’aide aux personnes déplacées sont les indicateurs essentiels à suivre."
+      }
+    ],
+    "detailSources": [
+      {
+        "label": "رويترز — تطورات غزة، 23 ديسمبر",
+        "labelFr": "Reuters — Gaza, 23 décembre",
+        "url": "https://www.reuters.com/world/middle-east/israeli-strikes-kill-five-people-gaza-health-ministry-says-2026-12-23/"
+      },
+      {
+        "label": "اليونيسف — تقرير الشتاء، 21 ديسمبر",
+        "labelFr": "UNICEF — rapport hivernal, 21 décembre",
+        "url": "https://www.unicef.org/media/187586/file/UNICEF-State-of-Palestine-Humanitarian-Situation-Update%28Gaza-Strip-and-West-Bank-Winterization%29-21-December-2026.pdf"
+      },
+      {
+        "label": "الأمم المتحدة — خطة الاحتياجات والاستجابة الإنسانية لعام 2027",
+        "labelFr": "ONU — plan de réponse humanitaire 2027",
+        "url": "https://www.unocha.org/publications/report/occupied-palestinian-territory/occupied-palestinian-territory-humanitarian-needs-and-response-plan-2027-issued-december-2026"
+      }
+    ],
+    "source": "رويترز · اليونيسف · مكتب الأمم المتحدة لتنسيق الشؤون الإنسانية",
+    "sourceFr": "Reuters · UNICEF · OCHA",
+    "sourceUrl": "https://www.reuters.com/world/middle-east/israeli-strikes-kill-five-people-gaza-health-ministry-says-2026-12-23/",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Sewage_water_near_the_tents_of_displaced_people_in_Deir_el-Balah%2C_Gaza_Strip.jpg/960px-Sewage_water_near_the_tents_of_displaced_people_in_Deir_el-Balah%2C_Gaza_Strip.jpg",
+    "credit": "مياه الصرف قرب خيام النازحين في دير البلح، أغسطس 2024 (أرشيف) · أشرف عمرة / الأونروا · CC BY-SA 3.0 IGO",
+    "creditFr": "Eaux usées près des tentes des déplacés à Deir el-Balah, août 2024 (archives) · Ashraf Amra / UNRWA · CC BY-SA 3.0 IGO",
+    "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Sewage_water_near_the_tents_of_displaced_people_in_Deir_el-Balah,_Gaza_Strip.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/igo/",
+    "publishedAt": "2026-12-23T12:09:24Z",
+    "dateISO": "2026-12-23",
+    "date": "23 ديسمبر 2026"
+  },
+  {
+    "id": "news-aes-ouagadougou-summit-20261223",
+    "section": "africa",
+    "cat": "إفريقيا · الساحل",
+    "catFr": "Afrique · Sahel",
+    "title": "قمة دول الساحل في واغادوغو.. الأمن والتكامل على طاولة القادة",
+    "titleFr": "Sommet de l’AES à Ouagadougou : sécurité et intégration au cœur des discussions",
+    "desc": "تستضيف بوركينا فاسو اليوم قادة مالي والنيجر في القمة الثالثة لكونفدرالية دول الساحل، لمراجعة حصيلة عملها وتحديد أولويات المرحلة المقبلة.",
+    "descFr": "Le Burkina Faso accueille ce mercredi le troisième sommet de la Confédération des États du Sahel, consacré à son bilan et à ses prochaines priorités.",
+    "full": "تستضيف العاصمة البوركينابية واغادوغو الأربعاء 23 ديسمبر الدورة الثالثة لمجلس رؤساء دول كونفدرالية الساحل، بمشاركة قادة بوركينا فاسو ومالي والنيجر، وفق وكالة الصحافة الإفريقية. وأكدت الحكومة البوركينابية وصول رئيس النيجر عبد الرحمن تياني صباح اليوم، واستقبال الرئيس إبراهيم تراوري له في إطار القمة.\n\nوتأتي القمة بعد اجتماعات وزارية تناولت حصيلة العام الثاني من عمل الكونفدرالية وتوجهاتها للسنة الثالثة. وترتكز أجندة اللقاء على التعاون في مجالات الأمن والدبلوماسية والتنمية، وتطوير مؤسسات العمل المشترك بين الدول الثلاث. ولم تعثر الحِداء حتى إعداد الخبر على بيان ختامي يحدد القرارات المتخذة، لذلك تظل هذه الملفات ضمن جدول الأعمال وليس نتائج محسومة.\n\nبالنسبة لموريتانيا، تكتسب القمة أهمية بحكم الجوار مع مالي وتشابك التحديات المتعلقة بأمن الحدود والتجارة والتنقل وحركة النزوح. ويستحق المتابعة ما قد يترتب على التوجهات الجديدة من ترتيبات للتعاون مع الدول المجاورة؛ وموريتانيا ليست عضوًا في هذه الكونفدرالية.",
+    "fullFr": "Ouagadougou accueille ce mercredi 23 décembre la troisième session du collège des chefs d’État de la Confédération des États du Sahel, réunissant les dirigeants du Burkina Faso, du Mali et du Niger, selon APA. Le gouvernement burkinabè a confirmé l’arrivée du président nigérien Abdourahamane Tiani et son accueil par Ibrahim Traoré dans le cadre du sommet.\n\nLa rencontre fait suite aux travaux ministériels consacrés au bilan de la deuxième année et aux orientations de la troisième année de la Confédération. La coopération en matière de sécurité, de diplomatie et de développement ainsi que la consolidation des institutions communes figurent à l’ordre du jour. Alhidaa n’a pas retrouvé de communiqué final au moment de la rédaction : il s’agit donc de priorités de discussion et non de décisions acquises.\n\nPour la Mauritanie, l’intérêt du sommet tient à sa frontière avec le Mali et aux enjeux communs de sécurité, de commerce, de mobilité et de déplacement. Les éventuelles conséquences des orientations nouvelles sur les relations avec les pays voisins méritent une attention particulière. La Mauritanie n’est pas membre de la Confédération.",
+    "detailSources": [
+      {
+        "label": "وكالة الصحافة الإفريقية — القمة الثالثة، 23 ديسمبر",
+        "labelFr": "APA — troisième sommet, 23 décembre",
+        "url": "https://fr.apanews.net/diplomacy/un-sommet-pour-donner-un-nouvel-elan-a-la-confederation/"
+      },
+      {
+        "label": "الحكومة البوركينابية — وصول رئيس النيجر",
+        "labelFr": "Gouvernement burkinabè — arrivée du président nigérien",
+        "url": "https://gouvernement.gov.bf/a-e-s/3e-session-du-college-des-chefs-detat-de-la-confederation-aes-le-president-du-niger-le-general-darmee-abdourahamane-tiani-a-ouagadougou/"
+      },
+      {
+        "label": "الحكومة البوركينابية — التحضير الوزاري للقمة",
+        "labelFr": "Gouvernement burkinabè — préparation ministérielle",
+        "url": "https://gouvernement.gov.bf/a-e-s/confederation-aes-les-ministres-font-le-bilan-de-lan-ii-et-preparent-lan-iii/"
+      }
+    ],
+    "source": "الحكومة البوركينابية · وكالة الصحافة الإفريقية",
+    "sourceFr": "Gouvernement burkinabè · APA",
+    "sourceUrl": "https://gouvernement.gov.bf/a-e-s/3e-session-du-college-des-chefs-detat-de-la-confederation-aes-le-president-du-niger-le-general-darmee-abdourahamane-tiani-a-ouagadougou/",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Accueil_Ibrahim_Traor%C3%A9_%C3%A0_l%27a%C3%A9roport_de_Ouagadougou.jpg/960px-Accueil_Ibrahim_Traor%C3%A9_%C3%A0_l%27a%C3%A9roport_de_Ouagadougou.jpg",
+    "credit": "استقبال إبراهيم تراوري في واغادوغو بعد قمة روسيا وإفريقيا، يوليو 2023 (أرشيف لا يوثق قمة اليوم) · EKokou / Wikimedia Commons · CC BY-SA 4.0",
+    "creditFr": "Accueil d’Ibrahim Traoré à Ouagadougou après le sommet Russie-Afrique, juillet 2023 (archives, hors sommet du jour) · EKokou / Wikimedia Commons · CC BY-SA 4.0",
+    "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Accueil_Ibrahim_Traor%C3%A9_%C3%A0_l%27a%C3%A9roport_de_Ouagadougou.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "publishedAt": "2026-12-23T08:39:00Z",
+    "dateISO": "2026-12-23",
+    "date": "23 ديسمبر 2026"
   }
 ];
