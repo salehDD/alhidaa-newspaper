@@ -1791,9 +1791,10 @@ const alhidaaDec21Cards = [
     "creditFr": "Abdallah Al-Cheikh (archives 2013) · Foreign & Commonwealth Office · OGL 1.0",
     "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Abdullah_ibn_Muhammad_Al_ash-Sheikh_(cropped).jpg",
     "licenseUrl": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/1/",
-    "publishedAt": "2026-12-22T19:31:00Z",
-    "dateISO": "2026-12-22",
-    "date": "22 ديسمبر 2026"
+    "publishedAt": "2026-12-23T13:59:43.150Z",
+    "dateISO": "2026-12-23",
+    "date": "23 ديسمبر 2026",
+    "sourcePublishedAt": "2026-12-22T19:31:00Z"
   },
   {
     "id": "news-atar-emergency-20261222",
@@ -1814,9 +1815,10 @@ const alhidaaDec21Cards = [
     "creditFr": "Ville d’Atar (archives 2010), hors hôpital · Bertramz / Wikimedia Commons · CC BY-SA 3.0",
     "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Atar,market_street1.jpg",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-    "publishedAt": "2026-12-22T18:02:00Z",
-    "dateISO": "2026-12-22",
-    "date": "22 ديسمبر 2026"
+    "publishedAt": "2026-12-23T13:59:43.150Z",
+    "dateISO": "2026-12-23",
+    "date": "23 ديسمبر 2026",
+    "sourcePublishedAt": "2026-12-22T18:02:00Z"
   },
   {
     "id": "news-pakistan-afghanistan-tensions-20261223",
@@ -1836,9 +1838,10 @@ const alhidaaDec21Cards = [
     "credit": "معبر تورخم الحدودي (أرشيف 2013) · Margaret Taylor / الجيش الأميركي · ملكية عامة",
     "creditFr": "Poste-frontière de Torkham (archives 2013) · Margaret Taylor / US Army · domaine public",
     "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Afghanistan%27s_entry_point_at_Torkham.jpg",
-    "publishedAt": "2026-12-23T03:12:39Z",
+    "publishedAt": "2026-12-23T13:59:43.150Z",
     "dateISO": "2026-12-23",
-    "date": "23 ديسمبر 2026"
+    "date": "23 ديسمبر 2026",
+    "sourcePublishedAt": "2026-12-23T03:12:39Z"
   },
   {
     "id": "news-oil-decline-20261223",
@@ -1859,9 +1862,10 @@ const alhidaaDec21Cards = [
     "creditFr": "Illustration d’un pétrolier au terminal de Cochin, Inde, septembre 2026 ; ne montre pas les incidents d’Ormuz · Rangan Datta Wiki / Wikimedia Commons · CC BY-SA 4.0",
     "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:An_oil_tanker,_Cochin_Oil_Terminal.jpg",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-    "publishedAt": "2026-12-23T01:57:00Z",
+    "publishedAt": "2026-12-23T13:59:43.150Z",
     "dateISO": "2026-12-23",
-    "date": "23 ديسمبر 2026"
+    "date": "23 ديسمبر 2026",
+    "sourcePublishedAt": "2026-12-23T01:57:00Z"
   },
   {
     "id": "news-ghazouani-nema-visit-20261223",
@@ -1907,9 +1911,10 @@ const alhidaaDec21Cards = [
     "credit": "محمد ولد الشيخ الغزواني في روما، ديسمبر 2022 (أرشيف، لا تمثل الزيارة المرتقبة) · Francesco Ammendola / Quirinale.it",
     "creditFr": "Mohamed Ould Cheikh El Ghazouani à Rome, décembre 2022 (archives, hors visite annoncée) · Francesco Ammendola / Quirinale.it",
     "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Mohamed_Ould_Ghazouani_at_Quirinal_Palace.jpg",
-    "publishedAt": "2026-12-22T17:52:00Z",
-    "dateISO": "2026-12-22",
-    "date": "22 ديسمبر 2026"
+    "publishedAt": "2026-12-23T13:59:43.150Z",
+    "dateISO": "2026-12-23",
+    "date": "23 ديسمبر 2026",
+    "sourcePublishedAt": "2026-12-22T17:52:00Z"
   },
   {
     "id": "news-asbiniyat-music-memory-20261223",
@@ -1930,9 +1935,10 @@ const alhidaaDec21Cards = [
     "creditFr": "Rosso au bord du fleuve, décembre 1967 (archives, hors soirée) · John Atherton · CC BY-SA 2.0",
     "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:The_town_of_Rosso.jpg",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
-    "publishedAt": "2026-12-23T10:07:00Z",
+    "publishedAt": "2026-12-23T13:59:43.150Z",
     "dateISO": "2026-12-23",
-    "date": "23 ديسمبر 2026"
+    "date": "23 ديسمبر 2026",
+    "sourcePublishedAt": "2026-12-23T10:07:00Z"
   },
   {
     "id": "news-gaza-humanitarian-health-20261223",
@@ -1984,9 +1990,10 @@ const alhidaaDec21Cards = [
     "creditFr": "Eaux usées près des tentes des déplacés à Deir el-Balah, août 2024 (archives) · Ashraf Amra / UNRWA · CC BY-SA 3.0 IGO",
     "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Sewage_water_near_the_tents_of_displaced_people_in_Deir_el-Balah,_Gaza_Strip.jpg",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/igo/",
-    "publishedAt": "2026-12-23T12:09:24Z",
+    "publishedAt": "2026-12-23T14:13:08.156Z",
     "dateISO": "2026-12-23",
-    "date": "23 ديسمبر 2026"
+    "date": "23 ديسمبر 2026",
+    "sourcePublishedAt": "2026-12-23T12:09:24Z"
   },
   {
     "id": "news-aes-ouagadougou-summit-20261223",
@@ -2024,8 +2031,9 @@ const alhidaaDec21Cards = [
     "creditFr": "Accueil d’Ibrahim Traoré à Ouagadougou après le sommet Russie-Afrique, juillet 2023 (archives, hors sommet du jour) · EKokou / Wikimedia Commons · CC BY-SA 4.0",
     "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Accueil_Ibrahim_Traor%C3%A9_%C3%A0_l%27a%C3%A9roport_de_Ouagadougou.jpg",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-    "publishedAt": "2026-12-23T08:39:00Z",
+    "publishedAt": "2026-12-23T14:13:08.156Z",
     "dateISO": "2026-12-23",
-    "date": "23 ديسمبر 2026"
+    "date": "23 ديسمبر 2026",
+    "sourcePublishedAt": "2026-12-23T08:39:00Z"
   }
 ];
