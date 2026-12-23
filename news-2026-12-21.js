@@ -1862,5 +1862,76 @@ const alhidaaDec21Cards = [
     "publishedAt": "2026-12-23T01:57:00Z",
     "dateISO": "2026-12-23",
     "date": "23 ديسمبر 2026"
+  },
+  {
+    "id": "news-ghazouani-nema-visit-20261223",
+    "section": "mauritania",
+    "cat": "موريتانيا · الخبر الرئيسي",
+    "catFr": "Mauritanie · À la une",
+    "title": "الغزواني إلى النعمة الخميس.. ماذا ينتظر الحوض الشرقي من الزيارة؟",
+    "titleFr": "Ghazouani attendu à Néma jeudi : quels enjeux pour le Hodh Ech Chargui ?",
+    "desc": "تتواصل الاستعدادات لزيارة رئاسية مرتقبة في 24 ديسمبر، وفق تصريحات منسوبة لوالي الحوض الشرقي؛ ولم نعثر بعد على تأكيد رسمي من الرئاسة.",
+    "descFr": "Les préparatifs se poursuivent pour une visite attendue le 24 décembre, selon des déclarations attribuées au gouverneur. Aucun communiqué présidentiel n’a encore été retrouvé par Alhidaa.",
+    "full": "تستعد ولاية الحوض الشرقي لاستقبال الرئيس محمد ولد الشيخ الغزواني في زيارة مرتقبة الخميس 24 ديسمبر 2026، بحسب تصريح لوالي الولاية اسلمو ولد سيدي نقله موقع تكنت يوم 17 ديسمبر. وأوردت وسائل محلية في 22 ديسمبر استمرار الاستعدادات في النعمة.\n\nوبحسب التصريح المنقول عن الوالي، يُنتظر أن يشمل البرنامج إطلاق مشاريع وعرضًا للتدخلات الحكومية في مجالات التعليم والصحة والمياه والبنية التحتية، بالإضافة إلى لقاء جماهيري. ولم تعثر الحِداء، حتى إعداد هذا الخبر في 23 ديسمبر، على بيان منشور من رئاسة الجمهورية يؤكد الموعد والبرنامج التفصيلي؛ لذلك تظل الزيارة مرتقبة، ولا يُتعامل مع أي مشروع على أنه دُشن بالفعل.\n\nتضع الزيارة المقررة عاصمة الحوض الشرقي في صلب النقاش حول توزيع الخدمات والاستثمار العام خارج العاصمة. وما يستحق المتابعة ليس عدد المنشآت المعلن عنها فحسب، بل تحديد آجال التنفيذ وتوفير الموارد البشرية اللازمة لتشغيلها ومدى وصول الخدمات إلى السكان. وستحدّث الحِداء هذا الخبر عند صدور بيان رسمي أو تأكيد ميداني.",
+    "fullFr": "Le Hodh Ech Chargui se prépare à accueillir le président Mohamed Ould Cheikh El Ghazouani pour une visite attendue jeudi 24 décembre 2026, selon une déclaration du gouverneur, Eslimou Ould Sidi, rapportée par le site Tig le 17 décembre. Des médias locaux ont signalé la poursuite des préparatifs à Néma le 22 décembre.\n\nSelon les propos attribués au gouverneur, le programme devrait comprendre le lancement de projets et une présentation des interventions publiques en matière d’éducation, de santé, d’eau et d’infrastructures, ainsi qu’une rencontre avec la population. Au 23 décembre, Alhidaa n’a pas retrouvé de communiqué de la présidence confirmant la date et le programme détaillé. La visite reste donc annoncée, et aucun projet n’est présenté comme déjà inauguré.\n\nL’enjeu dépasse le protocole : il concerne l’accès aux services et les investissements publics hors de la capitale. Les délais d’exécution, les moyens humains nécessaires au fonctionnement des équipements et leur accès effectif à la population seront à suivre. Alhidaa actualisera cet article dès une confirmation officielle ou de terrain.",
+    "detailSections": [
+      {
+        "heading": "لماذا اخترنا الخبر الرئيسي؟",
+        "headingFr": "Pourquoi ce sujet à la une ?",
+        "text": "لأن الزيارة المرتقبة تتيح متابعة ملفات الخدمات الأساسية والتنمية الجهوية، وتقييم الفارق بين الإعلان والتنفيذ.",
+        "textFr": "La visite permet de suivre l’accès aux services essentiels, le développement régional et l’écart entre annonces et réalisations."
+      },
+      {
+        "heading": "حدود التحقق",
+        "headingFr": "Limites de la vérification",
+        "text": "تاريخ الزيارة من تصريحات الوالي المنقولة في 17 ديسمبر، والاستعدادات من تغطية محلية نُشرت في 22 ديسمبر. لم نعثر على تأكيد مباشر من الرئاسة حتى إعداد المادة.",
+        "textFr": "La date repose sur des propos du gouverneur rapportés le 17 décembre ; les préparatifs sur une couverture locale du 22 décembre. Aucune confirmation directe de la présidence n’a été retrouvée à la rédaction."
+      }
+    ],
+    "detailSources": [
+      {
+        "label": "تكنـت — تصريحات الوالي، 17 ديسمبر",
+        "labelFr": "Tig — propos du gouverneur, 17 décembre",
+        "url": "https://tig.mr/contents/article/65142"
+      },
+      {
+        "label": "الوئام — استعدادات النعمة، 22 ديسمبر",
+        "labelFr": "Al Wiam — préparatifs, 22 décembre",
+        "url": "https://alwiam.info/ar/54255"
+      }
+    ],
+    "source": "تكنـت (نقلًا عن والي الحوض الشرقي) · الوئام",
+    "sourceFr": "Tig (propos attribués au gouverneur) · Al Wiam",
+    "sourceUrl": "https://tig.mr/contents/article/65142",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Mohamed_Ould_Ghazouani_at_Quirinal_Palace.jpg/960px-Mohamed_Ould_Ghazouani_at_Quirinal_Palace.jpg",
+    "credit": "محمد ولد الشيخ الغزواني في روما، ديسمبر 2022 (أرشيف، لا تمثل الزيارة المرتقبة) · Francesco Ammendola / Quirinale.it",
+    "creditFr": "Mohamed Ould Cheikh El Ghazouani à Rome, décembre 2022 (archives, hors visite annoncée) · Francesco Ammendola / Quirinale.it",
+    "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Mohamed_Ould_Ghazouani_at_Quirinal_Palace.jpg",
+    "publishedAt": "2026-12-22T17:52:00Z",
+    "dateISO": "2026-12-22",
+    "date": "22 ديسمبر 2026"
+  },
+  {
+    "id": "news-asbiniyat-music-memory-20261223",
+    "section": "mauritania",
+    "cat": "موريتانيا · ثقافة",
+    "catFr": "Mauritanie · Culture",
+    "title": "«ذاكرة شمامة».. مشروع لإنقاذ موسيقى أسبينيات من الاندثار",
+    "titleFr": "Mémoire du Chemama : sauvegarder la musique Asbiniyat",
+    "desc": "أطلق مركز ترانيم سهرة «ملكاطة» في نواكشوط لجمع التمويل اللازم لتوثيق موسيقى أسبينيات وتسجيلها ونقلها للأجيال.",
+    "descFr": "Le centre Taranim a lancé à Nouakchott la soirée « Melkata » pour financer la sauvegarde et la transmission de la musique Asbiniyat.",
+    "full": "أطلق مركز ترانيم للفنون الشعبية مساء الثلاثاء في نواكشوط سهرة «ملكاطة»، لجمع الموارد اللازمة لإنتاج ألبوم موسيقي يحمل اسم «موسيقى أسبينيات – ذاكرة شمامة». وأعلن وزير الثقافة محمد ولد ببانه استعداد الوزارة لدعم المشروع ماديًا ولوجستيًا، وفق الوكالة الموريتانية للأنباء صباح الأربعاء 23 ديسمبر.\n\nويستهدف المشروع توثيق الأغاني والألحان المهددة بالاندثار، ثم تدريب شباب على الأداء والغناء والإيقاع ضمن مرحلة فنية تطبيقية. ويرتبط هذا اللون الفني بذاكرة شمامة، ولا سيما روصو وكرمسين وضفة النهر في اترارزة. وتعود البدايات البارزة لفرقة أسبينيات، بحسب القائمين على المشروع، إلى مطلع السبعينيات.\n\nوتتجاوز أهمية المشروع تسجيل ألبوم إلى حفظ ذاكرة شفوية ونقل المعرفة بين الأجيال. ولم يتضمن الإعلان حتى الآن موعد إصدار نهائيًا أو مبلغًا محددًا للدعم.",
+    "fullFr": "Le centre Taranim pour les arts populaires a organisé mardi soir à Nouakchott la soirée « Melkata » pour mobiliser les ressources nécessaires à un album intitulé « Musique Asbiniyat – Mémoire du Chemama ». Le ministre de la Culture, Mohamed Ould Babbana, a annoncé que son département était prêt à accompagner le projet matériellement et logistiquement, selon l’AMI mercredi 23 décembre.\n\nLe projet vise à documenter les chants et mélodies menacés de disparition, puis à transmettre aux jeunes les techniques de chant, de rythme et d’interprétation. Ce patrimoine est associé au Chemama, notamment à Rosso, Keur Massène et à la rive du fleuve dans le Trarza. D’après les organisateurs, les débuts marquants de la troupe Asbiniyat remontent au début des années 1970.\n\nAu-delà d’un album, l’enjeu est celui de la sauvegarde d’une mémoire orale et de sa transmission. Aucun calendrier définitif de sortie ni montant précis du soutien n’a été annoncé.",
+    "source": "الوكالة الموريتانية للأنباء",
+    "sourceFr": "Agence mauritanienne d’information",
+    "sourceUrl": "https://ami.mr/category/أنشطة-حكومية/article/209648-وزير-الثقافة-يشرف-على-انطلاق-سهرة-ملكاطة-دعما-لتوثيق-موسيقى-أسبينيات",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/The_town_of_Rosso.jpg/960px-The_town_of_Rosso.jpg",
+    "credit": "روصو على ضفة النهر، ديسمبر 1967 (صورة أرشيفية لذاكرة المنطقة، لا توثق السهرة) · John Atherton · CC BY-SA 2.0",
+    "creditFr": "Rosso au bord du fleuve, décembre 1967 (archives, hors soirée) · John Atherton · CC BY-SA 2.0",
+    "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:The_town_of_Rosso.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "publishedAt": "2026-12-23T10:07:00Z",
+    "dateISO": "2026-12-23",
+    "date": "23 ديسمبر 2026"
   }
 ];
