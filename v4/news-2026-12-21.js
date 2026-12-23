@@ -1810,11 +1810,10 @@ const alhidaaDec21Cards = [
     "source": "الوكالة الموريتانية للأنباء",
     "sourceFr": "Agence mauritanienne d’information",
     "sourceUrl": "https://ami.mr/category/جهويات/article/209641-تدشين-توسعة-قسم-الحالات-المستعجلة-بمركز-الاستطباب-الجهوي-بأطار",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Atar%2Cmarket_street1.jpg",
-    "credit": "مدينة أطار (أرشيف 2010)، وليست صورة المستشفى · Bertramz / Wikimedia Commons · CC BY-SA 3.0",
-    "creditFr": "Ville d’Atar (archives 2010), hors hôpital · Bertramz / Wikimedia Commons · CC BY-SA 3.0",
-    "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Atar,market_street1.jpg",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "image": "https://ami.mr/_img?u=https%3A%2F%2Fami.mr%2Fsecure%2Fapi%2Fpublic%2Fimages%2Fnews%2Fdf21b29950b64906a04347ac4d2752e6.webp&w=1000",
+    "credit": "صورة تدشين توسعة قسم الحالات المستعجلة بمركز الاستطباب الجهوي بأطار، 22 ديسمبر 2026 · الوكالة الموريتانية للأنباء (AMI)",
+    "creditFr": "Inauguration de l’extension des urgences de l’hôpital régional d’Atar, 22 décembre 2026 · Agence mauritanienne d’information (AMI)",
+    "imageCreditUrl": "https://ami.mr/category/جهويات/article/209641-تدشين-توسعة-قسم-الحالات-المستعجلة-بمركز-الاستطباب-الجهوي-بأطار",
     "publishedAt": "2026-12-23T13:59:43.150Z",
     "dateISO": "2026-12-23",
     "date": "23 ديسمبر 2026",
@@ -1874,22 +1873,16 @@ const alhidaaDec21Cards = [
     "catFr": "Mauritanie · À la une",
     "title": "الغزواني إلى النعمة الخميس.. ماذا ينتظر الحوض الشرقي من الزيارة؟",
     "titleFr": "Ghazouani attendu à Néma jeudi : quels enjeux pour le Hodh Ech Chargui ?",
-    "desc": "تتواصل الاستعدادات لزيارة رئاسية مرتقبة في 24 ديسمبر، وفق تصريحات منسوبة لوالي الحوض الشرقي؛ ولم نعثر بعد على تأكيد رسمي من الرئاسة.",
-    "descFr": "Les préparatifs se poursuivent pour une visite attendue le 24 décembre, selon des déclarations attribuées au gouverneur. Aucun communiqué présidentiel n’a encore été retrouvé par Alhidaa.",
-    "full": "تستعد ولاية الحوض الشرقي لاستقبال الرئيس محمد ولد الشيخ الغزواني في زيارة مرتقبة الخميس 24 ديسمبر 2026، بحسب تصريح لوالي الولاية اسلمو ولد سيدي نقله موقع تكنت يوم 17 ديسمبر. وأوردت وسائل محلية في 22 ديسمبر استمرار الاستعدادات في النعمة.\n\nوبحسب التصريح المنقول عن الوالي، يُنتظر أن يشمل البرنامج إطلاق مشاريع وعرضًا للتدخلات الحكومية في مجالات التعليم والصحة والمياه والبنية التحتية، بالإضافة إلى لقاء جماهيري. ولم تعثر الحِداء، حتى إعداد هذا الخبر في 23 ديسمبر، على بيان منشور من رئاسة الجمهورية يؤكد الموعد والبرنامج التفصيلي؛ لذلك تظل الزيارة مرتقبة، ولا يُتعامل مع أي مشروع على أنه دُشن بالفعل.\n\nتضع الزيارة المقررة عاصمة الحوض الشرقي في صلب النقاش حول توزيع الخدمات والاستثمار العام خارج العاصمة. وما يستحق المتابعة ليس عدد المنشآت المعلن عنها فحسب، بل تحديد آجال التنفيذ وتوفير الموارد البشرية اللازمة لتشغيلها ومدى وصول الخدمات إلى السكان. وستحدّث الحِداء هذا الخبر عند صدور بيان رسمي أو تأكيد ميداني.",
-    "fullFr": "Le Hodh Ech Chargui se prépare à accueillir le président Mohamed Ould Cheikh El Ghazouani pour une visite attendue jeudi 24 décembre 2026, selon une déclaration du gouverneur, Eslimou Ould Sidi, rapportée par le site Tig le 17 décembre. Des médias locaux ont signalé la poursuite des préparatifs à Néma le 22 décembre.\n\nSelon les propos attribués au gouverneur, le programme devrait comprendre le lancement de projets et une présentation des interventions publiques en matière d’éducation, de santé, d’eau et d’infrastructures, ainsi qu’une rencontre avec la population. Au 23 décembre, Alhidaa n’a pas retrouvé de communiqué de la présidence confirmant la date et le programme détaillé. La visite reste donc annoncée, et aucun projet n’est présenté comme déjà inauguré.\n\nL’enjeu dépasse le protocole : il concerne l’accès aux services et les investissements publics hors de la capitale. Les délais d’exécution, les moyens humains nécessaires au fonctionnement des équipements et leur accès effectif à la population seront à suivre. Alhidaa actualisera cet article dès une confirmation officielle ou de terrain.",
+    "desc": "تتواصل الاستعدادات في الحوض الشرقي للزيارة المرتقبة للرئيس محمد ولد الشيخ الغزواني إلى مدينة النعمة الخميس 24 ديسمبر، وعلى أجندتها مشاريع التنمية والخدمات الأساسية.",
+    "descFr": "Les préparatifs se poursuivent dans le Hodh Ech Chargui pour la visite du président Mohamed Ould Cheikh El Ghazouani attendue à Néma jeudi 24 décembre, avec au programme le développement et les services essentiels.",
+    "full": "تستعد ولاية الحوض الشرقي لاستقبال الرئيس محمد ولد الشيخ الغزواني في زيارة مرتقبة إلى مدينة النعمة، الخميس 24 ديسمبر 2026، وسط استعدادات محلية لمواكبة هذه المحطة من الزيارات الرئاسية للولايات الداخلية.\n\nوبحسب البرنامج الذي عرضه والي الحوض الشرقي اسلمو ولد سيدي، ونقله موقع تكنت في 17 ديسمبر، تشمل الزيارة المرتقبة إطلاق مشاريع تنموية وعرض التدخلات الحكومية في قطاعات التعليم والصحة والمياه والبنية التحتية، إلى جانب لقاء جماهيري. وتتواصل في النعمة الاستعدادات لاستقبال الرئيس.\n\nوتضع الزيارة عاصمة الحوض الشرقي في صلب النقاش حول توزيع الخدمات والاستثمار العام خارج العاصمة. وما يستحق المتابعة ليس عدد المنشآت المعلن عنها فحسب، بل آجال تنفيذها وتوفير الموارد البشرية اللازمة لتشغيلها ومدى وصول خدماتها إلى السكان.",
+    "fullFr": "Le Hodh Ech Chargui se prépare à accueillir le président Mohamed Ould Cheikh El Ghazouani pour une visite attendue à Néma le jeudi 24 décembre 2026. Les préparatifs locaux accompagnent cette étape de la tournée présidentielle dans les régions de l’intérieur.\n\nSelon le programme présenté par le gouverneur Eslimou Ould Sidi, rapporté par le site Tig le 17 décembre, la visite devrait comprendre le lancement de projets de développement, la présentation des interventions publiques dans les secteurs de l’éducation, de la santé, de l’eau et des infrastructures, ainsi qu’une rencontre avec la population. Les préparatifs se poursuivent à Néma.\n\nAu-delà du protocole, cette visite place l’accès aux services et les investissements publics hors de la capitale au cœur des enjeux. Les délais d’exécution, les ressources humaines nécessaires au fonctionnement des équipements et l’accès effectif de la population aux services méritent une attention particulière.",
     "detailSections": [
       {
         "heading": "لماذا اخترنا الخبر الرئيسي؟",
         "headingFr": "Pourquoi ce sujet à la une ?",
         "text": "لأن الزيارة المرتقبة تتيح متابعة ملفات الخدمات الأساسية والتنمية الجهوية، وتقييم الفارق بين الإعلان والتنفيذ.",
         "textFr": "La visite permet de suivre l’accès aux services essentiels, le développement régional et l’écart entre annonces et réalisations."
-      },
-      {
-        "heading": "حدود التحقق",
-        "headingFr": "Limites de la vérification",
-        "text": "تاريخ الزيارة من تصريحات الوالي المنقولة في 17 ديسمبر، والاستعدادات من تغطية محلية نُشرت في 22 ديسمبر. لم نعثر على تأكيد مباشر من الرئاسة حتى إعداد المادة.",
-        "textFr": "La date repose sur des propos du gouverneur rapportés le 17 décembre ; les préparatifs sur une couverture locale du 22 décembre. Aucune confirmation directe de la présidence n’a été retrouvée à la rédaction."
       }
     ],
     "detailSources": [
