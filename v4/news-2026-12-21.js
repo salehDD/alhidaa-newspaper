@@ -16,11 +16,10 @@ const alhidaaDec21Cards = [
     "source": "بيان مجلس الوزراء · الوكالة الموريتانية للأنباء",
     "sourceFr": "Communiqué du Conseil des ministres · AMI",
     "sourceUrl": "https://ami.mr/category/أنشطة-رئاسية/article/209672-مجلس-الوزراء-يصادق-على-مشروع-مرسوم-يحدد-قواعد-تنظيم-وسير-عمل-الوكالة-الوطنية-لتن",
-    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Electricity_pylon_construction_in_Mauretania.png/960px-Electricity_pylon_construction_in_Mauretania.png",
-    "credit": "أعمال إنشاء خط كهربائي عالي الجهد في موريتانيا، أبريل 2021 (أرشيف) · abdicheine / Wikimedia Commons · CC BY-SA 4.0",
-    "creditFr": "Construction d’une ligne à haute tension en Mauritanie, avril 2021 (archives) · abdicheine / Wikimedia Commons · CC BY-SA 4.0",
-    "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Electricity_pylon_construction_in_Mauretania.png",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "image": "https://somelec.mr/sites/default/files/b5bce8ff-8e0a-4fee-833e-1a710f3c0ff2.jpg",
+    "credit": "محطة صوملك مزدوجة الوقود بقدرة 180 ميغاوات شمال نواكشوط (صورة أرشيفية) · © صوملك / المعرض الرسمي",
+    "creditFr": "Centrale duale de la SOMELEC, 180 MW, Nouakchott Nord (archives) · © SOMELEC / photothèque officielle",
+    "imageCreditUrl": "https://somelec.mr/?q=node/1427",
     "sourcePublishedAt": "2026-12-23T20:14:00Z"
   },
   {
