@@ -533,7 +533,11 @@ function renderReaderTools(record){
  function fingerprint(text){return new Set(text.toLowerCase().replace(/[\u064b-\u065f]/g,"").match(/[\p{L}\p{N}]+/gu)||[])}
  function overlap(a,b){const x=fingerprint(a),y=fingerprint(b);let same=0;x.forEach(w=>{if(y.has(w))same++});return same/Math.max(1,Math.min(x.size,y.size))}
  const points=[];
- const candidateList=[...sentences(lead),...sentences(body)];
+ const intro=sentences(lead), paragraphs=body.split(/\n\s*\n/).map(p=>p.trim()).filter(Boolean);
+ // Lead first; prioritize distinct later paragraphs instead of repeating the opening.
+ const later=paragraphs.slice(1).flatMap(p=>sentences(p).slice(0,1));
+ const opening=sentences(paragraphs[0]||"");
+ const candidateList=intro.length?[...intro,...later,...opening.slice(1),...sentences(body)]:[...opening.slice(0,1),...later,...sentences(body)];
  for(const sentence of candidateList){
   if(sentence.length<28&&candidateList.length>1)continue;
   if(points.some(p=>overlap(p,sentence)>.58))continue;
@@ -556,7 +560,7 @@ function renderReaderTools(record){
  else note(proofPanel,tr("لا يتوفر تاريخ تحديث منفصل.","Aucune date de mise à jour distincte n’est renseignée."));
  label(proofPanel,tr("المصادر المذكورة","Sources citées"));
  const metadataSource=clean(fr?record.sourceFr||record.source:record.source);
- const entries=[{url:record.sourceUrl,label:metadataSource},...(Array.isArray(record.detailSources)?record.detailSources.map(item=>({url:item?.url,label:clean(fr?item?.labelFr||item?.label:item?.label)})):[])];
+ const entries=[...(Array.isArray(record.detailSources)?record.detailSources.map(item=>({url:item?.url,label:clean(fr?item?.labelFr||item?.label:item?.label)})):[]),{url:record.sourceUrl,label:metadataSource}];
  const unique=new Set(), list=document.createElement("ul");
  for(const item of entries){
   const raw=clean(item.url), name=clean(item.label);
