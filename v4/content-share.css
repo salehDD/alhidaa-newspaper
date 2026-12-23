@@ -98,3 +98,78 @@ main input,main textarea,main [contenteditable="true"],.ah-link-field{-webkit-us
 @keyframes ah-appear{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
 @media print{body>*{display:none!important}body>.ah-protection-notice{display:block!important;color:#000!important;font:18px sans-serif;padding:30px}}
 .ah-share-icon[hidden]{display:none!important}
+
+
+/* ALHIDAA — shared editorial identity, day/night and bilingual typography. */
+body{
+ --ah-editorial-caption:#e0def5;
+ --ah-editorial-main:#f8f7ff;
+ --ah-logo-top:#8b78d9;
+ --ah-logo-bottom:#405cba;
+}
+body.day{
+ --ah-editorial-caption:#37324f;
+ --ah-editorial-main:#2a254d;
+ --ah-logo-top:#a28be9;
+ --ah-logo-bottom:#526cc3;
+}
+body.day.high-contrast{--ah-editorial-caption:#211d37;--ah-editorial-main:#211d37}
+header :is(.tag,.brand-motto,.brand small){
+ color:var(--ah-editorial-caption);
+ opacity:1;
+ font-family:"IBM Plex Sans Arabic",-apple-system,BlinkMacSystemFont,sans-serif;
+}
+body.day header :is(.tag,.brand-motto,.brand small){color:var(--ah-editorial-caption)}
+header .brand-motto{
+ font-size:12px;
+ font-weight:500;
+ line-height:1.65;
+ text-wrap:pretty;
+}
+html[lang="fr"] header :is(.tag,.brand-motto,.brand small){
+ font-family:-apple-system,BlinkMacSystemFont,"Manrope",Arial,sans-serif;
+}
+header .identity .name,header .brand strong{
+ font-family:"Noto Naskh Arabic","IBM Plex Sans Arabic",serif;
+}
+header .brand strong{color:var(--ah-editorial-main)}
+header div.brand > span{color:var(--ah-editorial-caption)!important}
+header :is(.identity,.brand) .mark{
+ position:relative;
+ isolation:isolate;
+ overflow:hidden;
+ color:#fff;
+ background:linear-gradient(145deg,var(--ah-logo-top),#6579d4 54%,var(--ah-logo-bottom));
+ border-color:#ffffffb3;
+ text-shadow:0 2px 8px #30265b66;
+ box-shadow:0 10px 28px #5656ae42,inset 0 1px 1px #ffffffb8,inset 0 -5px 14px #302b7130;
+}
+header :is(.identity,.brand) .mark::after{
+ content:"";
+ position:absolute;
+ inset:0;
+ pointer-events:none;
+ background:linear-gradient(115deg,transparent 17%,#ffffff00 30%,#ffffff38 48%,#ffffff00 66%,transparent 83%);
+ transform:translateX(-115%);
+}
+@media(max-width:680px){
+ header .brand-motto{font-size:11px;line-height:1.6}
+}
+@media(prefers-reduced-motion:no-preference){
+ body:not(.reduce-motion) header :is(.identity,.brand) .mark::after{animation:ahIdentityGlint 1.65s .35s cubic-bezier(.25,.6,.35,1) 1 both}
+ @keyframes ahIdentityGlint{
+  from{transform:translateX(-115%)}
+  to{transform:translateX(115%)}
+ }
+ /* Native same-origin navigation: short crossfade, no JavaScript interception. */
+ @view-transition{navigation:auto}
+ ::view-transition-old(root){animation:ahIdentityExit 130ms ease-in both}
+ ::view-transition-new(root){animation:ahIdentityEnter 220ms ease-out both}
+ @keyframes ahIdentityExit{from{opacity:1}to{opacity:0}}
+ @keyframes ahIdentityEnter{from{opacity:0}to{opacity:1}}
+ html:has(body.reduce-motion)::view-transition-old(root),
+ html:has(body.reduce-motion)::view-transition-new(root){animation:none!important}
+}
+@media(prefers-reduced-motion:reduce){
+ header :is(.identity,.brand) .mark::after{animation:none!important}
+}
