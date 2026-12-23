@@ -451,9 +451,31 @@ body.day .ah-reader-tools{--reader-ink:#30294e;--reader-muted:#4e496e;--reader-e
 .ah-reader-panel a:focus-visible,.ah-reader-buttons button:focus-visible{outline:2px solid #8e7df3;outline-offset:3px}
 @media(max-width:600px){.ah-reader-panel{font-size:13px;padding:13px 14px}.ah-reader-buttons button{padding:8px 11px;font-size:11px}}
 @media(prefers-reduced-motion:reduce){.ah-reader-buttons button{transition:none!important}}
+
+/* Article audio — compact glass player, independent of the recorded bulletin. */
+.ah-article-audio{box-sizing:border-box;width:min(100%,280px);margin:12px auto 0;padding:15px 15px 12px;display:grid;gap:9px;justify-items:center;border:1px solid var(--reader-edge);border-radius:25px;background:var(--reader-surface);box-shadow:inset 0 1px 0 #ffffff8a,0 10px 25px #514b9b22;color:var(--reader-ink);font-family:"IBM Plex Sans Arabic",sans-serif}
+.ah-article-audio .ah-audio-orb{width:94px;height:94px;display:grid;place-items:center;border-radius:50%;position:relative;background:radial-gradient(circle at 34% 26%,#b7bdff7a,transparent 48%),radial-gradient(circle,#5d68c533,#9992ff1a 63%,#ffffff08 72%);border:1px solid #bab8ff7a;box-shadow:inset 0 1px 3px #ffffff70,0 0 20px #8a83e33b}
+.ah-audio-orb canvas{display:block;width:85px;height:85px}
+.ah-article-audio[data-state="playing"] .ah-audio-orb{box-shadow:inset 0 1px 3px #ffffff80,0 0 25px #8c83ec66}
+.ah-audio-meter{width:100%;display:grid;gap:4px}
+.ah-audio-meter progress{width:100%;height:5px;border:0;border-radius:99px;overflow:hidden;appearance:none;-webkit-appearance:none;background:#a9a6d44d}
+.ah-audio-meter progress::-webkit-progress-bar{background:#a9a6d44d;border-radius:99px}
+.ah-audio-meter progress::-webkit-progress-value{background:linear-gradient(90deg,#7165d7,#6f96e4);border-radius:99px}
+.ah-audio-meter progress::-moz-progress-bar{background:linear-gradient(90deg,#7165d7,#6f96e4);border-radius:99px}
+.ah-audio-status{width:100%;display:flex;justify-content:space-between;gap:6px;font-size:10px;line-height:1.55;color:var(--reader-muted)}
+.ah-audio-controls{display:flex;align-items:center;justify-content:center;gap:8px}
+.ah-audio-controls button{min-width:38px;min-height:38px;border-radius:50%;background:var(--reader-surface);border:1px solid var(--reader-edge);color:var(--reader-ink);box-shadow:inset 0 1px 0 #ffffff75;cursor:pointer;font:600 15px/1 system-ui;touch-action:manipulation}
+.ah-audio-controls button:first-child{width:49px;height:49px;background:linear-gradient(145deg,#aca3f5,#526bc7);border-color:#ffffff99;color:#fff;box-shadow:0 6px 16px #6257b93d,inset 0 1px 0 #ffffffac}
+.ah-audio-controls button:disabled{opacity:.45;cursor:default}
+.ah-audio-options{display:grid;grid-template-columns:minmax(0,1fr) 75px;gap:6px;width:100%}
+.ah-audio-options label{font-size:10px;display:grid;gap:3px;color:var(--reader-muted);min-width:0}
+.ah-audio-options select{box-sizing:border-box;width:100%;min-width:0;max-width:100%;border:1px solid var(--reader-edge);background:var(--reader-surface);border-radius:12px;padding:6px 5px;color:var(--reader-ink);font:inherit;cursor:pointer}
+.ah-audio-options option{color:#242044;background:#f1efff}
+.ah-audio-note{font-size:10px;line-height:1.65;color:var(--reader-muted);margin:0;text-align:center}
+.ah-article-audio button:focus-visible,.ah-article-audio select:focus-visible{outline:2px solid #8b80e3;outline-offset:3px}
 </style><link rel="stylesheet" href="./content-share.css?v=20261222-1"><link rel="icon" type="image/png" sizes="32x32" href="./alhidaa-glass-32.png"><link rel="icon" type="image/png" sizes="192x192" href="./alhidaa-glass-192.png"><link rel="apple-touch-icon" sizes="180x180" href="./alhidaa-glass-180.png">
 <link rel="manifest" href="./manifest.webmanifest">
-</head><body class="day"><script src="./theme.js?v=20261222-1"></script><main class="wrap article-page"><div class="top"><span data-ar="الحِداء · قراءة معمّقة" data-fr="ALHIDAA · LECTURE APPROFONDIE">الحِداء · قراءة معمّقة</span><span>ALHIDAA / STORY</span></div><header class="head glass masthead"><a class="identity" href="./index.html"><span class="mark">ح</span><span><h1 class="name">الحِداء</h1><span class="tag" data-ar="صحافة واضحة. معرفة أعمق." data-fr="Une information claire. Une lecture approfondie.">صحافة واضحة. معرفة أعمق.</span></span></a><div class="actions"><button class="btn" id="theme">◐ ليلي</button></div></header><div class="article-toolbar"><a class="article-back" href="./index.html" id="articleBack">← العودة إلى الصفحة الرئيسية</a><button type="button" id="articleShareTop" class="ah-share-icon" aria-label="مشاركة الخبر" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 16V3m-5 5 5-5 5 5M5 13H3v8h18v-8h-2"/></svg></button><span class="count">STORY / DETAIL</span></div><article class="article-shell" id="articleShell" hidden><div class="article-cover"><img id="cover" alt=""><span class="article-cover-credit" id="credit"></span></div><div class="article-content"><div class="article-category" id="category"></div><h1 class="article-title headline-marker" id="title"></h1><div class="article-meta"><span id="date"></span><span>صحيفة الحِداء</span></div><p class="article-lead" id="lead"></p><section class="ah-reader-tools" id="ahReaderTools" hidden><div class="ah-reader-buttons" role="group" aria-label="أدوات القراءة"><button type="button" id="ahReadSmart" aria-expanded="false" aria-controls="ahReadPanel">قراءة ذكية</button><button type="button" id="ahReadProof" aria-expanded="false" aria-controls="ahProofPanel">شفافية التحرير</button></div><div class="ah-reader-panel" id="ahReadPanel" role="region" aria-labelledby="ahReadSmart" hidden></div><div class="ah-reader-panel" id="ahProofPanel" role="region" aria-labelledby="ahReadProof" hidden></div></section><section class="editorial-photo-note" id="editorialPhotoNote" hidden><strong data-ar="لماذا؟" data-fr="Pourquoi ?">لماذا؟</strong><p id="editorialPhotoWhy"></p></section><div class="article-body" id="body"></div><section class="article-research" id="articleResearch" hidden><h2 id="researchHeading"></h2><div class="research-facts" id="researchFacts"></div><div class="research-sections" id="researchSections"></div><div id="researchSources" class="research-sections"></div><p class="research-method" id="researchMethod"></p></section><a class="article-source" id="source" target="_blank" rel="noopener">الاطلاع على المصدر الأصلي <span class="glass-arrow" aria-hidden="true"></span></a><div class="reader-reactions" id="readerReactions"><button type="button" id="reactLike" aria-pressed="false"><span class="reaction-icon like-icon" aria-hidden="true">👍</span><span id="reactLikeText">إعجاب</span></button><button type="button" id="reactDislike" aria-pressed="false"><span class="reaction-icon dislike-icon" aria-hidden="true">👎</span><span id="reactDislikeText">عدم إعجاب</span></button><button type="button" id="reactSave" aria-pressed="false"><span class="reaction-icon save-icon" aria-hidden="true">🔖</span><span id="reactSaveText">حفظ الخبر</span></button></div><p class="reaction-note" id="reactionNote">تُحفظ اختياراتك على هذا الجهاز فقط.</p><div class="article-rating"><div class="article-rating-title" id="articleRatingTitle">قيّم هذا الخبر</div><div class="article-stars" id="stars" role="group" aria-label="تقييم من نجمة إلى خمس نجوم"><button data-star="1">★</button><button data-star="2">★</button><button data-star="3">★</button><button data-star="4">★</button><button data-star="5">★</button></div><div class="article-rating-note" id="ratingNote">اختر تقييمك من نجمة إلى خمس نجوم. يُحفظ على هذا الجهاز.</div></div><div class="article-actions"><button type="button" id="share">مشاركة الخبر</button><button type="button" id="copy">نسخ رابط الخبر</button><button type="button" id="articleStory">ستوري</button></div></div></article><footer class="foot"><span>© 2026 ALHIDAA · جميع الحقوق محفوظة لصحيفة الحِداء، مع حفظ حقوق أصحاب الصور والمواد المنسوبة إليهم</span><span>صحيفة رقمية مستقلة · الحِداء</span></footer></main><script src="./news-2026-12-21.js?v=20261223-atar-nema"></script><script src="./stories-catalog.js?v=20261222-1"></script><script src="./alhidaa-qr.js?v=20261222-1"></script><script src="./content-share.js?v=20261222-1"></script>
+</head><body class="day"><script src="./theme.js?v=20261222-1"></script><main class="wrap article-page"><div class="top"><span data-ar="الحِداء · قراءة معمّقة" data-fr="ALHIDAA · LECTURE APPROFONDIE">الحِداء · قراءة معمّقة</span><span>ALHIDAA / STORY</span></div><header class="head glass masthead"><a class="identity" href="./index.html"><span class="mark">ح</span><span><h1 class="name">الحِداء</h1><span class="tag" data-ar="صحافة واضحة. معرفة أعمق." data-fr="Une information claire. Une lecture approfondie.">صحافة واضحة. معرفة أعمق.</span></span></a><div class="actions"><button class="btn" id="theme">◐ ليلي</button></div></header><div class="article-toolbar"><a class="article-back" href="./index.html" id="articleBack">← العودة إلى الصفحة الرئيسية</a><button type="button" id="articleShareTop" class="ah-share-icon" aria-label="مشاركة الخبر" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 16V3m-5 5 5-5 5 5M5 13H3v8h18v-8h-2"/></svg></button><span class="count">STORY / DETAIL</span></div><article class="article-shell" id="articleShell" hidden><div class="article-cover"><img id="cover" alt=""><span class="article-cover-credit" id="credit"></span></div><div class="article-content"><div class="article-category" id="category"></div><h1 class="article-title headline-marker" id="title"></h1><div class="article-meta"><span id="date"></span><span>صحيفة الحِداء</span></div><p class="article-lead" id="lead"></p><section class="ah-reader-tools" id="ahReaderTools" hidden><div class="ah-reader-buttons" role="group" aria-label="أدوات القراءة"><button type="button" id="ahReadSmart" aria-expanded="false" aria-controls="ahReadPanel">قراءة ذكية</button><button type="button" id="ahReadProof" aria-expanded="false" aria-controls="ahProofPanel">شفافية التحرير</button><button type="button" id="ahAudioOpen" aria-expanded="false" aria-controls="ahArticleAudio">استمع إلى الخبر</button></div><div class="ah-reader-panel" id="ahReadPanel" role="region" aria-labelledby="ahReadSmart" hidden></div><div class="ah-reader-panel" id="ahProofPanel" role="region" aria-labelledby="ahReadProof" hidden></div><section class="ah-article-audio" id="ahArticleAudio" aria-labelledby="ahAudioOpen" hidden data-state="idle"><div class="ah-audio-orb" aria-hidden="true"><canvas width="156" height="156" data-bulletin-orb></canvas></div><div class="ah-audio-meter"><progress id="ahAudioProgress" value="0" max="100" aria-label="تقدم القراءة"></progress><div class="ah-audio-status"><span id="ahAudioStatus" role="status">جاهز للقراءة</span><span id="ahAudioPct" aria-hidden="true">0%</span></div></div><div class="ah-audio-controls"><button type="button" id="ahAudioPlay" aria-label="تشغيل">▶</button><button type="button" id="ahAudioStop" aria-label="إيقاف" disabled>■</button></div><div class="ah-audio-options"><label><span id="ahAudioVoiceLabel">الصوت</span><select id="ahAudioVoice" aria-labelledby="ahAudioVoiceLabel"></select></label><label><span id="ahAudioRateLabel">السرعة</span><select id="ahAudioRate" aria-labelledby="ahAudioRateLabel"><option value="0.8">0.8×</option><option value="1" selected>1×</option><option value="1.2">1.2×</option></select></label></div><p class="ah-audio-note" id="ahAudioNote">قراءة آلية بصوت الجهاز · ليست تسجيلاً بشريًا</p></section></section><section class="editorial-photo-note" id="editorialPhotoNote" hidden><strong data-ar="لماذا؟" data-fr="Pourquoi ?">لماذا؟</strong><p id="editorialPhotoWhy"></p></section><div class="article-body" id="body"></div><section class="article-research" id="articleResearch" hidden><h2 id="researchHeading"></h2><div class="research-facts" id="researchFacts"></div><div class="research-sections" id="researchSections"></div><div id="researchSources" class="research-sections"></div><p class="research-method" id="researchMethod"></p></section><a class="article-source" id="source" target="_blank" rel="noopener">الاطلاع على المصدر الأصلي <span class="glass-arrow" aria-hidden="true"></span></a><div class="reader-reactions" id="readerReactions"><button type="button" id="reactLike" aria-pressed="false"><span class="reaction-icon like-icon" aria-hidden="true">👍</span><span id="reactLikeText">إعجاب</span></button><button type="button" id="reactDislike" aria-pressed="false"><span class="reaction-icon dislike-icon" aria-hidden="true">👎</span><span id="reactDislikeText">عدم إعجاب</span></button><button type="button" id="reactSave" aria-pressed="false"><span class="reaction-icon save-icon" aria-hidden="true">🔖</span><span id="reactSaveText">حفظ الخبر</span></button></div><p class="reaction-note" id="reactionNote">تُحفظ اختياراتك على هذا الجهاز فقط.</p><div class="article-rating"><div class="article-rating-title" id="articleRatingTitle">قيّم هذا الخبر</div><div class="article-stars" id="stars" role="group" aria-label="تقييم من نجمة إلى خمس نجوم"><button data-star="1">★</button><button data-star="2">★</button><button data-star="3">★</button><button data-star="4">★</button><button data-star="5">★</button></div><div class="article-rating-note" id="ratingNote">اختر تقييمك من نجمة إلى خمس نجوم. يُحفظ على هذا الجهاز.</div></div><div class="article-actions"><button type="button" id="share">مشاركة الخبر</button><button type="button" id="copy">نسخ رابط الخبر</button><button type="button" id="articleStory">ستوري</button></div></div></article><footer class="foot"><span>© 2026 ALHIDAA · جميع الحقوق محفوظة لصحيفة الحِداء، مع حفظ حقوق أصحاب الصور والمواد المنسوبة إليهم</span><span>صحيفة رقمية مستقلة · الحِداء</span></footer></main><script src="./news-2026-12-21.js?v=20261223-atar-nema"></script><script src="./stories-catalog.js?v=20261222-1"></script><script src="./alhidaa-qr.js?v=20261222-1"></script><script src="./content-share.js?v=20261222-1"></script><script src="./bulletin-player.js?v=20261222-4"></script>
 <script>
 (async()=>{
 const params=new URLSearchParams(location.search),lang=params.get("lang")==="fr"?"fr":"ar",id=params.get("id"),storyParam=params.get("story")||"";
@@ -584,6 +606,87 @@ function renderReaderTools(record){
  root.hidden=false;
 }
 try{if(s&&s.title)renderReaderTools(s)}catch(error){console.warn("Reader tools unavailable",error)}
+/* Article narration: device voices only, no remote request or mislabelled recording. */
+function initArticleAudio(record){
+ const open=$("ahAudioOpen"),root=$("ahArticleAudio"),play=$("ahAudioPlay"),stop=$("ahAudioStop"),status=$("ahAudioStatus"),meter=$("ahAudioProgress"),pct=$("ahAudioPct"),voiceSelect=$("ahAudioVoice"),rate=$("ahAudioRate");
+ const fr=lang==="fr",t=(ar,frText)=>fr?frText:ar,language=fr?"fr-FR":"ar-SA",prefix=fr?"fr":"ar";
+ const words={idle:t("جاهز للقراءة","Prêt à lire"),loading:t("جارٍ التحضير…","Préparation…"),playing:t("جارٍ الاستماع","Lecture en cours"),paused:t("متوقف مؤقتًا","En pause"),done:t("انتهت القراءة","Lecture terminée"),error:t("تعذّر الصوت · أعد المحاولة","Audio indisponible · réessayez"),unavailable:t("لا يتوفر صوت بهذه اللغة على جهازك","Aucune voix disponible dans cette langue"),unsupported:t("القراءة الصوتية غير مدعومة","Lecture vocale non prise en charge")};
+ open.textContent=t("استمع إلى الخبر","Écouter l’article");
+ $("ahAudioVoiceLabel").textContent=t("الصوت","Voix");$("ahAudioRateLabel").textContent=t("السرعة","Vitesse");
+ $("ahAudioNote").textContent=t("قراءة آلية بصوت الجهاز · التقدم بحسب النص المقروء","Voix de l’appareil · progression selon le texte lu");
+ meter.setAttribute("aria-label",t("تقدم قراءة النص","Progression de la lecture"));
+ const engine=window.speechSynthesis,Utterance=window.SpeechSynthesisUtterance;
+ const clean=v=>typeof v==="string"?v.trim():"";
+ const matchesLang=text=>{const ar=(text.match(/[\u0600-\u06ff]/g)||[]).length,latin=(text.match(/[A-Za-zÀ-ÿ]/g)||[]).length;return fr?latin>=ar:ar>=latin};
+ const allSections=Array.isArray(record.detailSections)?record.detailSections:[];
+ const title=clean(fr?record.titleFr:record.title),body=clean(fr?record.fullFr:record.full),lead=clean(fr?record.descFr:record.desc);
+ const text=[title,body||lead,...allSections.flatMap(s=>[clean(fr?s?.headingFr:s?.heading),clean(fr?s?.textFr:s?.text)])].filter(v=>v&&matchesLang(v)).join("\n");
+ // Short speech chunks keep long articles reliable in mobile browsers.
+ const segments=[];let total=0;
+ for(const p of text.split(/\n+/).map(x=>x.trim()).filter(Boolean)){
+  let sentences;try{sentences=Array.from(new Intl.Segmenter(prefix,{granularity:"sentence"}).segment(p),x=>x.segment.trim())}catch{sentences=p.split(/(?<=[.!؟?!])\s+/)}
+  for(const sentence of sentences){let part="";for(const w of sentence.split(/\s+/)){if(part&&part.length+w.length+1>280){segments.push(part);part=""}part+=(part?" ":"")+w}if(part)segments.push(part)}
+ }
+ const offsets=segments.map(s=>{const n=total;total+=s.length;return n});
+ let state="idle",index=0,position=0,generation=0,current=null,watchdog=null,voices=[],allVoices=[],selectedVoice="",chosenRate=1;
+ const orb=typeof createBulletinOrb==="function"?createBulletinOrb(root):{sync(){},beat(){}};
+ function clearWatch(){if(watchdog!==null){clearTimeout(watchdog);watchdog=null}}
+ function armWatch(token){clearWatch();watchdog=setTimeout(()=>{if(token===generation&&state==="loading")fail()},10000)}
+ function available(){return !!engine&&!!Utterance&&segments.length>0&&(!allVoices.length||voices.length>0)}
+ function paint(){
+  let effective=state;if(!engine||!Utterance)effective="unsupported";else if(!available())effective="unavailable";
+  root.dataset.state=effective;status.textContent=words[effective]||words.idle;
+  const active=state==="playing",pending=state==="loading",paused=state==="paused";
+  play.textContent=active?"Ⅱ":pending?"…":"▶";
+  play.setAttribute("aria-label",active?t("إيقاف مؤقت","Pause"):paused?t("استئناف القراءة","Reprendre"):pending?t("إلغاء التحضير","Annuler"):t("تشغيل القراءة","Lancer la lecture"));
+  play.disabled=!available();stop.disabled=!(active||pending||paused||state==="done"||state==="error");
+  stop.setAttribute("aria-label",t("إيقاف القراءة والعودة للبداية","Arrêter et revenir au début"));
+  const percent=total?Math.max(0,Math.min(100,Math.floor(position/total*100))):0;meter.value=percent;pct.textContent=percent+"%";
+  orb.sync(active,"device");
+ }
+ function refreshVoices(){
+  try{allVoices=Array.from(engine?.getVoices?.()||[])}catch{allVoices=[]}
+  voices=allVoices.filter(v=>String(v.lang||"").toLowerCase().startsWith(prefix));
+  const desired=selectedVoice;voiceSelect.replaceChildren();
+  const option=(value,name)=>{const e=document.createElement("option");e.value=value;e.textContent=name;voiceSelect.append(e)};
+  option("",t("تلقائي · صوت الجهاز","Auto · voix de l’appareil"));
+  for(const v of voices)option(String(v.voiceURI||v.name),v.name+" · "+v.lang);
+  selectedVoice=voices.some(v=>String(v.voiceURI||v.name)===desired)?desired:"";
+  voiceSelect.value=selectedVoice;paint();
+ }
+ function invalidate(){generation++;clearWatch();current=null;try{engine?.cancel()}catch{}}
+ function reset(){invalidate();index=0;position=0;state="idle";paint()}
+ function fail(){invalidate();state="error";paint()}
+ function speak(token){
+  if(token!==generation)return;
+  if(index>=segments.length){clearWatch();state="done";position=total;current=null;paint();return}
+  const utterance=new Utterance(segments[index]);current=utterance;utterance.lang=language;utterance.rate=chosenRate;
+  const v=voices.find(v=>String(v.voiceURI||v.name)===selectedVoice)||voices.find(v=>v.default)||voices[0];if(v)utterance.voice=v;
+  state="loading";paint();armWatch(token);
+  utterance.onstart=()=>{if(token!==generation||current!==utterance)return;clearWatch();state="playing";paint();orb.beat()};
+  utterance.onboundary=e=>{if(token!==generation||current!==utterance)return;position=Math.max(position,offsets[index]+Math.max(0,Math.min(segments[index].length,Number(e.charIndex)||0)));paint();orb.beat()};
+  utterance.onend=()=>{if(token!==generation||current!==utterance)return;clearWatch();position=offsets[index]+segments[index].length;current=null;index++;speak(token)};
+  utterance.onerror=()=>{if(token===generation&&current===utterance)fail()};
+  try{engine.speak(utterance)}catch{fail()}
+ }
+ open.addEventListener("click",()=>{const expanded=open.getAttribute("aria-expanded")==="true";open.setAttribute("aria-expanded",String(!expanded));root.hidden=expanded;if(expanded)reset();else refreshVoices()});
+ play.addEventListener("click",()=>{
+  if(!available())return;
+  if(state==="loading"){reset();return}
+  if(state==="playing"){try{engine.pause();state="paused";clearWatch();paint()}catch{fail()}return}
+  if(state==="paused"){try{engine.resume();state="playing";paint()}catch{fail()}return}
+  if(state==="done"||state==="error"){index=0;position=0}
+  invalidate();speak(generation);
+ });
+ stop.addEventListener("click",reset);
+ voiceSelect.addEventListener("change",()=>{selectedVoice=voiceSelect.value;reset()});
+ rate.addEventListener("change",()=>{chosenRate=Number(rate.value)||1;reset()});
+ engine?.addEventListener?.("voiceschanged",()=>{if(["idle","done","error"].includes(state))refreshVoices()});
+ window.addEventListener("pagehide",()=>{if(["playing","paused","loading"].includes(state))reset()});
+ refreshVoices();
+}
+try{if(s&&s.title)initArticleAudio(s)}catch(error){console.warn("Article audio unavailable",error);$("ahAudioOpen").hidden=true}
+
 window.AlhidaaTheme?.refresh();
 if(s&&s.title){
  $("share").textContent=lang==="ar"?"مشاركة الخبر":"Partager";
