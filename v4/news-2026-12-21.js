@@ -70,11 +70,10 @@ const alhidaaDec21Cards = [
         "url": "https://www.aps.dz/fr/algerie/actualite-nationale/my0f49y6-attaf-tient-une-rencontre-a-moscou-avec-son-homologue-mauritanien"
       }
     ],
-    "image": "https://upload.wikimedia.org/wikipedia/commons/6/60/Ahmed_Attaf_%282024%29.jpg",
-    "credit": "وزير الخارجية الجزائري أحمد عطاف، يونيو 2024 (أرشيف؛ لا يوثق لقاء موسكو) · Konrad Laskowski/MFA / Gov.pl · CC BY 3.0 PL",
-    "creditFr": "Ahmed Attaf, juin 2024 (archives, pas la rencontre de Moscou) · Konrad Laskowski/MFA / Gov.pl · CC BY 3.0 PL",
-    "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Ahmed_Attaf_(2024).jpg",
-    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/pl/",
+    "image": "https://www.aps.dz/fr/_next/image?q=75&url=%2Ffr%2Fapi%2Fimage%2Farticle%2F1ba0d0218e1d115e8a031da94b5d3dbf.jpg&w=1920",
+    "credit": "مباحثات وزيري خارجية موريتانيا والجزائر في موسكو، 23 ديسمبر 2026 · وكالة الأنباء الجزائرية (APS)",
+    "creditFr": "Entretien des ministres mauritanien et algérien des Affaires étrangères à Moscou, le 23 décembre 2026 · Algérie Presse Service (APS)",
+    "imageCreditUrl": "https://www.aps.dz/fr/algerie/actualite-nationale/my0f49y6-attaf-tient-une-rencontre-a-moscou-avec-son-homologue-mauritanien",
     "sourcePublishedAt": "2026-12-23T16:05:00Z"
   },
   {
@@ -1864,10 +1863,10 @@ const alhidaaDec21Cards = [
     "source": "الجمعية الوطنية · الوكالة الموريتانية للأنباء",
     "sourceFr": "Assemblée nationale · AMI",
     "sourceUrl": "https://ami.mr/category/أنشطة-برلمانية/article/209667-الجمعية-الوطنية-ومجلس-الشورى-السعودي-يؤكدان-عزمهما-تعزيز-التعاون-البرلماني",
-    "image": "https://assemblee-nationale.mr/wp-content/uploads/2026/12/94fa14c1-9064-4a73-ad20-d08f158c6d07.jpg",
-    "credit": "استقبال رئيس مجلس الشورى السعودي من طرف رئيس الجمعية الوطنية في نواكشوط، 22 ديسمبر 2026 · الجمعية الوطنية الموريتانية",
-    "creditFr": "Accueil du président du Conseil de la Choura saoudien par le président de l’Assemblée nationale à Nouakchott, le 22 décembre 2026 · Assemblée nationale mauritanienne",
-    "imageCreditUrl": "https://assemblee-nationale.mr/news/3511/رئيس-مجلس-الشورى-السعودي-يبدأ-زيارة-رسمية-لموريتانيا",
+    "image": "https://ami.mr/_img?u=https%3A%2F%2Fami.mr%2Fsecure%2Fapi%2Fpublic%2Fimages%2Fnews%2F356e7545ba334c07b0d12cf5842da4c7.webp&w=1000",
+    "credit": "اجتماع وفدي الجمعية الوطنية ومجلس الشورى السعودي في نواكشوط، 23 ديسمبر 2026 · الوكالة الموريتانية للأنباء (AMI)",
+    "creditFr": "Réunion des délégations de l’Assemblée nationale et du Conseil saoudien de la Choura à Nouakchott, le 23 décembre 2026 · Agence mauritanienne d’information (AMI)",
+    "imageCreditUrl": "https://ami.mr/category/أنشطة-برلمانية/article/209667-الجمعية-الوطنية-ومجلس-الشورى-السعودي-يؤكدان-عزمهما-تعزيز-التعاون-البرلماني",
     "publishedAt": "2026-12-23T21:04:21.984Z",
     "dateISO": "2026-12-23",
     "date": "23 ديسمبر 2026",
