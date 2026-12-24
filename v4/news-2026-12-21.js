@@ -192,6 +192,89 @@ const alhidaaDec21Cards = [
     ]
   },
   {
+    "id": "news-nouakchott-book-fair-signings-20261224",
+    "section": "culture",
+    "cat": "موريتانيا · ثقافة",
+    "catFr": "Mauritanie · Culture",
+    "title": "«رفوف الصحراء».. معرض نواكشوط للكتاب يفتح باب توقيع الإصدارات الجديدة",
+    "titleFr": "« Rafouf Al-Sahra » : le Salon du livre de Nouakchott ouvre les inscriptions aux séances de dédicace",
+    "desc": "تستقبل وزارة الثقافة طلبات المؤلفين والباحثين استعدادًا للدورة الثانية من المعرض، بين 28 ديسمبر و6 يناير، في نواكشوط.",
+    "descFr": "Le ministère de la Culture recueille les candidatures des auteurs et chercheurs en vue de la deuxième édition du salon, du 28 décembre au 6 janvier à Nouakchott.",
+    "full": "فتحت وزارة الثقافة والفنون والاتصال والعلاقات مع البرلمان باب التسجيل أمام الكتاب والشعراء والباحثين الراغبين في توقيع مؤلفاتهم الحديثة ضمن الدورة الثانية من معرض نواكشوط الدولي للكتاب «رفوف الصحراء».\n\nوتُقام التظاهرة بين 28 ديسمبر 2026 و6 يناير 2027، في فضاء المعارض المحاذي لمقر قناة الموريتانية، قبالة الملعب الأولمبي في العاصمة.\n\nوحددت الوزارة بيانات الترشح في الاسم الكامل للمؤلف ورقم هاتفه على واتساب، واسم الناشر وسنة صدور العمل، فضلًا عن تقديم تعريف موجز بالكتاب لا يزيد على 50 كلمة، وإرفاق صورة لغلافه. ويمكن توجيه الطلبات إلى contact@culture.gov.mr، على أن يتلقى أصحاب الإصدارات المختارة تفاصيل مواعيد التوقيع.\n\nوتأتي الدورة الثانية بعد تجربة أولى احتضنتها نواكشوط في أكتوبر 2025، بمشاركة 82 دار نشر وطنية ودولية، وفق الوكالة الموريتانية للأنباء. ويمثل ركن التوقيعات فرصة لتقريب المؤلفين من القراء وإبراز الإنتاج الفكري المحلي إلى جانب الإصدارات القادمة من الخارج.\n\nوكان المعرض قد أُرجئ عن موعده الأصلي بسبب ظروف بعض الناشرين واحتمال تأخر وصول الكتب، بحسب إعلان سابق للوزارة.",
+    "fullFr": "Le ministère de la Culture, des Arts, de la Communication et des Relations avec le Parlement a ouvert les inscriptions aux écrivains, poètes et chercheurs souhaitant dédicacer leurs publications récentes lors de la deuxième édition du Salon international du livre de Nouakchott, « Rafouf Al-Sahra ».\n\nLa manifestation se tiendra du 28 décembre 2026 au 6 janvier 2027 sur le site des expositions jouxtant le siège de la télévision mauritanienne, en face du stade olympique de la capitale.\n\nLe dossier doit comprendre le nom complet de l’auteur, son numéro WhatsApp, le nom de l’éditeur, l’année de parution, une présentation de l’ouvrage de 50 mots au maximum et une image de sa couverture. Les candidatures peuvent être envoyées à contact@culture.gov.mr. Les auteurs retenus seront informés du calendrier des séances.\n\nLa deuxième édition prolonge une première expérience organisée en octobre 2025 avec 82 maisons d’édition nationales et internationales, selon l’Agence mauritanienne d’information. Les dédicaces offrent un espace de rencontre entre auteurs et lecteurs et de visibilité pour la production intellectuelle locale, aux côtés des publications étrangères.\n\nLe salon avait été reporté de sa date initiale, en raison des difficultés rencontrées par certains éditeurs et des risques de retard dans l’arrivée des livres, selon une précédente annonce du ministère.",
+    "publishedAt": "2026-12-24T09:57:40.478Z",
+    "dateISO": "2026-12-24",
+    "date": "24 ديسمبر 2026",
+    "source": "وزارة الثقافة (عبر تكنت والريادة) · الوكالة الموريتانية للأنباء",
+    "sourceFr": "Ministère de la Culture (via Tiguend et Arriyada) · AMI",
+    "sourceUrl": "https://tig.mr/contents/article/65419",
+    "image": "https://tig.mr/r7b/r62373.jpg/xl",
+    "imageCreditUrl": "https://tig.mr/contents/article/65419",
+    "credit": "صورة أرشيفية لمعرض للكتاب · تكنت",
+    "creditFr": "Image d’archives d’un salon du livre · Tiguend",
+    "detailSources": [
+      {
+        "label": "تكنت — إعلان المشاركة ومواعيد المعرض",
+        "labelFr": "Tiguend — Inscription et dates du salon",
+        "url": "https://tig.mr/contents/article/65419"
+      },
+      {
+        "label": "الريادة — إعلان وزارة الثقافة",
+        "labelFr": "Arriyada — Annonce du ministère",
+        "url": "https://arriyada.net/239946/"
+      },
+      {
+        "label": "الوكالة الموريتانية للأنباء — افتتاح الدورة الأولى",
+        "labelFr": "AMI — Ouverture de la première édition",
+        "url": "https://www.ami.mr/archives/241513"
+      }
+    ]
+  },
+  {
+    "id": "news-preacher-judicial-supervision-20261224",
+    "section": "mauritania",
+    "cat": "موريتانيا · مجتمع",
+    "catFr": "Mauritanie · Société",
+    "title": "الإفراج عن الداعية محمد المختار ولد أحمد عبدي ووضعه تحت الرقابة القضائية",
+    "titleFr": "Le prédicateur Mohamed Mokhtar Ould Ahmed Abdi libéré et placé sous contrôle judiciaire",
+    "desc": "أُفرج عن الداعية الأربعاء بعد توقيفه على خلفية كلمة ألقاها في الجامع الكبير بنواكشوط، فيما لا تزال القضية قيد الإجراءات القضائية.",
+    "descFr": "Le prédicateur a été remis en liberté mercredi après son interpellation à la suite d’une intervention à la grande mosquée de Nouakchott. La procédure judiciaire se poursuit.",
+    "full": "أُفرج، الأربعاء 23 ديسمبر، عن الداعية محمد المختار ولد أحمد عبدي في نواكشوط، مع إخضاعه للرقابة القضائية، بعد توقيفه لدى شرطة مكافحة الجريمة السيبرانية، وفق ما نقلت صحراء ميديا عن مصدر مطلع، وأفادت به وسائل إعلام محلية نقلًا عن محاميه.\n\nوبحسب تغطية شبكة المراقب التي نشرها موقع الطواري، رفض قاضي التحقيق طلب النيابة العامة إيداع الداعية السجن، واكتفى بوضعه تحت المراقبة القضائية. ونقلت الشبكة عن فريق الدفاع اعتراضه على التهم الموجهة إلى موكله.\n\nوكان توقيف الداعية قد أعقب تداول تسجيل لكلمة ألقاها أمام المصلين بالجامع الكبير في العاصمة، المعروف بالجامع السعودي، انتقد خلالها أداء الحكومة. ونظم أفراد من أسرته ومتضامنون معه، الثلاثاء، وقفة أمام مقر شرطة مكافحة الجريمة السيبرانية للمطالبة بالإفراج عنه.\n\nولم يتسن للحِداء الاطلاع على نسخة من قرار قاضي التحقيق أو التحقق من الشروط المحددة للرقابة القضائية. ويظل الإفراج إجراءً ضمن مسار القضية، دون أن يعني صدور حكم نهائي بشأنها.",
+    "fullFr": "Le prédicateur Mohamed Mokhtar Ould Ahmed Abdi a été remis en liberté mercredi 23 décembre à Nouakchott et placé sous contrôle judiciaire, après son interpellation par la police chargée de la cybercriminalité, selon une source citée par Sahara Médias et des informations relayées par des médias locaux auprès de ses avocats.\n\nD’après un compte rendu du réseau Al Mouraghib publié par Tawari, le juge d’instruction n’a pas donné suite à la demande de placement en détention formulée par le parquet et a retenu la mesure de contrôle judiciaire. Le réseau rapporte également que les avocats contestent les accusations visant leur client.\n\nSon interpellation avait suivi la diffusion d’une vidéo d’une intervention devant les fidèles de la grande mosquée de Nouakchott, dite mosquée saoudienne, au cours de laquelle il avait critiqué l’action gouvernementale. Des proches et des personnes solidaires du prédicateur avaient organisé mardi un rassemblement devant le siège de la police de la cybercriminalité pour demander sa libération.\n\nALHIDAA n’a pas pu consulter l’ordonnance du juge ni vérifier les obligations précises du contrôle judiciaire. Cette remise en liberté constitue une étape de la procédure et non un jugement définitif sur le fond.",
+    "publishedAt": "2026-12-24T09:57:40.479Z",
+    "dateISO": "2026-12-24",
+    "date": "24 ديسمبر 2026",
+    "source": "صحراء ميديا (عبر مرصد) · تكنت · الطواري",
+    "sourceFr": "Sahara Médias (via Marsad) · Tiguend · Tawari",
+    "sourceUrl": "https://tig.mr/contents/article/65396",
+    "image": "https://tig.mr/r7b/r62350.jpg/xl",
+    "imageCreditUrl": "https://tig.mr/contents/article/65396",
+    "credit": "محمد المختار ولد أحمد عبدي · صورة منشورة في تكنت",
+    "creditFr": "Mohamed Mokhtar Ould Ahmed Abdi · Image publiée par Tiguend",
+    "detailSources": [
+      {
+        "label": "صحراء ميديا — تغطية الإفراج (إعادة نشر مرصد)",
+        "labelFr": "Sahara Médias — Libération (reprise par Marsad)",
+        "url": "https://marsad.app/news/6b2bd3135302d5b4fc05b405/"
+      },
+      {
+        "label": "تكنت — الإفراج والرقابة القضائية",
+        "labelFr": "Tiguend — Libération et contrôle judiciaire",
+        "url": "https://tig.mr/contents/article/65396"
+      },
+      {
+        "label": "الطواري — قرار قاضي التحقيق وموقف الدفاع",
+        "labelFr": "Tawari — Décision du juge et position de la défense",
+        "url": "https://tawari.info/article/21177"
+      },
+      {
+        "label": "مراسلون — خلفية التوقيف",
+        "labelFr": "Mourassiloun — Contexte de l’interpellation",
+        "url": "https://mourassiloun.com/node/41784"
+      }
+    ]
+  },
+  {
     "publishedAt": "2026-12-24T00:39:29.453Z",
     "dateISO": "2026-12-24",
     "date": "24 ديسمبر 2026",
