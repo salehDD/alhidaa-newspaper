@@ -720,6 +720,10 @@ html:has(#alhidaaLanguageGate[open]){overflow:hidden}
 </style>
 <style id="alhidaa-edge-to-edge">
 /* Full-bleed canvas; only the readable content respects the device cutouts. */
+/* Match the root/overscroll canvas to the active browser theme color. */
+html{background-color:#e2e4ff}
+html[data-alhidaa-theme="night"]{background-color:#090a18}
+html[data-alhidaa-theme="day"]{background-color:#e2e4ff}
 :root{
  --alhidaa-safe-top:env(safe-area-inset-top,0px);
  --alhidaa-safe-right:env(safe-area-inset-right,0px);
