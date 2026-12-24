@@ -408,14 +408,21 @@ body.day .mic-icon{filter:drop-shadow(0 3px 7px rgba(86,73,174,.22))}
 /* V4: keep the homepage focused on headlines; hide the full story-details panel */
 #news{display:none!important}
 
-/* V4 wordmark balance: prominent kasra letter beside a quieter masthead name */
+/* V4 wordmark balance: longer masthead name, prominent fully visible kasra. */
 .masthead .identity{gap:18px}
-.masthead .mark{width:104px;height:104px;flex:0 0 104px;border-radius:30px;font-size:78px;line-height:1;font-family:"Noto Naskh Arabic",serif}
-.masthead .name{font-size:clamp(48px,6vw,68px);letter-spacing:-1px}
+.masthead .mark{width:110px;height:110px;flex:0 0 110px;border-radius:30px;font-size:86px;line-height:1;font-family:"Noto Naskh Arabic",serif;color:#fff}
+.masthead .mark .mark-letter{display:block;line-height:1;transform:translateY(-.14em)}
+.masthead .name{font-size:clamp(52px,6.6vw,75px);letter-spacing:-.6px;transform:scaleX(1.08);transform-origin:right center}
+html[dir="ltr"] .masthead .name{transform-origin:left center}
 @media(max-width:680px){
  .masthead .identity{gap:12px}
- .masthead .mark{width:76px;height:76px;flex-basis:76px;border-radius:23px;font-size:62px}
- .masthead .name{font-size:clamp(42px,10vw,52px)}
+ .masthead .mark{width:80px;height:80px;flex-basis:80px;border-radius:23px;font-size:68px}
+ .masthead .name{font-size:clamp(43px,11.8vw,56px)}
+}
+@media(max-width:350px){
+ .masthead .mark{width:70px;height:70px;flex-basis:70px;font-size:60px}
+ .masthead .identity{gap:8px}
+ .masthead .name{font-size:40px;transform:scaleX(1.03)}
 }
 
 /* V4 FINAL CONTROL PASS — consistent transparent Liquid Glass on every control */
@@ -854,7 +861,7 @@ body #categoryNav button.active:focus-visible{outline-offset:4px}
 </script>
 <main class="wrap">
 <div class="top"><span id="date" data-ar="صحافة واضحة · معرفة أعمق" data-fr="Une information claire · Une lecture approfondie">صحافة واضحة · معرفة أعمق</span><span>ALHIDAA / DIGITAL</span></div>
-<header class="head glass masthead"><a class="identity" href="./"><span class="mark" aria-label="حِ">حِ</span><span><h1 class="name">الحِداء</h1><span class="tag" data-ar="صحافة واضحة. معرفة أعمق." data-fr="Une information claire. Une lecture approfondie.">صحافة واضحة. معرفة أعمق.</span><span class="brand-motto" data-ar="الحِداء… صوتٌ يُسمع، لا لأنه الأعلى، بل لأنه الأجدر بالإنصات." data-fr="Al-Hidaa… une voix que l’on écoute, non parce qu’elle est la plus forte, mais parce qu’elle mérite d’être entendue.">الحِداء… صوتٌ يُسمع، لا لأنه الأعلى، بل لأنه الأجدر بالإنصات.</span></span></a><div class="actions"><button class="btn" id="language">FR</button><button class="btn" id="theme">◐ ليلي</button></div></header>
+<header class="head glass masthead"><a class="identity" href="./"><span class="mark" aria-label="حِ"><span class="mark-letter" aria-hidden="true">حِ</span></span><span><h1 class="name">الحِداء</h1><span class="tag" data-ar="صحافة واضحة. معرفة أعمق." data-fr="Une information claire. Une lecture approfondie.">صحافة واضحة. معرفة أعمق.</span><span class="brand-motto" data-ar="الحِداء… صوتٌ يُسمع، لا لأنه الأعلى، بل لأنه الأجدر بالإنصات." data-fr="Al-Hidaa… une voix que l’on écoute, non parce qu’elle est la plus forte, mais parce qu’elle mérite d’être entendue.">الحِداء… صوتٌ يُسمع، لا لأنه الأعلى، بل لأنه الأجدر بالإنصات.</span></span></a><div class="actions"><button class="btn" id="language">FR</button><button class="btn" id="theme">◐ ليلي</button></div></header>
 <nav class="nav glass" id="categoryNav"><button class="active" type="button" data-filter="all" aria-label="الرئيسية" data-ar-label="الرئيسية" data-fr-label="Accueil"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m3 10 9-7 9 7M5.5 9v10a1 1 0 0 0 1 1H10v-6h4v6h3.5a1 1 0 0 0 1-1V9"/></svg></button></nav>
 <div class="kicker glass" id="introLine"><i class="dot"></i><span data-ar="اختر قصتك واكتشف تفاصيلها" data-fr="Choisissez votre sujet et découvrez ses détails">اختر قصتك واكتشف تفاصيلها</span></div>
 <section class="lead-story glass" id="leadStory" aria-label="الخبر الرئيسي" data-ar-label="الخبر الرئيسي" data-fr-label="À la une">
