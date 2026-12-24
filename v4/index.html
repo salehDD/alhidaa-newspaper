@@ -717,6 +717,46 @@ html:has(#alhidaaLanguageGate[open]){overflow:hidden}
 @keyframes alhidaaGateDrift{to{transform:translate(24px,-18px) scale(1.11)}}
 @keyframes alhidaaGateArrive{from{opacity:0;transform:translateY(10px) scale(.97)}to{opacity:1;transform:none}}
 @media(prefers-reduced-motion:reduce){#alhidaaLanguageGate,#alhidaaLanguageGate::backdrop,#alhidaaLanguageGate *{animation:none!important;transition:none!important}}
+</style>
+<style id="alhidaa-edge-to-edge">
+/* Full-bleed canvas; only the readable content respects the device cutouts. */
+:root{
+ --alhidaa-safe-top:env(safe-area-inset-top,0px);
+ --alhidaa-safe-right:env(safe-area-inset-right,0px);
+ --alhidaa-safe-bottom:env(safe-area-inset-bottom,0px);
+ --alhidaa-safe-left:env(safe-area-inset-left,0px);
+ scroll-padding-top:calc(var(--alhidaa-safe-top) + 8px);
+ scroll-padding-bottom:calc(var(--alhidaa-safe-bottom) + 8px);
+}
+body{
+ box-sizing:border-box;
+ min-height:100vh;min-height:100dvh;
+ padding:var(--alhidaa-safe-top) var(--alhidaa-safe-right) var(--alhidaa-safe-bottom) var(--alhidaa-safe-left);
+}
+#categoryNav{top:calc(8px + var(--alhidaa-safe-top))}
+#alhidaaLanguageGate{height:100%;height:100dvh}
+#alhidaaLanguageGate .gate-frame{min-height:100%}
+.ah-sharing{
+ inset:calc(var(--alhidaa-safe-top) + 12px) calc(var(--alhidaa-safe-right) + 12px) calc(var(--alhidaa-safe-bottom) + 12px) calc(var(--alhidaa-safe-left) + 12px);
+ width:min(460px,calc(100% - 24px - var(--alhidaa-safe-left) - var(--alhidaa-safe-right)));
+ max-height:calc(100vh - 24px - var(--alhidaa-safe-top) - var(--alhidaa-safe-bottom));
+ max-height:calc(100dvh - 24px - var(--alhidaa-safe-top) - var(--alhidaa-safe-bottom));
+}
+/* iOS installed web apps expose a translucent, light-glyph status bar.
+   A short violet scrim preserves contrast without hiding page content. */
+@supports(-webkit-touch-callout:none){
+ @media(display-mode:standalone){
+  html::before,#alhidaaLanguageGate::after{
+   content:"";position:fixed;inset:0 0 auto;
+   height:calc(var(--alhidaa-safe-top) + min(14px,var(--alhidaa-safe-top)));
+   background:linear-gradient(to bottom,#25294d 0,#25294d var(--alhidaa-safe-top),transparent 100%);
+   pointer-events:none;z-index:100;
+  }
+  html:has(body.day)::before,body.day #alhidaaLanguageGate::after{
+   background:linear-gradient(to bottom,#43436d 0,#43436d var(--alhidaa-safe-top),transparent 100%);
+  }
+ }
+}
 </style></head>
 <body class="day"><script src="./theme.js?v=20261222-1"></script>
 <dialog id="alhidaaLanguageGate" aria-labelledby="alhidaaGateTitle" dir="rtl">
