@@ -1,0 +1,35 @@
+{
+  "dateISO": "2026-12-24",
+  "date": "24 ديسمبر 2026",
+  "publishedAt": "2026-12-24T23:43:21Z",
+  "id": "news-wall-street-china-truce-20261224",
+  "section": "economy",
+  "cat": "اقتصاد دولي · الأسواق",
+  "catFr": "Économie mondiale · Marchés",
+  "title": "وول ستريت ترتفع مع تمديد الهدنة التجارية بين واشنطن وبكين",
+  "titleFr": "Wall Street progresse après la prolongation de la trêve commerciale sino-américaine",
+  "desc": "داو جونز يصعد 0.86% وستاندرد آند بورز 500 يرتفع 0.71% في جلسة مختصرة عشية عيد الميلاد.",
+  "descFr": "Le Dow Jones gagne 0,86 % et le S&P 500 0,71 % lors d’une séance écourtée à la veille de Noël.",
+  "full": "الحِداء | الاقتصاد الدولي\n\nأغلقت الأسهم الأمريكية على ارتفاع الخميس 24 ديسمبر، مدفوعة بتمديد الهدنة التجارية بين الولايات المتحدة والصين لستة أشهر وصعود أسهم شركات كبرى، في جلسة تداول مختصرة عشية عيد الميلاد.\n\nوارتفع مؤشر داو جونز 0.86%، ومؤشر ستاندرد آند بورز 500 بنحو 0.71%، فيما صعد ناسداك 0.63%. وجاءت المكاسب وسط أحجام تداول أقل من متوسط الجلسات الأخيرة.\n\nوتخفف الهدنة من مخاوف التصعيد الجمركي على المدى القريب، لكن الخلاف بشأن القيود الأمريكية على تصدير رقائق الذكاء الاصطناعي إلى الصين ما زال يحد من وضوح آفاق التجارة بين البلدين. وتترقب الأسواق مع بداية العام مسار هذه القيود والسياسة النقدية الأمريكية، بما قد يؤثر في استمرار المكاسب.",
+  "fullFr": "ALHIDAA | Économie mondiale\n\nLes actions américaines ont terminé en hausse jeudi 24 décembre, soutenues par la prolongation de six mois de la trêve commerciale entre les États-Unis et la Chine et par la progression des grandes capitalisations, lors d’une séance écourtée avant Noël.\n\nLe Dow Jones a gagné 0,86 %, le S&P 500 0,71 % et le Nasdaq 0,63 %. Les échanges ont été moins importants que la moyenne des séances précédentes.\n\nLa trêve réduit à court terme le risque d’escalade tarifaire, mais le différend sur les restrictions américaines visant les puces d’intelligence artificielle destinées à la Chine entretient les incertitudes. Les marchés suivront l’évolution de ces restrictions et de la politique monétaire américaine au début de l’année, deux facteurs susceptibles d’influer sur la poursuite des gains.",
+  "source": "رويترز",
+  "sourceFr": "Reuters",
+  "sourceUrl": "https://www.reuters.com/world/china/us-stock-futures-edge-higher-us-china-trade-truce-lifts-sentiment-2026-12-24/",
+  "detailSources": [
+    {
+      "label": "رويترز: إغلاق جلسة وول ستريت",
+      "labelFr": "Reuters : clôture de Wall Street",
+      "url": "https://www.reuters.com/world/china/us-stock-futures-edge-higher-us-china-trade-truce-lifts-sentiment-2026-12-24/"
+    },
+    {
+      "label": "رويترز: الأسواق العالمية والهدنة التجارية",
+      "labelFr": "Reuters : marchés mondiaux et trêve commerciale",
+      "url": "https://www.reuters.com/world/china/global-markets-update-1-2026-12-24/"
+    }
+  ],
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/NYSE_facade.jpg/960px-NYSE_facade.jpg",
+  "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:NYSE_facade.jpg",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "credit": "واجهة بورصة نيويورك في يونيو 2024، أرشيف · Ryan Schwark / Wikimedia Commons · CC0",
+  "creditFr": "Façade de la Bourse de New York en juin 2024, archive · Ryan Schwark / Wikimedia Commons · CC0"
+}

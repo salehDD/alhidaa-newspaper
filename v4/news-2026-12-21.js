@@ -2776,5 +2776,215 @@ const alhidaaDec21Cards = [
     "dateISO": "2026-12-24",
     "date": "24 ديسمبر 2026",
     "publishedAt": "2026-12-24T12:15:48.000Z"
+  },
+  {
+    "dateISO": "2026-12-24",
+    "date": "24 ديسمبر 2026",
+    "publishedAt": "2026-12-24T23:43:21Z",
+    "id": "news-timbedra-bousteyla-road-20261224",
+    "section": "mauritania",
+    "cat": "موريتانيا · البنية التحتية",
+    "catFr": "Mauritanie · Infrastructures",
+    "title": "غزواني يضع حجر الأساس لطريق تمبدغة – بوصطيلة",
+    "titleFr": "Ghazaouani lance le projet routier Timbedra–Bousteyla",
+    "desc": "طريق بطول 80.55 كيلومتراً وبكلفة تتجاوز 1.316 مليار أوقية جديدة، يستهدف فك العزلة عن 19 تجمعاً سكانياً.",
+    "descFr": "La route de 80,55 km coûtera plus de 1,316 milliard de nouvelles ouguiyas et vise à désenclaver 19 localités.",
+    "full": "نواكشوط | الحِداء\n\nوضع الرئيس محمد ولد الشيخ الغزواني، الخميس 24 ديسمبر، حجر الأساس للطريق الرابط بين تمبدغة وبوصطيلة بولاية الحوض الشرقي، في مشروع تموله ميزانية الدولة بكلفة تتجاوز ملياراً و316 مليون أوقية جديدة.\n\nويمتد الطريق على مسافة 80.55 كيلومتراً، مقسمة بين تمبدغة واشميم (40 كيلومتراً)، ثم اشميم وبوصطيلة (40.55 كيلومتراً). وتستهدف الأشغال تحسين تنقل سكان 19 تجمعاً، وتشمل منشآت لتصريف مياه الأمطار وتجهيزات للسلامة الطرقية.\n\nومن المقرر أن تنجز شركة BISTP المشروع خلال 20 شهراً تحت إشراف وزارة التجهيز والنقل، مع رقابة فنية من المختبر الوطني للأشغال العمومية. ومن شأن الطريق، عند اكتماله، تسهيل حركة الأشخاص والبضائع وتنشيط المبادلات في المنطقة الحدودية. ويبقى أثره الفعلي رهين احترام آجال الإنجاز وجودة التنفيذ.",
+    "fullFr": "Nouakchott | ALHIDAA\n\nLe président Mohamed Ould Cheikh El Ghazaouani a posé jeudi 24 décembre la première pierre de la route reliant Timbedra à Bousteyla, dans le Hodh Ech Chargui. Financé par le budget de l’État, le projet coûtera plus de 1,316 milliard de nouvelles ouguiyas.\n\nL’axe de 80,55 km comprend deux tronçons : Timbedra–Achmim (40 km) et Achmim–Bousteyla (40,55 km). Il vise à améliorer la mobilité dans 19 localités et prévoit des ouvrages d’évacuation des eaux pluviales et des équipements de sécurité routière.\n\nLes travaux, confiés à BISTP, doivent durer vingt mois sous la supervision du ministère de l’Équipement et des Transports et le contrôle du laboratoire national des travaux publics. Une fois achevée, la route pourrait faciliter les déplacements et les échanges dans la zone frontalière. Ses effets dépendront du respect des délais et de la qualité des travaux.",
+    "source": "الوكالة الموريتانية للأنباء · موريتانيا اليوم",
+    "sourceFr": "AMI · Mauritanie Aujourd’hui",
+    "sourceUrl": "https://ami.mr/category/%D8%A3%D9%86%D8%B4%D8%B7%D8%A9-%D8%B1%D8%A6%D8%A7%D8%B3%D9%8A%D8%A9/article/209725-%D8%B1%D8%A6%D9%8A%D8%B3-%D8%A7%D9%84%D8%AC%D9%85%D9%87%D9%88%D8%B1%D9%8A%D8%A9-%D9%8A%D8%B6%D8%B9-%D8%AD%D8%AC%D8%B1-%D8%A7%D9%84%D8%A3%D8%B3%D8%A7%D8%B3-%D9%84%D8%B7%D8%B1%D9%8A%D9%82-%D8%AA%D9%85%D8%A8%D8%AF%D8%BA%D8%A9-%D8%A8%D9%88%D8%B5%D8%B7%D9%8A%D9%84%D8%A9",
+    "detailSources": [
+      {
+        "label": "الوكالة الموريتانية للأنباء: بيانات المشروع",
+        "labelFr": "AMI : caractéristiques du projet",
+        "url": "https://ami.mr/category/%D8%A3%D9%86%D8%B4%D8%B7%D8%A9-%D8%B1%D8%A6%D8%A7%D8%B3%D9%8A%D8%A9/article/209725-%D8%B1%D8%A6%D9%8A%D8%B3-%D8%A7%D9%84%D8%AC%D9%85%D9%87%D9%88%D8%B1%D9%8A%D8%A9-%D9%8A%D8%B6%D8%B9-%D8%AD%D8%AC%D8%B1-%D8%A7%D9%84%D8%A3%D8%B3%D8%A7%D8%B3-%D9%84%D8%B7%D8%B1%D9%8A%D9%82-%D8%AA%D9%85%D8%A8%D8%AF%D8%BA%D8%A9-%D8%A8%D9%88%D8%B5%D8%B7%D9%8A%D9%84%D8%A9"
+      },
+      {
+        "label": "موريتانيا اليوم: تفاصيل المقاطع",
+        "labelFr": "Mauritanie Aujourd’hui : détail des tronçons",
+        "url": "https://rimtoday.net/?q=node%2F52443"
+      }
+    ],
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Mauritania.strada_fra_Nouakchott_ed_Aleg.JPG/960px-Mauritania.strada_fra_Nouakchott_ed_Aleg.JPG",
+    "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Mauritania.strada_fra_Nouakchott_ed_Aleg.JPG",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "credit": "طريق نواكشوط–ألاك، أرشيف توضيحي لا يوثق المشروع الجديد · Cooperazione / Wikimedia Commons · CC BY-SA 3.0",
+    "creditFr": "Route Nouakchott–Aleg, archive illustrative sans lien direct avec le chantier · Cooperazione / Wikimedia Commons · CC BY-SA 3.0"
+  },
+  {
+    "dateISO": "2026-12-24",
+    "date": "24 ديسمبر 2026",
+    "publishedAt": "2026-12-24T23:43:21Z",
+    "id": "news-mauritania-africa-cdc-medicines-20261224",
+    "section": "mauritania",
+    "cat": "موريتانيا · الصحة",
+    "catFr": "Mauritanie · Santé",
+    "title": "موريتانيا تنضم إلى آلية إفريقية للشراء الموحد للأدوية",
+    "titleFr": "La Mauritanie rejoint le mécanisme africain d’achat groupé de médicaments",
+    "desc": "مذكرة تفاهم مع المركز الإفريقي لمكافحة الأمراض لتعزيز التفاوض على أسعار الأدوية واللقاحات وتأمين إمداداتها.",
+    "descFr": "Un protocole avec Africa CDC vise à améliorer le pouvoir de négociation et la sécurité d’approvisionnement en médicaments et vaccins.",
+    "full": "نواكشوط | الحِداء\n\nوقّعت موريتانيا، الخميس 24 ديسمبر، مذكرة تفاهم مع المركز الإفريقي لمكافحة الأمراض والوقاية منها، انضمت بموجبها إلى آلية الشراء الموحد للأدوية واللقاحات والمستلزمات الطبية التي أقرها الاتحاد الإفريقي.\n\nوجرى التوقيع بإشراف وزيرة الصحة الناها حمدي مكناس. وتقوم الآلية على تجميع طلبات الدول المشاركة والتفاوض مع الموردين بصورة جماعية، بما قد يساعد في تحسين شروط التوريد وأسعار المنتجات الصحية.\n\nوتسعى نواكشوط من خلال الانضمام إلى تنويع مصادر الإمداد وتقليل مخاطر انقطاع الأدوية، مع بقاء صلاحيات الترخيص والرقابة لدى الهيئات الوطنية. ولم تُعلن بعد قائمة المشتريات التي ستستفيد منها موريتانيا أو حجم الوفر المتوقع، ما يجعل أثر الاتفاق على أسعار الأدوية في الصيدليات مرتبطاً بتنفيذه الفعلي.",
+    "fullFr": "Nouakchott | ALHIDAA\n\nLa Mauritanie a signé jeudi 24 décembre un protocole d’accord avec les Centres africains de contrôle et de prévention des maladies (Africa CDC), rejoignant le mécanisme d’achat groupé de médicaments, vaccins et fournitures médicales approuvé par l’Union africaine.\n\nLa signature s’est déroulée sous la supervision de la ministre de la Santé, Naha Hamdi Mouknass. Le dispositif mutualise les besoins des pays participants pour négocier ensemble avec les fournisseurs, avec l’objectif d’améliorer les conditions et les prix d’achat.\n\nNouakchott entend diversifier ses sources d’approvisionnement et limiter les risques de rupture, tout en conservant les prérogatives nationales d’autorisation et de contrôle. La liste des produits concernés et les économies attendues pour la Mauritanie n’ont pas encore été annoncées dans les informations consultées. L’impact sur les prix en pharmacie dépendra donc de la mise en œuvre.",
+    "source": "TIG · مدار",
+    "sourceFr": "TIG · Madar",
+    "sourceUrl": "https://tig.mr/contents/article/65464",
+    "detailSources": [
+      {
+        "label": "تفاصيل الانضمام وآلية الشراء",
+        "labelFr": "Adhésion et fonctionnement",
+        "url": "https://tig.mr/contents/article/65464"
+      },
+      {
+        "label": "مدار: مذكرة التفاهم",
+        "labelFr": "Madar : protocole d’accord",
+        "url": "https://www.tawari.info/article/21501"
+      }
+    ],
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/La_pharmacie_communautaire.jpg/960px-La_pharmacie_communautaire.jpg",
+    "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:La_pharmacie_communautaire.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "credit": "أدوية في صيدلية ببوركينا فاسو، صورة توضيحية · Tissoufou / Wikimedia Commons · CC BY-SA 4.0",
+    "creditFr": "Médicaments dans une pharmacie au Burkina Faso, illustration · Tissoufou / Wikimedia Commons · CC BY-SA 4.0"
+  },
+  {
+    "dateISO": "2026-12-24",
+    "date": "24 ديسمبر 2026",
+    "publishedAt": "2026-12-24T23:43:21Z",
+    "id": "news-opposition-aminata-ja-inquiry-20261224",
+    "section": "mauritania",
+    "cat": "موريتانيا · السياسة",
+    "catFr": "Mauritanie · Politique",
+    "title": "نواب المعارضة يطالبون بالتحقيق في التعامل الأمني مع آمنتا جا",
+    "titleFr": "Des députés de l’opposition demandent une enquête sur le traitement policier d’Aminata Dia",
+    "desc": "بيان برلماني يدعو إلى التحقيق في رواية النائبة عن حزب الصواب بشأن تعامل أفراد من الشرطة معها ومحاسبة المسؤولين إن ثبتت التجاوزات.",
+    "descFr": "Un communiqué parlementaire réclame une enquête sur les faits dénoncés par la députée d’Essawab et des responsabilités établies en cas d’abus.",
+    "full": "نواكشوط | الحِداء\n\nطالب نواب من المعارضة الموريتانية، في بيان نشر الخميس 24 ديسمبر، بفتح تحقيق في ملابسات تعامل أفراد من الشرطة مع النائبة عن حزب الصواب آمنتا الحسن جا، الثلاثاء الماضي بساحة الحرية في نواكشوط.\n\nواتهم الموقعون عناصر أمنية بإبعاد النائبة بالقوة ومصادرة هاتفها والاعتداء عليها جسدياً رغم إبراز صفتها البرلمانية. ودعوا إلى تحديد المسؤوليات ومحاسبة المتورطين، كما طالبوا الجمعية الوطنية باتخاذ إجراءات تكفل ممارسة النواب لمهامهم.\n\nوتأتي المطالبة على خلفية تضامن النائبة مع منقب عن الذهب كان يعتصم قرب القصر الرئاسي. ولم تعثر الحِداء في المصادر التي راجعتها على رد رسمي للشرطة على هذه الاتهامات حتى وقت إعداد الخبر. ولا تمثل رواية البيان وحدها نتيجة تحقيق مستقل.",
+    "fullFr": "Nouakchott | ALHIDAA\n\nDans un communiqué publié jeudi 24 décembre, des députés de l’opposition mauritanienne ont demandé l’ouverture d’une enquête sur les circonstances de l’intervention de policiers à l’égard d’Aminata El Hassan Dia, députée d’Essawab, mardi sur la place de la Liberté à Nouakchott.\n\nLes signataires accusent des policiers d’avoir éloigné la députée de force, saisi son téléphone et commis des violences physiques malgré la présentation de sa qualité d’élue. Ils réclament l’établissement des responsabilités et invitent l’Assemblée nationale à garantir l’exercice des missions de ses membres.\n\nL’affaire intervient alors que la députée exprimait sa solidarité avec un orpailleur qui manifestait près du palais présidentiel. ALHIDAA n’a trouvé dans les sources consultées aucun commentaire officiel de la police sur ces accusations au moment de la rédaction. Le communiqué ne constitue pas à lui seul le résultat d’une enquête indépendante.",
+    "source": "وكالة الأخبار المستقلة · TIG",
+    "sourceFr": "Alakhbar · TIG",
+    "sourceUrl": "https://www.alakhbar.info/6b2c8bba1d94e10001351250/",
+    "detailSources": [
+      {
+        "label": "الأخبار: بيان النواب",
+        "labelFr": "Alakhbar : communiqué des députés",
+        "url": "https://www.alakhbar.info/6b2c8bba1d94e10001351250/"
+      },
+      {
+        "label": "TIG: خلفية الواقعة",
+        "labelFr": "TIG : contexte de l’affaire",
+        "url": "https://tig.mr/contents/article/65428"
+      }
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Mauritania-presidential-palace-Le-Palais-Pr%C3%A9sidentiel-Nouakchott.jpg",
+    "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Mauritania-presidential-palace-Le-Palais-Pr%C3%A9sidentiel-Nouakchott.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "credit": "القصر الرئاسي بنواكشوط، صورة أرشيفية للسياق لا توثق الواقعة · Ivik93 / Wikimedia Commons · CC BY-SA 4.0",
+    "creditFr": "Palais présidentiel de Nouakchott, archive de contexte ne montrant pas l’incident · Ivik93 / Wikimedia Commons · CC BY-SA 4.0"
+  },
+  {
+    "dateISO": "2026-12-24",
+    "date": "24 ديسمبر 2026",
+    "publishedAt": "2026-12-24T23:43:21Z",
+    "id": "news-nouakchott-cement-shops-20261224",
+    "section": "mauritania",
+    "cat": "موريتانيا · الاقتصاد",
+    "catFr": "Mauritanie · Économie",
+    "title": "إغلاق 39 محلاً لبيع الإسمنت في نواكشوط",
+    "titleFr": "Fermeture de 39 commerces de ciment à Nouakchott",
+    "desc": "وزارة التجارة تعلن إغلاق محلات إثر مخالفات تتعلق بضبط الأسعار، أبرزها غياب الفوترة.",
+    "descFr": "Le ministère du Commerce annonce des fermetures pour des manquements aux règles de contrôle des prix, notamment l’absence de factures.",
+    "full": "نواكشوط | الحِداء\n\nأعلنت وزارة التجارة والسياحة إغلاق 39 محلاً لبيع الإسمنت في ولايات نواكشوط الثلاث خلال 24 ساعة، إثر حملة تفتيش رصدت مخالفات تتعلق بتطبيق إجراءات ضبط الأسعار، خصوصاً غياب الفوترة.\n\nوبموجب اتفاق 29 نوفمبر، حُدد سقف سعر كيس الإسمنت للمستهلك عند 310 أواق جديدة للفئة 42.5، و295 أوقية جديدة للفئة 32.5. وأعلنت الوزارة استمرار حملات الرقابة لتشمل أسواق العاصمة والداخل.\n\nوتأتي الحملة ضمن مساعي الحد من المضاربة وضمان وصول مواد البناء بالسعر المحدد. ويظل انتظام المعروض وتتبع مسارات توزيعه إلى جانب التفتيش من العوامل المؤثرة في استقرار أسعار الإسمنت بالسوق.",
+    "fullFr": "Nouakchott | ALHIDAA\n\nLe ministère du Commerce et du Tourisme a annoncé la fermeture de 39 commerces de ciment dans les trois wilayas de Nouakchott en vingt-quatre heures, après des inspections ayant relevé des manquements aux règles de contrôle des prix, notamment l’absence de factures.\n\nL’accord du 29 novembre plafonne le prix du sac destiné au consommateur à 310 nouvelles ouguiyas pour la classe 42,5 et à 295 pour la classe 32,5. Le ministère a annoncé la poursuite des contrôles dans la capitale et à l’intérieur du pays.\n\nCette campagne vise à limiter la spéculation et à faire respecter les prix fixés. La régularité de l’offre et le suivi des circuits de distribution, au-delà des inspections, restent des facteurs déterminants pour la stabilité du marché.",
+    "source": "صحراء ميديا · مراسلون، نقلاً عن وزارة التجارة",
+    "sourceFr": "Sahara Médias · Mourassiloun, d’après le ministère du Commerce",
+    "sourceUrl": "https://saharamedias.net/271943/",
+    "detailSources": [
+      {
+        "label": "صحراء ميديا: حملة التفتيش",
+        "labelFr": "Sahara Médias : inspections",
+        "url": "https://saharamedias.net/271943/"
+      },
+      {
+        "label": "مراسلون: إعلان الوزارة",
+        "labelFr": "Mourassiloun : annonce du ministère",
+        "url": "https://mourassiloun.com/node/41791"
+      }
+    ],
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Portland_Cement_Bags.jpg/960px-Portland_Cement_Bags.jpg",
+    "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Portland_Cement_Bags.jpg",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "credit": "أكياس إسمنت بورتلاندي، صورة توضيحية لا تمثل المحلات المغلقة · KVDP / Wikimedia Commons · ملكية عامة",
+    "creditFr": "Sacs de ciment Portland, illustration ne montrant pas les commerces fermés · KVDP / Wikimedia Commons · domaine public"
+  },
+  {
+    "dateISO": "2026-12-24",
+    "date": "24 ديسمبر 2026",
+    "publishedAt": "2026-12-24T23:43:21Z",
+    "id": "news-oman-oil-tanker-incident-20261224",
+    "section": "middleeast",
+    "cat": "الشرق الأوسط · الملاحة",
+    "catFr": "Moyen-Orient · Navigation",
+    "title": "فقدان بحارين إثر استهداف ناقلة نفط قبالة عُمان",
+    "titleFr": "Deux marins portés disparus après une attaque contre un pétrolier au large d’Oman",
+    "desc": "الهند تعلن فقدان اثنين من مواطنيها وإصابة ثلاثة آخرين في حادث استهداف ناقلة نفط في خليج عُمان.",
+    "descFr": "L’Inde annonce la disparition de deux ressortissants et trois blessés après une attaque contre un pétrolier dans le golfe d’Oman.",
+    "full": "الحِداء | الشرق الأوسط\n\nأعلنت الهند، الخميس 24 ديسمبر، فقدان بحارين هنديين وإصابة ثلاثة آخرين إثر استهداف ناقلة نفط ترفع علم نيكاراغوا قبالة سواحل سلطنة عُمان، في حادث أعاد المخاوف بشأن سلامة الملاحة التجارية في المنطقة.\n\nوقالت السلطات الهندية إن الناقلة كان على متنها 13 بحاراً هندياً، وإن المصابين يتلقون الرعاية الطبية، فيما نُقل ثمانية آخرون إلى البر بسلام. وأدانت الخارجية الهندية الهجمات على السفن التجارية ودعت إلى ضمان حرية الملاحة وسلامة البحارة.\n\nولم تحدد المعلومات المتاحة الجهة المسؤولة عن الحادث. وتبرز الواقعة استمرار المخاطر التي تواجه النقل البحري قرب أحد أهم الممرات المرتبطة بإمدادات الطاقة العالمية، من دون أن يكون حجم تأثيرها على الشحن أو الإمدادات قد اتضح بعد.",
+    "fullFr": "ALHIDAA | Moyen-Orient\n\nL’Inde a annoncé jeudi 24 décembre que deux marins indiens étaient portés disparus et trois autres blessés après une attaque contre un pétrolier battant pavillon nicaraguayen au large d’Oman, ravivant les inquiétudes concernant la sécurité de la navigation commerciale.\n\nSelon les autorités indiennes, treize marins indiens se trouvaient à bord. Les blessés reçoivent des soins, tandis que huit autres ont été évacués à terre sains et saufs. Le ministère indien des Affaires étrangères a condamné les attaques visant les navires marchands et appelé à assurer une navigation sûre.\n\nLes informations disponibles n’identifient pas l’auteur de l’attaque. L’incident illustre les risques persistants pour le transport maritime à proximité d’une voie majeure d’approvisionnement énergétique mondial. Ses conséquences sur les flux de marchandises restent à déterminer.",
+    "source": "تصريحات السلطات الهندية نقلتها Economic Times وThe Business Standard",
+    "sourceFr": "Autorités indiennes, citées par Economic Times et The Business Standard",
+    "sourceUrl": "https://economictimes.indiatimes.com/nri/latest-updates/two-indian-seafarers-missing-after-oil-tanker-hit-by-projectile-off-oman-3-injured/articleshow/137016740.cms",
+    "detailSources": [
+      {
+        "label": "Economic Times: تصريح الوزير الهندي",
+        "labelFr": "Economic Times : déclaration du ministre indien",
+        "url": "https://economictimes.indiatimes.com/nri/latest-updates/two-indian-seafarers-missing-after-oil-tanker-hit-by-projectile-off-oman-3-injured/articleshow/137016740.cms"
+      },
+      {
+        "label": "The Business Standard: بيان الخارجية الهندية",
+        "labelFr": "The Business Standard : déclaration du ministère indien",
+        "url": "https://www.tbsnews.net/world/two-indian-sailors-missing-3-injured-tanker-attacked-oman-coast-1642401"
+      }
+    ],
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Oil_Tanker_in_North_Sea_3928.jpg/960px-Oil_Tanker_in_North_Sea_3928.jpg",
+    "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Oil_Tanker_in_North_Sea_3928.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "credit": "ناقلة نفط في بحر الشمال، صورة أرشيفية توضيحية لا تظهر السفينة المستهدفة · ImagePerson / Wikimedia Commons · CC BY 4.0",
+    "creditFr": "Pétrolier en mer du Nord, archive illustrative ne montrant pas le navire touché · ImagePerson / Wikimedia Commons · CC BY 4.0"
+  },
+  {
+    "dateISO": "2026-12-24",
+    "date": "24 ديسمبر 2026",
+    "publishedAt": "2026-12-24T23:43:21Z",
+    "id": "news-wall-street-china-truce-20261224",
+    "section": "economy",
+    "cat": "اقتصاد دولي · الأسواق",
+    "catFr": "Économie mondiale · Marchés",
+    "title": "وول ستريت ترتفع مع تمديد الهدنة التجارية بين واشنطن وبكين",
+    "titleFr": "Wall Street progresse après la prolongation de la trêve commerciale sino-américaine",
+    "desc": "داو جونز يصعد 0.86% وستاندرد آند بورز 500 يرتفع 0.71% في جلسة مختصرة عشية عيد الميلاد.",
+    "descFr": "Le Dow Jones gagne 0,86 % et le S&P 500 0,71 % lors d’une séance écourtée à la veille de Noël.",
+    "full": "الحِداء | الاقتصاد الدولي\n\nأغلقت الأسهم الأمريكية على ارتفاع الخميس 24 ديسمبر، مدفوعة بتمديد الهدنة التجارية بين الولايات المتحدة والصين لستة أشهر وصعود أسهم شركات كبرى، في جلسة تداول مختصرة عشية عيد الميلاد.\n\nوارتفع مؤشر داو جونز 0.86%، ومؤشر ستاندرد آند بورز 500 بنحو 0.71%، فيما صعد ناسداك 0.63%. وجاءت المكاسب وسط أحجام تداول أقل من متوسط الجلسات الأخيرة.\n\nوتخفف الهدنة من مخاوف التصعيد الجمركي على المدى القريب، لكن الخلاف بشأن القيود الأمريكية على تصدير رقائق الذكاء الاصطناعي إلى الصين ما زال يحد من وضوح آفاق التجارة بين البلدين. وتترقب الأسواق مع بداية العام مسار هذه القيود والسياسة النقدية الأمريكية، بما قد يؤثر في استمرار المكاسب.",
+    "fullFr": "ALHIDAA | Économie mondiale\n\nLes actions américaines ont terminé en hausse jeudi 24 décembre, soutenues par la prolongation de six mois de la trêve commerciale entre les États-Unis et la Chine et par la progression des grandes capitalisations, lors d’une séance écourtée avant Noël.\n\nLe Dow Jones a gagné 0,86 %, le S&P 500 0,71 % et le Nasdaq 0,63 %. Les échanges ont été moins importants que la moyenne des séances précédentes.\n\nLa trêve réduit à court terme le risque d’escalade tarifaire, mais le différend sur les restrictions américaines visant les puces d’intelligence artificielle destinées à la Chine entretient les incertitudes. Les marchés suivront l’évolution de ces restrictions et de la politique monétaire américaine au début de l’année, deux facteurs susceptibles d’influer sur la poursuite des gains.",
+    "source": "رويترز",
+    "sourceFr": "Reuters",
+    "sourceUrl": "https://www.reuters.com/world/china/us-stock-futures-edge-higher-us-china-trade-truce-lifts-sentiment-2026-12-24/",
+    "detailSources": [
+      {
+        "label": "رويترز: إغلاق جلسة وول ستريت",
+        "labelFr": "Reuters : clôture de Wall Street",
+        "url": "https://www.reuters.com/world/china/us-stock-futures-edge-higher-us-china-trade-truce-lifts-sentiment-2026-12-24/"
+      },
+      {
+        "label": "رويترز: الأسواق العالمية والهدنة التجارية",
+        "labelFr": "Reuters : marchés mondiaux et trêve commerciale",
+        "url": "https://www.reuters.com/world/china/global-markets-update-1-2026-12-24/"
+      }
+    ],
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/NYSE_facade.jpg/960px-NYSE_facade.jpg",
+    "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:NYSE_facade.jpg",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "credit": "واجهة بورصة نيويورك في يونيو 2024، أرشيف · Ryan Schwark / Wikimedia Commons · CC0",
+    "creditFr": "Façade de la Bourse de New York en juin 2024, archive · Ryan Schwark / Wikimedia Commons · CC0"
   }
 ];
