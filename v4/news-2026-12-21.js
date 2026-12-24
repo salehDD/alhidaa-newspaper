@@ -2806,11 +2806,10 @@ const alhidaaDec21Cards = [
         "url": "https://rimtoday.net/?q=node%2F52443"
       }
     ],
-    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Mauritania.strada_fra_Nouakchott_ed_Aleg.JPG/960px-Mauritania.strada_fra_Nouakchott_ed_Aleg.JPG",
-    "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Mauritania.strada_fra_Nouakchott_ed_Aleg.JPG",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-    "credit": "طريق نواكشوط–ألاك، أرشيف توضيحي لا يوثق المشروع الجديد · Cooperazione / Wikimedia Commons · CC BY-SA 3.0",
-    "creditFr": "Route Nouakchott–Aleg, archive illustrative sans lien direct avec le chantier · Cooperazione / Wikimedia Commons · CC BY-SA 3.0"
+    "image": "https://rimtoday.net/sites/default/files/field/image/_img_33.jpeg",
+    "imageCreditUrl": "https://rimtoday.net/?q=node%2F52443",
+    "credit": "غزواني أثناء وضع حجر الأساس لطريق تمبدغة–بوصطيلة، 24 ديسمبر 2026 · موريتانيا اليوم",
+    "creditFr": "Ghazaouani lors de la pose de la première pierre de la route Timbedra–Bousteyla, 24 décembre 2026 · Mauritanie Aujourd’hui"
   },
   {
     "dateISO": "2026-12-24",
@@ -2841,11 +2840,10 @@ const alhidaaDec21Cards = [
         "url": "https://www.tawari.info/article/21501"
       }
     ],
-    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/La_pharmacie_communautaire.jpg/960px-La_pharmacie_communautaire.jpg",
-    "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:La_pharmacie_communautaire.jpg",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-    "credit": "أدوية في صيدلية ببوركينا فاسو، صورة توضيحية · Tissoufou / Wikimedia Commons · CC BY-SA 4.0",
-    "creditFr": "Médicaments dans une pharmacie au Burkina Faso, illustration · Tissoufou / Wikimedia Commons · CC BY-SA 4.0"
+    "image": "https://madar.mr/api/karna/media?key=93992c96-30ca-4fb5-8b58-fcab8b231fc7.jpg",
+    "imageCreditUrl": "https://madar.mr/mauritanie/mauritania-joins-african-pooled-procurement-mechanism-appm-africa-cdc-medicines-vaccines-20261224/",
+    "credit": "مراسم توقيع مذكرة التفاهم مع المركز الإفريقي لمكافحة الأمراض في نواكشوط بحضور وزيرة الصحة، 24 ديسمبر 2026 · مدار",
+    "creditFr": "Signature du protocole avec Africa CDC à Nouakchott en présence de la ministre de la Santé, 24 décembre 2026 · Madar"
   },
   {
     "dateISO": "2026-12-24",
