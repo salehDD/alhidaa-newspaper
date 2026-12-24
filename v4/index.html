@@ -769,25 +769,28 @@ body #categoryNav.nav.glass,body.scrolled #categoryNav.nav.glass,body.day #categ
 }
 body #categoryNav.nav.glass::before{display:none}
 body #categoryNav button.active{
- pointer-events:auto;position:relative;isolation:isolate;min-height:62px;min-width:150px;
- padding:14px 28px;font-size:17px;font-weight:720;letter-spacing:0;
- border:1px solid rgba(230,232,255,.83)!important;border-radius:999px;
- color:#fff!important;
- background:radial-gradient(ellipse at 26% 0%,rgba(255,255,255,.38),transparent 55%),linear-gradient(148deg,rgba(224,218,255,.24),rgba(145,148,235,.065) 48%,rgba(122,163,247,.24))!important;
- box-shadow:inset 0 2px 2px rgba(255,255,255,.8),inset 0 -2px 3px rgba(174,195,254,.35),inset 3px 0 7px rgba(255,255,255,.12),0 7px 22px rgba(12,17,53,.2)!important;
+ pointer-events:none;position:relative;isolation:isolate;display:grid;place-items:center;
+ width:48px;height:48px;min-width:48px;min-height:48px;max-width:48px;max-height:48px;
+ box-sizing:border-box;padding:0;flex:0 0 48px;border-radius:50%;
+ visibility:hidden;opacity:0;cursor:pointer;
+ border:1px solid rgba(233,236,255,.76)!important;color:#fff!important;
+ background:radial-gradient(ellipse at 28% 0%,rgba(255,255,255,.34),transparent 58%),linear-gradient(148deg,rgba(66,68,113,.96),rgba(26,31,65,.93) 56%,rgba(57,79,136,.96))!important;
+ box-shadow:inset 0 2px 2px rgba(255,255,255,.72),inset 0 -2px 4px rgba(174,195,254,.35),0 5px 14px rgba(12,17,53,.24)!important;
  -webkit-backdrop-filter:blur(32px) saturate(190%);backdrop-filter:blur(32px) saturate(190%);
+ transition:scale var(--ah-motion-fast) var(--ah-motion-ease)!important;
 }
+body #categoryNav[data-home-visible="true"] button.active{visibility:visible;opacity:1;pointer-events:auto}
+body #categoryNav button.active svg{display:block;width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;pointer-events:none}
 body.day #categoryNav button.active{
- color:#302969!important;border-color:rgba(134,125,211,.48)!important;
- background:radial-gradient(ellipse at 26% 0%,rgba(255,255,255,.9),transparent 55%),linear-gradient(148deg,rgba(255,255,255,.64),rgba(237,234,255,.22) 50%,rgba(173,191,251,.35))!important;
- box-shadow:inset 0 2px 2px #fff,inset 0 -2px 4px rgba(135,151,220,.26),inset 3px 0 8px rgba(255,255,255,.5),0 7px 21px rgba(75,65,145,.13)!important;
+ color:#302969!important;border-color:rgba(134,125,211,.58)!important;
+ background:radial-gradient(ellipse at 26% 0%,rgba(255,255,255,.95),transparent 60%),linear-gradient(148deg,rgba(250,249,255,.98),rgba(233,235,255,.95) 50%,rgba(195,207,250,.97))!important;
+ box-shadow:inset 0 2px 2px #fff,inset 0 -2px 4px rgba(135,151,220,.32),0 5px 14px rgba(75,65,145,.20)!important;
 }
 body #categoryNav button.active:focus-visible{outline-offset:4px}
 #spaceNavLink.hub-space-link{display:inline-flex;align-items:center;justify-content:center;align-self:flex-start;padding:8px 13px;margin-top:10px;border-radius:999px;text-decoration:none;font-size:12px;font-weight:650;color:var(--ink-strong);border:1px solid var(--surface-edge);background:linear-gradient(145deg,rgba(255,255,255,.17),rgba(160,163,236,.09));}
 #spaceNavLink.hub-space-link:focus-visible{outline:2px solid #7674db;outline-offset:3px}
 @media(max-width:680px){
  body header.masthead{min-height:185px;padding-block-start:20px;padding-block-end:43px}
- body #categoryNav button.active{min-height:60px;min-width:114px;padding:12px 21px;font-size:16px}
 }
 @media(prefers-reduced-transparency:reduce){
  body #categoryNav button.active{background:#303866!important}
@@ -848,7 +851,7 @@ body #categoryNav button.active:focus-visible{outline-offset:4px}
 <main class="wrap">
 <div class="top"><span id="date" data-ar="صحافة واضحة · معرفة أعمق" data-fr="Une information claire · Une lecture approfondie">صحافة واضحة · معرفة أعمق</span><span>ALHIDAA / DIGITAL</span></div>
 <header class="head glass masthead"><a class="identity" href="./"><span class="mark" aria-label="حِ">حِ</span><span><h1 class="name">الحِداء</h1><span class="tag" data-ar="صحافة واضحة. معرفة أعمق." data-fr="Une information claire. Une lecture approfondie.">صحافة واضحة. معرفة أعمق.</span><span class="brand-motto" data-ar="الحِداء… صوتٌ يُسمع، لا لأنه الأعلى، بل لأنه الأجدر بالإنصات." data-fr="Al-Hidaa… une voix que l’on écoute, non parce qu’elle est la plus forte, mais parce qu’elle mérite d’être entendue.">الحِداء… صوتٌ يُسمع، لا لأنه الأعلى، بل لأنه الأجدر بالإنصات.</span></span></a><div class="actions"><button class="btn" id="language">FR</button><button class="btn" id="theme">◐ ليلي</button></div></header>
-<nav class="nav glass" id="categoryNav"><button class="active" data-filter="all" data-ar="الرئيسية" data-fr="Accueil">الرئيسية</button></nav>
+<nav class="nav glass" id="categoryNav"><button class="active" type="button" data-filter="all" aria-label="الرئيسية" data-ar-label="الرئيسية" data-fr-label="Accueil"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m3 10 9-7 9 7M5.5 9v10a1 1 0 0 0 1 1H10v-6h4v6h3.5a1 1 0 0 0 1-1V9"/></svg></button></nav>
 <div class="kicker glass" id="introLine"><i class="dot"></i><span data-ar="اختر قصتك واكتشف تفاصيلها" data-fr="Choisissez votre sujet et découvrez ses détails">اختر قصتك واكتشف تفاصيلها</span></div>
 <section class="lead-story glass" id="leadStory" aria-label="الخبر الرئيسي" data-ar-label="الخبر الرئيسي" data-fr-label="À la une">
 <div class="lead-media"><img id="leadImage" alt="" fetchpriority="high" decoding="async"><div class="lead-shade"></div><span class="lead-tag" data-ar="الخبر الرئيسي" data-fr="À la une">الخبر الرئيسي</span><div class="lead-copy" dir="rtl"><h1 id="leadTitle"></h1><p id="leadDescription"></p></div></div>
@@ -1072,7 +1075,7 @@ function update(haptic){let shown=filteredStories(),n=shown.length;if(!n)return;
  const img=c.querySelector("img[data-src]");if(img&&a<=2){img.loading="eager";img.fetchPriority=a===0?"high":"low";img.src=img.dataset.src;delete img.dataset.src}
  });let s=shown[active];cardRenderSelection=s.id||s.title;document.getElementById("count").textContent=String(active+1).padStart(2,"0")+" / "+String(n).padStart(2,"0");document.getElementById("detailCategory").textContent=lang==="ar"?s.cat:s.catFr;document.getElementById("detailTitle").textContent=lang==="ar"?s.title:s.titleFr;const pubDate=document.getElementById("detailDate");if(pubDate)pubDate.textContent=(lang==="ar"?"نُشر في الحِداء: ":"Publié par Alhidaa : ")+(formatAlhidaaPublication(s)|| (lang==="ar"?"غير محدد":"Non précisée"));document.getElementById("detailText").textContent=lang==="ar"?s.desc:s.descFr;const detail=document.getElementById("detailMore");if(detail){detail.textContent=lang==="ar"?s.full:s.fullFr;detail.style.whiteSpace="pre-line"}const read=document.getElementById("readSource");if(read){read.href=s.sourceUrl;read.innerHTML=(lang==="ar"?"المصدر: ":"Source : ")+s.source+' <span class="glass-arrow" aria-hidden="true">↗</span>'}const credit=document.getElementById("detailCredit");if(credit)credit.textContent=lang==="ar"?"الصورة: "+s.credit+" · "+s.date:"";paintRating(s);if(haptic||lastRegisteredSelection!==cardRenderSelection){registerVisit(s);lastRegisteredSelection=cardRenderSelection}if(haptic&&navigator.vibrate){try{navigator.vibrate(12)}catch(e){}}}
 function move(d){let n=filteredStories().length;if(n<2)return;active=(active+d+n)%n;update(true)}
-document.querySelectorAll("#categoryNav [data-filter]").forEach(b=>b.addEventListener("click",()=>{activeFilter=b.dataset.filter;active=0;cardRenderSelection="";cardRenderSignature="";document.querySelectorAll("#categoryNav button").forEach(x=>x.classList.toggle("active",x===b));render();document.getElementById("stage").scrollIntoView({behavior:"smooth",block:"start"})}));
+document.querySelectorAll("#categoryNav [data-filter]").forEach(b=>b.addEventListener("click",()=>{activeFilter=b.dataset.filter;active=0;cardRenderSelection="";cardRenderSignature="";document.querySelectorAll("#categoryNav button").forEach(x=>x.classList.toggle("active",x===b));render();if(b.dataset.filter==="all"){window.scrollTo({top:0,behavior:reducedMotion()?"instant":"smooth"});document.querySelector(".masthead .identity")?.focus({preventScroll:true})}else document.getElementById("stage").scrollIntoView({behavior:"smooth",block:"start"})}));
 document.getElementById("next").onclick=()=>move(1);document.getElementById("prev").onclick=()=>move(-1);
 let sx=0,sy=0,tapIndex=-1,drag=false,suppressCardClick=false,dragAxis="",dragPointer=null,dragFrame=0,dragAmount=0,dragStartedAt=0;
 function reducedMotion(){return document.body.classList.contains("reduce-motion")||window.matchMedia("(prefers-reduced-motion: reduce)").matches}
@@ -1319,5 +1322,49 @@ let motionScrollTimer=0,motionScrollFrame=0;
 window.addEventListener("scroll",()=>{if(!motionScrollFrame)motionScrollFrame=requestAnimationFrame(()=>{motionScrollFrame=0;document.body.classList.add("is-motion-scrolling");clearTimeout(motionScrollTimer);motionScrollTimer=setTimeout(()=>document.body.classList.remove("is-motion-scrolling"),180)})},{passive:true});
 let lightFrame=0,lightEvent=null;
 if(stage)stage.addEventListener("pointermove",e=>{if(e.pointerType!=="mouse"||drag||reducedMotion())return;lightEvent=e;if(!lightFrame)lightFrame=requestAnimationFrame(()=>{lightFrame=0;const ev=lightEvent,r=ev.target.closest(".card.is-active");if(!r)return;const b=r.getBoundingClientRect();if(b.width&&b.height){r.style.setProperty("--light-x",((ev.clientX-b.left)/b.width*100)+"%");r.style.setProperty("--light-y",((ev.clientY-b.top)/b.height*100)+"%")}})},{passive:true});
+</script><script>
+(function(){
+ "use strict";
+ const nav=document.getElementById("categoryNav"),button=nav?.querySelector('[data-filter="all"]'),main=nav?.closest("main");
+ if(!button||!main)return;
+ let frame=0;
+ const overlaps=(a,b)=>b.width>0&&b.height>0&&a.left<b.right+4&&a.right>b.left-4&&a.top<b.bottom+4&&a.bottom>b.top-4;
+ const visible=el=>{const style=getComputedStyle(el);return style.visibility==="visible"&&Number(style.opacity)>0&&!el.closest("[hidden]")&&!el.closest(".card[aria-hidden='true']")};
+ const controls='a,button,input,select,textarea,img,video,canvas,[role="button"],[role="slider"]';
+ function collisions(rect){
+  // Ignore the house itself; measure actual text runs rather than whole paragraphs.
+  for(const region of main.children){
+   if(region===nav||!overlaps(rect,region.getBoundingClientRect()))continue;
+   for(const el of region.querySelectorAll(controls)){
+    if(overlaps(rect,el.getBoundingClientRect())&&visible(el))return true;
+   }
+   const walker=document.createTreeWalker(region,NodeFilter.SHOW_TEXT);
+   let node;
+   while((node=walker.nextNode())){
+    const el=node.parentElement;
+    if(!el||!node.nodeValue.trim()||el.closest("script,style,svg")||!overlaps(rect,el.getBoundingClientRect())||!visible(el))continue;
+    const range=document.createRange();range.selectNodeContents(node);
+    for(const textRect of range.getClientRects())if(overlaps(rect,textRect))return true;
+   }
+  }
+  return false;
+ }
+ function update(){
+  frame=0;
+  const rect=button.getBoundingClientRect();
+  const show=window.scrollY>32&&rect.width>0&&rect.top>=0&&rect.bottom<=window.innerHeight&&!collisions(rect);
+  nav.dataset.homeVisible=String(show);
+ }
+ function schedule(){if(!frame)frame=requestAnimationFrame(update)}
+ window.addEventListener("scroll",schedule,{passive:true});
+ window.addEventListener("resize",schedule,{passive:true});
+ window.addEventListener("pageshow",schedule);
+ main.addEventListener("click",schedule);
+ main.addEventListener("transitionend",schedule);
+ main.addEventListener("load",schedule,true);
+ new MutationObserver(schedule).observe(main,{subtree:true,childList:true,characterData:true});
+ document.fonts?.ready.then(schedule);
+ schedule();
+})();
 </script><script src="./space-nav.js?v=20261221-2" defer></script><script src="./alhidaa-analytics.js?v=20261224-1" defer></script></body></html>
 <!-- V4 Pages path-filter verification -->
