@@ -760,7 +760,7 @@ body{
 </style>
 <style id="alhidaa-home-navigation-refinement">
 /* More breathing room beneath the brand; keep the home control in its original logical position. */
-body header.masthead{padding-block-end:39px}
+body header.masthead{min-height:220px;padding-block-start:30px;padding-block-end:55px}
 body #categoryNav.nav.glass,body.scrolled #categoryNav.nav.glass,body.day #categoryNav.nav.glass{
  justify-content:flex-start;align-items:center;overflow:visible;
  background:none!important;border-color:transparent!important;box-shadow:none!important;
@@ -769,25 +769,25 @@ body #categoryNav.nav.glass,body.scrolled #categoryNav.nav.glass,body.day #categ
 }
 body #categoryNav.nav.glass::before{display:none}
 body #categoryNav button.active{
- pointer-events:auto;position:relative;isolation:isolate;min-height:49px;min-width:118px;
- padding:12px 22px;font-size:15px;font-weight:720;letter-spacing:0;
- border:1px solid rgba(222,222,255,.72)!important;border-radius:999px;
+ pointer-events:auto;position:relative;isolation:isolate;min-height:62px;min-width:150px;
+ padding:14px 28px;font-size:17px;font-weight:720;letter-spacing:0;
+ border:1px solid rgba(230,232,255,.83)!important;border-radius:999px;
  color:#fff!important;
- background:linear-gradient(145deg,rgba(211,203,255,.26),rgba(151,146,238,.12) 48%,rgba(105,144,232,.20))!important;
- box-shadow:inset 0 1px 1px rgba(255,255,255,.68),inset 0 -1px 1px rgba(161,166,246,.29),0 7px 19px rgba(12,17,53,.22)!important;
- -webkit-backdrop-filter:blur(24px) saturate(160%);backdrop-filter:blur(24px) saturate(160%);
+ background:radial-gradient(ellipse at 26% 0%,rgba(255,255,255,.38),transparent 55%),linear-gradient(148deg,rgba(224,218,255,.24),rgba(145,148,235,.065) 48%,rgba(122,163,247,.24))!important;
+ box-shadow:inset 0 2px 2px rgba(255,255,255,.8),inset 0 -2px 3px rgba(174,195,254,.35),inset 3px 0 7px rgba(255,255,255,.12),0 7px 22px rgba(12,17,53,.2)!important;
+ -webkit-backdrop-filter:blur(32px) saturate(190%);backdrop-filter:blur(32px) saturate(190%);
 }
 body.day #categoryNav button.active{
  color:#302969!important;border-color:rgba(134,125,211,.48)!important;
- background:linear-gradient(145deg,rgba(255,255,255,.84),rgba(236,232,255,.52) 50%,rgba(179,192,246,.33))!important;
- box-shadow:inset 0 1px 1px #fff,inset 0 -1px 1px rgba(136,132,207,.22),0 6px 18px rgba(75,65,145,.13)!important;
+ background:radial-gradient(ellipse at 26% 0%,rgba(255,255,255,.9),transparent 55%),linear-gradient(148deg,rgba(255,255,255,.64),rgba(237,234,255,.22) 50%,rgba(173,191,251,.35))!important;
+ box-shadow:inset 0 2px 2px #fff,inset 0 -2px 4px rgba(135,151,220,.26),inset 3px 0 8px rgba(255,255,255,.5),0 7px 21px rgba(75,65,145,.13)!important;
 }
 body #categoryNav button.active:focus-visible{outline-offset:4px}
 #spaceNavLink.hub-space-link{display:inline-flex;align-items:center;justify-content:center;align-self:flex-start;padding:8px 13px;margin-top:10px;border-radius:999px;text-decoration:none;font-size:12px;font-weight:650;color:var(--ink-strong);border:1px solid var(--surface-edge);background:linear-gradient(145deg,rgba(255,255,255,.17),rgba(160,163,236,.09));}
 #spaceNavLink.hub-space-link:focus-visible{outline:2px solid #7674db;outline-offset:3px}
 @media(max-width:680px){
- body header.masthead{padding-block-end:27px}
- body #categoryNav button.active{min-height:46px;min-width:83px;padding:10px 17px;font-size:13px}
+ body header.masthead{min-height:185px;padding-block-start:20px;padding-block-end:43px}
+ body #categoryNav button.active{min-height:60px;min-width:114px;padding:12px 21px;font-size:16px}
 }
 @media(prefers-reduced-transparency:reduce){
  body #categoryNav button.active{background:#303866!important}
