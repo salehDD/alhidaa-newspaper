@@ -1282,5 +1282,5 @@ let motionScrollTimer=0,motionScrollFrame=0;
 window.addEventListener("scroll",()=>{if(!motionScrollFrame)motionScrollFrame=requestAnimationFrame(()=>{motionScrollFrame=0;document.body.classList.add("is-motion-scrolling");clearTimeout(motionScrollTimer);motionScrollTimer=setTimeout(()=>document.body.classList.remove("is-motion-scrolling"),180)})},{passive:true});
 let lightFrame=0,lightEvent=null;
 if(stage)stage.addEventListener("pointermove",e=>{if(e.pointerType!=="mouse"||drag||reducedMotion())return;lightEvent=e;if(!lightFrame)lightFrame=requestAnimationFrame(()=>{lightFrame=0;const ev=lightEvent,r=ev.target.closest(".card.is-active");if(!r)return;const b=r.getBoundingClientRect();if(b.width&&b.height){r.style.setProperty("--light-x",((ev.clientX-b.left)/b.width*100)+"%");r.style.setProperty("--light-y",((ev.clientY-b.top)/b.height*100)+"%")}})},{passive:true});
-</script><script src="./space-nav.js?v=20261221-2" defer></script></body></html>
+</script><script src="./space-nav.js?v=20261221-2" defer></script><script src="./alhidaa-analytics.js?v=20261224-1" defer></script></body></html>
 <!-- V4 Pages path-filter verification -->
