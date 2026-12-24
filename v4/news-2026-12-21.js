@@ -2654,5 +2654,135 @@ const alhidaaDec21Cards = [
     "dateISO": "2026-12-23",
     "date": "23 ديسمبر 2026",
     "publishedAt": "2026-12-23T15:35:29.447Z"
+  },
+  {
+    "id": "news-kenz-mining-tax-regime-20261224",
+    "section": "economy",
+    "cat": "اقتصاد · التعدين",
+    "catFr": "Économie · Mines",
+    "title": "موريتانيا تتجه لإنهاء الامتيازات الضريبية والجمركية لشركة «كنز ماينينغ»",
+    "titleFr": "La Mauritanie engage la fin du régime fiscal et douanier dérogatoire de Kenz Mining",
+    "desc": "مشروع مرسوم يصادق على تعديل اتفاقية الشركة بما يعيدها إلى النظام القانوني العام، مع آلية لمعالجة الضرائب على الأرباح السابقة.",
+    "descFr": "Un projet de décret approuve un avenant ramenant la société au droit commun et prévoit un mécanisme fiscal pour les bénéfices antérieurs.",
+    "full": "نواكشوط | الحِداء\n\nصادق مجلس الوزراء الموريتاني، الأربعاء 23 ديسمبر، على مشروع مرسوم للموافقة على تعديل اتفاقية التأسيس المبرمة مع شركة كنز ماينينغ (Kenz Mining S.A.)، في خطوة تستهدف إنهاء المعاملة الاستثنائية التي استفادت منها الشركة والعودة إلى القواعد القانونية العامة.\n\nووفق بيان المجلس، أفضت مفاوضات الحكومة والشركة إلى إبرام ملحق للاتفاقية التي اعتمدت بمرسوم رقم 2022-166 في الثامن من نوفمبر 2022. ويشمل التعديل الامتيازات المتعلقة بالضرائب والجمارك والرسوم المحلية، إلى جانب ضمان استقرار ذلك النظام الاستثنائي.\n\nويتضمن الملحق أيضًا ترتيبًا لمعالجة الالتزامات الضريبية المرتبطة بالأرباح السابقة، اعتمادًا على حساب احتياطيات مستقل يمكن مراقبته. وتقول الحكومة إن هذه الخطوة جزء من مساعٍ لزيادة الإيرادات الداخلية وتقليل الاستثناءات الجبائية وتحسين المساواة بين المؤسسات الاقتصادية.\n\nويظل الأثر المالي للقرار مرتبطًا بكيفية تنفيذ الملحق وحجم الالتزامات التي ستترتب عليه؛ إذ لم يحدد البيان قيمة الإيرادات المتوقعة أو موعدًا تفصيليًا للتنفيذ. كما لم يتضمن البيان تعليقًا منفصلًا من الشركة.",
+    "fullFr": "Nouakchott | ALHIDAA\n\nLe Conseil des ministres mauritanien a approuvé, mercredi 23 décembre, un projet de décret validant un avenant à la convention d’établissement de Kenz Mining S.A. Il vise à mettre fin au régime dérogatoire dont bénéficiait la société et à revenir au droit commun.\n\nSelon le communiqué gouvernemental, l’avenant résulte de négociations avec l’entreprise. La convention initiale avait été approuvée par le décret n° 2022-166 du 8 novembre 2022. La révision concerne les dispositions fiscales, douanières et locales particulières ainsi que la garantie de stabilité associée.\n\nUn mécanisme reposant sur un compte de réserves distinct et contrôlable doit également encadrer le traitement fiscal des bénéfices antérieurs. Le gouvernement présente cette mesure comme un moyen de mobiliser les recettes intérieures, de réduire les dérogations et d’améliorer l’égalité de traitement des acteurs économiques.\n\nSon incidence budgétaire dépendra de la mise en œuvre de l’avenant. Le communiqué ne chiffre pas les recettes attendues, ne précise pas de calendrier détaillé d’application et ne donne pas de commentaire distinct de l’entreprise.",
+    "source": "بيان مجلس الوزراء · الوكالة الموريتانية للأنباء",
+    "sourceFr": "Communiqué du Conseil des ministres · AMI",
+    "sourceUrl": "https://ami.mr/category/%D8%A3%D9%86%D8%B4%D8%B7%D8%A9-%D8%B1%D8%A6%D8%A7%D8%B3%D9%8A%D8%A9/article/209672-%D9%85%D8%AC%D9%84%D8%B3-%D8%A7%D9%84%D9%88%D8%B2%D8%B1%D8%A7%D8%A1-%D9%8A%D8%B5%D8%A7%D8%AF%D9%82-%D8%B9%D9%84%D9%89-%D9%85%D8%B4%D8%B1%D9%88%D8%B9-%D9%85%D8%B1%D8%B3%D9%88%D9%85-%D9%8A%D8%AD%D8%AF%D8%AF-%D9%82%D9%88%D8%A7%D8%B9%D8%AF-%D8%AA%D9%86%D8%B8%D9%8A%D9%85-%D9%88%D8%B3%D9%8A%D8%B1-%D8%B9%D9%85%D9%84-%D8%A7%D9%84%D9%88%D9%83%D8%A7%D9%84%D8%A9-%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A%D8%A9-%D9%84%D8%AA%D9%86",
+    "detailSources": [
+      {
+        "label": "بيان مجلس الوزراء، 23 ديسمبر 2026",
+        "labelFr": "Communiqué du Conseil des ministres, 23 décembre 2026",
+        "url": "https://ami.mr/category/%D8%A3%D9%86%D8%B4%D8%B7%D8%A9-%D8%B1%D8%A6%D8%A7%D8%B3%D9%8A%D8%A9/article/209672-%D9%85%D8%AC%D9%84%D8%B3-%D8%A7%D9%84%D9%88%D8%B2%D8%B1%D8%A7%D8%A1-%D9%8A%D8%B5%D8%A7%D8%AF%D9%82-%D8%B9%D9%84%D9%89-%D9%85%D8%B4%D8%B1%D9%88%D8%B9-%D9%85%D8%B1%D8%B3%D9%88%D9%85-%D9%8A%D8%AD%D8%AF%D8%AF-%D9%82%D9%88%D8%A7%D8%B9%D8%AF-%D8%AA%D9%86%D8%B8%D9%8A%D9%85-%D9%88%D8%B3%D9%8A%D8%B1-%D8%B9%D9%85%D9%84-%D8%A7%D9%84%D9%88%D9%83%D8%A7%D9%84%D8%A9-%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A%D8%A9-%D9%84%D8%AA%D9%86"
+      }
+    ],
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Gold_bullion_bars.jpg/960px-Gold_bullion_bars.jpg",
+    "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Gold_bullion_bars.jpg",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "credit": "سبائك ذهب، صورة توضيحية لا تخص شركة كنز ماينينغ · Stevebidmead / Wikimedia Commons · CC0",
+    "creditFr": "Lingots d’or, illustration ne représentant pas Kenz Mining · Stevebidmead / Wikimedia Commons · CC0",
+    "dateISO": "2026-12-24",
+    "date": "24 ديسمبر 2026",
+    "publishedAt": "2026-12-24T12:15:48.000Z"
+  },
+  {
+    "id": "news-parliament-five-bills-20261224",
+    "section": "mauritania",
+    "cat": "سياسة · البرلمان",
+    "catFr": "Politique · Parlement",
+    "title": "البرلمان الموريتاني يحيل خمسة مشاريع قوانين إلى لجانه الدائمة",
+    "titleFr": "Le Parlement mauritanien renvoie cinq projets de loi en commission",
+    "desc": "نصوص تتصل بتمويل الكهرباء والأمن المدني والصناعة التقليدية والانضمام إلى مؤسستين ماليتين إفريقيتين، على أن تُناقش في يناير.",
+    "descFr": "Les textes concernent l’électricité, la sécurité civile, l’artisanat et l’adhésion à deux institutions financières africaines ; les débats sont prévus en janvier.",
+    "full": "نواكشوط | الحِداء\n\nأحال مؤتمر الرؤساء بالجمعية الوطنية، الأربعاء 23 ديسمبر، خمسة مشاريع قوانين إلى اللجان البرلمانية الدائمة لدراستها، خلال اجتماع ترأسه النائب الأول لرئيس الجمعية سيدني سوخونا، وفق الوكالة الموريتانية للأنباء.\n\nوتتعلق النصوص بالانضمام إلى مجموعة بنك التجارة والتنمية لشرق وجنوب إفريقيا (26-046)، والانضمام إلى الاتفاقية المؤسسة لوكالة تأمين التجارة في إفريقيا (26-047)، واستبدال مدونة الصناعة التقليدية المعتمدة سنة 2003 (26-048).\n\nويشمل المسار التشريعي كذلك نصًا يجيز تمويلًا إضافيًا من الرابطة الدولية للتنمية لمشروع إقليمي لتوسيع النفاذ إلى الكهرباء وتخزين الطاقة بالبطاريات (26-049)، ونصًا للمصادقة على قرض من الوكالة الفرنسية للتنمية لدعم الأمن المدني (26-050).\n\nوحدد المؤتمر 5 يناير 2027 لمناقشة مدونة الصناعة التقليدية، و7 يناير للنصين المتعلقين بالمؤسستين الإفريقيتين، و14 يناير لتمويل الكهرباء، و18 يناير لقرض الأمن المدني. وتبدأ الجلسات المبرمجة في الحادية عشرة صباحًا.\n\nولا تعني الإحالة اعتماد القوانين؛ فهذه مرحلة دراسة تسبق مناقشتها والتصويت عليها في جلسات عامة.",
+    "fullFr": "Nouakchott | ALHIDAA\n\nLa Conférence des présidents de l’Assemblée nationale a renvoyé, mercredi 23 décembre, cinq projets de loi aux commissions permanentes. La réunion a été présidée par le premier vice-président de l’Assemblée, Sidné Soukhouna, selon l’Agence mauritanienne d’information.\n\nTrois textes portent sur l’adhésion à la Banque de commerce et de développement de l’Afrique orientale et australe (26-046), l’accord instituant l’Agence pour l’assurance du commerce en Afrique (26-047) et le remplacement du code de l’artisanat de 2003 (26-048).\n\nLes deux autres autorisent des accords portant sur un financement additionnel de l’Association internationale de développement pour un projet régional d’accès à l’électricité et de stockage par batteries (26-049), et un prêt de l’Agence française de développement destiné à soutenir la sécurité civile (26-050).\n\nLes séances publiques sont programmées les 5, 7, 14 et 18 janvier 2027, à 11 heures, respectivement pour l’artisanat, les deux adhésions, l’électricité et la sécurité civile. Le renvoi en commission constitue une étape préparatoire : il ne vaut pas adoption des textes.",
+    "source": "الوكالة الموريتانية للأنباء",
+    "sourceFr": "Agence mauritanienne d’information (AMI)",
+    "sourceUrl": "https://ami.mr/category/%D8%A3%D9%86%D8%B4%D8%B7%D8%A9-%D8%A8%D8%B1%D9%84%D9%85%D8%A7%D9%86%D9%8A%D8%A9/article/209676-%D9%85%D8%A4%D8%AA%D9%85%D8%B1-%D8%A7%D9%84%D8%B1%D8%A4%D8%B3%D8%A7%D8%A1-%D9%8A%D8%AD%D9%8A%D9%84-%D9%85%D8%B4%D8%A7%D8%B1%D9%8A%D8%B9-%D9%82%D9%88%D8%A7%D9%86%D9%8A%D9%86-%D8%A5%D9%84%D9%89-%D8%A7%D9%84%D9%84%D8%AC%D8%A7%D9%86-%D8%A7%D9%84%D8%AF%D8%A7%D8%A6%D9%85%D8%A9-%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D8%AA%D9%87%D8%A7",
+    "detailSources": [
+      {
+        "label": "إعلان مؤتمر الرؤساء وبرنامج الجلسات",
+        "labelFr": "Annonce de la Conférence des présidents et calendrier des séances",
+        "url": "https://ami.mr/category/%D8%A3%D9%86%D8%B4%D8%B7%D8%A9-%D8%A8%D8%B1%D9%84%D9%85%D8%A7%D9%86%D9%8A%D8%A9/article/209676-%D9%85%D8%A4%D8%AA%D9%85%D8%B1-%D8%A7%D9%84%D8%B1%D8%A4%D8%B3%D8%A7%D8%A1-%D9%8A%D8%AD%D9%8A%D9%84-%D9%85%D8%B4%D8%A7%D8%B1%D9%8A%D8%B9-%D9%82%D9%88%D8%A7%D9%86%D9%8A%D9%86-%D8%A5%D9%84%D9%89-%D8%A7%D9%84%D9%84%D8%AC%D8%A7%D9%86-%D8%A7%D9%84%D8%AF%D8%A7%D8%A6%D9%85%D8%A9-%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D8%AA%D9%87%D8%A7"
+      }
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Mauritanian_National_Assembly.jpg",
+    "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Mauritanian_National_Assembly.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "credit": "الجمعية الوطنية الموريتانية، صورة أرشيفية من 2005 لا توثق الاجتماع الحالي · Assemblée Nationale Mauritanienne / Wikimedia Commons · CC BY-SA 4.0",
+    "creditFr": "Assemblée nationale mauritanienne, archives de 2005, hors réunion actuelle · Assemblée Nationale Mauritanienne / Wikimedia Commons · CC BY-SA 4.0",
+    "dateISO": "2026-12-24",
+    "date": "24 ديسمبر 2026",
+    "publishedAt": "2026-12-24T12:15:48.000Z"
+  },
+  {
+    "id": "news-algeria-china-vaccines-20261224",
+    "section": "maghreb",
+    "cat": "المغرب العربي · صناعة دوائية",
+    "catFr": "Maghreb · Industrie pharmaceutique",
+    "title": "الجزائر والصين تتفقان على توطين تصنيع اللقاحات في عنابة",
+    "titleFr": "L’Algérie et la Chine s’associent pour produire des vaccins à Annaba",
+    "desc": "مجمع صيدال يوقع اتفاقًا مع والفاكس بيوتكنولوجي لتطوير التصنيع المحلي للقاحات البشرية ونقل التكنولوجيا وتكوين الكفاءات.",
+    "descFr": "Saidal s’associe à Walvax Biotechnology pour développer la fabrication locale de vaccins humains, le transfert technologique et la formation.",
+    "full": "الجزائر | الحِداء\n\nأبرم مجمع الأدوية الجزائري صيدال، الأربعاء 23 ديسمبر، اتفاق شراكة مع شركة والفاكس بيوتكنولوجي الصينية (Walvax Biotechnology)، بهدف تصنيع مجموعة من اللقاحات البشرية في وحدة إنتاج بعنابة، شرقي الجزائر، وفق بيان لوزارة الصناعة الصيدلانية نقلته وكالة الأنباء الجزائرية.\n\nويتضمن الاتفاق تجهيز الوحدة بالمعدات اللازمة للتصنيع، ونقل المعرفة التقنية وتأهيل العاملين الجزائريين، بما يتيح تعزيز القدرات المحلية في قطاع يعتمد على عمليات إنتاج دقيقة ومعايير جودة صارمة.\n\nوتمثل الشراكة محاولة لتوسيع الصناعة الدوائية الجزائرية من تصنيع الأدوية إلى مجالات تقنية أكثر تخصصًا. وقد يسهم إدماج مراحل تصنيع اللقاحات محليًا، إذا استكمل المشروع شروطه الفنية والتنظيمية، في الحد من الاعتماد على الواردات وتحسين أمن الإمداد الصحي.\n\nولم تحدد المعلومات المنشورة أنواع اللقاحات التي ستنتج، أو الطاقة الإنتاجية للمصنع، أو موعد بدء الإنتاج التجاري. لذا فإن الاتفاق يمثل خطوة تأسيسية، وليس إعلانًا عن وصول لقاحات مصنعة محليًا إلى السوق.",
+    "fullFr": "Alger | ALHIDAA\n\nLe groupe pharmaceutique algérien Saidal a conclu, mercredi 23 décembre, un partenariat avec le groupe chinois Walvax Biotechnology afin de fabriquer une gamme de vaccins humains dans son unité de production d’Annaba, dans l’est du pays, selon un communiqué du ministère de l’Industrie pharmaceutique relayé par l’APS.\n\nL’accord prévoit l’équipement de l’unité, un transfert de savoir-faire technologique et la formation de personnels algériens. Il s’inscrit dans le développement des compétences locales nécessaires à une production soumise à des exigences strictes de qualité.\n\nCe partenariat vise à élargir le champ des activités pharmaceutiques locales vers des technologies plus spécialisées. Si les conditions techniques et réglementaires sont réunies, la fabrication locale pourrait réduire la dépendance aux importations et renforcer la sécurité d’approvisionnement sanitaire.\n\nLes informations publiées ne précisent ni les vaccins concernés, ni la capacité de production, ni la date du démarrage commercial. Il s’agit donc d’un accord de développement, pas de l’annonce de la mise sur le marché de vaccins produits localement.",
+    "source": "وزارة الصناعة الصيدلانية الجزائرية · واج",
+    "sourceFr": "Ministère algérien de l’Industrie pharmaceutique · APS",
+    "sourceUrl": "https://www.aps.dz/economie/industrieenergie-et-mines/my0f3bly-%D8%AA%D9%88%D9%82%D9%8A%D8%B9-%D8%A7%D8%AA%D9%81%D8%A7%D9%82%D9%8A%D8%A9-%D8%A8%D9%8A%D9%86-%D8%B5%D9%8A%D8%AF%D8%A7%D9%84-%D9%88%D8%B4%D8%B1%D9%83%D8%A9-%D8%B5%D9%8A%D9%86%D9%8A%D8%A9-%D9%84%D8%A7%D9%95%D9%86%D8%AA%D8%A7%D8%AC-%D8%A7%D9%84%D9%84%D9%82%D8%A7%D8%AD%D8%A7%D8%AA-%D8%A8%D8%B9%D9%86%D8%A7%D8%A8%D8%A9",
+    "detailSources": [
+      {
+        "label": "وكالة الأنباء الجزائرية: إعلان الاتفاق",
+        "labelFr": "APS : annonce du partenariat",
+        "url": "https://www.aps.dz/economie/industrieenergie-et-mines/my0f3bly-%D8%AA%D9%88%D9%82%D9%8A%D8%B9-%D8%A7%D8%AA%D9%81%D8%A7%D9%82%D9%8A%D8%A9-%D8%A8%D9%8A%D9%86-%D8%B5%D9%8A%D8%AF%D8%A7%D9%84-%D9%88%D8%B4%D8%B1%D9%83%D8%A9-%D8%B5%D9%8A%D9%86%D9%8A%D8%A9-%D9%84%D8%A7%D9%95%D9%86%D8%AA%D8%A7%D8%AC-%D8%A7%D9%84%D9%84%D9%82%D8%A7%D8%AD%D8%A7%D8%AA-%D8%A8%D8%B9%D9%86%D8%A7%D8%A8%D8%A9"
+      },
+      {
+        "label": "الخبر: تفاصيل نقل التكنولوجيا والتكوين",
+        "labelFr": "El Khabar : transfert technologique et formation",
+        "url": "https://www.elkhabar.com.dz/fr/economie/un-partenariat-algero-chinois-pour-produire-des-vaccins-a-annaba-266213"
+      }
+    ],
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/COVIran_Barekat_vaccine_production_11.jpg/960px-COVIran_Barekat_vaccine_production_11.jpg",
+    "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:COVIran_Barekat_vaccine_production_11.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "credit": "قوارير لقاح قبل وضع الملصقات في مصنع بإيران، 2021؛ صورة توضيحية لا تمثل مصنع عنابة · Sadegh Nikgostar / Wikimedia Commons · CC BY 4.0",
+    "creditFr": "Flacons avant étiquetage dans une usine iranienne, 2021 ; illustration, hors site d’Annaba · Sadegh Nikgostar / Wikimedia Commons · CC BY 4.0",
+    "dateISO": "2026-12-24",
+    "date": "24 ديسمبر 2026",
+    "publishedAt": "2026-12-24T12:15:48.000Z"
+  },
+  {
+    "id": "news-aura-tiris-mauritanian-director-20261224",
+    "section": "economy",
+    "cat": "اقتصاد · الطاقة والتعدين",
+    "catFr": "Économie · Énergie et mines",
+    "title": "محمد محمود ولد جعفر ثاني موريتاني في مجلس إدارة مطوّرة يورانيوم تيرس",
+    "titleFr": "Mohamed Mahmoud Ould Jaafar devient le deuxième Mauritanien au conseil d’Aura Energy",
+    "desc": "شركة أورا إنرجي تعيّن الوزير والسفير السابق عضوًا مستقلًا غير تنفيذي، مع اقتراب مشروع تيرس من مرحلة التطوير رهينة استكمال التمويل.",
+    "descFr": "Aura Energy nomme l’ancien ministre et ambassadeur administrateur indépendant non exécutif, alors que le développement de Tiris reste tributaire de son financement.",
+    "full": "نواكشوط | الحِداء\n\nأعلنت شركة أورا إنرجي الأسترالية (Aura Energy) في إفصاح مالي نشرته في 22 ديسمبر تعيين محمد محمود ولد جعفر عضوًا مستقلًا غير تنفيذي في مجلس إدارتها، اعتبارًا من 21 ديسمبر 2026، ليصبح ثاني موريتاني ينضم إلى المجلس بعد عثمان مامودو كان.\n\nويتمتع ولد جعفر بخبرة تزيد على أربعين عامًا في الإدارة العمومية والدبلوماسية وتسيير مؤسسات الدولة، وفق الشركة. وشغل سابقًا حقائب وزارية منها الدفاع والصحة، كما مثّل موريتانيا سفيرًا في اليابان وتولى إدارة مؤسسات عمومية.\n\nويأتي التعيين بينما تعمل الشركة على تطوير مشروع تيرس لليورانيوم في موريتانيا، الذي تمتلك فيه حصة نسبتها 85%. وأوضح رئيس مجلس الإدارة فيليب ميتشل أن الأولوية بعد استكمال التمويل ستكون لإنجاز المشروع ضمن الموازنة والجدول المقرر، فيما أشار العضو الجديد إلى أهمية العلاقات مع المجتمعات المحلية والسلطات الموريتانية.\n\nوتضع الشركة، في عرض مشروع تيرس، هدفًا لإنتاج حوالى 1.8 مليون رطل من أكسيد اليورانيوم سنويًا، مع توقع استخراج الخام الأول بحلول نهاية 2028. وهذه تقديرات للشركة وليست إنتاجًا محققًا؛ إذ تبقى مرتبطة بالتمويل والتنفيذ والتراخيص والظروف التشغيلية.",
+    "fullFr": "Nouakchott | ALHIDAA\n\nDans un avis réglementaire publié le 22 décembre, la société australienne Aura Energy a annoncé la nomination de Mohamed Mahmoud « Jaafar » Dhehby comme administrateur indépendant non exécutif, avec effet au 21 décembre 2026. Il devient le deuxième Mauritanien au conseil, après Ousmane Mamoudou Kane.\n\nSelon l’entreprise, il dispose de plus de quarante années d’expérience dans l’administration publique, la diplomatie et la gestion d’entreprises publiques. Il a notamment exercé des fonctions ministérielles dans la défense et la santé et a représenté la Mauritanie au Japon.\n\nCette nomination intervient alors qu’Aura développe son projet uranifère de Tiris, qu’elle détient à 85 %. Son président Philip Mitchell a indiqué que le conseil privilégierait, une fois le financement achevé, le respect du calendrier et du budget du projet. Le nouvel administrateur a souligné l’importance du dialogue avec les communautés locales et les autorités mauritaniennes.\n\nDans sa présentation de Tiris, la société envisage une production annuelle d’environ 1,8 million de livres d’oxyde d’uranium et une première extraction de minerai d’ici fin 2028. Ces objectifs restent des projections de l’entreprise, soumis notamment au financement et à la réalisation effective du projet.",
+    "source": "إفصاح شركة أورا إنرجي عبر خدمة الأخبار التنظيمية لبورصة لندن",
+    "sourceFr": "Communiqué réglementaire d’Aura Energy via le RNS de Londres",
+    "sourceUrl": "https://www.lse.co.uk/rns/AURA/appointment-of-director-appendix-3x-yohzpmhzgjzx7re.html",
+    "detailSources": [
+      {
+        "label": "إفصاح التعيين الرسمي، 22 ديسمبر 2026",
+        "labelFr": "Avis réglementaire de nomination, 22 décembre 2026",
+        "url": "https://www.lse.co.uk/rns/AURA/appointment-of-director-appendix-3x-yohzpmhzgjzx7re.html"
+      },
+      {
+        "label": "أورا إنرجي: عرض مشروع تيرس",
+        "labelFr": "Aura Energy : présentation du projet Tiris",
+        "url": "https://auraenergy.com.au/project-portfolio/tiris-uranium-project/"
+      }
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/0/01/Mauritania_Deserto.jpg",
+    "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Mauritania_Deserto.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "credit": "الصحراء الموريتانية، صورة أرشيفية توضيحية لا توثق موقع مشروع تيرس تحديدًا · Cooperazione / Wikimedia Commons · CC BY-SA 3.0",
+    "creditFr": "Désert mauritanien, illustration d’archives ne documentant pas le site précis de Tiris · Cooperazione / Wikimedia Commons · CC BY-SA 3.0",
+    "dateISO": "2026-12-24",
+    "date": "24 ديسمبر 2026",
+    "publishedAt": "2026-12-24T12:15:48.000Z"
   }
 ];
