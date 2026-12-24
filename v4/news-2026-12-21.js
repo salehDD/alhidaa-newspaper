@@ -231,48 +231,40 @@ const alhidaaDec21Cards = [
     ]
   },
   {
-    "id": "news-preacher-judicial-supervision-20261224",
+    "id": "news-preacher-detention-20261224",
     "section": "mauritania",
-    "cat": "موريتانيا · مجتمع",
-    "catFr": "Mauritanie · Société",
-    "title": "الإفراج عن الداعية محمد المختار ولد أحمد عبدي ووضعه تحت الرقابة القضائية",
-    "titleFr": "Le prédicateur Mohamed Mokhtar Ould Ahmed Abdi libéré et placé sous contrôle judiciaire",
-    "desc": "أُفرج عن الداعية الأربعاء بعد توقيفه على خلفية كلمة ألقاها في الجامع الكبير بنواكشوط، فيما لا تزال القضية قيد الإجراءات القضائية.",
-    "descFr": "Le prédicateur a été remis en liberté mercredi après son interpellation à la suite d’une intervention à la grande mosquée de Nouakchott. La procédure judiciaire se poursuit.",
-    "full": "أُفرج، الأربعاء 23 ديسمبر، عن الداعية محمد المختار ولد أحمد عبدي في نواكشوط، مع إخضاعه للرقابة القضائية، بعد توقيفه لدى شرطة مكافحة الجريمة السيبرانية، وفق ما نقلت صحراء ميديا عن مصدر مطلع، وأفادت به وسائل إعلام محلية نقلًا عن محاميه.\n\nوبحسب تغطية شبكة المراقب التي نشرها موقع الطواري، رفض قاضي التحقيق طلب النيابة العامة إيداع الداعية السجن، واكتفى بوضعه تحت المراقبة القضائية. ونقلت الشبكة عن فريق الدفاع اعتراضه على التهم الموجهة إلى موكله.\n\nوكان توقيف الداعية قد أعقب تداول تسجيل لكلمة ألقاها أمام المصلين بالجامع الكبير في العاصمة، المعروف بالجامع السعودي، انتقد خلالها أداء الحكومة. ونظم أفراد من أسرته ومتضامنون معه، الثلاثاء، وقفة أمام مقر شرطة مكافحة الجريمة السيبرانية للمطالبة بالإفراج عنه.\n\nولم يتسن للحِداء الاطلاع على نسخة من قرار قاضي التحقيق أو التحقق من الشروط المحددة للرقابة القضائية. ويظل الإفراج إجراءً ضمن مسار القضية، دون أن يعني صدور حكم نهائي بشأنها.",
-    "fullFr": "Le prédicateur Mohamed Mokhtar Ould Ahmed Abdi a été remis en liberté mercredi 23 décembre à Nouakchott et placé sous contrôle judiciaire, après son interpellation par la police chargée de la cybercriminalité, selon une source citée par Sahara Médias et des informations relayées par des médias locaux auprès de ses avocats.\n\nD’après un compte rendu du réseau Al Mouraghib publié par Tawari, le juge d’instruction n’a pas donné suite à la demande de placement en détention formulée par le parquet et a retenu la mesure de contrôle judiciaire. Le réseau rapporte également que les avocats contestent les accusations visant leur client.\n\nSon interpellation avait suivi la diffusion d’une vidéo d’une intervention devant les fidèles de la grande mosquée de Nouakchott, dite mosquée saoudienne, au cours de laquelle il avait critiqué l’action gouvernementale. Des proches et des personnes solidaires du prédicateur avaient organisé mardi un rassemblement devant le siège de la police de la cybercriminalité pour demander sa libération.\n\nALHIDAA n’a pas pu consulter l’ordonnance du juge ni vérifier les obligations précises du contrôle judiciaire. Cette remise en liberté constitue une étape de la procédure et non un jugement définitif sur le fond.",
-    "publishedAt": "2026-12-24T09:57:40.479Z",
+    "cat": "موريتانيا · قضاء",
+    "catFr": "Mauritanie · Justice",
+    "title": "غرفة الاتهام تقرر إيداع محمد المختار ولد أحمد عبدي السجن",
+    "titleFr": "La chambre d’accusation ordonne le placement en détention de Mohamed Mokhtar Ould Ahmed Abdi",
+    "desc": "قرار جديد لغرفة الاتهام بنواكشوط بعد استئناف النيابة العامة قرار وضع ولد أحمد عبدي تحت الرقابة القضائية.",
+    "descFr": "La chambre d’accusation de Nouakchott statue après l’appel du parquet contre la décision de placement sous contrôle judiciaire.",
+    "full": "قررت غرفة الاتهام بمحكمة الاستئناف في نواكشوط، الخميس 24 ديسمبر، إيداع محمد المختار محمد أحمد عبدي السجن، بعد استئناف النيابة العامة قرار قاضي التحقيق القاضي بوضعه تحت الرقابة القضائية.\n\nوبحسب ما أوردته وكالة الأخبار المستقلة وصحراء ميديا، تتعلق التهم التي وجهتها النيابة العامة إليه بإنتاج ونشر محتوى رقمي يحرض على العنف، ونشر معلومات مضللة وأخبار زائفة عبر الإنترنت بقصد الإضرار بمصالح موريتانيا.\n\nوكان قاضي التحقيق قد رفض، الأربعاء، طلب النيابة العامة إيداع ولد أحمد عبدي السجن، وقرر إخضاعه للرقابة القضائية، قبل أن تستأنف النيابة ذلك القرار.\n\nوكانت شرطة مكافحة الجريمة السيبرانية قد أوقفته مساء الجمعة الماضي، عقب كلمة ألقاها أمام المصلين في الجامع الكبير، المعروف بالجامع السعودي، وسط نواكشوط. ودأب ولد أحمد عبدي خلال الفترة الماضية على إلقاء كلمات عقب الصلوات تناول فيها قضايا محلية ودولية.\n\nولم يتسن للحِداء الاطلاع على نسخة من قرار غرفة الاتهام أو الحصول على تعليق جديد من هيئة الدفاع. ويظل الإيداع في السجن إجراءً قضائيًا لا يعني ثبوت التهم الموجهة إليه أو صدور حكم بالإدانة.",
+    "fullFr": "La chambre d’accusation de la cour d’appel de Nouakchott a ordonné, jeudi 24 décembre, le placement en détention de Mohamed Mokhtar Mohamed Ahmed Abdi, après l’appel du parquet contre la décision du juge d’instruction de le placer sous contrôle judiciaire.\n\nSelon l’agence Al Akhbar et Sahara Médias, le parquet lui reproche la production et la diffusion de contenus numériques incitant à la violence ainsi que la diffusion en ligne d’informations trompeuses et de fausses nouvelles dans le but de porter atteinte aux intérêts de la Mauritanie.\n\nMercredi, le juge d’instruction avait rejeté la demande de placement en détention du parquet et retenu la mesure de contrôle judiciaire. Le parquet a ensuite fait appel de cette décision.\n\nLa police chargée de la cybercriminalité l’avait interpellé vendredi soir à la suite d’une intervention devant les fidèles de la grande mosquée de Nouakchott, dite mosquée saoudienne. Depuis quelque temps, Ould Ahmed Abdi prenait la parole après les prières sur des sujets nationaux et internationaux.\n\nALHIDAA n’a pas pu consulter la décision de la chambre d’accusation ni recueillir un nouveau commentaire de la défense. Le placement en détention constitue une mesure judiciaire qui ne vaut ni preuve des accusations ni condamnation.",
+    "publishedAt": "2026-12-24T20:02:55.865Z",
     "dateISO": "2026-12-24",
     "date": "24 ديسمبر 2026",
-    "source": "صحراء ميديا (عبر مرصد) · تكنت · الطواري",
-    "sourceFr": "Sahara Médias (via Marsad) · Tiguend · Tawari",
-    "sourceUrl": "https://tig.mr/contents/article/65396",
+    "source": "وكالة الأخبار المستقلة · صحراء ميديا",
+    "sourceFr": "Agence Al Akhbar · Sahara Médias",
+    "sourceUrl": "https://www.alakhbar.info/6b2d45171d94e1000135133d/",
     "image": "https://tig.mr/r7b/r62350.jpg/xl",
     "imageCreditUrl": "https://tig.mr/contents/article/65396",
     "credit": "محمد المختار ولد أحمد عبدي · صورة منشورة في تكنت",
     "creditFr": "Mohamed Mokhtar Ould Ahmed Abdi · Image publiée par Tiguend",
     "detailSources": [
       {
-        "label": "صحراء ميديا — تغطية الإفراج (إعادة نشر مرصد)",
-        "labelFr": "Sahara Médias — Libération (reprise par Marsad)",
-        "url": "https://marsad.app/news/6b2bd3135302d5b4fc05b405/"
+        "label": "وكالة الأخبار المستقلة — قرار غرفة الاتهام",
+        "labelFr": "Al Akhbar — Décision de la chambre d’accusation",
+        "url": "https://www.alakhbar.info/6b2d45171d94e1000135133d/"
       },
       {
-        "label": "تكنت — الإفراج والرقابة القضائية",
-        "labelFr": "Tiguend — Libération et contrôle judiciaire",
-        "url": "https://tig.mr/contents/article/65396"
-      },
-      {
-        "label": "الطواري — قرار قاضي التحقيق وموقف الدفاع",
-        "labelFr": "Tawari — Décision du juge et position de la défense",
-        "url": "https://tawari.info/article/21177"
-      },
-      {
-        "label": "مراسلون — خلفية التوقيف",
-        "labelFr": "Mourassiloun — Contexte de l’interpellation",
-        "url": "https://mourassiloun.com/node/41784"
+        "label": "صحراء ميديا — قرار الإيداع في السجن",
+        "labelFr": "Sahara Médias — Décision de placement en détention",
+        "url": "https://saharamedias.net/272003/"
       }
-    ]
+    ],
+    "detailMethod": "مقارنة تغطيتين صحفيتين منشورتين في 24 ديسمبر، مع الفصل بين الاتهامات والوقائع الإجرائية. لم تُراجع نسخة القرار القضائي مباشرة.",
+    "detailMethodFr": "Recoupement de deux articles publiés le 24 décembre, en distinguant les accusations et les étapes de la procédure. La décision judiciaire n’a pas été consultée directement."
   },
   {
     "id": "news-trump-iran-eisenkot-escalation-20261224",
