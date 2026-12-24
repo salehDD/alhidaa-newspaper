@@ -3,8 +3,8 @@ const alhidaaDec21Cards = [
   {
     "dateISO": "2026-12-24",
     "date": "24 ديسمبر 2026",
-    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Fishing_boats_stored_on_the_beach_of_Nouakchott_%2846023163104%29.jpg/1280px-Fishing_boats_stored_on_the_beach_of_Nouakchott_%2846023163104%29.jpg",
-    "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Fishing_boats_stored_on_the_beach_of_Nouakchott_%2846023163104%29.jpg",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Port_de_P%C3%AAche%2C_or_Fishermen%27s_Beach%2C_in_Nouakchott%2C_the_capital_city_of_Mauritania%2C_landing_the_catch_%281625%29.jpg/960px-Port_de_P%C3%AAche%2C_or_Fishermen%27s_Beach%2C_in_Nouakchott%2C_the_capital_city_of_Mauritania%2C_landing_the_catch_%281625%29.jpg",
+    "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Port_de_P%C3%AAche%2C_or_Fishermen%27s_Beach%2C_in_Nouakchott%2C_the_capital_city_of_Mauritania%2C_landing_the_catch_%281625%29.jpg",
     "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
     "sourceUrl": "https://oceans-and-fisheries.ec.europa.eu/news/eu-and-mauritania-reach-agreement-new-fisheries-protocol-2026-12-03_en",
     "detailSources": [
@@ -39,8 +39,8 @@ const alhidaaDec21Cards = [
     "descFr": "Comment Nouakchott redéfinit-elle son partenariat maritime avec l’Europe ?",
     "full": "نواكشوط | تقرير الحِداء\n\nحين تفرغ سفينة صيد حمولتها في نواذيبو، تبدأ رحلة أخرى للسمك. قد يغادر الميناء مجمّدًا، وقد يمرّ بأيدي عمال يفرزونه ويقطعونه ويعبئونه قبل التصدير. وبين المسارين فرق في عدد الأجور التي تُدفع على البرّ، وفي حصة المدينة من عائد البحر.\n\nهذا هو الرهان الذي تحمله نواكشوط إلى شراكتها الجديدة مع الاتحاد الأوروبي. فمقابل إتاحة الصيد لسفنه خمس سنوات، يخصص الاتحاد 217.5 مليون يورو. وتضع موريتانيا ضمن أهدافها توفير فرص عمل وتحسين إمدادات السوق المحلية. فكم من عائد الاتفاق سيصل إلى الميناء، وكم منه سيصل إلى مائدة المستهلك؟",
     "fullFr": "Nouakchott | Reportage ALHIDAA\n\nÀ Nouadhibou, un même poisson peut quitter le port congelé ou passer entre les mains d’équipes qui le trient, le découpent et le conditionnent avant l’exportation. De ce parcours dépendent les salaires versés à terre et la part des revenus de la pêche qui revient à la ville.\n\nL’Union européenne prévoit 217,5 millions d’euros sur cinq ans pour ce nouveau partenariat. Nouakchott veut aussi créer des emplois et mieux approvisionner le marché intérieur. Quels bénéfices parviendront aux quais et aux ménages ?",
-    "credit": "قوارب صيد على شاطئ نواكشوط، أرشيف · Valerian Guillot / Wikimedia Commons · CC BY 2.0",
-    "creditFr": "Pirogues sur la plage de Nouakchott, archives · Valerian Guillot / Wikimedia Commons · CC BY 2.0",
+    "credit": "إنزال صيد قارب محلي على شاطئ نواكشوط، أرشيف · Michał Huniewicz / Wikimedia Commons · CC BY 2.0",
+    "creditFr": "Débarquement de la pêche artisanale sur la plage de Nouakchott, archives · Michał Huniewicz / Wikimedia Commons · CC BY 2.0",
     "source": "المفوضية الأوروبية · الوكالة الموريتانية للأنباء · CAPE",
     "sourceFr": "Commission européenne · AMI · CAPE",
     "detailSections": [
@@ -102,8 +102,8 @@ const alhidaaDec21Cards = [
   {
     "dateISO": "2026-12-24",
     "date": "24 ديسمبر 2026",
-    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Oasis_de_Tergit_%2811%29.JPG/1280px-Oasis_de_Tergit_%2811%29.JPG",
-    "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Oasis_de_Tergit_%2811%29.JPG",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Oasis_de_Mha%C3%AFreth_%2810%29.jpg/960px-Oasis_de_Mha%C3%AFreth_%2810%29.jpg",
+    "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Oasis_de_Mha%C3%AFreth_%2810%29.jpg",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
     "sourceUrl": "https://ami.mr/category/%D8%A3%D9%86%D8%B4%D8%B7%D8%A9-%D8%B1%D8%A6%D8%A7%D8%B3%D9%8A%D8%A9/article/209672-%D9%85%D8%AC%D9%84%D8%B3-%D8%A7%D9%84%D9%88%D8%B2%D8%B1%D8%A7%D8%A1-%D9%8A%D8%B5%D8%A7%D8%AF%D9%82-%D8%B9%D9%84%D9%89-%D9%85%D8%B4%D8%B1%D9%88%D8%B9-%D9%85%D8%B1%D8%B3%D9%88%D9%85-%D9%8A%D8%AD%D8%AF%D8%AF-%D9%82%D9%88%D8%A7%D8%B9%D8%AF-%D8%AA%D9%86%D8%B8%D9%8A%D9%85-%D9%88%D8%B3%D9%8A%D8%B1-%D8%B9%D9%85%D9%84-%D8%A7%D9%84%D9%88%D9%83%D8%A7%D9%84%D8%A9-%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A%D8%A9-%D9%84%D8%AA%D9%86",
     "detailSources": [
@@ -130,8 +130,8 @@ const alhidaaDec21Cards = [
     "fullFr": "Réuni mercredi 23 décembre à Nouakchott, le Conseil des ministres a approuvé un projet de décret fixant l’organisation et le fonctionnement de l’Agence nationale de développement des oasis. Cet établissement public doit assurer la continuité des services agricoles au-delà de la durée des projets qui les financent.\n\nLe ministre de l’Agriculture et de la Souveraineté alimentaire, Ahmed Baba Ould Ely, a expliqué après le Conseil que l’absence de suivi permanent avait dispersé les efforts et limité les retombées des investissements passés.\n\nLe laboratoire national des maladies du palmier sera intégré à l’agence, dotée d’un conseil d’administration et d’une direction générale. Diagnostic et conseil agricole relèveront ainsi du même établissement.\n\nL’agence interviendra dans la gestion de l’eau d’irrigation, l’aménagement des terres, la formation et la valorisation des récoltes. Le communiqué ne précise ni le calendrier de déploiement sur le terrain ni le budget de l’agence.",
     "source": "الوكالة الموريتانية للأنباء · بيان مجلس الوزراء وتصريحات وزير الزراعة",
     "sourceFr": "AMI · Conseil des ministres et ministre de l’Agriculture",
-    "credit": "واحة ترجيت بآدرار، صورة أرشيفية · Ji-Elle / Wikimedia Commons · CC BY-SA 3.0",
-    "creditFr": "Oasis de Terjit, Adrar, archives · Ji-Elle / Wikimedia Commons · CC BY-SA 3.0",
+    "credit": "زراعة بين النخيل في واحة امحيرث بآدرار، أرشيف · Ji-Elle / Wikimedia Commons · CC BY-SA 3.0",
+    "creditFr": "Cultures vivrières dans la palmeraie de Mhaïreth, Adrar, archives · Ji-Elle / Wikimedia Commons · CC BY-SA 3.0",
     "publishedAt": "2026-12-24T07:24:33.000Z"
   },
   {
