@@ -1,0 +1,82 @@
+{
+  "id": "news-oil-balance-20261222",
+  "section": "economy",
+  "cat": "الاقتصاد · الطاقة",
+  "catFr": "Économie · Énergie",
+  "title": "توازن النفط",
+  "titleFr": "Pétrole en équilibre",
+  "desc": "استقر النفط قرب 90.60 دولارًا لبرنت صباح الثلاثاء، مع موازنة الأسواق بين زيادة صادرات الخام السعودية ومخاطر الملاحة في مضيق هرمز.",
+  "descFr": "Le Brent évoluait autour de 90,60 dollars mardi matin, entre la hausse des exportations saoudiennes de brut et les risques maritimes dans le détroit d’Ormuz.",
+  "full": "استقرت أسعار النفط نسبيًا صباح الثلاثاء، إذ بلغ سعر العقود الآجلة لخام برنت 90.60 دولارًا للبرميل، وغرب تكساس الوسيط 81.66 دولارًا، بحلول الساعة 07:31 بتوقيت غرينتش، وفق تحديث رويترز. وكان برنت قد سجل 90.73 دولارًا عند الساعة 01:00، وهي أسعار لحظية للتداول وليست أسعار إغلاق.\n\nويتزامن ذلك مع ارتفاع صادرات الخام السعودية في أكتوبر إلى 6.27 ملايين برميل يوميًا، بزيادة 16.5% عن سبتمبر وفق بيانات مبادرة البيانات المشتركة للمنظمات (JODI) التي أُحدثت الاثنين. ويقابل تحسن المعروض قلق المتعاملين من اضطرابات الملاحة في الشرق الأوسط.",
+  "fullFr": "Les cours du pétrole évoluaient peu mardi matin : les contrats à terme sur le Brent s’établissaient à 90,60 dollars le baril et ceux sur le WTI à 81,66 dollars, à 07h31 GMT, selon Reuters. Le Brent avait atteint 90,73 dollars à 01h00 GMT. Il s’agit de cours intrajournaliers, non de prix de clôture.\n\nLes exportations saoudiennes de brut ont parallèlement atteint 6,27 millions de barils par jour en octobre, soit une progression de 16,5 % sur septembre, selon les données de la JODI actualisées lundi. Le regain d’offre est contrebalancé par les inquiétudes des opérateurs face aux perturbations maritimes au Moyen-Orient.",
+  "detailFacts": [
+    {
+      "label": "برنت، 07:31 GMT",
+      "labelFr": "Brent, 07 h 31 GMT",
+      "value": "90.60 $",
+      "valueFr": "90,60 $"
+    },
+    {
+      "label": "غرب تكساس الوسيط",
+      "labelFr": "WTI",
+      "value": "81.66 $",
+      "valueFr": "81,66 $"
+    },
+    {
+      "label": "صادرات السعودية في أكتوبر",
+      "labelFr": "Exportations saoudiennes en octobre",
+      "value": "6.27 مليون ب/ي",
+      "valueFr": "6,27 M b/j"
+    }
+  ],
+  "detailSections": [
+    {
+      "heading": "بين المعروض ومخاطر الملاحة",
+      "headingFr": "Entre offre et risques maritimes",
+      "text": "تشير بيانات JODI إلى تعافي تدفقات الخام السعودي في أكتوبر مقارنة بالشهر السابق. وفي المقابل، أوردت رويترز وقوع حوادث بحرية جديدة في المنطقة، ما يبقي احتمالات اضطراب الإمدادات حاضرة في حسابات السوق.",
+      "textFr": "Les données de la JODI montrent un redressement des flux de brut saoudien en octobre par rapport au mois précédent. Reuters rapporte toutefois de nouveaux incidents maritimes dans la région, maintenant le risque de perturbations de l’approvisionnement dans les anticipations du marché."
+    },
+    {
+      "heading": "ماذا يعني للدول المستوردة؟",
+      "headingFr": "Les implications pour les pays importateurs",
+      "text": "تمثل أسعار الخام عنصرًا من عناصر تكلفة الطاقة. غير أن تغير سعر برنت لا ينتقل تلقائيًا وبالنسبة نفسها إلى وقود التجزئة؛ إذ يتوقف ذلك أيضًا على أسعار المنتجات المكررة وتكاليف النقل والعملات والضرائب والسياسات المحلية.",
+      "textFr": "Les cours du brut constituent l’un des facteurs du coût de l’énergie. Leur évolution ne se répercute pas automatiquement ni dans les mêmes proportions sur les carburants au détail, qui dépendent aussi des produits raffinés, du transport, du change, de la fiscalité et des politiques locales."
+    },
+    {
+      "heading": "ما الذي ينبغي متابعته؟",
+      "headingFr": "Les points à suivre",
+      "text": "ترتبط حركة الأسعار المقبلة بمدى استمرار تدفقات الإمداد وقدرة الشحن على تجاوز المخاطر، فضلًا عن الطلب والمخزونات العالمية. وهذا تأطير لعوامل المتابعة، وليس توقعًا لسعر محدد أو ضمانًا لثباته.",
+      "textFr": "L’évolution des prix dépendra notamment de la continuité des flux, des conditions de navigation, de la demande et des stocks mondiaux. Ces facteurs constituent des points de suivi, non une prévision chiffrée ni une garantie de stabilité."
+    }
+  ],
+  "detailSources": [
+    {
+      "label": "رويترز — تحديث أسعار النفط صباح 22 ديسمبر",
+      "labelFr": "Reuters — cours actualisés le 22 décembre au matin",
+      "url": "https://www.reuters.com/business/energy/oil-holds-steady-middle-east-risks-offset-rising-supply-2026-12-22/"
+    },
+    {
+      "label": "مبادرة البيانات المشتركة للمنظمات — تحديث 21 ديسمبر",
+      "labelFr": "JODI — mise à jour du 21 décembre",
+      "url": "https://www.jodidata.org/oil/"
+    },
+    {
+      "label": "رويترز — بيانات صادرات الخام السعودية",
+      "labelFr": "Reuters — chiffres des exportations saoudiennes de brut",
+      "url": "https://www.reuters.com/business/energy/saudi-crude-oil-exports-hit-eight-month-high-october-data-shows-2026-12-21/"
+    }
+  ],
+  "detailMethod": "تحرير الحِداء وفق رويترز وبيانات JODI؛ قُيدت الأرقام بوقت التداول وفترة قياس الصادرات، وجرى فصل عوامل المتابعة عن الحقائق.",
+  "detailMethodFr": "Rédaction Alhidaa à partir de Reuters et de la JODI ; les cours sont datés, les exportations rattachées à leur mois de mesure et les facteurs de suivi distingués des faits.",
+  "source": "رويترز · JODI",
+  "sourceFr": "Reuters · JODI",
+  "sourceUrl": "https://www.reuters.com/business/energy/oil-holds-steady-middle-east-risks-offset-rising-supply-2026-12-22/",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/An_oil_tanker%2C_Cochin_Oil_Terminal.jpg/960px-An_oil_tanker%2C_Cochin_Oil_Terminal.jpg",
+  "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:An_oil_tanker,_Cochin_Oil_Terminal.jpg",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "credit": "صورة توضيحية لناقلة نفط في محطة كوتشي بالهند، سبتمبر 2026؛ لا توثق حوادث هرمز · Rangan Datta Wiki / Wikimedia Commons · CC BY-SA 4.0",
+  "creditFr": "Illustration d’un pétrolier au terminal de Cochin, Inde, septembre 2026 ; ne montre pas les incidents d’Ormuz · Rangan Datta Wiki / Wikimedia Commons · CC BY-SA 4.0",
+  "publishedAt": "2026-12-22T01:24:00Z",
+  "dateISO": "2026-12-22",
+  "date": "22 ديسمبر 2026"
+}

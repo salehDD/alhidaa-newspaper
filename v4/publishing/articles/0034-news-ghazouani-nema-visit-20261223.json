@@ -1,0 +1,43 @@
+{
+  "id": "news-ghazouani-nema-visit-20261223",
+  "section": "mauritania",
+  "cat": "موريتانيا · الخبر الرئيسي",
+  "catFr": "Mauritanie · À la une",
+  "title": "الغزواني إلى النعمة الخميس.. ماذا ينتظر الحوض الشرقي من الزيارة؟",
+  "titleFr": "Ghazouani attendu à Néma jeudi : quels enjeux pour le Hodh Ech Chargui ?",
+  "desc": "تتواصل الاستعدادات في الحوض الشرقي للزيارة المرتقبة للرئيس محمد ولد الشيخ الغزواني إلى مدينة النعمة الخميس 24 ديسمبر، وعلى أجندتها مشاريع التنمية والخدمات الأساسية.",
+  "descFr": "Les préparatifs se poursuivent dans le Hodh Ech Chargui pour la visite du président Mohamed Ould Cheikh El Ghazouani attendue à Néma jeudi 24 décembre, avec au programme le développement et les services essentiels.",
+  "full": "تستعد ولاية الحوض الشرقي لاستقبال الرئيس محمد ولد الشيخ الغزواني في زيارة مرتقبة إلى مدينة النعمة، الخميس 24 ديسمبر 2026، وسط استعدادات محلية لمواكبة هذه المحطة من الزيارات الرئاسية للولايات الداخلية.\n\nوبحسب البرنامج الذي عرضه والي الحوض الشرقي اسلمو ولد سيدي، ونقله موقع تكنت في 17 ديسمبر، تشمل الزيارة المرتقبة إطلاق مشاريع تنموية وعرض التدخلات الحكومية في قطاعات التعليم والصحة والمياه والبنية التحتية، إلى جانب لقاء جماهيري. وتتواصل في النعمة الاستعدادات لاستقبال الرئيس.\n\nوتضع الزيارة عاصمة الحوض الشرقي في صلب النقاش حول توزيع الخدمات والاستثمار العام خارج العاصمة. وما يستحق المتابعة ليس عدد المنشآت المعلن عنها فحسب، بل آجال تنفيذها وتوفير الموارد البشرية اللازمة لتشغيلها ومدى وصول خدماتها إلى السكان.",
+  "fullFr": "Le Hodh Ech Chargui se prépare à accueillir le président Mohamed Ould Cheikh El Ghazouani pour une visite attendue à Néma le jeudi 24 décembre 2026. Les préparatifs locaux accompagnent cette étape de la tournée présidentielle dans les régions de l’intérieur.\n\nSelon le programme présenté par le gouverneur Eslimou Ould Sidi, rapporté par le site Tig le 17 décembre, la visite devrait comprendre le lancement de projets de développement, la présentation des interventions publiques dans les secteurs de l’éducation, de la santé, de l’eau et des infrastructures, ainsi qu’une rencontre avec la population. Les préparatifs se poursuivent à Néma.\n\nAu-delà du protocole, cette visite place l’accès aux services et les investissements publics hors de la capitale au cœur des enjeux. Les délais d’exécution, les ressources humaines nécessaires au fonctionnement des équipements et l’accès effectif de la population aux services méritent une attention particulière.",
+  "detailSections": [
+    {
+      "heading": "لماذا اخترنا الخبر الرئيسي؟",
+      "headingFr": "Pourquoi ce sujet à la une ?",
+      "text": "لأن الزيارة المرتقبة تتيح متابعة ملفات الخدمات الأساسية والتنمية الجهوية، وتقييم الفارق بين الإعلان والتنفيذ.",
+      "textFr": "La visite permet de suivre l’accès aux services essentiels, le développement régional et l’écart entre annonces et réalisations."
+    }
+  ],
+  "detailSources": [
+    {
+      "label": "تكنـت — تصريحات الوالي، 17 ديسمبر",
+      "labelFr": "Tig — propos du gouverneur, 17 décembre",
+      "url": "https://tig.mr/contents/article/65142"
+    },
+    {
+      "label": "الوئام — استعدادات النعمة، 22 ديسمبر",
+      "labelFr": "Al Wiam — préparatifs, 22 décembre",
+      "url": "https://alwiam.info/ar/54255"
+    }
+  ],
+  "source": "تكنـت (نقلًا عن والي الحوض الشرقي) · الوئام",
+  "sourceFr": "Tig (propos attribués au gouverneur) · Al Wiam",
+  "sourceUrl": "https://tig.mr/contents/article/65142",
+  "image": "https://nawafedh.com/sites/default/files/406250241_359682709910227_6109355517806765388_n.jpg",
+  "credit": "الرئيس محمد ولد الشيخ الغزواني يلوّح للمستقبلين من سيارته في ازويرات، 26 نوفمبر 2023 (صورة أرشيفية) · نوافذ",
+  "creditFr": "Le président Mohamed Ould Cheikh El Ghazouani salue la foule depuis sa voiture à Zouerate, le 26 novembre 2023 (archives) · Nawafedh",
+  "imageCreditUrl": "https://nawafedh.com/?q=node/26738",
+  "publishedAt": "2026-12-23T13:59:43.150Z",
+  "dateISO": "2026-12-23",
+  "date": "23 ديسمبر 2026",
+  "sourcePublishedAt": "2026-12-22T17:52:00Z"
+}

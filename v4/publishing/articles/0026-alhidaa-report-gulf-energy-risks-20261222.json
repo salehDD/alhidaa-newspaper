@@ -1,0 +1,100 @@
+{
+  "id": "alhidaa-report-gulf-energy-risks-20261222",
+  "section": "economy",
+  "cat": "تقارير صحيفة الحِداء · الطاقة والاقتصاد",
+  "catFr": "Rapports d’ALHIDAA · Énergie et économie",
+  "title": "برنت يتجاوز 93 دولاراً: كيف تنتقل مخاطر الطاقة في الخليج إلى اقتصادات موريتانيا والمنطقة؟",
+  "titleFr": "Le Brent franchit 93 dollars : comment les risques énergétiques du Golfe pourraient toucher la Mauritanie et la région",
+  "desc": "تقرير اقتصادي يرصد ارتفاع أسعار النفط بتأثير التوترات في الخليج والبحر الأحمر، ويفصل بين اضطراب الإمدادات وارتفاع كلفة المخاطر وآثارهما المحتملة محلياً.",
+  "descFr": "Une analyse des tensions dans le Golfe et en mer Rouge, des prix du pétrole et de leurs possibles répercussions sur les importateurs et les ménages mauritaniens.",
+  "full": "صعدت أسعار النفط في تعاملات الثلاثاء 22 ديسمبر 2026 وسط تجدد المخاوف من اتساع التوترات المحيطة بمنشآت الطاقة ومسارات الشحن في الخليج والبحر الأحمر. وأفادت رويترز بأن عقود برنت الآجلة بلغت 93.22 دولاراً للبرميل بزيادة 2.9%، فيما بلغ خام غرب تكساس الوسيط 84.27 دولاراً بارتفاع 3.2%، في قراءة عند الساعة 14:29 بتوقيت غرينتش. وهذه أسعار لحظية خلال التداول وليست أسعار إغلاق.\n\nتأتي هذه الزيادة بعد تراجع الأسعار خلال الأسبوع السابق، وتوضح حساسية السوق لأي إشارة إلى خطر قد يقلص المعروض أو يعوق النقل. ولا تعني زيادة سعر البرميل بالضرورة فقدان كمية مماثلة من الإنتاج؛ إذ يتأثر السعر أيضاً بتوقعات المتداولين وكلفة التأمين والبدائل اللوجستية.\n\nويرصد هذا التقرير الفرق بين واقع الإمدادات ومخاطرها المحتملة، ويبحث انتقال الصدمة إلى البلدان المستوردة للمنتجات النفطية، ومنها موريتانيا.",
+  "fullFr": "Les cours du pétrole ont progressé mardi 22 décembre 2026 sur fond d’inquiétudes renouvelées concernant les infrastructures énergétiques et les routes maritimes du Golfe et de la mer Rouge. D’après Reuters, les contrats à terme sur le Brent atteignaient 93,22 dollars le baril (+2,9 %) et le West Texas Intermediate 84,27 dollars (+3,2 %) à 14 h 29 GMT. Il s’agit de cotations en séance, non de cours de clôture.\n\nCette hausse intervient après le recul de la semaine précédente et souligne la sensibilité du marché aux risques pesant sur l’offre et le transport. Une hausse du baril ne signifie pas nécessairement une perte de production correspondante : les anticipations, l’assurance et les solutions logistiques influencent également les prix.\n\nCe rapport distingue les perturbations effectives des risques futurs et examine les canaux de transmission aux importateurs de produits pétroliers, dont la Mauritanie.",
+  "source": "تقرير من إنتاج الحِداء · رويترز وإدارة معلومات الطاقة الأميركية",
+  "sourceFr": "Rapport d’ALHIDAA · Reuters et EIA",
+  "sourceUrl": "https://www.reuters.com/business/energy/oil-holds-steady-middle-east-risks-offset-rising-supply-2026-12-22/",
+  "detailFacts": [
+    {
+      "label": "خام برنت، 14:29 غرينتش",
+      "value": "93.22 دولاراً/برميل",
+      "labelFr": "Brent à 14 h 29 GMT",
+      "valueFr": "93,22 $/baril"
+    },
+    {
+      "label": "غرب تكساس",
+      "value": "84.27 دولاراً/برميل",
+      "labelFr": "WTI",
+      "valueFr": "84,27 $/baril"
+    },
+    {
+      "label": "تدفقات هرمز في الربع الثالث 2026",
+      "value": "9.1 ملايين برميل/يوم",
+      "labelFr": "Flux d’Ormuz au T3 2026",
+      "valueFr": "9,1 millions b/j"
+    },
+    {
+      "label": "الربع الثاني 2026",
+      "value": "5.1 ملايين برميل/يوم",
+      "labelFr": "T2 2026",
+      "valueFr": "5,1 millions b/j"
+    }
+  ],
+  "detailSections": [
+    {
+      "heading": "1. لماذا تتفاعل الأسواق مع الخليج؟",
+      "headingFr": "1. Pourquoi le Golfe pèse sur les marchés",
+      "text": "تتركز في الخليج طاقات إنتاج وتصدير مهمة، وتعتمد حركة التجارة على ممرات بحرية رئيسية. وتكشف بيانات إدارة معلومات الطاقة الأميركية أن تدفقات الخام والمكثفات والمنتجات النفطية عبر هرمز انخفضت من 21.6 مليون برميل يومياً في الربع الأخير من 2025 إلى 5.1 ملايين في الربع الثاني من 2026، قبل ارتفاعها إلى 9.1 ملايين في الربع الثالث. وهي أرقام فصلية تاريخية، وليست قياساً لحركة السفن اليوم. ويعني ذلك أن التعافي المسجل ظل جزئياً مقارنة بمستواه السابق.",
+      "textFr": "Le Golfe concentre des capacités importantes de production et d’exportation, tandis que les échanges dépendent de grands passages maritimes. Les données de l’EIA indiquent que les flux de brut, condensats et produits pétroliers à Ormuz ont chuté de 21,6 millions de barils par jour au T4 2025 à 5,1 millions au T2 2026, puis remonté à 9,1 millions au T3. Ces moyennes trimestrielles ne décrivent pas le trafic du jour. Le redressement constaté demeurait partiel."
+    },
+    {
+      "heading": "2. الإنتاج والمخاطر والتأمين",
+      "headingFr": "2. Production, risques et assurance",
+      "text": "الأسواق لا تنتظر دائماً صدور حصيلة نهائية للضرر. عندما تزيد احتمالات تعطل الإمدادات أو ترتفع كلفة الشحن والتأمين، قد يدفع المشترون أسعاراً أعلى لتغطية المخاطر. لكن إذا بقيت الكميات المتاحة كافية أو ظهرت مسارات وإمدادات بديلة، فقد تتراجع علاوة المخاطر. ومن ثم يجب عدم الخلط بين التصريحات المتعلقة بحوادث أمنية والبيانات المؤكدة عن الكميات المصدرة فعلاً.",
+      "textFr": "Les marchés n’attendent pas toujours un bilan définitif des dommages. Le risque de perturbation, le fret et l’assurance peuvent renchérir les approvisionnements avant toute baisse confirmée de l’offre. À l’inverse, une disponibilité suffisante ou des solutions de remplacement peuvent atténuer cette prime de risque. Il faut donc distinguer les déclarations sur les incidents et les statistiques attestant les volumes réellement exportés."
+    },
+    {
+      "heading": "3. كيف يمكن أن تصل الصدمة إلى موريتانيا؟",
+      "headingFr": "3. Comment le choc pourrait atteindre la Mauritanie",
+      "text": "يمكن ارتفاع تكلفة شراء الوقود المكرر من السوق الدولية، وكذلك أجور النقل البحري والتأمين، أن يضغط على فاتورة الاستيراد. وإذا استمر الضغط ووصل إلى أسعار البيع أو تكاليف التشغيل، فقد تتأثر قطاعات النقل البري والصيد وتوزيع الغذاء. ويعتمد حجم الانتقال على سعر الصرف، ومواعيد عقود التوريد، ومستويات المخزون، والضرائب وآليات تسعير المحروقات. ولا تثبت قراءة برنت الحالية حدوث زيادة فعلية في أسعار المحطات الموريتانية؛ يتطلب ذلك إعلاناً أو بيانات محلية.",
+      "textFr": "Un renchérissement des achats de carburants raffinés, du fret et de l’assurance pourrait peser sur la facture d’importation. Si la hausse persiste et se répercute sur les coûts d’exploitation ou les prix de vente, le transport routier, la pêche et la distribution alimentaire pourraient être concernés. L’ampleur dépend également du change, des contrats d’approvisionnement, des stocks, des taxes et du mécanisme de fixation des prix. La cotation du Brent ne démontre pas une hausse effective à la pompe en Mauritanie, qui nécessiterait des données locales."
+    },
+    {
+      "heading": "4. بين خطرين مختلفين على المنطقة",
+      "headingFr": "4. Deux risques distincts pour la région",
+      "text": "قد تستفيد بعض الاقتصادات المصدرة للطاقة من ارتفاع الأسعار إن استمرت الصادرات، بينما تواجه الدول المستوردة عبئاً أكبر على الموازين التجارية والميزانيات والأسر. وإذا تعطل الشحن أو الإنتاج، فإن ارتفاع السعر لا يضمن زيادة إيرادات المصدرين؛ فالكميات المصدرة وكلفة التشغيل تهمان أيضاً. ويظل الأثر النهائي مختلفاً بين بلد وآخر تبعاً لبنيته الاقتصادية والتزاماته المالية.",
+      "textFr": "Certains exportateurs pourraient bénéficier de prix élevés si leurs ventes se poursuivent, tandis que les importateurs supporteraient une pression accrue sur les comptes extérieurs, les budgets ou les ménages. Une perturbation qui réduit les volumes vendus pourrait cependant neutraliser le bénéfice du prix élevé : les quantités et coûts d’exploitation importent aussi. Les effets varient selon les structures économiques et les engagements financiers de chaque pays."
+    },
+    {
+      "heading": "5. المؤشرات التي نتابعها",
+      "headingFr": "5. Les signaux à surveiller",
+      "text": "تتابع الحِداء خلال الأيام المقبلة أسعار برنت والمنتجات المكررة ومدة استمرار الزيادة، وحجم الإمدادات الفعلية عبر الممرات البحرية في البيانات المتاحة، وتكاليف التأمين والشحن، وأي قرارات رسمية موريتانية بشأن التوريد والمخزون والتسعير. وما لم تظهر هذه البيانات مجتمعة، يبقى الحديث عن زيادة حتمية في فاتورة المواطن سابقاً لأوانه.",
+      "textFr": "ALHIDAA suivra la durée de la hausse du Brent et des produits raffinés, les flux effectivement observés dans les données disponibles, les coûts du fret et de l’assurance, ainsi que les éventuelles décisions mauritaniennes concernant l’approvisionnement, les stocks et les prix. En l’absence de ces éléments, toute affirmation d’une hausse inévitable de la facture des ménages serait prématurée."
+    }
+  ],
+  "detailSources": [
+    {
+      "label": "رويترز: أسعار النفط خلال تداولات 22 ديسمبر",
+      "labelFr": "Reuters : cours du pétrole le 22 décembre",
+      "url": "https://www.reuters.com/business/energy/oil-holds-steady-middle-east-risks-offset-rising-supply-2026-12-22/"
+    },
+    {
+      "label": "إدارة معلومات الطاقة: التدفقات الفصلية عبر الممرات",
+      "labelFr": "EIA : données trimestrielles des passages maritimes",
+      "url": "https://www.eia.gov/outlooks/steo/report/energysecurity/article.php"
+    },
+    {
+      "label": "إدارة معلومات الطاقة: تطورات تدفق النفط في الربع الثالث 2026",
+      "labelFr": "EIA : évolution des flux au troisième trimestre 2026",
+      "url": "https://www.eia.gov/todayinEnergy/detail.php?id=68485"
+    }
+  ],
+  "detailMethod": "تقرير تحليلي من إنتاج صحيفة الحِداء. القراءة السعرية مؤرخة، والبيانات الفصلية ليست معلومات لحظية. الانعكاسات على موريتانيا احتمالات مشروطة وليست تقريراً عن زيادة محلية مؤكدة.",
+  "detailMethodFr": "Analyse produite par ALHIDAA. Les cotations sont datées et les moyennes trimestrielles ne sont pas des données en temps réel. Les effets mauritaniens décrits sont conditionnels et ne constituent pas le constat d’une hausse locale.",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/e/e5/STS_operations_on_suezmax_oil_tanker.jpg",
+  "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:STS_operations_on_suezmax_oil_tanker.jpg",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "credit": "عمليات نقل بين ناقلات نفط، مايو 2020 (صورة توضيحية لا توثق أحداث الخليج) · Martian-2007 / Wikimedia Commons · CC BY-SA 4.0",
+  "creditFr": "Opération de transfert entre pétroliers, mai 2020 (illustration ; ne montre pas les incidents du Golfe) · Martian-2007 / Wikimedia Commons · CC BY-SA 4.0",
+  "publishedAt": "2026-12-22T17:23:52.326Z",
+  "dateISO": "2026-12-22",
+  "date": "22 ديسمبر 2026"
+}

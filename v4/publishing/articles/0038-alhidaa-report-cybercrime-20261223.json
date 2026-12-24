@@ -1,0 +1,169 @@
+{
+  "id": "alhidaa-report-cybercrime-20261223",
+  "section": "mauritania",
+  "cat": "تقارير الحِداء · الحريات والمجتمع",
+  "catFr": "Rapports d’ALHIDAA · Libertés et société",
+  "title": "السيبرانية في موريتانيا.. من حماية المواطن إلى مراقبة الكلمة؟",
+  "titleFr": "Cybersécurité en Mauritanie : protéger les citoyens ou surveiller la parole ?",
+  "desc": "في موريتانيا، لم تعد المسافة بين منشور على الهاتف واستدعاء للتحقيق بعيدة دائمًا. ومع تزايد الجدل حول الملاحقات، يبرز سؤال يتجاوز مصير المدونين: كيف تحمي الدولة مواطنيها من جرائم الفضاء الرقمي، من دون أن يصبح الخوف من العقوبة قيدًا على الكلام؟",
+  "descFr": "En Mauritanie, un message publié sur un téléphone peut parfois conduire à une convocation judiciaire. Au-delà du sort des blogueurs, le débat soulève une question : comment protéger les citoyens des crimes numériques sans que la peur de la sanction ne restreigne la parole ?",
+  "full": "نواكشوط | تقرير خاص لصحيفة الحِداء\n\nللهاتف في موريتانيا وجهان؛ فمن شاشته يستطيع مواطن في مدينة بعيدة أن يُسمع شكواه في العاصمة، وأن يكشف اختلالًا لم يجد طريقه إلى الصحافة، أو يناقش قرارًا يمس حياته. ومن الشاشة نفسها قد يتلقى رسالة تهديد، أو يقع ضحية احتيال، أو يجد خصوصيته معروضة أمام آلاف الغرباء.\n\nكان ظهور هذه المخاطر إيذانًا بولادة حاجة أمنية جديدة: شرطة تستطيع تعقب الجريمة حيث تقع، حتى وإن لم تترك وراءها سوى أثر رقمي. لكن ما إن دخلت الكلمة نفسها إلى دائرة التحقيق حتى نشأ سؤال من نوع آخر: ماذا يحدث حين لا يعود المواطن مضطرًا إلى اللجوء إلى الشرطة طلبًا للحماية فحسب، بل قد يُستدعى إليها بسبب ما قاله في الشأن العام؟\n\nوفي الأيام الأخيرة من ديسمبر 2026، عاد هذا السؤال إلى الواجهة. فقد نقلت صحيفة مراسلون، في 22 من الشهر، إعلان رئيس حزب موريتانيا إلى الأمام إحالة ملف اللواء المتقاعد لبات ولد المعيوف إلى المحكمة الجنائية، بعد أشهر من توقيفه على خلفية قضية تداول تسجيلات منسوبة إليه. ولم تكن تلك القضية أول ما أثار الجدل بشأن حدود الملاحقة في الفضاء الرقمي خلال العام.\n\nبين من يرى في تشديد الرقابة ضرورة لحماية المجتمع، ومن يخشى أن تضيق بها مساحة النقد، تقف موريتانيا أمام معادلة شديدة الحساسية. فالخلاف ليس حول حاجة الناس إلى الأمن، وإنما حول معنى الأمن نفسه: أهو حماية المواطن من الاعتداء، أم يمتد إلى حماية السلطة من الكلام الذي يزعجها؟",
+  "fullFr": "Nouakchott | Rapport spécial d’ALHIDAA\n\nLe téléphone a deux visages en Mauritanie. Depuis une ville éloignée, un citoyen peut faire entendre sa plainte dans la capitale, révéler un dysfonctionnement qui n’a pas trouvé d’écho dans la presse ou débattre d’une décision qui affecte sa vie. Sur le même écran, il peut recevoir une menace, être victime d’une escroquerie ou voir son intimité exposée à des milliers d’inconnus.\n\nCes risques ont créé un besoin de sécurité nouveau : une police capable de suivre l’infraction jusque dans les traces numériques qu’elle laisse. Mais lorsque les propos eux-mêmes deviennent l’objet d’une enquête, une autre question se pose : que se passe-t-il lorsque le citoyen, au lieu de se tourner seulement vers la police pour être protégé, peut y être convoqué pour ce qu’il a dit sur les affaires publiques ?\n\nDans les derniers jours de décembre 2026, cette interrogation a resurgi. Le 22 décembre, Mourassiloun a rapporté l’annonce, par le président du parti Mauritanie en avant, du renvoi devant le tribunal criminel du dossier de Labatt Ould Mayouf, général à la retraite, arrêté plusieurs mois auparavant dans une affaire d’enregistrements qui lui étaient attribués. Ce n’était pas la première affaire de l’année à susciter un débat sur les limites des poursuites dans l’espace numérique.\n\nEntre ceux qui jugent indispensable de renforcer les contrôles pour protéger la société et ceux qui craignent un rétrécissement de l’espace critique, la Mauritanie se trouve face à un délicat équilibre. Le désaccord ne porte pas sur la nécessité de la sécurité, mais sur son sens : protéger le citoyen contre les atteintes, ou également protéger le pouvoir contre les propos qui le dérangent ?",
+  "detailFacts": [
+    {
+      "value": "2016",
+      "valueFr": "2016",
+      "label": "صدور قانون الجريمة السيبرانية",
+      "labelFr": "Loi sur la cybercriminalité"
+    },
+    {
+      "value": "2021",
+      "valueFr": "2021",
+      "label": "قانون حماية الرموز الوطنية",
+      "labelFr": "Loi sur les symboles nationaux"
+    },
+    {
+      "value": "2024",
+      "valueFr": "2024",
+      "label": "استحداث المكتب المركزي",
+      "labelFr": "Création du bureau central"
+    },
+    {
+      "value": "2 مليون",
+      "valueFr": "2 millions",
+      "label": "مستخدم للإنترنت في أكتوبر 2025، وفق DataReportal",
+      "labelFr": "Internautes en octobre 2025, selon DataReportal"
+    },
+    {
+      "value": "37.4%",
+      "valueFr": "37,4 %",
+      "label": "نسبة استخدام الإنترنت بنهاية 2025",
+      "labelFr": "Pénétration d’Internet fin 2025"
+    },
+    {
+      "value": "1.87 مليون",
+      "valueFr": "1,87 million",
+      "label": "هوية مستخدم نشطة اجتماعيًا، أكتوبر 2025 (ليست بالضرورة أفرادًا)",
+      "labelFr": "Identités sociales actives en octobre 2025 (pas nécessairement des personnes distinctes)"
+    }
+  ],
+  "detailSections": [
+    {
+      "heading": "حين انتقلت الجريمة إلى الشاشة",
+      "headingFr": "Lorsque le crime a gagné les écrans",
+      "text": "قبل أن يستقر اسم «السيبرانية» في التداول العام، كانت الدولة تعيد ترتيب أدواتها الأمنية لتواكب عالمًا تتبدل فيه طبيعة الجريمة. فمع إعادة تنظيم الأمن الوطني سنة 2021، تحدثت الشرطة عن مصلحة متخصصة تملك وسائل فنية لاستعادة الأدلة الرقمية وفحص الأجهزة. وفي أكتوبر 2024، بعد اعتماد المرسوم رقم 188، أعلنت إنشاء مكتب مركزي يمتد اختصاصه إلى كامل التراب الوطني.\n\nلم تكن المسألة مجرد استحداث اسم جديد في الهيكل الأمني. ففي عالم قد تقع فيه الجريمة في نواكشوط ويكون أحد أطرافها خارج البلاد، لم يعد التحقيق التقليدي وحده كافيًا. وكان من الطبيعي أن يبحث الأمن عن أدوات توازي هذا التغير. غير أن اتساع قدرة الدولة على الوصول إلى أدلة المواطن الرقمية يطرح، في المقابل، سؤالًا عن حدود هذه القدرة وضمانات استخدامها.",
+      "textFr": "Avant que le terme « cybernétique » ne s’installe dans le débat public, l’État adaptait ses outils de sécurité à une criminalité en mutation. Lors de la réorganisation de la Sûreté nationale en 2021, la police a présenté un service spécialisé disposant de moyens de récupération des preuves numériques et d’examen des appareils. En octobre 2024, après l’adoption du décret n° 188, elle a annoncé la création d’un bureau central compétent sur tout le territoire national.\n\nIl ne s’agissait pas simplement d’ajouter un nom à l’organigramme. Dans un monde où une infraction peut être commise à Nouakchott alors que l’une des parties se trouve à l’étranger, l’enquête traditionnelle ne suffit plus toujours. Cette évolution soulève en retour la question des limites de l’accès de l’État aux données du citoyen et des garanties qui l’encadrent."
+    },
+    {
+      "heading": "من حماية البيانات إلى محاسبة الخطاب",
+      "headingFr": "De la protection des données à la mise en cause des propos",
+      "text": "تبدو ملامح هذا التحول أوضح عند العودة إلى النصوص. ففي قانون الجريمة السيبرانية رقم 2016-007، نجد أحكامًا تتناول اعتراض البيانات دون حق (المادة الرابعة)، وإتلافها أو حذفها (المادة الخامسة)، والدخول العمدي غير المأذون به إلى الأنظمة المعلوماتية (المادة السادسة). وفي هذه الأمثلة، يقع الاعتداء على البيانات أو النظام المعلوماتي ذاته.\n\nوبعد خمس سنوات، جاء القانون رقم 2021-021 المتعلق بحماية الرموز الوطنية، متناولًا، في مادته الأولى، أفعالًا رقمية تمس سلطة الدولة أو أمنها أو تماسك المجتمع، وكذلك حرمة الحياة الخاصة واعتبار المواطن. وهنا يتسع نطاق المسألة: إلى جانب حماية الوسيلة الرقمية وما تحويه من بيانات، تظهر مسألة مضمون الخطاب المتداول عبرها.\n\nتلك هي المنطقة التي يحتدم فيها الجدل. فالفعل الذي يعطل نظامًا معلوماتيًا يمكن تمييزه عن عمل النظام الطبيعي، أما الكلام الناقد فلا يجوز اعتباره جريمة لمجرد أنه غير مريح. وتبقى معرفة النص المنطبق على كل قضية رهينة تكييفها القانوني ووثائقها.",
+      "textFr": "Les textes éclairent cette évolution. La loi n° 2016-007 réprime notamment l’interception illicite de données (article 4), leur détérioration ou suppression (article 5) et l’accès intentionnel non autorisé aux systèmes informatiques (article 6). Dans ces exemples, l’atteinte vise les données ou le système lui-même.\n\nCinq ans plus tard, la loi n° 2021-021 sur les symboles nationaux a visé, dans son premier article, certains actes numériques portant atteinte à l’autorité ou à la sécurité de l’État, à la cohésion sociale, à la vie privée ou à l’honneur du citoyen. À côté de la protection des outils et des données se pose alors la question du contenu des propos diffusés.\n\nC’est dans cet espace que le débat s’intensifie. Une perturbation informatique peut être distinguée du fonctionnement normal d’un système ; une critique ne saurait être assimilée à une infraction parce qu’elle dérange. Le texte applicable à chaque affaire dépend de sa qualification juridique et des pièces du dossier."
+    },
+    {
+      "heading": "صيف 2026.. حديث المتقاعدين يدخل المحكمة",
+      "headingFr": "Été 2026 : la parole des retraités devant la justice",
+      "text": "في صيف 2026، لم يكن البث المباشر الذي استضافت فيه الناشطة فطوم بنت إبراهيم متقاعدين عسكريين آخر فصول قصتهم. فقد أعقبته إجراءات قضائية، وذكرت وسائل إعلام محلية أنها واجهت اتهامًا يتعلق بالتأثير في معنويات القوات المسلحة وولاء أفرادها. وفي 23 يوليو، قررت محكمة الاستئناف في نواكشوط الإفراج عنها بعد تقديم كفيل، وفق ما نقلته صحيفة البيان عن منطوق القرار.\n\nولعل ما يمنح هذه القضية دلالتها الأوسع أنها تضع الحديث عن أوضاع فئة اجتماعية في تماس مع اعتبارات الأمن. لا يكفي موضوع البث وحده لاستنتاج مشروعية الملاحقة أو عدمها؛ فلا بد من الرجوع إلى العبارات والأفعال المحددة. لكن القضية تفتح بابًا للسؤال عن المساحة التي يستطيع المواطن أن يتحدث فيها عن مشكلات المؤسسات دون أن يتحول مجرد تناولها إلى مصدر خوف.",
+      "textFr": "À l’été 2026, la diffusion en direct au cours de laquelle la militante Fatoum Mint Brahim avait invité des retraités militaires n’a pas clos leur histoire. Une procédure judiciaire a suivi et, selon la presse locale, elle a été mise en cause pour des faits liés au moral et à la loyauté des forces armées. Le 23 juillet, la cour d’appel de Nouakchott a décidé de la remettre en liberté sous garantie, selon la décision rapportée par Elbeyan.\n\nL’affaire met en contact le débat sur la situation d’un groupe social et les considérations de sécurité. Le thème d’une émission ne suffit pas à déterminer si les poursuites sont justifiées ; il faut examiner les paroles et actes précis. Elle interroge néanmoins l’espace dont dispose le citoyen pour évoquer les difficultés des institutions sans craindre leur simple évocation."
+    },
+    {
+      "heading": "ولد المعيوف.. تسجيلات صوتية وملف جنائي",
+      "headingFr": "Ould Mayouf : des enregistrements et un dossier criminel",
+      "text": "وفي أواخر أغسطس، ظهرت قضية أخرى. فبحسب مراسلون، استُدعي اللواء المتقاعد لبات ولد المعيوف إلى مفوضية الجرائم السيبرانية إثر تداول تسجيلات منسوبة إليه تتضمن انتقادات للحكومة. وفي التاسع من سبتمبر أُودع السجن، قبل أن يعلن رئيس حزبه، يوم 22 ديسمبر، إحالة ملفه إلى المحكمة الجنائية.\n\nوتشمل اتهامات النيابة، بحسب الصحيفة، المساس بالأمن العام والمعنويات العسكرية، وإفشاء معلومات عسكرية، والمساس بهيبة الدولة. وفي المقابل، اعترض محاميه على ظروف احتجازه وطالب بتمكينه من الدفاع.\n\nوتكشف قراءة الاتهامات المعلنة عن ضرورة التمييز بين أفعال متفاوتة في طبيعتها: فإفشاء معلومات عسكرية ليس هو إبداء رأي في أداء الحكومة. ولا تسمح المعلومات المنشورة بقطع القول في حقيقة الوقائع محل الاتهام؛ فإحالة الملف إلى المحكمة بداية مرحلة قضائية، وليست حكمًا بالإدانة.",
+      "textFr": "Fin août, une autre affaire a émergé. Selon Mourassiloun, le général à la retraite Labatt Ould Mayouf a été convoqué au service des cybercrimes après la circulation d’enregistrements qui lui étaient attribués et contenaient des critiques du gouvernement. Placé en détention le 9 septembre, il a vu son dossier renvoyé devant le tribunal criminel, selon l’annonce du président de son parti le 22 décembre.\n\nD’après le journal, les accusations du parquet concernent la sécurité publique, le moral des forces armées, la divulgation d’informations militaires et l’autorité de l’État. Son avocat a, de son côté, contesté les conditions de détention et demandé le respect des droits de la défense.\n\nCes accusations exigent de distinguer des actes de nature différente : divulguer une information militaire n’est pas exprimer une opinion sur le gouvernement. Les informations publiques ne permettent pas de trancher les faits contestés ; le renvoi devant un tribunal ouvre une étape judiciaire, il ne constitue pas une condamnation."
+    },
+    {
+      "heading": "من يحمي المواطن من ابتزاز مواطن آخر؟",
+      "headingFr": "Qui protège le citoyen du chantage d’un autre citoyen ?",
+      "text": "لكن الصورة لا تكتمل بالنظر إلى الملاحقات المتصلة بالكلام وحدها. فقد شهد الخريف جدلًا بشأن ملف مدونين مقيمين في الخارج. ونقلت وكالة الأخبار في أكتوبر عن السلطات حديثها عن شبهات شبكة ابتزاز، وإعلانها توقيف 17 شخصًا في مرحلة سابقة؛ وهو رقم لا يعكس بالضرورة الوضع الحالي. وفي 14 أكتوبر، قال الناطق باسم الحكومة وكالة إن التحقيق متواصل مع احترام الحقوق، كما أوضحت النيابة في بيان لاحق أن القضية محالة إلى مديرية أمن الدولة، لا المكتب السيبراني، وأكدت خضوع التحقيق للضمانات القانونية.\n\nوفي قلب هذا الجدل تكمن مسألة أخلاقية وقانونية لا تقل أهمية عن حرية التعبير. فمن حق المواطن أن يكشف شبهة فساد ذات مصلحة عامة، ومن حق من تطاله تلك الشبهة أن يُحمى من الافتراء أو الابتزاز. وإذا تحول التهديد بالنشر إلى وسيلة للحصول على المال أو منفعة شخصية، فقد أصبحنا أمام فعل يختلف عن الرقابة المجتمعية المشروعة. ولا يثبت اشتراك أحد فيه لمجرد قرابته أو معرفته بصاحب الحساب؛ بل لا بد من دليل على فعله.",
+      "textFr": "Mais le tableau resterait incomplet si l’on ne considérait que les poursuites liées aux propos. À l’automne, le dossier de blogueurs installés à l’étranger a suscité un débat. En octobre, Alakhbar a rapporté que les autorités soupçonnaient un réseau de chantage et avaient annoncé l’arrestation de 17 personnes à un stade antérieur, chiffre qui ne décrit pas nécessairement la situation actuelle. Le 14 octobre, le porte-parole du gouvernement par intérim a affirmé que l’enquête se poursuivait dans le respect des droits. Le parquet a ensuite précisé que le dossier avait été confié à la Sûreté de l’État, non au bureau cybernétique, et que les garanties légales s’appliquaient.\n\nLe débat soulève une question aussi importante que la liberté d’expression. Chacun doit pouvoir signaler des soupçons de corruption d’intérêt public, de même que la personne mise en cause doit être protégée contre la calomnie ou le chantage. Menacer de publier pour obtenir de l’argent ou un avantage relève d’une logique différente du contrôle citoyen légitime. La participation ne peut être établie sur la seule base d’un lien familial ou social : elle requiert des preuves."
+    },
+    {
+      "heading": "الكلمة التي لا تُكتب",
+      "headingFr": "Les mots qui restent non écrits",
+      "text": "يُقدّر تقرير Digital 2026 الصادر عن DataReportal عدد مستخدمي الإنترنت في موريتانيا، في أكتوبر 2025، بمليوني شخص، وعدد هويات المستخدمين النشطة على المنصات الاجتماعية بـ1.87 مليون، وهي هويات لا تعادل بالضرورة عدد أشخاص منفردين. وفي هذا الفضاء الواسع، لا يقتصر أثر القضايا القضائية على أصحابها؛ فثمة أثر آخر محتمل، أقل ظهورًا وأكثر صعوبة في القياس.\n\nقد يبدأ ذلك حين يكتب مواطن منشورًا عن خلل في خدمة عامة ثم يمحوه، لا لأنه اكتشف خطأ في معلوماته، بل لأنه ليس واثقًا من العواقب. وقد يتمثل في صحفي يعزف عن سؤال مشروع. وهذه أمثلة توضيحية لاحتمال الرقابة الذاتية، وليست وقائع ميدانية وثقتها الحِداء. وفي المقابل، قد يصمت ضحية الابتزاز خشية التشهير به. وبين الصمت خوفًا من الاعتداء والصمت خوفًا من السلطة، تظهر الحاجة إلى قانون يحمي الحق في الكلام كما يحمي كرامة الآخرين.",
+      "textFr": "Le rapport Digital 2026 de DataReportal estimait à deux millions le nombre d’internautes en Mauritanie en octobre 2025, et à 1,87 million les identités actives sur les réseaux sociaux, qui ne correspondent pas nécessairement à des individus uniques. Dans cet espace, l’effet des procédures peut dépasser les personnes poursuivies. Un autre effet possible, moins visible, est difficile à mesurer.\n\nUn citoyen pourrait effacer un message sur un service public défaillant, non parce qu’il a découvert une erreur, mais parce qu’il redoute des conséquences imprévisibles. Un journaliste pourrait renoncer à une question légitime. Ces exemples illustrent le risque d’autocensure et ne sont pas des faits de terrain documentés par ALHIDAA. À l’inverse, une victime de chantage peut se taire par crainte d’être exposée. Entre ces deux silences apparaît le besoin d’un droit protégeant à la fois la parole et la dignité d’autrui."
+    },
+    {
+      "heading": "الدستور.. أين ينبغي أن يُرسم الحد؟",
+      "headingFr": "La Constitution : où tracer la limite ?",
+      "text": "لا يحتاج البحث عن نقطة التوازن إلى الابتعاد كثيرًا عن النصوص الموريتانية نفسها. فالمادة العاشرة من الدستور تكفل، ضمن الحريات العامة، حرية الرأي والتعبير، فيما تقرر المادة الثالثة عشرة أصل البراءة وتربط الملاحقة والتوقيف والعقاب بمقتضيات القانون.\n\nوالسؤال، في ضوء هذه الضمانات، ليس هل يملك المواطن أن يقول كل شيء دون مسؤولية، بل ما الأساس الذي ينقل كلامه من دائرة الحق إلى دائرة التجريم؟ وما الضرر أو الخطر الذي تثبته الأدلة؟ وهل يتناسب الإجراء المتخذ مع طبيعة الفعل؟ إن الإجابة الواضحة عن هذه الأسئلة هي ما يمنع أن يصبح مجرد الإحراج السياسي مبررًا لملاحقة نقد مشروع.",
+      "textFr": "Le point d’équilibre peut être recherché dans les textes mauritaniens eux-mêmes. L’article 10 de la Constitution garantit notamment la liberté d’opinion et d’expression ; l’article 13 consacre la présomption d’innocence et soumet poursuites, arrestations et sanctions aux règles légales.\n\nLa question n’est pas de savoir si le citoyen peut tout dire sans responsabilité, mais sur quel fondement ses propos passent du champ du droit à celui de l’infraction. Quel risque ou dommage les preuves établissent-elles ? La mesure prise est-elle proportionnée aux faits ? Des réponses claires permettent d’éviter que le seul embarras politique ne justifie des poursuites contre une critique légitime."
+    },
+    {
+      "heading": "بين المواطن والدولة.. أي حماية نريد؟",
+      "headingFr": "Entre le citoyen et l’État : quelle protection voulons-nous ?",
+      "text": "حتى موعد إعداد هذا التقرير، لم تعثر الحِداء على حصيلة سنوية رسمية تُفصّل عمل المكتب المركزي، وتُميز بين قضايا الاحتيال والابتزاز واختراق الحسابات والقضايا المتصلة بالمنشورات السياسية. لذلك لا تكفي القضايا المنشورة في وسائل الإعلام لإثبات أن وظيفة المكتب تغيرت على نطاق واسع. ومن شأن الإفصاح عن إحصاءات مصنفة ومآلات الشكاوى والتحقيقات، دون كشف هويات الضحايا، أن ينقل هذا النقاش من الانطباعات إلى الوقائع.\n\nغير أن ما تكشفه الأسئلة التي أثارتها قضايا العام يتجاوز حدود مكتب أمني بعينه. فالدولة لا تكتسب قوتها فقط من قدرتها على مساءلة المواطن عما يقول، وإنما أيضًا من قدرتها على تحمل مساءلته لها. وما يُنتظر من الشرطة السيبرانية ليس أن تختار بين حماية الدولة وحماية المواطن؛ بل أن تحمي المجتمع وفق قانون لا يستثني السلطة من النقد ولا يترك المواطن فريسة للابتزاز.\n\nولعل الاختبار الأوضح لنجاحها يكمن في أمر بسيط: أن يطمئن الموريتاني إلى أنه يستطيع طرق بابها حين يُعتدى عليه، مثلما يطمئن إلى أنه لن يخشى ذلك الباب حين يمارس حقه في مساءلة من يحكمه. فالأمن الذي يمنح المواطن حق الكلام، ويحميه عندما يُعتدى عليه، هو الأمن الذي يستحق أن يثق به.",
+      "textFr": "À la date de rédaction, ALHIDAA n’a pas trouvé de bilan annuel officiel du bureau central distinguant escroqueries, chantage et piratage des affaires relatives aux publications politiques. Les cas médiatisés ne suffisent donc pas à démontrer une transformation générale de ses missions. Des statistiques ventilées sur les plaintes et les issues des enquêtes, sans révéler l’identité des victimes, permettraient de passer des impressions aux faits.\n\nLes questions soulevées par les affaires de cette année dépassent cependant un service de police en particulier. La force d’un État ne tient pas seulement à sa capacité de demander des comptes au citoyen sur ses propos, mais aussi à sa capacité d’accepter que celui-ci lui demande des comptes. La police cybernétique n’a pas à choisir entre protéger l’État et protéger le citoyen : elle doit protéger la société selon un droit qui ne soustrait pas le pouvoir à la critique et n’abandonne pas le citoyen au chantage.\n\nLe test le plus clair est peut-être simple : que le Mauritanien puisse frapper à la porte de ce service lorsqu’il est victime d’une atteinte, sans craindre cette même porte lorsqu’il exerce son droit de demander des comptes à ceux qui le gouvernent. Une sécurité qui protège à la fois sa parole et sa personne est une sécurité digne de confiance."
+    }
+  ],
+  "detailSources": [
+    {
+      "label": "الشرطة الوطنية — إعادة الهيكلة واستحداث المصلحة المتخصصة",
+      "labelFr": "Police nationale — réorganisation et service spécialisé",
+      "url": "https://www.police.gov.mr/index.php/ar/articles"
+    },
+    {
+      "label": "وكالة الأخبار — إنشاء المكتب المركزي (10 أكتوبر 2024)",
+      "labelFr": "Alakhbar — création du bureau central (10 octobre 2024)",
+      "url": "https://www.alakhbar.info/68f934e90e10ff0001a962d5/"
+    },
+    {
+      "label": "وزارة التحول الرقمي — قانون الجريمة السيبرانية 2016-007",
+      "labelFr": "Ministère de la transformation numérique — loi 2016-007",
+      "url": "https://mtnima.gov.mr/sites/default/files/loi2016007cybercrimear.pdf"
+    },
+    {
+      "label": "الجريدة الرسمية — قانون 2021-021 (15 ديسمبر 2021)",
+      "labelFr": "Journal officiel — loi 2021-021 (15 décembre 2021)",
+      "url": "https://menarights.org/sites/default/files/2022-06/J.O.%201499F%20DU%2015.12.2021%20V%20A.pdf"
+    },
+    {
+      "label": "الوزارة الأولى — الدستور الموريتاني، المادتان 10 و13",
+      "labelFr": "Primature — Constitution, articles 10 et 13",
+      "url": "https://primature.gov.mr/sites/default/files/2023-06/laconstitution_consolid%C3%A9e_ar.pdf"
+    },
+    {
+      "label": "مراسلون — إحالة ملف ولد المعيوف (22 ديسمبر 2026)",
+      "labelFr": "Mourassiloun — renvoi du dossier Ould Mayouf (22 décembre 2026)",
+      "url": "https://mourassiloun.com/node/41771"
+    },
+    {
+      "label": "أخبار كوركول — قضية فطوم بنت إبراهيم والإفراج عنها (23 يوليو 2026)",
+      "labelFr": "Akhbar Gorgol — affaire Fatoum Mint Brahim (23 juillet 2026)",
+      "url": "https://akhbargorgol.net/?p=1454"
+    },
+    {
+      "label": "البيان — قرار محكمة الاستئناف بشأن فطوم (23 يوليو 2026)",
+      "labelFr": "Elbeyan — décision de la cour d’appel (23 juillet 2026)",
+      "url": "https://www.elbeyan.info/node/27672"
+    },
+    {
+      "label": "الأخبار — موقف الحكومة بشأن ملف المدونين (14 أكتوبر 2026)",
+      "labelFr": "Alakhbar — position du gouvernement sur les blogueurs (14 octobre 2026)",
+      "url": "https://www.alakhbar.info/6acfe6690b4ddf00018c9171/"
+    },
+    {
+      "label": "نواكشوط — نص توضيح النيابة بشأن الإجراءات (17 أكتوبر 2026)",
+      "labelFr": "Nouakchot — déclaration du parquet sur les procédures (17 octobre 2026)",
+      "url": "https://www.nouakchot.com/article/30595"
+    },
+    {
+      "label": "DataReportal — موريتانيا الرقمية 2026 (بيانات أكتوبر 2025)",
+      "labelFr": "DataReportal — Digital 2026: Mauritania (données d’octobre 2025)",
+      "url": "https://datareportal.com/reports/digital-2026-mauritania"
+    }
+  ],
+  "detailMethod": "أنجزت الحِداء قراءة تحليلية بالاستناد إلى وثائق رسمية وتصريحات منشورة وتغطيات قضائية. لم يجر الفريق مقابلات ميدانية خاصة، ولم يحصل على الملفات القضائية الكاملة أو إحصاءات تفصيلية للمكتب المركزي. نميّز الاتهامات من الوقائع القضائية المثبتة ونحترم قرينة البراءة؛ ولا ننسب قضية مديرية أمن الدولة إلى المكتب السيبراني. يبقى التقرير مفتوحًا للتحديث عند توفر وثائق أو ردود جديدة.",
+  "detailMethodFr": "Analyse d’ALHIDAA fondée sur des documents officiels, des déclarations publiques et des comptes rendus judiciaires. Aucun entretien de terrain n’a été réalisé et les dossiers judiciaires complets ou statistiques détaillées du bureau central n’ont pas été obtenus. Les accusations sont distinguées des faits établis et la présomption d’innocence est respectée. Le reportage pourra être actualisé avec de nouveaux documents ou réponses.",
+  "source": "صحيفة الحِداء · وثائق رسمية ومصادر قضائية منشورة",
+  "sourceFr": "ALHIDAA · Documents officiels et sources judiciaires publiées",
+  "sourceUrl": "https://www.police.gov.mr/index.php/ar/articles",
+  "image": "https://essirage.net/sites/files/FB_IMG_1728553562686.jpg",
+  "imageCreditUrl": "https://essirage.net/node/26980",
+  "credit": "صورة أرشيفية لغرفة عمليات أمنية، نشرت مع خبر استحداث المكتب السيبراني في أكتوبر 2024 · السراج الإخباري (لا توثّق أيًا من القضايا المذكورة)",
+  "creditFr": "Photo d’archives d’une salle opérationnelle de la police, publiée avec l’annonce du bureau cybernétique en octobre 2024 · Essirage (ne documente aucune des affaires citées)",
+  "dateISO": "2026-12-23",
+  "date": "23 ديسمبر 2026",
+  "publishedAt": "2026-12-23T15:35:29.447Z"
+}

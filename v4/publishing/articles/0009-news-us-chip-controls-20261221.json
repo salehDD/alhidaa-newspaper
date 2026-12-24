@@ -1,0 +1,77 @@
+{
+  "id": "news-us-chip-controls-20261221",
+  "section": "world",
+  "cat": "العالم · تكنولوجيا",
+  "catFr": "Monde · Technologie",
+  "title": "قيود الرقائق",
+  "titleFr": "Puces sous contrôle",
+  "desc": "صوّت مجلس النواب الأمريكي بأغلبية 331 صوتًا دون معارضة على مشروع لتشديد ضوابط تصدير الرقائق المتقدمة؛ وينتظر النص إجراء الرئيس.",
+  "descFr": "La Chambre américaine a adopté par 331 voix contre zéro un texte renforçant le contrôle des exportations de puces avancées. Il reste soumis à la décision du président.",
+  "full": "أقر مجلس النواب الأمريكي، مساء الاثنين، مشروع قانون تحديث ضوابط التصدير (S. 6088) بأغلبية 331 صوتًا، من دون أصوات معارضة، فيما لم يشارك 101 عضو في التصويت. وجاء الإقرار بعد موافقة مجلس الشيوخ، لينتقل النص إلى الرئيس دونالد ترامب. ولم تثبت المصادر التي راجعناها توقيعه حتى إعداد هذه المادة.\n\nيستهدف المشروع تنظيم تصدير وإعادة تصدير رقائق متقدمة ومعدات مرتبطة بصناعة أشباه الموصلات، وفق سجل المجلس وتقرير رويترز. ويأتي في سياق تشديد واشنطن الرقابة على وصول الصين إلى تقنيات الحوسبة المتقدمة.",
+  "fullFr": "La Chambre des représentants des États-Unis a adopté lundi soir le projet S. 6088, visant à moderniser le contrôle des exportations, par 331 voix contre zéro ; 101 élus n’ont pas pris part au scrutin. Après l’accord du Sénat, le texte a été transmis au président Donald Trump. Les sources consultées ne confirmaient pas sa signature au moment de la rédaction.\n\nLe texte concerne l’encadrement de l’exportation et de la réexportation de puces avancées et d’équipements liés à la production de semi-conducteurs, selon le registre de la Chambre et Reuters. Il intervient au moment où Washington cherche à restreindre l’accès chinois aux technologies informatiques avancées.",
+  "detailFacts": [
+    {
+      "label": "أصوات مؤيدة",
+      "labelFr": "Voix pour",
+      "value": "331",
+      "valueFr": "331"
+    },
+    {
+      "label": "أصوات معارضة",
+      "labelFr": "Voix contre",
+      "value": "0",
+      "valueFr": "0"
+    },
+    {
+      "label": "لم يصوّتوا",
+      "labelFr": "Non-votants",
+      "value": "101",
+      "valueFr": "101"
+    }
+  ],
+  "detailSections": [
+    {
+      "heading": "أبعاد القرار",
+      "headingFr": "La portée du texte",
+      "text": "تتضمن الأحكام التي أوردتها رويترز تدابير لتعزيز تتبع الرقائق والحد من تحويلها عبر أطراف وسيطة، فضلًا عن تنسيق القيود مع دول حليفة تنتج معدات تصنيعها. وقد أثارت هذه التدابير اعتراضات أوروبية وهولندية بشأن أثر القواعد الأمريكية على سياساتها.",
+      "textFr": "Les dispositions rapportées par Reuters prévoient de renforcer la traçabilité des puces et de limiter leur détournement par des intermédiaires, ainsi que de coordonner les restrictions avec des pays alliés producteurs d’équipements. Elles ont suscité des objections européennes et néerlandaises concernant l’effet des règles américaines sur leurs propres politiques."
+    },
+    {
+      "heading": "الخلفية",
+      "headingFr": "Le contexte",
+      "text": "ترتبط الرقائق عالية الأداء بتطوير نماذج الذكاء الاصطناعي والبنى الحاسوبية. لذلك لا يقتصر النقاش على تجارة مكوّن إلكتروني، بل يشمل سلاسل التوريد وموقع الشركات والدول في سباق التكنولوجيا.",
+      "textFr": "Les puces à hautes performances sont utilisées dans les modèles d’intelligence artificielle et les infrastructures de calcul. Le débat dépasse donc le commerce d’un composant électronique : il touche aux chaînes d’approvisionnement et à la concurrence technologique."
+    },
+    {
+      "heading": "ما التالي؟",
+      "headingFr": "La suite",
+      "text": "تظل الخطوة الحاسمة قرار الرئيس بشأن النص، ثم طريقة تطبيق أحكامه إن دخل حيز التنفيذ. لا يعني تصويت الكونغرس وحده أن قواعد جديدة أصبحت نافذة بالفعل، ولا يمكن الجزم بحجم الأثر التجاري قبل اتضاح التنفيذ.",
+      "textFr": "La prochaine étape est la décision présidentielle, puis les modalités d’application si le texte entre en vigueur. Le vote du Congrès ne signifie pas à lui seul que les nouvelles règles s’appliquent déjà ; leur impact commercial reste à évaluer."
+    }
+  ],
+  "detailSources": [
+    {
+      "label": "سجل التصويت الرسمي لمجلس النواب — 21 ديسمبر",
+      "labelFr": "Scrutin officiel de la Chambre — 21 décembre",
+      "url": "https://clerk.house.gov/Votes/2026382"
+    },
+    {
+      "label": "رويترز — تفاصيل التشريع",
+      "labelFr": "Reuters — dispositions du texte",
+      "url": "https://www.reuters.com/world/us-house-vote-sweeping-chips-export-control-legislation-2026-12-21/"
+    }
+  ],
+  "detailMethod": "تحرير الحِداء استنادًا إلى سجل التصويت الحكومي وتغطية رويترز؛ فصل نتيجة التصويت عن نفاذ التشريع.",
+  "detailMethodFr": "Rédaction Alhidaa à partir du scrutin officiel et de Reuters ; distinction entre adoption parlementaire et entrée en vigueur.",
+  "source": "مجلس النواب الأمريكي · رويترز",
+  "sourceFr": "Chambre des représentants · Reuters",
+  "sourceUrl": "https://clerk.house.gov/Votes/2026382",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/TSUBAME4.0_P5160984.jpg/960px-TSUBAME4.0_P5160984.jpg",
+  "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:TSUBAME4.0_P5160984.jpg",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "credit": "صورة أرشيفية لوحدات NVIDIA H100 في الحاسوب الفائق TSUBAME 4.0، مايو 2026 · Fukumoto / Wikimedia Commons · CC BY-SA 4.0",
+  "creditFr": "Archives : unités NVIDIA H100 du supercalculateur TSUBAME 4.0, mai 2026 · Fukumoto / Wikimedia Commons · CC BY-SA 4.0",
+  "publishedAt": "2026-12-21T21:33:00Z",
+  "dateISO": "2026-12-21",
+  "date": "21 ديسمبر 2026"
+}

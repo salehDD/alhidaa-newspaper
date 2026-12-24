@@ -1,0 +1,87 @@
+{
+  "id": "news-un-caretaker-20261221",
+  "section": "politics",
+  "cat": "العالم · سياسة",
+  "catFr": "Monde · Politique",
+  "title": "انفراج أممي",
+  "titleFr": "Transition à l’ONU",
+  "desc": "أوصى مجلس الأمن بتولي كاثرين بولارد قيادة الأمم المتحدة مؤقتًا لشهرين عقب تعثر اختيار خلف لأنطونيو غوتيريش؛ ويظل التعيين من اختصاص الجمعية العامة.",
+  "descFr": "Le Conseil de sécurité recommande Catherine Pollard pour diriger provisoirement l’ONU pendant deux mois, faute d’accord sur la succession d’António Guterres. L’Assemblée générale doit encore se prononcer.",
+  "full": "أوصى مجلس الأمن الدولي، الاثنين، بتعيين كاثرين بولارد أمينة عامة مؤقتة للأمم المتحدة من 1 يناير إلى 28 فبراير 2027، بعد تعثر التوافق على خلف للأمين العام أنطونيو غوتيريش، الذي تنتهي ولايته في 31 ديسمبر. وجاءت التوصية في القرار 2846 المعتمد بالتزكية خلال جلسة مغلقة.\n\nوتشغل بولارد، وهي دبلوماسية من غيانا، منصب وكيلة الأمين العام لاستراتيجية الإدارة والسياسات والامتثال. وينص القرار على ألا تكون مرشحة لمنصب الأمين العام التالي في هذه الظروف. ولا تصبح التوصية تعيينًا نهائيًا إلا بقرار الجمعية العامة.",
+  "fullFr": "Le Conseil de sécurité a recommandé lundi que Catherine Pollard assume provisoirement les fonctions de secrétaire générale de l’ONU du 1er janvier au 28 février 2027, faute d’accord sur la succession d’António Guterres, dont le mandat s’achève le 31 décembre. La résolution 2846 a été adoptée par acclamation à huis clos.\n\nDiplomate originaire du Guyana, Pollard est secrétaire générale adjointe chargée des stratégies et politiques de gestion et de la conformité. La résolution exclut sa candidature au poste de prochaine secrétaire générale dans ces circonstances. Il revient encore à l’Assemblée générale de procéder à sa nomination.",
+  "detailFacts": [
+    {
+      "label": "رقم القرار",
+      "labelFr": "Résolution",
+      "value": "2846",
+      "valueFr": "2846"
+    },
+    {
+      "label": "المدة المقترحة",
+      "labelFr": "Durée proposée",
+      "value": "شهران",
+      "valueFr": "2 mois"
+    },
+    {
+      "label": "بدء التكليف المقترح",
+      "labelFr": "Début proposé",
+      "value": "1 يناير 2027",
+      "valueFr": "1er janv. 2027"
+    }
+  ],
+  "detailSections": [
+    {
+      "heading": "انفراج إجرائي لا حسم للخلاف",
+      "headingFr": "Une transition, pas une résolution du désaccord",
+      "text": "تتيح التوصية استمرار القيادة الإدارية إذا أقرتها الجمعية العامة، لكنها لا تحسم هوية الأمين العام الجديد. وأفادت رويترز بأن الجولات غير الرسمية لم تسفر عن مرشح يحظى بقبول الأعضاء الدائمين الخمسة جميعًا.",
+      "textFr": "La recommandation permettrait d’assurer la continuité administrative si l’Assemblée générale l’approuve, mais elle ne règle pas la succession de long terme. Reuters rapporte que les consultations informelles n’ont pas dégagé de candidat accepté par les cinq membres permanents."
+    },
+    {
+      "heading": "الخلفية المؤسسية",
+      "headingFr": "Le contexte institutionnel",
+      "text": "تأتي المرحلة الانتقالية في وقت تواجه فيه الأمم المتحدة صعوبات مالية وضغوطًا سياسية بشأن دورها في تسوية النزاعات. ويختلف التكليف المؤقت المحدد زمنيًا عن الولاية المعتادة للأمين العام.",
+      "textFr": "Cette transition intervient alors que l’organisation fait face à des difficultés financières et à des pressions politiques concernant son rôle dans la résolution des conflits. Une mission intérimaire limitée dans le temps se distingue d’un mandat ordinaire."
+    },
+    {
+      "heading": "ما التالي؟",
+      "headingFr": "La suite",
+      "text": "أعلنت الأمم المتحدة عقد اجتماع غير رسمي للجمعية العامة في 22 ديسمبر بشأن الخطوات التالية لاختيار الأمين العام. وستظل نتيجة التعيين المؤقت والمفاوضات على القيادة الدائمة هي التطورات التي ينبغي متابعتها.",
+      "textFr": "L’ONU a annoncé une réunion plénière informelle de l’Assemblée générale le 22 décembre sur les prochaines étapes de la sélection. La décision sur l’intérim et les négociations relatives à la direction permanente restent à suivre."
+    }
+  ],
+  "detailSources": [
+    {
+      "label": "الأمم المتحدة — مسار اختيار الأمين العام والقرار 2846",
+      "labelFr": "ONU — procédure de sélection et résolution 2846",
+      "url": "https://www.un.org/en/sg-selection-and-appointment"
+    },
+    {
+      "label": "رسالة مجلس الأمن إلى الجمعية العامة — 21 ديسمبر",
+      "labelFr": "Lettre du Conseil à l’Assemblée générale — 21 décembre",
+      "url": "https://www.un.org/pga/wp-content/uploads/sites/111/2026/12/PGA81-Security-Council-Letter-Caretaker-Secretary-General-21-December-2026.pdf"
+    },
+    {
+      "label": "أسوشيتد برس — التوصية وملابساتها",
+      "labelFr": "Associated Press — recommandation et contexte",
+      "url": "https://apnews.com/article/fbb80c64c40c1ef6858bf903caf2fe25"
+    },
+    {
+      "label": "رويترز — تعثر اختيار الخلف",
+      "labelFr": "Reuters — blocage de la succession",
+      "url": "https://www.reuters.com/world/china/un-security-council-recommends-insider-caretaker-leader-after-deadlock-2026-12-21/"
+    }
+  ],
+  "detailMethod": "تحرير الحِداء استنادًا إلى وثائق الأمم المتحدة وتغطية وكالتي رويترز وأسوشيتد برس. التوصية لا تعني التعيين بعد.",
+  "detailMethodFr": "Rédaction Alhidaa à partir des documents de l’ONU, de Reuters et d’Associated Press. La recommandation ne vaut pas nomination.",
+  "source": "الأمم المتحدة · رويترز · أسوشيتد برس",
+  "sourceFr": "ONU · Reuters · Associated Press",
+  "sourceUrl": "https://www.un.org/en/sg-selection-and-appointment",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/United_Nations_Headquarters_-_Security_Council_chamber%2C_straight-on_view.jpg/960px-United_Nations_Headquarters_-_Security_Council_chamber%2C_straight-on_view.jpg",
+  "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:United_Nations_Headquarters_-_Security_Council_chamber,_straight-on_view.jpg",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "credit": "قاعة مجلس الأمن بنيويورك، سبتمبر 2024 (أرشيف؛ لا توثق جلسة 21 ديسمبر) · Jdforrester / Wikimedia Commons · CC BY 4.0",
+  "creditFr": "Salle du Conseil de sécurité à New York, septembre 2024 (archives, pas la séance du 21 décembre) · Jdforrester / Wikimedia Commons · CC BY 4.0",
+  "publishedAt": "2026-12-21T21:09:30Z",
+  "dateISO": "2026-12-21",
+  "date": "21 ديسمبر 2026"
+}

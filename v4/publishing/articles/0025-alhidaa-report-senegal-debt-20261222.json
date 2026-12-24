@@ -1,0 +1,110 @@
+{
+  "id": "alhidaa-report-senegal-debt-20261222",
+  "section": "africa",
+  "cat": "تقارير صحيفة الحِداء · إفريقيا واقتصاد",
+  "catFr": "Rapports d’ALHIDAA · Afrique et économie",
+  "title": "السنغال أمام اختبار إعادة هيكلة ديونها: ماذا يعني برنامج الملياري دولار لموريتانيا والجوار؟",
+  "titleFr": "Sénégal : le défi de la restructuration de la dette et ses enjeux pour la Mauritanie et la région",
+  "desc": "تقرير الحِداء يرصد حجم الأزمة المالية السنغالية وأسبابها، وما يمكن أن يحققه تمويل صندوق النقد الدولي، وانعكاسات مسار التعافي المحتملة على الجوار.",
+  "descFr": "ALHIDAA décrypte l’ampleur de la crise financière sénégalaise, le rôle du financement du FMI et les enjeux possibles pour la Mauritanie et la région.",
+  "full": "دخلت السنغال مرحلة جديدة من أزمتها المالية بعد إقرار صندوق النقد الدولي مساء الاثنين 21 ديسمبر 2026 برنامج تمويل لثلاث سنوات بقيمة ملياري دولار. ويتيح الاتفاق صرفاً أولياً يبلغ نحو 365.6 مليون دولار لدعم الميزانية، بحسب ما نقلته رويترز عن الصندوق.\n\nلكن التمويل لا يحلّ المشكلة بمفرده. فالتقييم المشترك لصندوق النقد والبنك الدولي، وفق تغطية رويترز الثلاثاء، يقدّر حاجات داكار إلى تخفيف عبء ديونها بنحو 6.55 مليارات دولار بين 2026 و2029، ضمن فجوة تمويلية تبلغ 11.3 مليار دولار. وتصل ديون القطاع العام في نهاية 2025 إلى نحو 49.6 مليار دولار، أي 112.4% من الناتج المحلي الإجمالي. ويُعد هذا رصيداً للديون القائمة وليس مبلغاً واجب السداد فوراً.\n\nوتطرح الحِداء في هذا التقرير سؤالين: هل يسع الاتفاق الجديد أن يعيد للسنغال القدرة على التمويل بشروط قابلة للاستمرار؟ وكيف يمكن أن تمس ظروف نجاحه أو تعثره التعاون الاقتصادي مع موريتانيا ودول الجوار؟",
+  "fullFr": "Le Sénégal a franchi une nouvelle étape dans sa crise financière après l’approbation, lundi 21 décembre 2026, d’un programme triennal du FMI de deux milliards de dollars. L’accord ouvre la voie à un décaissement initial d’environ 365,6 millions de dollars pour le budget, selon Reuters citant l’institution.\n\nCe financement ne suffit toutefois pas à résoudre la crise. D’après les documents du FMI et de la Banque mondiale rapportés mardi par Reuters, Dakar aurait besoin de 6,55 milliards de dollars d’allègement auprès de ses créanciers entre 2026 et 2029, sur un déficit de financement de 11,3 milliards. La dette du secteur public s’élevait fin 2025 à environ 49,6 milliards de dollars, soit 112,4 % du PIB. Il s’agit d’un stock de dette, et non d’une somme à rembourser immédiatement.\n\nALHIDAA examine deux questions : le nouveau programme pourra-t-il rétablir un accès au financement durable ? Et dans quelles conditions son succès ou ses difficultés pourraient-ils affecter les relations économiques avec la Mauritanie et les autres voisins ?",
+  "source": "تقرير من إنتاج الحِداء · رويترز وصندوق النقد الدولي",
+  "sourceFr": "Rapport d’ALHIDAA · Reuters et FMI",
+  "sourceUrl": "https://www.reuters.com/world/africa/imf-world-bank-analysis-finds-senegal-debt-distress-2026-12-22/",
+  "detailFacts": [
+    {
+      "label": "البرنامج الجديد",
+      "value": "2 مليار دولار",
+      "labelFr": "Nouveau programme",
+      "valueFr": "2 Md $"
+    },
+    {
+      "label": "التخفيف المطلوب",
+      "value": "6.55 مليارات دولار",
+      "labelFr": "Allègement nécessaire",
+      "valueFr": "6,55 Md $"
+    },
+    {
+      "label": "فجوة التمويل 2026–2029",
+      "value": "11.3 مليار دولار",
+      "labelFr": "Besoin de financement 2026–2029",
+      "valueFr": "11,3 Md $"
+    },
+    {
+      "label": "دين القطاع العام بنهاية 2025",
+      "value": "112.4% من الناتج",
+      "labelFr": "Dette publique fin 2025",
+      "valueFr": "112,4 % du PIB"
+    }
+  ],
+  "detailSections": [
+    {
+      "heading": "1. من أين بدأت الأزمة؟",
+      "headingFr": "1. Aux origines de la crise",
+      "text": "بدأت المرحلة الحالية بعد تغيير السلطة في 2024، حين كشفت الحكومة الجديدة وجود التزامات لم تكن مدرجة على نحو صحيح في الأرقام السابقة. أدى ذلك إلى تعليق برنامج سابق للصندوق وتدهور تصنيفات الائتمان، فازدادت صعوبة التمويل الدولي. ويؤدي نقص المعلومات الموثوقة عن الدين إلى زيادة المخاطر التي يحسبها المقرضون حتى عندما يكون للاقتصاد نشاط إنتاجي واعد.",
+      "textFr": "La phase actuelle remonte à l’alternance de 2024, lorsque les nouvelles autorités ont révélé des engagements insuffisamment comptabilisés. L’ancien programme du FMI a été suspendu et les notations se sont dégradées, compliquant le financement extérieur. L’incertitude statistique accroît le risque perçu, même si l’économie conserve des perspectives productives."
+    },
+    {
+      "heading": "2. لماذا لا يكفي القرض الجديد؟",
+      "headingFr": "2. Pourquoi le prêt ne suffit pas",
+      "text": "يوفر البرنامج سيولة ويساعد على دعم الثقة وإتاحة تمويل من شركاء آخرين، لكنه لا يلغي الديون السابقة. يتوقف استقرار المالية العامة على تفاهمات مع الدائنين بشأن آجال السداد وكلفة الخدمة وأشكال التخفيف. وقد طلبت السنغال معالجة الديون في إطار مجموعة العشرين. ولم تُحسم بعد شروط إعادة الهيكلة، ولا مقدار الخسائر التي قد يتحملها الدائنون. وتشير الخطة إلى استثناء الدين المحلي لحماية استقرار المصارف، وهو ما يعقّد توزيع أعباء التسوية.",
+      "textFr": "Le programme apporte des liquidités et pourrait faciliter d’autres financements, mais n’efface pas les engagements existants. La viabilité dépendra d’accords avec les créanciers sur les échéances, les coûts et les formes d’allègement. Dakar a sollicité le cadre commun du G20. Les conditions de restructuration restent à négocier ; le projet d’exclure la dette intérieure vise à protéger les banques et complique la répartition des efforts."
+    },
+    {
+      "heading": "3. السياسة والاقتصاد في مسار واحد",
+      "headingFr": "3. Politique et économie : des trajectoires liées",
+      "text": "تزامنت الأزمة مع خلاف بين الرئيس باسيرو ديوماي فاي وعثمان سونكو، الذي أصبح رئيساً للجمعية الوطنية وفق رويترز. وبرز الخلاف خلال مناقشة الأطر المرتبطة بالموازنة وبرنامج الإصلاح، بما في ذلك الإنفاق الاجتماعي ودعم الطاقة. وتزداد أهمية اختيار إجراءات تدريجية وشفافة عندما ترتبط التسويات المالية بتكاليف معيشة السكان. ويشير صندوق النقد إلى أن التشرذم السياسي يمثل أحد مخاطر تنفيذ البرنامج.",
+      "textFr": "La crise coïncide avec la rupture entre le président Bassirou Diomaye Faye et Ousmane Sonko, désormais à la tête de l’Assemblée nationale selon Reuters. Le désaccord s’est accentué autour des budgets et des réformes, notamment des dépenses sociales et des subventions énergétiques. Lorsque les ajustements touchent au coût de la vie, leur transparence et leur rythme deviennent déterminants. Le FMI identifie la fragmentation politique comme un risque pour le programme."
+    },
+    {
+      "heading": "4. لماذا تتابع موريتانيا هذه الأزمة؟",
+      "headingFr": "4. Les enjeux pour la Mauritanie",
+      "text": "تربط البلدين حدود ومبادلات تجارية ومشاريع طاقة ومياه إقليمية؛ من بينها حقل الغاز البحري المشترك «السلحفاة الكبرى آحميم» الذي صدر أولى شحنات الغاز المسال في أبريل 2025، وفق شركة bp، والتعاون في منظمة استثمار نهر السنغال. ويمكن أن يؤثر ضغط المالية العامة في السنغال على وتيرة المشاريع التي تتطلب إنفاقاً أو تمويلاً مشتركاً، كما قد تؤثر ظروف تمويل الشركات وأسعار الطاقة على النشاط التجاري عبر الحدود. لكن هذين المسارين يمثلان احتمالات، لا دليلاً على توقف مشروع موريتاني سنغالي أو تأثره فعلياً. كما أن موريتانيا ليست عضواً في اتحاد غرب إفريقيا الاقتصادي والنقدي وتستخدم الأوقية؛ لذلك لا يجوز افتراض انتقال مخاطر الدين السنغالي آلياً إلى نظامها المالي.",
+      "textFr": "Les deux pays partagent une frontière, des échanges et des projets régionaux dans l’énergie et l’eau, notamment le projet gazier commun Greater Tortue Ahmeyim, dont la première cargaison de GNL a été exportée en avril 2025 selon bp, et la coopération au sein de l’OMVS. Des tensions budgétaires au Sénégal pourraient influer sur le calendrier d’initiatives nécessitant un financement public ou commun. Les conditions de crédit et les prix de l’énergie pourraient également affecter les échanges transfrontaliers. Ce sont des canaux possibles, non la preuve qu’un projet conjoint est déjà perturbé. La Mauritanie, hors UEMOA et dotée de sa propre monnaie, n’est pas automatiquement exposée aux mêmes risques financiers."
+    },
+    {
+      "heading": "5. ما الذي يجب مراقبته في 2027؟",
+      "headingFr": "5. Les indicateurs à suivre en 2027",
+      "text": "أولاً نتائج المفاوضات مع الدائنين وحجم الإعفاء أو إعادة الجدولة المتفق عليه فعلياً. ثانياً تنفيذ البرنامج وصرف شرائحه وتمويل الموازنة. ثالثاً نتائج مراجعات الدين ومدى انتظام نشر الأرقام. وأخيراً قدرة الحكومة على حماية الخدمات الأساسية ومواصلة الاستثمار دون تجديد تراكم الالتزامات الخفية. تحسن هذه المؤشرات قد يساعد داكار على استعادة هامشها المالي؛ أما تأخر التسويات أو تجدد الخلافات فقد يزيد تكلفة الاقتراض ويؤخر التعافي.",
+      "textFr": "Il faudra suivre les accords effectifs avec les créanciers, les décaissements et l’exécution budgétaire, les audits et la publication des statistiques, ainsi que la capacité à protéger les services essentiels et les investissements sans nouvelle accumulation d’engagements non déclarés. Des progrès pourraient restaurer des marges de manœuvre ; des retards dans les négociations ou de nouveaux blocages risqueraient de freiner le redressement."
+    }
+  ],
+  "detailSources": [
+    {
+      "label": "رويترز: تقييم الدين وحاجات التخفيف، 22 ديسمبر",
+      "labelFr": "Reuters : évaluation et allègement, 22 décembre",
+      "url": "https://www.reuters.com/world/africa/imf-world-bank-analysis-finds-senegal-debt-distress-2026-12-22/"
+    },
+    {
+      "label": "رويترز: الموافقة على البرنامج الجديد",
+      "labelFr": "Reuters : approbation du programme",
+      "url": "https://www.reuters.com/world/africa/senegal-presidents-party-says-imf-approves-loan-programme-disburse-365-million-2026-12-21/"
+    },
+    {
+      "label": "رويترز: الخلاف السياسي في السنغال",
+      "labelFr": "Reuters : tensions politiques au Sénégal",
+      "url": "https://www.reuters.com/world/africa/amid-senegal-debt-drama-firebrand-sonko-reprises-role-government-critic-2026-12-22/"
+    },
+    {
+      "label": "صندوق النقد الدولي: أسئلة وأجوبة حول السنغال",
+      "labelFr": "FMI : questions-réponses sur le Sénégal",
+      "url": "https://www.imf.org/en/countries/sen/senegal-qandas"
+    },
+    {
+      "label": "شركة bp: مشروع السلحفاة الكبرى آحميم",
+      "labelFr": "bp : projet Greater Tortue Ahmeyim",
+      "url": "https://www.bp.com/en_mr/mauritania/home/where-we-operate.html"
+    }
+  ],
+  "detailMethod": "تقرير اقتصادي من إعداد صحيفة الحِداء. الأرقام من تغطية رويترز لوثائق صندوق النقد والبنك الدولي؛ أما الروابط الممكنة بموريتانيا والسيناريوهات المستقبلية فهي تحليل تحريري مشروط، وليست آثاراً مثبتة.",
+  "detailMethodFr": "Rapport économique d’ALHIDAA. Les chiffres proviennent de Reuters citant le FMI et la Banque mondiale ; les liens possibles avec la Mauritanie et les scénarios relèvent d’une analyse conditionnelle, non d’effets établis.",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/6/61/Ville_de_Dakar.jpg",
+  "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Ville_de_Dakar.jpg",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "credit": "منظر لمدينة داكار، أكتوبر 2021 (أرشيف) · Babacar Dioum / Wikimedia Commons · CC BY-SA 4.0",
+  "creditFr": "Vue de Dakar, octobre 2021 (archives) · Babacar Dioum / Wikimedia Commons · CC BY-SA 4.0",
+  "publishedAt": "2026-12-22T17:23:52.526Z",
+  "dateISO": "2026-12-22",
+  "date": "22 ديسمبر 2026"
+}
