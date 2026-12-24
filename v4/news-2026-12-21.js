@@ -100,6 +100,74 @@ const alhidaaDec21Cards = [
     "publishedAt": "2026-12-24T07:24:34.000Z"
   },
   {
+    "id": "news-mauritania-world-bank-reforms-20261224",
+    "section": "economy",
+    "cat": "موريتانيا · اقتصاد",
+    "catFr": "Mauritanie · Économie",
+    "title": "البنك الدولي يقرّ 40 مليون دولار لدعم الإصلاحات في موريتانيا",
+    "titleFr": "La Banque mondiale approuve 40 millions de dollars pour les réformes en Mauritanie",
+    "desc": "تمويل يربط إصلاح بيئة الأعمال بتنمية المهارات وتوسيع الكهرباء والخدمات الأساسية، استكمالًا لبرنامج بدأ عام 2025.",
+    "descFr": "Le financement vise le climat des affaires, les compétences, l’accès à l’électricité et les services essentiels, dans le prolongement d’un programme engagé en 2025.",
+    "full": "أعلن البنك الدولي، الثلاثاء 22 ديسمبر، موافقة مجلس مديريه التنفيذيين على تمويل موريتانيا بمبلغ 40 مليون دولار، في إطار العملية الثانية من برنامج إصلاحات النمو الشامل والمستدام، بهدف تهيئة بيئة أكثر ملاءمة للاستثمار وتوسيع فرص العمل وتحسين الخدمات العامة.\n\nويأتي التمويل، الذي تبيّن وثيقة تقييم البرنامج أنه ائتمان من المؤسسة الدولية للتنمية، ضمن سلسلة من ثلاث عمليات. وكان البنك قد أقرّ في نوفمبر 2025 تمويلًا بقيمة 30 مليون دولار للعملية الأولى؛ ليرتفع بذلك مجموع التمويل الموافق عليه في العمليتين إلى 70 مليون دولار، دون أن يعني ذلك بالضرورة صرف المبلغ كاملًا.\n\nوتركز الإصلاحات الجديدة على رقمنة السجل العقاري بما يساعد على ضبط بيانات الملكية وتحسين تحصيل الضرائب، وتوضيح القواعد المنظمة للنشاط الصناعي، وتوحيد آليات مساندة المشاريع المتناهية الصغر والصغيرة والمتوسطة. كما يستهدف البرنامج تطوير استخدام معلومات سوق العمل لتوجيه التكوين المهني نحو المهارات التي يحتاج إليها أرباب العمل.\n\nوفي قطاع الطاقة، تشمل الإصلاحات دعم تمويل ربط المناطق الريفية بالكهرباء وزيادة الاعتماد على المصادر المتجددة في التعدين، بما يُراد منه تحسين انتظام الإمدادات والحد من تكلفتها. وتشمل كذلك تحسين مأمونية الأدوية وتوافرها، ورفع كفاءة الخدمات الصحية، وتعزيز تنسيق الاستجابة للفيضانات.\n\nوتضع وثيقة تقييم البرنامج هذه الإصلاحات في سياق اقتصاد سجل نموًا متوسطه نحو 5% خلال الفترة 2022–2025، لكنه لم يولّد فرص عمل منتجة بالقدر الكافي، فيما لا تزال محدودية التنويع الاقتصادي تحديًا. ويظل الرهان على التنفيذ الفعلي للإجراءات وقدرتها على تحسين فرص العمل والخدمات خارج المراكز الحضرية، لا على حجم التمويل وحده. ولم يحدد البيان الصحفي جدول صرف الدفعات أو عدد الوظائف المتوقع استحداثها.",
+    "fullFr": "La Banque mondiale a annoncé, mardi 22 décembre, l’approbation par son Conseil des administrateurs d’un financement de 40 millions de dollars en faveur de la Mauritanie. Cette deuxième opération de la série de réformes pour une croissance inclusive et durable vise à encourager l’investissement, élargir les possibilités d’emploi et améliorer les services publics.\n\nLe document d’évaluation du programme décrit ce financement comme un crédit de l’Association internationale de développement (IDA), inscrit dans une série de trois opérations. En novembre 2025, la première avait obtenu 30 millions de dollars, portant à 70 millions de dollars le montant cumulé approuvé pour les deux opérations, sans préjuger des décaissements effectifs.\n\nLes nouvelles réformes portent sur la numérisation du registre foncier pour fiabiliser les données de propriété et améliorer le recouvrement fiscal, la clarification des règles applicables à l’industrie et l’harmonisation des dispositifs d’appui aux très petites, petites et moyennes entreprises. Le programme entend également mieux exploiter les données du marché du travail afin de rapprocher la formation professionnelle des compétences recherchées par les employeurs.\n\nS’agissant de l’énergie, les mesures visent à financer l’électrification rurale et à développer l’usage des énergies renouvelables dans les mines, afin d’améliorer la fiabilité de l’approvisionnement et d’en réduire le coût. Elles concernent également la sécurité et la disponibilité des médicaments, la qualité des soins et la coordination de la réponse aux inondations.\n\nSelon le document d’évaluation, la croissance mauritanienne a avoisiné 5 % en moyenne entre 2022 et 2025, sans générer suffisamment d’emplois productifs, tandis que la diversification économique demeure un défi. L’enjeu réside donc dans la mise en œuvre concrète des réformes et leurs retombées sur l’emploi et les services, notamment en dehors des centres urbains. Le communiqué ne précise ni le calendrier de décaissement ni le nombre d’emplois attendus.",
+    "publishedAt": "2026-12-24T09:12:37.786Z",
+    "dateISO": "2026-12-24",
+    "date": "24 ديسمبر 2026",
+    "source": "البنك الدولي · صحراء ميديا",
+    "sourceFr": "Banque mondiale · Sahara Médias",
+    "sourceUrl": "https://www.worldbank.org/en/news/press-release/2026/12/22/world-bank-supports-mauritania-s-reforms-to-expand-jobs-and-economic-opportunities",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/The_World_Bank_Group_-_Entrance_%2853844804873%29.jpg/960px-The_World_Bank_Group_-_Entrance_%2853844804873%29.jpg",
+    "credit": "مدخل مقر مجموعة البنك الدولي في واشنطن، أرشيف يونيو 2024 · Ajay Suresh / Wikimedia Commons · CC BY 2.0",
+    "creditFr": "Entrée du siège du Groupe de la Banque mondiale à Washington, archives de juin 2024 · Ajay Suresh / Wikimedia Commons · CC BY 2.0",
+    "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:The_World_Bank_Group_-_Entrance_(53844804873).jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "detailSources": [
+      {
+        "label": "البنك الدولي – بيان الموافقة (22 ديسمبر 2026)",
+        "labelFr": "Banque mondiale – Communiqué d’approbation (22 décembre 2026)",
+        "url": "https://www.worldbank.org/en/news/press-release/2026/12/22/world-bank-supports-mauritania-s-reforms-to-expand-jobs-and-economic-opportunities"
+      },
+      {
+        "label": "صحراء ميديا – تغطية الخبر (23 ديسمبر)",
+        "labelFr": "Sahara Médias – Couverture de l’annonce (23 décembre)",
+        "url": "https://saharamedias.net/271895/"
+      },
+      {
+        "label": "البنك الدولي – وثيقة تقييم العملية الثانية",
+        "labelFr": "Banque mondiale – Document d’évaluation de la deuxième opération",
+        "url": "https://documents1.worldbank.org/curated/en/099111826151536247/pdf/P513420-5794a505-1e28-48cb-9305-73634eb0bc03.pdf"
+      },
+      {
+        "label": "البنك الدولي – العملية الأولى (نوفمبر 2025)",
+        "labelFr": "Banque mondiale – Première opération (novembre 2025)",
+        "url": "https://www.worldbank.org/en/news/press-release/2025/11/26/world-bank-supports-mauritania-reforms-to-drive-inclusive-and-sustainable-growth"
+      }
+    ]
+  },
+  {
+    "publishedAt": "2026-12-24T00:39:29.453Z",
+    "dateISO": "2026-12-24",
+    "date": "24 ديسمبر 2026",
+    "id": "news-altman-ai-human-intelligence-20261224",
+    "section": "world",
+    "cat": "العالم · تكنولوجيا",
+    "catFr": "Monde · Technologie",
+    "title": "مخاوف من تفوق الذكاء الاصطناعي على البشر",
+    "titleFr": "L’IA dépasse certaines capacités humaines : les inquiétudes grandissent",
+    "desc": "سام ألتمان يدعو إلى إنشاء هيئة فيدرالية أمريكية لتنظيم أنظمة الذكاء الاصطناعي الأكثر تقدمًا، وضمان بقاء البشر مسيطرين على المستقبل.",
+    "descFr": "Sam Altman propose une agence fédérale américaine chargée d’encadrer les systèmes d’IA les plus avancés et de préserver le contrôle humain.",
+    "full": "دعا الرئيس التنفيذي لشركة OpenAI، سام ألتمان، إلى إنشاء هيئة فيدرالية أمريكية تتولى تنظيم أنظمة الذكاء الاصطناعي الأكثر تقدمًا، في ظل ما وصفه بتحول نوعي في قدرات هذه النماذج.\n\nوقال ألتمان في منشور عبر منصة «إكس»: «نماذج الذكاء الاصطناعي أصبحت الآن أذكى من البشر في بعض المجالات المهمة»، معتبرًا أن هذا التحول يتطلب اهتمام الحكومة الفيدرالية.\n\nوأوضح أن شركته أبطأت، بمبادرة منها، وتيرة تطوير قدرات نماذجها للتركيز على السلامة والأمن، مشددًا على أن مواصلة تطوير نماذج أكثر ذكاءً ينبغي أن ترتبط بمدى الثقة في الأدلة على سلامتها.\n\nوأضاف أن الهيئة المقترحة ستحتاج، في نهاية المطاف، إلى وضع حدود لمدى ذكاء الذكاء الاصطناعي مقارنة بالبشر «لضمان بقاء البشر مسيطرين على المستقبل»، مع إمكان رفع تلك الحدود بمرور الوقت.\n\nواقترح أن يقتصر نطاق الهيئة على الشركات القليلة التي تطور أكثر الأنظمة تقدمًا، وأن تركز على النماذج القادرة بصورة معقولة على إحداث أضرار كارثية. ودعا كذلك إلى توحيد معايير السلامة على المستوى الفيدرالي، ثم تطوير معايير دولية تضمن السلامة والأمن واتساع الاستفادة من التقنية.\n\nولا تعني تصريحات ألتمان أن الذكاء الاصطناعي بلغ بالفعل مستوى الذكاء الفائق الشامل؛ إذ يتحدث عن تفوق في مجالات محددة، وعن تدابير مقترحة لمواجهة المخاطر المستقبلية. ولم يعلن في منشوره عن إنشاء الهيئة أو اعتماد المقترح رسميًا.",
+    "fullFr": "Le directeur général d’OpenAI, Sam Altman, a appelé à la création d’une agence fédérale américaine chargée d’encadrer les systèmes d’intelligence artificielle les plus avancés, face à ce qu’il décrit comme un changement qualitatif de leurs capacités.\n\nDans une publication sur X, Altman a déclaré que « les modèles sont désormais plus intelligents que les humains dans certains domaines importants », estimant que cette évolution nécessite l’attention du gouvernement fédéral.\n\nIl a indiqué que son entreprise avait ralenti de sa propre initiative le rythme d’amélioration des capacités de ses modèles pour privilégier la sûreté et la sécurité. Selon lui, le développement de modèles toujours plus intelligents doit dépendre de la confiance accordée aux démonstrations de leur sûreté.\n\nIl a également estimé que l’agence proposée devrait, à terme, limiter le niveau d’intelligence de l’IA par rapport aux humains, « afin que les humains conservent le contrôle de l’avenir », avec la possibilité de relever ces limites au fil du temps.\n\nSon mandat concernerait uniquement les quelques entreprises développant les systèmes les plus avancés et les modèles raisonnablement susceptibles de causer des dommages catastrophiques. Altman préconise également des normes fédérales communes, puis des standards internationaux favorisant la sûreté, la sécurité et un large accès aux bénéfices de cette technologie.\n\nCes déclarations ne signifient pas que l’IA a déjà atteint une superintelligence générale : elles évoquent une supériorité dans certains domaines et des mesures proposées face à des risques futurs. La publication n’annonce ni la création effective de l’agence ni l’adoption officielle de la proposition.",
+    "source": "سام ألتمان · منشور على منصة إكس",
+    "sourceFr": "Sam Altman · Publication sur X",
+    "sourceUrl": "https://x.com/sama/status/2135841878721589325",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Sam_Altman_speaking_at_TED_%28cropped%29.jpg",
+    "credit": "سام ألتمان خلال مؤتمر TED، أبريل 2025 (صورة أرشيفية مقتطعة) · Steve Jurvetson / Wikimedia Commons · CC BY 2.0",
+    "creditFr": "Sam Altman à TED, avril 2025 (photo d’archives recadrée) · Steve Jurvetson / Wikimedia Commons · CC BY 2.0",
+    "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Sam_Altman_speaking_at_TED_(cropped).jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  {
     "dateISO": "2026-12-24",
     "date": "24 ديسمبر 2026",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Oasis_de_Mha%C3%AFreth_%2810%29.jpg/960px-Oasis_de_Mha%C3%AFreth_%2810%29.jpg",
@@ -133,29 +201,6 @@ const alhidaaDec21Cards = [
     "credit": "زراعة بين النخيل في واحة امحيرث بآدرار، أرشيف · Ji-Elle / Wikimedia Commons · CC BY-SA 3.0",
     "creditFr": "Cultures vivrières dans la palmeraie de Mhaïreth, Adrar, archives · Ji-Elle / Wikimedia Commons · CC BY-SA 3.0",
     "publishedAt": "2026-12-24T07:24:33.000Z"
-  },
-  {
-    "publishedAt": "2026-12-24T00:39:29.453Z",
-    "dateISO": "2026-12-24",
-    "date": "24 ديسمبر 2026",
-    "id": "news-altman-ai-human-intelligence-20261224",
-    "section": "world",
-    "cat": "العالم · تكنولوجيا",
-    "catFr": "Monde · Technologie",
-    "title": "مخاوف من تفوق الذكاء الاصطناعي على البشر",
-    "titleFr": "L’IA dépasse certaines capacités humaines : les inquiétudes grandissent",
-    "desc": "سام ألتمان يدعو إلى إنشاء هيئة فيدرالية أمريكية لتنظيم أنظمة الذكاء الاصطناعي الأكثر تقدمًا، وضمان بقاء البشر مسيطرين على المستقبل.",
-    "descFr": "Sam Altman propose une agence fédérale américaine chargée d’encadrer les systèmes d’IA les plus avancés et de préserver le contrôle humain.",
-    "full": "دعا الرئيس التنفيذي لشركة OpenAI، سام ألتمان، إلى إنشاء هيئة فيدرالية أمريكية تتولى تنظيم أنظمة الذكاء الاصطناعي الأكثر تقدمًا، في ظل ما وصفه بتحول نوعي في قدرات هذه النماذج.\n\nوقال ألتمان في منشور عبر منصة «إكس»: «نماذج الذكاء الاصطناعي أصبحت الآن أذكى من البشر في بعض المجالات المهمة»، معتبرًا أن هذا التحول يتطلب اهتمام الحكومة الفيدرالية.\n\nوأوضح أن شركته أبطأت، بمبادرة منها، وتيرة تطوير قدرات نماذجها للتركيز على السلامة والأمن، مشددًا على أن مواصلة تطوير نماذج أكثر ذكاءً ينبغي أن ترتبط بمدى الثقة في الأدلة على سلامتها.\n\nوأضاف أن الهيئة المقترحة ستحتاج، في نهاية المطاف، إلى وضع حدود لمدى ذكاء الذكاء الاصطناعي مقارنة بالبشر «لضمان بقاء البشر مسيطرين على المستقبل»، مع إمكان رفع تلك الحدود بمرور الوقت.\n\nواقترح أن يقتصر نطاق الهيئة على الشركات القليلة التي تطور أكثر الأنظمة تقدمًا، وأن تركز على النماذج القادرة بصورة معقولة على إحداث أضرار كارثية. ودعا كذلك إلى توحيد معايير السلامة على المستوى الفيدرالي، ثم تطوير معايير دولية تضمن السلامة والأمن واتساع الاستفادة من التقنية.\n\nولا تعني تصريحات ألتمان أن الذكاء الاصطناعي بلغ بالفعل مستوى الذكاء الفائق الشامل؛ إذ يتحدث عن تفوق في مجالات محددة، وعن تدابير مقترحة لمواجهة المخاطر المستقبلية. ولم يعلن في منشوره عن إنشاء الهيئة أو اعتماد المقترح رسميًا.",
-    "fullFr": "Le directeur général d’OpenAI, Sam Altman, a appelé à la création d’une agence fédérale américaine chargée d’encadrer les systèmes d’intelligence artificielle les plus avancés, face à ce qu’il décrit comme un changement qualitatif de leurs capacités.\n\nDans une publication sur X, Altman a déclaré que « les modèles sont désormais plus intelligents que les humains dans certains domaines importants », estimant que cette évolution nécessite l’attention du gouvernement fédéral.\n\nIl a indiqué que son entreprise avait ralenti de sa propre initiative le rythme d’amélioration des capacités de ses modèles pour privilégier la sûreté et la sécurité. Selon lui, le développement de modèles toujours plus intelligents doit dépendre de la confiance accordée aux démonstrations de leur sûreté.\n\nIl a également estimé que l’agence proposée devrait, à terme, limiter le niveau d’intelligence de l’IA par rapport aux humains, « afin que les humains conservent le contrôle de l’avenir », avec la possibilité de relever ces limites au fil du temps.\n\nSon mandat concernerait uniquement les quelques entreprises développant les systèmes les plus avancés et les modèles raisonnablement susceptibles de causer des dommages catastrophiques. Altman préconise également des normes fédérales communes, puis des standards internationaux favorisant la sûreté, la sécurité et un large accès aux bénéfices de cette technologie.\n\nCes déclarations ne signifient pas que l’IA a déjà atteint une superintelligence générale : elles évoquent une supériorité dans certains domaines et des mesures proposées face à des risques futurs. La publication n’annonce ni la création effective de l’agence ni l’adoption officielle de la proposition.",
-    "source": "سام ألتمان · منشور على منصة إكس",
-    "sourceFr": "Sam Altman · Publication sur X",
-    "sourceUrl": "https://x.com/sama/status/2135841878721589325",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Sam_Altman_speaking_at_TED_%28cropped%29.jpg",
-    "credit": "سام ألتمان خلال مؤتمر TED، أبريل 2025 (صورة أرشيفية مقتطعة) · Steve Jurvetson / Wikimedia Commons · CC BY 2.0",
-    "creditFr": "Sam Altman à TED, avril 2025 (photo d’archives recadrée) · Steve Jurvetson / Wikimedia Commons · CC BY 2.0",
-    "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Sam_Altman_speaking_at_TED_(cropped).jpg",
-    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
   },
   {
     "publishedAt": "2026-12-23T21:04:21.984Z",
