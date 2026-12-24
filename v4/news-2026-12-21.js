@@ -100,6 +100,53 @@ const alhidaaDec21Cards = [
     "publishedAt": "2026-12-24T07:24:34.000Z"
   },
   {
+    "id": "news-government-presidential-visits-nema-20261224",
+    "section": "mauritania",
+    "cat": "موريتانيا · سياسة",
+    "catFr": "Mauritanie · Politique",
+    "title": "تزامنًا مع زيارة النعمة.. الحكومة تنفي الطابع السياسي والاستعراضي لجولات الرئيس في الداخل",
+    "titleFr": "Visite à Néma : le gouvernement réfute le caractère politique et ostentatoire des tournées présidentielles",
+    "desc": "الناطق باسم الحكومة يؤكد أن الزيارات الميدانية تستهدف متابعة المشاريع والاستماع إلى السكان، فيما يربط عرض الوكالة الرسمية بين العمل السياسي والتنموي.",
+    "descFr": "Le porte-parole met l’accent sur le suivi des projets et l’écoute des habitants, tandis que le compte rendu officiel souligne la complémentarité entre politique et développement.",
+    "full": "قال الناطق باسم الحكومة الموريتانية، محمد ولد ببانه، إن جولات الرئيس محمد ولد الشيخ الغزواني في ولايات الداخل تندرج في إطار متابعة التنمية والاطلاع على أوضاع السكان، نافيًا عنها الطابع الاستعراضي والسياسي، وفق ما نقل موقع صحراء ميديا عن المؤتمر الصحفي الحكومي مساء الأربعاء 23 ديسمبر في نواكشوط.\n\nوأوضح الوزير أن هذه الزيارات تتيح للرئيس الاستماع إلى المواطنين مباشرة وتحديد احتياجاتهم، إلى جانب تدشين المشاريع ومتابعة تنفيذها. وفي عرضها للمؤتمر نفسه، نقلت الوكالة الموريتانية للأنباء عنه تأكيده أن النشاط السياسي والتنموي يتداخلان، وأن قراءات المراقبين لأبعاد الزيارات قد تختلف. ويعكس ذلك اختلافًا في طريقة عرض التصريحات بين المصدرين.\n\nوتأتي تصريحات الحكومة بالتزامن مع الزيارة المقررة اليوم الخميس إلى مدينة النعمة، عاصمة الحوض الشرقي، وهي محطة تتركز فيها الأنظار على المشاريع الهادفة إلى توسيع الخدمات الأساسية في الولاية وعلى اللقاءات مع السكان. ولم يتسنّ للحِداء التحقق من وصول الرئيس إلى المدينة وقت إعداد الخبر.\n\nوتبقى متابعة ما يُعلن خلال الزيارة، وآجال تنفيذ المشاريع وقدرتها على الاستجابة لاحتياجات السكان، معيارًا للحكم على نتائج هذه الجولة، بعيدًا عن التصريحات والتقييمات المسبقة.",
+    "fullFr": "Le porte-parole du gouvernement mauritanien, Mohamed Ould Bebane, a présenté les tournées du président Mohamed Ould Cheikh El Ghazouani dans les régions de l’intérieur comme des déplacements consacrés au développement et aux conditions de vie des habitants, écartant leur caractère politique et ostentatoire selon Sahara Médias, qui rapporte la conférence de presse gouvernementale tenue mercredi soir 23 décembre à Nouakchott.\n\nLe ministre a expliqué que ces déplacements permettent au président d’écouter directement les citoyens, d’identifier leurs besoins, d’inaugurer des projets et de suivre leur exécution. Dans son compte rendu de la même conférence, l’Agence mauritanienne d’information rapporte aussi que le porte-parole a souligné la complémentarité entre action politique et développement, laissant place à des appréciations différentes des observateurs. Les deux sources présentent donc ces propos sous des angles distincts.\n\nCes déclarations coïncident avec la visite prévue ce jeudi à Néma, chef-lieu du Hodh Ech Chargui, où l’attention porte notamment sur les projets destinés à améliorer l’accès aux services essentiels ainsi que sur les échanges avec les habitants. À l’heure de la rédaction, ALHIDAA n’avait pas pu confirmer l’arrivée du président dans la ville.\n\nLe suivi des annonces, des délais de réalisation et des effets des projets sur les conditions de vie des habitants permettra d’apprécier les résultats de cette étape, au-delà des déclarations et des évaluations préalables.",
+    "publishedAt": "2026-12-24T09:24:35.542Z",
+    "dateISO": "2026-12-24",
+    "date": "24 ديسمبر 2026",
+    "source": "صحراء ميديا · الوكالة الموريتانية للأنباء",
+    "sourceFr": "Sahara Médias · Agence mauritanienne d’information",
+    "sourceUrl": "https://ami.mr/category/%D8%A3%D9%86%D8%B4%D8%B7%D8%A9-%D8%AD%D9%83%D9%88%D9%85%D9%8A%D8%A9/article/209680-%D8%A7%D9%84%D8%AD%D9%83%D9%88%D9%85%D8%A9%3A-%D8%B2%D9%8A%D8%A7%D8%B1%D8%A7%D8%AA-%D8%B1%D8%A6%D9%8A%D8%B3-%D8%A7%D9%84%D8%AC%D9%85%D9%87%D9%88%D8%B1%D9%8A%D8%A9-%D9%84%D9%84%D9%88%D9%84%D8%A7%D9%8A%D8%A7%D8%AA-%D8%AA%D9%87%D8%AF%D9%81-%D9%84%D9%84%D8%A7%D8%B7%D9%84%D8%A7%D8%B9-%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%B4%D8%B1-%D8%B9%D9%84%D9%89-%D8%A3%D9%88%D8%B6%D8%A7%D8%B9-%D8%A7%D9%84%D9%85%D9%88%D8%A7%D8%B7%D9%86%D9%8A%D9%86",
+    "image": "https://ami.mr/_img?w=800&u=https%3A%2F%2Fami.mr%2Fsecure%2Fapi%2Fpublic%2Fimages%2Fnews%2F6582dab706ef433b8be76ad7debef297.webp",
+    "imageCreditUrl": "https://ami.mr/category/%D8%A3%D9%86%D8%B4%D8%B7%D8%A9-%D8%AD%D9%83%D9%88%D9%85%D9%8A%D8%A9/article/209680-%D8%A7%D9%84%D8%AD%D9%83%D9%88%D9%85%D8%A9%3A-%D8%B2%D9%8A%D8%A7%D8%B1%D8%A7%D8%AA-%D8%B1%D8%A6%D9%8A%D8%B3-%D8%A7%D9%84%D8%AC%D9%85%D9%87%D9%88%D8%B1%D9%8A%D8%A9-%D9%84%D9%84%D9%88%D9%84%D8%A7%D9%8A%D8%A7%D8%AA-%D8%AA%D9%87%D8%AF%D9%81-%D9%84%D9%84%D8%A7%D8%B7%D9%84%D8%A7%D8%B9-%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%B4%D8%B1-%D8%B9%D9%84%D9%89-%D8%A3%D9%88%D8%B6%D8%A7%D8%B9-%D8%A7%D9%84%D9%85%D9%88%D8%A7%D8%B7%D9%86%D9%8A%D9%86",
+    "credit": "المؤتمر الصحفي الحكومي عقب مجلس الوزراء، نواكشوط، 23 ديسمبر 2026 · الوكالة الموريتانية للأنباء",
+    "creditFr": "Conférence de presse gouvernementale après le Conseil des ministres, Nouakchott, 23 décembre 2026 · AMI",
+    "detailSections": [
+      {
+        "heading": "لماذا اخترنا الخبر الرئيسي؟",
+        "headingFr": "Pourquoi ce sujet à la une ?",
+        "text": "لأن تصريحات الحكومة تسبق محطة مهمة من جولات الرئيس، وترتبط بملفات التنمية الجهوية ومتابعة تنفيذ المشاريع ومدى استفادة سكان الحوض الشرقي منها؛ مع ضرورة التمييز بين تصريحات المسؤولين والنتائج القابلة للتحقق.",
+        "textFr": "Ces déclarations accompagnent une étape importante de la tournée présidentielle, liée au développement régional et au suivi des projets. Il importe de distinguer les déclarations officielles des résultats vérifiables."
+      }
+    ],
+    "detailSources": [
+      {
+        "label": "الوكالة الموريتانية للأنباء — المؤتمر الصحفي الرسمي",
+        "labelFr": "AMI — Compte rendu de la conférence de presse",
+        "url": "https://ami.mr/category/%D8%A3%D9%86%D8%B4%D8%B7%D8%A9-%D8%AD%D9%83%D9%88%D9%85%D9%8A%D8%A9/article/209680-%D8%A7%D9%84%D8%AD%D9%83%D9%88%D9%85%D8%A9%3A-%D8%B2%D9%8A%D8%A7%D8%B1%D8%A7%D8%AA-%D8%B1%D8%A6%D9%8A%D8%B3-%D8%A7%D9%84%D8%AC%D9%85%D9%87%D9%88%D8%B1%D9%8A%D8%A9-%D9%84%D9%84%D9%88%D9%84%D8%A7%D9%8A%D8%A7%D8%AA-%D8%AA%D9%87%D8%AF%D9%81-%D9%84%D9%84%D8%A7%D8%B7%D9%84%D8%A7%D8%B9-%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%B4%D8%B1-%D8%B9%D9%84%D9%89-%D8%A3%D9%88%D8%B6%D8%A7%D8%B9-%D8%A7%D9%84%D9%85%D9%88%D8%A7%D8%B7%D9%86%D9%8A%D9%86"
+      },
+      {
+        "label": "صحراء ميديا — تغطية المؤتمر، محمد يوسف (صفحة الكاتب)",
+        "labelFr": "Sahara Médias — Couverture de Mohamed Youssef (page de l’auteur)",
+        "url": "https://saharamedias.net/author/hammane/"
+      },
+      {
+        "label": "مرصد — نقل تغطية صحراء ميديا",
+        "labelFr": "Marsad — Reprise de Sahara Médias",
+        "url": "https://marsad.app/news/6b2c517f8c9091aa8c062609/"
+      }
+    ]
+  },
+  {
     "id": "news-mauritania-world-bank-reforms-20261224",
     "section": "economy",
     "cat": "موريتانيا · اقتصاد",
