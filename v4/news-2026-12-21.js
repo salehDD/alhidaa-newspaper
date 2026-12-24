@@ -2909,11 +2909,11 @@ const alhidaaDec21Cards = [
         "url": "https://mourassiloun.com/node/41791"
       }
     ],
-    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Portland_Cement_Bags.jpg/960px-Portland_Cement_Bags.jpg",
-    "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Portland_Cement_Bags.jpg",
-    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
-    "credit": "أكياس إسمنت بورتلاندي، صورة توضيحية لا تمثل المحلات المغلقة · KVDP / Wikimedia Commons · ملكية عامة",
-    "creditFr": "Sacs de ciment Portland, illustration ne montrant pas les commerces fermés · KVDP / Wikimedia Commons · domaine public"
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/32/Stockage_de_ciments.JPG/960px-Stockage_de_ciments.JPG",
+    "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Stockage_de_ciments.JPG",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "credit": "أكياس إسمنت مكدسة في تونس — صورة توضيحية أرشيفية لا تمثل المحلات المغلقة في نواكشوط · Oussama zrafi / Wikimedia Commons · CC BY-SA 3.0",
+    "creditFr": "Sacs de ciment empilés en Tunisie — photo d’illustration d’archives ne montrant pas les commerces fermés à Nouakchott · Oussama zrafi / Wikimedia Commons · CC BY-SA 3.0"
   },
   {
     "dateISO": "2026-12-24",
