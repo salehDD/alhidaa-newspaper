@@ -2984,5 +2984,332 @@ const alhidaaDec21Cards = [
     "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
     "credit": "واجهة بورصة نيويورك في يونيو 2024، أرشيف · Ryan Schwark / Wikimedia Commons · CC0",
     "creditFr": "Façade de la Bourse de New York en juin 2024, archive · Ryan Schwark / Wikimedia Commons · CC0"
+  },
+  {
+    "id": "news-ghazouani-return-nema-20261225",
+    "section": "mauritania",
+    "cat": "موريتانيا · الرئاسة",
+    "catFr": "Mauritanie · Présidence",
+    "title": "الغزواني يعود إلى نواكشوط بعد زيارة الحوض الشرقي",
+    "titleFr": "Ghazouani rentre à Nouakchott après sa visite au Hodh Echarghi",
+    "desc": "اختتم الرئيس زيارته للنعمة بعد تدشين وإطلاق مشاريع للمياه والطرق والبنية التحتية.",
+    "descFr": "Le président a achevé sa visite à Néma après l’inauguration et le lancement de projets dans l’eau, les routes et les infrastructures.",
+    "full": "عاد الرئيس محمد ولد الشيخ الغزواني مساء الخميس 24 ديسمبر إلى نواكشوط، قادمًا من النعمة، بعد زيارة ميدانية لولاية الحوض الشرقي أشرف خلالها على إطلاق وتدشين عدد من المشاريع التنموية.\n\nوكان في استقباله بمطار أم التونسي الدولي الوزير الأول المختار ولد اجاي وعدد من كبار المسؤولين. وشملت محطات الزيارة مشروع تعزيز إنتاج المياه بمنظومة اظهر، وتدشين المقطع الطرقي بين النعمة وتمبدغة، ووضع حجر الأساس لطريق تمبدغة – بوصطيلة.\n\nوتنقل هذه المشاريع الاهتمام من مرحلة الإعلان والتدشين إلى متابعة تنفيذ الأشغال وانتظام الخدمات التي ينتظرها سكان الولاية.",
+    "fullFr": "Le président Mohamed Ould Cheikh El Ghazouani est rentré à Nouakchott jeudi 24 décembre au soir, en provenance de Néma, au terme d’une visite dans le Hodh Echarghi consacrée à l’inauguration et au lancement de projets de développement.\n\nIl a été accueilli à l’aéroport international d’Oumtounsy par le Premier ministre Mokhtar Ould Diay et plusieurs responsables. La visite a notamment porté sur le renforcement de la production d’eau du système Dhar, l’inauguration du tronçon Néma–Timbedra et le lancement du projet routier Timbedra–Bousteyla.\n\nL’enjeu est désormais de suivre l’exécution des travaux et la régularité des services attendus par les habitants.",
+    "image": "https://ami.mr/_img?u=https%3A%2F%2Fami.mr%2Fsecure%2Fapi%2Fpublic%2Fimages%2Fnews%2F663c5fa183bc49df91b3664d81ab1612.webp&w=1000",
+    "imageCreditUrl": "https://ami.mr/category/%D8%A3%D9%86%D8%B4%D8%B7%D8%A9-%D8%B1%D8%A6%D8%A7%D8%B3%D9%8A%D8%A9/article/209739-%D8%B1%D8%A6%D9%8A%D8%B3-%D8%A7%D9%84%D8%AC%D9%85%D9%87%D9%88%D8%B1%D9%8A%D8%A9-%D9%8A%D8%B9%D9%88%D8%AF-%D8%A5%D9%84%D9%89-%D9%86%D9%88%D8%A7%D9%83%D8%B4%D9%88%D8%B7-%D8%A8%D8%B9%D8%AF-%D8%A5%D8%B7%D9%84%D8%A7%D9%82-%D9%85%D8%B4%D8%A7%D8%B1%D9%8A%D8%B9-%D8%AA%D9%86%D9%85%D9%88%D9%8A%D8%A9-%D8%A8%D8%A7%D9%84%D8%AD%D9%88%D8%B6-%D8%A7%D9%84%D8%B4%D8%B1%D9%82%D9%8A",
+    "credit": "وصول الغزواني إلى نواكشوط، 24 ديسمبر 2026 · الوكالة الموريتانية للأنباء",
+    "creditFr": "Arrivée de Ghazouani à Nouakchott, 24 décembre 2026 · AMI",
+    "detailMethod": "تحققنا من خبر العودة وتاريخها من الوكالة الرسمية وإذاعة موريتانيا؛ الصورة المرافقة منشورة مع خبر العودة.",
+    "detailMethodFr": "Retour et date vérifiés auprès de l’AMI et de Radio Mauritanie ; photo publiée avec l’annonce.",
+    "source": "الوكالة الموريتانية للأنباء — خبر العودة",
+    "sourceFr": "AMI — Retour du président",
+    "sourceUrl": "https://ami.mr/category/%D8%A3%D9%86%D8%B4%D8%B7%D8%A9-%D8%B1%D8%A6%D8%A7%D8%B3%D9%8A%D8%A9/article/209739-%D8%B1%D8%A6%D9%8A%D8%B3-%D8%A7%D9%84%D8%AC%D9%85%D9%87%D9%88%D8%B1%D9%8A%D8%A9-%D9%8A%D8%B9%D9%88%D8%AF-%D8%A5%D9%84%D9%89-%D9%86%D9%88%D8%A7%D9%83%D8%B4%D9%88%D8%B7-%D8%A8%D8%B9%D8%AF-%D8%A5%D8%B7%D9%84%D8%A7%D9%82-%D9%85%D8%B4%D8%A7%D8%B1%D9%8A%D8%B9-%D8%AA%D9%86%D9%85%D9%88%D9%8A%D8%A9-%D8%A8%D8%A7%D9%84%D8%AD%D9%88%D8%B6-%D8%A7%D9%84%D8%B4%D8%B1%D9%82%D9%8A",
+    "detailSources": [
+      {
+        "label": "الوكالة الموريتانية للأنباء — خبر العودة",
+        "labelFr": "AMI — Retour du président",
+        "url": "https://ami.mr/category/%D8%A3%D9%86%D8%B4%D8%B7%D8%A9-%D8%B1%D8%A6%D8%A7%D8%B3%D9%8A%D8%A9/article/209739-%D8%B1%D8%A6%D9%8A%D8%B3-%D8%A7%D9%84%D8%AC%D9%85%D9%87%D9%88%D8%B1%D9%8A%D8%A9-%D9%8A%D8%B9%D9%88%D8%AF-%D8%A5%D9%84%D9%89-%D9%86%D9%88%D8%A7%D9%83%D8%B4%D9%88%D8%B7-%D8%A8%D8%B9%D8%AF-%D8%A5%D8%B7%D9%84%D8%A7%D9%82-%D9%85%D8%B4%D8%A7%D8%B1%D9%8A%D8%B9-%D8%AA%D9%86%D9%85%D9%88%D9%8A%D8%A9-%D8%A8%D8%A7%D9%84%D8%AD%D9%88%D8%B6-%D8%A7%D9%84%D8%B4%D8%B1%D9%82%D9%8A"
+      },
+      {
+        "label": "إذاعة موريتانيا — أنشطة رئاسية",
+        "labelFr": "Radio Mauritanie — Activités présidentielles",
+        "url": "https://www.radiomauritanie.mr/index.php/ar/taxonomy/term/1"
+      }
+    ],
+    "publishedAt": "2026-12-25T12:07:23.536Z",
+    "dateISO": "2026-12-25",
+    "date": "25 ديسمبر 2026"
+  },
+  {
+    "id": "news-vocational-digital-ai-20261225",
+    "section": "mauritania",
+    "cat": "موريتانيا · التكوين والتقنية",
+    "catFr": "Mauritanie · Formation et numérique",
+    "title": "لجنة مشتركة لتوظيف الذكاء الاصطناعي في التكوين المهني",
+    "titleFr": "Une commission conjointe pour intégrer l’IA à la formation professionnelle",
+    "desc": "وزارتا التكوين المهني والتحول الرقمي تتفقان على تحديد الأولويات والمشاريع التقنية القابلة للتنفيذ.",
+    "descFr": "Les deux ministères conviennent d’identifier les priorités et les projets numériques réalisables.",
+    "full": "اتفق قطاعا التكوين المهني والتحول الرقمي خلال اجتماع بنواكشوط الخميس 24 ديسمبر على إنشاء لجنة فنية مشتركة لدراسة أوجه إدماج التكنولوجيا الحديثة والذكاء الاصطناعي في منظومة التكوين المهني والصناعة التقليدية.\n\nوناقش الاجتماع، الذي جمع وزير التكوين المهني والصناعة التقليدية والحرف بوزير التحول الرقمي وعصرنة الإدارة، فرص تطوير أدوات التدريب وتحسين كفاءة العمل بما يتلاءم مع احتياجات سوق العمل.\n\nوتتمثل مهمة اللجنة في بلورة الأولويات واقتراح المشاريع الممكن تنفيذها. ولم يتضمن الإعلان جدولًا زمنيًا محددًا أو ميزانية أو إطلاقًا فوريًا لمنصة ذكاء اصطناعي؛ إذ يتعلق الأمر في هذه المرحلة بتنسيق فني بين القطاعين.",
+    "fullFr": "Lors d’une réunion à Nouakchott le jeudi 24 décembre, les départements chargés de la formation professionnelle et de la transformation numérique ont convenu de créer une commission technique conjointe pour étudier l’intégration des technologies modernes et de l’intelligence artificielle dans la formation et l’artisanat.\n\nLes deux ministres ont examiné les possibilités d’améliorer les outils pédagogiques et l’efficacité des services afin de mieux répondre aux besoins du marché du travail.\n\nLa commission devra identifier les priorités et proposer des projets réalisables. L’annonce ne fixe ni calendrier ni budget, et ne constitue pas le lancement immédiat d’une plateforme d’IA.",
+    "image": "https://ami.mr/_img?u=https%3A%2F%2Fami.mr%2Fsecure%2Fapi%2Fpublic%2Fimages%2Fnews%2F294ddf589ff24e13bf95c0d843d3e37a.webp&w=1000",
+    "imageCreditUrl": "https://ami.mr/category/%D8%A3%D9%86%D8%B4%D8%B7%D8%A9-%D8%AD%D9%83%D9%88%D9%85%D9%8A%D8%A9/article/209750-%D9%88%D8%B2%D9%8A%D8%B1%D8%A7-%D8%A7%D9%84%D8%AA%D9%83%D9%88%D9%8A%D9%86-%D8%A7%D9%84%D9%85%D9%87%D9%86%D9%8A-%D9%88%D8%A7%D9%84%D8%AA%D8%AD%D9%88%D9%84-%D8%A7%D9%84%D8%B1%D9%82%D9%85%D9%8A-%D9%8A%D8%A8%D8%AD%D8%AB%D8%A7%D9%86-%D8%B3%D8%A8%D9%84-%D8%AA%D9%88%D8%B8%D9%8A%D9%81-%D8%A7%D9%84%D8%AA%D9%82%D9%86%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D8%AB%D8%A9",
+    "credit": "اجتماع القطاعين في نواكشوط، 24 ديسمبر 2026 · الوكالة الموريتانية للأنباء",
+    "creditFr": "Réunion des deux ministères à Nouakchott, 24 décembre 2026 · AMI",
+    "detailMethod": "اعتمدنا بيان الوكالة الرسمية وميزنا بين تشكيل اللجنة وتنفيذ المشاريع المقترحة.",
+    "detailMethodFr": "Compte rendu de l’AMI ; distinction entre création de la commission et réalisation des projets.",
+    "source": "الوكالة الموريتانية للأنباء — تفاصيل الاجتماع",
+    "sourceFr": "AMI — Compte rendu de la réunion",
+    "sourceUrl": "https://ami.mr/category/%D8%A3%D9%86%D8%B4%D8%B7%D8%A9-%D8%AD%D9%83%D9%88%D9%85%D9%8A%D8%A9/article/209750-%D9%88%D8%B2%D9%8A%D8%B1%D8%A7-%D8%A7%D9%84%D8%AA%D9%83%D9%88%D9%8A%D9%86-%D8%A7%D9%84%D9%85%D9%87%D9%86%D9%8A-%D9%88%D8%A7%D9%84%D8%AA%D8%AD%D9%88%D9%84-%D8%A7%D9%84%D8%B1%D9%82%D9%85%D9%8A-%D9%8A%D8%A8%D8%AD%D8%AB%D8%A7%D9%86-%D8%B3%D8%A8%D9%84-%D8%AA%D9%88%D8%B8%D9%8A%D9%81-%D8%A7%D9%84%D8%AA%D9%82%D9%86%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D8%AB%D8%A9",
+    "detailSources": [
+      {
+        "label": "الوكالة الموريتانية للأنباء — تفاصيل الاجتماع",
+        "labelFr": "AMI — Compte rendu de la réunion",
+        "url": "https://ami.mr/category/%D8%A3%D9%86%D8%B4%D8%B7%D8%A9-%D8%AD%D9%83%D9%88%D9%85%D9%8A%D8%A9/article/209750-%D9%88%D8%B2%D9%8A%D8%B1%D8%A7-%D8%A7%D9%84%D8%AA%D9%83%D9%88%D9%8A%D9%86-%D8%A7%D9%84%D9%85%D9%87%D9%86%D9%8A-%D9%88%D8%A7%D9%84%D8%AA%D8%AD%D9%88%D9%84-%D8%A7%D9%84%D8%B1%D9%82%D9%85%D9%8A-%D9%8A%D8%A8%D8%AD%D8%AB%D8%A7%D9%86-%D8%B3%D8%A8%D9%84-%D8%AA%D9%88%D8%B8%D9%8A%D9%81-%D8%A7%D9%84%D8%AA%D9%82%D9%86%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D8%AB%D8%A9"
+      }
+    ],
+    "publishedAt": "2026-12-25T12:07:23.535Z",
+    "dateISO": "2026-12-25",
+    "date": "25 ديسمبر 2026"
+  },
+  {
+    "id": "news-amjad-poetry-paris-20261225",
+    "section": "culture",
+    "cat": "موريتانيا · ثقافة",
+    "catFr": "Mauritanie · Culture",
+    "title": "تكريم الشاعر الموريتاني سيدي ولد الأمجاد في باريس",
+    "titleFr": "Hommage au poète mauritanien Sidi Ould El Amjad à Paris",
+    "desc": "هيئات ثقافية عربية تحتفي بإسهاماته الأدبية ودوره في الحوار الثقافي والدبلوماسية.",
+    "descFr": "Des institutions culturelles arabes saluent son œuvre littéraire et son rôle dans le dialogue interculturel.",
+    "full": "احتفت مؤسسات ثقافية وإعلامية عربية في العاصمة الفرنسية باريس بالشاعر الموريتاني سيدي ولد الأمجاد، القائم بالأعمال في ممثلية موريتانيا لدى اليونسكو، تقديرًا لإسهاماته في الشعر والدبلوماسية الثقافية.\n\nوشارك في تنظيم الحفل، الذي أقيم في الحي اللاتيني بحضور شخصيات ثقافية ودبلوماسية، اتحاد الصحفيين والكتاب العرب ومؤسسة كل العرب الإعلامية ومركز ذرا للبحوث والدراسات.\n\nوجاء التكريم في سياق الفعاليات المرتبطة باليوم العالمي للغة العربية. وأوضح المنظمون، وفق التغطية المنشورة صباح الجمعة 25 ديسمبر، أن الاحتفاء يسلط الضوء على الحضور الثقافي الموريتاني في الفضاء العربي والإفريقي والفرنسي.",
+    "fullFr": "Des institutions culturelles et médiatiques arabes à Paris ont rendu hommage au poète mauritanien Sidi Ould El Amjad, chargé d’affaires de la représentation mauritanienne auprès de l’UNESCO, pour sa contribution à la poésie et à la diplomatie culturelle.\n\nLa cérémonie, organisée dans le Quartier latin en présence de personnalités culturelles et diplomatiques, a réuni l’Union des journalistes et écrivains arabes, la fondation médiatique Kol Al Arab et le centre de recherche Dhura.\n\nCet hommage s’inscrit dans les manifestations liées à la Journée mondiale de la langue arabe. Selon les organisateurs, cités dans la couverture publiée vendredi 25 décembre, il met en lumière le rôle culturel de la Mauritanie dans les espaces arabe, africain et français.",
+    "image": "https://www.alakhbar.info/content/images/2026/12/944882623.jpg",
+    "imageCreditUrl": "https://www.alakhbar.info/6b2db8921d94e100013513c6/",
+    "credit": "تكريم سيدي ولد الأمجاد في باريس · الصورة المنشورة لدى وكالة الأخبار المستقلة",
+    "creditFr": "Hommage à Sidi Ould El Amjad à Paris · photo publiée par Alakhbar",
+    "detailMethod": "استند الخبر إلى تغطية وكالة الأخبار وتصريحات الجهات المنظمة المنقولة فيها. لم يرد تاريخ دقيق للحفل في التغطية.",
+    "detailMethodFr": "Compte rendu d’Alakhbar et déclarations des organisateurs ; la date exacte de la cérémonie n’est pas précisée.",
+    "source": "وكالة الأخبار المستقلة — تغطية التكريم",
+    "sourceFr": "Alakhbar — Compte rendu de la cérémonie",
+    "sourceUrl": "https://www.alakhbar.info/6b2db8921d94e100013513c6/",
+    "detailSources": [
+      {
+        "label": "وكالة الأخبار المستقلة — تغطية التكريم",
+        "labelFr": "Alakhbar — Compte rendu de la cérémonie",
+        "url": "https://www.alakhbar.info/6b2db8921d94e100013513c6/"
+      }
+    ],
+    "publishedAt": "2026-12-25T12:07:23.534Z",
+    "dateISO": "2026-12-25",
+    "date": "25 ديسمبر 2026"
+  },
+  {
+    "id": "news-tasiast-banc-arguin-20261225",
+    "section": "economy",
+    "cat": "موريتانيا · البيئة والاقتصاد",
+    "catFr": "Mauritanie · Environnement et économie",
+    "title": "تازيازت تجدد شراكتها مع حوض آركين بـ1.14 مليون دولار كحد أقصى",
+    "titleFr": "Tasiast renouvelle son partenariat avec le Banc d’Arguin pour un montant maximal de 1,14 million de dollars",
+    "desc": "اتفاق يمتد من يناير 2027 حتى نهاية 2029 لدعم حماية التنوع البيولوجي وتحسين ظروف السكان.",
+    "descFr": "Un accord de janvier 2027 à fin 2029 pour protéger la biodiversité et améliorer les conditions de vie des communautés.",
+    "full": "وقعت شركة كينروس تازيازت والحظيرة الوطنية لحوض آركين اتفاقية تعاون جديدة تمتد ثلاث سنوات، بمساهمة مالية من الشركة يمكن أن تبلغ 1.14 مليون دولار، بحسب إعلان الحظيرة المؤرخ في 23 ديسمبر.\n\nوتستهدف الشراكة، الممتدة من يناير 2027 حتى نهاية 2029، تحسين الوصول إلى مياه الشرب وتعزيز البنية التحتية المحلية وإدارة النفايات، إلى جانب دعم البحث العلمي ومراقبة النظم البيئية والصيد التقليدي والمبادرات الاقتصادية للنساء.\n\nوقالت تازيازت إن التعاون القائم منذ 2019 ساهم في إعادة تشغيل ثلاث وحدات لتحلية المياه استفاد منها أكثر من 1200 شخص. وتغطي الحظيرة نحو 12 ألف كيلومتر مربع على الساحل الأطلسي الموريتاني، وهي مدرجة على قائمة التراث العالمي منذ 1989.\n\nويمثل المبلغ المعلن سقفًا للمساهمة وليس مبلغًا ثبت صرفه بالفعل؛ وستتوقف نتائج الاتفاق على تنفيذ البرامج ومتابعة أثرها البيئي والاجتماعي.",
+    "fullFr": "Kinross Tasiast et le Parc national du Banc d’Arguin ont signé un nouvel accord de coopération de trois ans, prévoyant une contribution de l’entreprise pouvant atteindre 1,14 million de dollars, selon l’annonce du parc datée du 23 décembre.\n\nDe janvier 2027 à fin 2029, le partenariat doit améliorer l’accès à l’eau potable, les infrastructures locales et la gestion des déchets, tout en soutenant la recherche, le suivi des écosystèmes, la pêche artisanale et les initiatives économiques menées par les femmes.\n\nTasiast affirme que la coopération engagée en 2019 a permis de remettre en service trois unités de dessalement au bénéfice de plus de 1 200 personnes. Le parc couvre environ 12 000 km² sur le littoral atlantique mauritanien et figure au patrimoine mondial depuis 1989.\n\nLe montant annoncé constitue un plafond de contribution, non une dépense déjà réalisée. Les résultats dépendront de la mise en œuvre et du suivi des programmes.",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Bancdarguin_oli_2019362.jpg",
+    "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Bancdarguin_oli_2019362.jpg",
+    "credit": "حوض آركين من الفضاء، 2019 · NASA Earth Observatory / Lauren Dauphin، بيانات Landsat (ملك عام)",
+    "creditFr": "Banc d’Arguin vu de l’espace, 2019 · NASA Earth Observatory / Lauren Dauphin, données Landsat (domaine public)",
+    "detailMethod": "قورنت بيانات الحظيرة بالتغطية المحلية، مع الحفاظ على صيغة السقف المالي وأهداف الاتفاق.",
+    "detailMethodFr": "Annonce du parc recoupée avec la presse locale ; distinction entre plafond financier et dépenses réalisées.",
+    "source": "الحظيرة الوطنية لحوض آركين — إعلان الشراكة",
+    "sourceFr": "PNBA — Annonce du partenariat",
+    "sourceUrl": "https://pnba.mr/category/tout/activites/",
+    "detailSources": [
+      {
+        "label": "الحظيرة الوطنية لحوض آركين — إعلان الشراكة",
+        "labelFr": "PNBA — Annonce du partenariat",
+        "url": "https://pnba.mr/category/tout/activites/"
+      },
+      {
+        "label": "وكالة الأخبار — تفاصيل الاتفاق",
+        "labelFr": "Alakhbar — Détails de l’accord",
+        "url": "https://www.alakhbar.info/6b2d62871d94e10001351365/"
+      },
+      {
+        "label": "مدار — أولويات الشراكة",
+        "labelFr": "Madar — Priorités du partenariat",
+        "url": "https://eng.madar.mr/maghreb/mauritania/mauritania-kinross-tasiast-banc-arguin-national-park-partnership-2027-2029-20261224"
+      }
+    ],
+    "publishedAt": "2026-12-25T12:07:23.533Z",
+    "dateISO": "2026-12-25",
+    "date": "25 ديسمبر 2026"
+  },
+  {
+    "id": "news-namaa-government-assessment-20261225",
+    "section": "mauritania",
+    "cat": "موريتانيا · سياسة",
+    "catFr": "Mauritanie · Politique",
+    "title": "حزب نماء يقدم للوزير الأول تقييمًا لسبع سنوات من حكم الغزواني",
+    "titleFr": "Le parti Namaa remet au Premier ministre son bilan de sept années de gouvernance de Ghazouani",
+    "desc": "رئيسة الحزب زينب منت التقي سلمت المختار ولد اجاي وثيقة تتضمن قراءة سياسية لحصيلة النظام.",
+    "descFr": "La présidente du parti, Zeinab Mint Taghi, a remis à Mokhtar Ould Diay une analyse politique du bilan du pouvoir.",
+    "full": "قدمت رئيسة حزب نماء زينب منت التقي، الخميس 24 ديسمبر، للوزير الأول المختار ولد اجاي وثيقة أعدها الحزب لتقييم سبع سنوات من حكم الرئيس محمد ولد الشيخ الغزواني.\n\nوقال الحزب إن الوثيقة، التي قدمت في شكل كتاب ونسخة رقمية، نوقشت داخل هيئاته قبل عرضها في السادس من ديسمبر خلال نشاط سياسي بمقره. واعتبر أن تقديمها للحكومة يأتي في إطار دعمه لبرنامج الرئيس وتعريف المواطنين بما يراه من إنجازات.\n\nويمثل التقييم قراءة سياسية صادرة عن الحزب نفسه، وليس تقريرًا حكوميًا أو تقييمًا رقابيًا مستقلًا. ولم تتضمن التغطيات التي راجعناها نص الوثيقة الكامل أو ردًا مفصلًا من الحكومة على مضمونها.",
+    "fullFr": "La présidente du parti Namaa, Zeinab Mint Taghi, a remis jeudi 24 décembre au Premier ministre Mokhtar Ould Diay un document élaboré par sa formation pour dresser le bilan de sept années de gouvernance du président Mohamed Ould Cheikh El Ghazouani.\n\nLe parti indique que ce travail, présenté sous forme de livre et de support numérique, a été discuté dans ses instances puis présenté le 6 décembre lors d’une activité politique à son siège. Il dit vouloir soutenir le programme présidentiel et faire connaître les réalisations qu’il lui attribue.\n\nIl s’agit d’une lecture politique du parti, non d’un audit indépendant ou d’un rapport gouvernemental. Les comptes rendus consultés ne reproduisent ni le texte intégral ni une réponse détaillée du gouvernement.",
+    "image": "https://mourassiloun.com/sites/default/files/styles/large/public/field/image/FB_IMG_1798151008259.jpg?itok=zE8oxVXO",
+    "imageCreditUrl": "https://mourassiloun.com/node/41801",
+    "credit": "لقاء رئيسة حزب نماء والوزير الأول · الصورة المنشورة لدى مراسلون",
+    "creditFr": "Rencontre de la présidente de Namaa avec le Premier ministre · photo publiée par Mourassiloun",
+    "detailMethod": "قورنت تغطيتان محليتان تستندان إلى بيان الحزب؛ لم تتوفر نسخة كاملة من الوثيقة.",
+    "detailMethodFr": "Deux comptes rendus locaux fondés sur la déclaration du parti ; le document intégral n’a pas été obtenu.",
+    "source": "وكالة الأخبار — بيان الحزب",
+    "sourceFr": "Alakhbar — Déclaration du parti",
+    "sourceUrl": "https://www.alakhbar.info/6b2d82771d94e10001351373/",
+    "detailSources": [
+      {
+        "label": "وكالة الأخبار — بيان الحزب",
+        "labelFr": "Alakhbar — Déclaration du parti",
+        "url": "https://www.alakhbar.info/6b2d82771d94e10001351373/"
+      },
+      {
+        "label": "مراسلون — تغطية اللقاء",
+        "labelFr": "Mourassiloun — Compte rendu de la rencontre",
+        "url": "https://mourassiloun.com/node/41801"
+      }
+    ],
+    "publishedAt": "2026-12-25T12:07:23.532Z",
+    "dateISO": "2026-12-25",
+    "date": "25 ديسمبر 2026"
+  },
+  {
+    "id": "news-senegal-sonko-ofnac-20261225",
+    "section": "africa",
+    "cat": "إفريقيا · السنغال",
+    "catFr": "Afrique · Sénégal",
+    "title": "تحقيق في السنغال بعد حديث سونكو عن عرض مالي لتمرير قانون",
+    "titleFr": "Le Sénégal enquête après les révélations de Sonko sur une offre d’argent liée à une loi",
+    "desc": "رئيس البرلمان قال إن عرضًا بقيمة 200 مليون فرنك إفريقي شهريًا قُدم له عندما كان وزيرًا أول.",
+    "descFr": "Le président de l’Assemblée affirme s’être vu proposer 200 millions de francs CFA par mois lorsqu’il était Premier ministre.",
+    "full": "أعلن المكتب الوطني لمكافحة الفساد في السنغال فتح تحقيق بشأن تصريحات رئيس الجمعية الوطنية عثمان سونكو عن عرض مالي قال إنه تلقاه عندما كان وزيرًا أول، مقابل تمرير قانون لم يحدد طبيعته علنًا.\n\nوقال سونكو خلال مؤتمر صحفي في داكار الثلاثاء 22 ديسمبر إن شخصًا عرض عليه دفع 200 مليون فرنك إفريقي شهريًا. وأعلن المكتب في اليوم التالي مباشرته التحقيق من تلقاء نفسه، فيما أفاد سونكو الخميس بأنه أحال إلى الهيئة تفاصيل الواقعة وهوية الشخص المعني.\n\nوشدد المكتب على ضرورة احترام قرينة البراءة وسرية التحقيقات. ولم تُعلن نتائج تثبت صحة العرض أو مسؤولية أي شخص حتى وقت التحرير، ولذلك تبقى الوقائع التي رواها سونكو موضوعًا للتحقيق لا حكمًا قضائيًا.",
+    "fullFr": "L’Office national de lutte contre la corruption du Sénégal a annoncé une enquête à la suite de déclarations du président de l’Assemblée nationale, Ousmane Sonko, concernant une offre financière qu’il dit avoir reçue lorsqu’il était Premier ministre, en échange de l’adoption d’une loi non identifiée publiquement.\n\nLors d’une conférence de presse à Dakar le mardi 22 décembre, Sonko a affirmé qu’une personne lui proposait 200 millions de francs CFA par mois. L’Office s’est autosaisi le lendemain. Jeudi, Sonko a indiqué avoir transmis les détails et l’identité de la personne concernée.\n\nL’Office a rappelé le respect de la présomption d’innocence et du secret des enquêtes. Aucun résultat établissant la réalité de l’offre ou la responsabilité d’une personne n’avait été annoncé au moment de la rédaction.",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/F%C3%AAtes_de_l%E2%80%99ind%C3%A9pendance_Premi%C3%A8re_ministre.jpg/960px-F%C3%AAtes_de_l%E2%80%99ind%C3%A9pendance_Premi%C3%A8re_ministre.jpg",
+    "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:F%C3%AAtes_de_l%E2%80%99ind%C3%A9pendance_Premi%C3%A8re_ministre.jpg",
+    "credit": "عثمان سونكو في احتفالات استقلال السنغال، 4 أبريل 2026 (أرشيف) · Bossphotographe / CC BY-SA 4.0",
+    "creditFr": "Ousmane Sonko aux célébrations de l’indépendance, 4 avril 2026 (archive) · Bossphotographe / CC BY-SA 4.0",
+    "detailMethod": "قورنت التغطية مع بيان المكتب المنقول عبر الوكالة السنغالية؛ نُسبت الادعاءات إلى صاحبها وحُفظت قرينة البراءة.",
+    "detailMethodFr": "Recoupement avec le communiqué de l’OFNAC relayé par l’APS ; attribution des allégations et respect de la présomption d’innocence.",
+    "source": "وكالة الأنباء السنغالية — بيان المكتب الوطني لمكافحة الفساد",
+    "sourceFr": "APS — Communiqué de l’OFNAC",
+    "sourceUrl": "https://aps.sn/lofnac-ouvre-deux-enquetes-dont-lune-concerne-ousmane-sonko/",
+    "detailSources": [
+      {
+        "label": "وكالة الأنباء السنغالية — بيان المكتب الوطني لمكافحة الفساد",
+        "labelFr": "APS — Communiqué de l’OFNAC",
+        "url": "https://aps.sn/lofnac-ouvre-deux-enquetes-dont-lune-concerne-ousmane-sonko/"
+      },
+      {
+        "label": "وكالة الأخبار — إفادة سونكو بشأن مراسلة المكتب",
+        "labelFr": "Alakhbar — Transmission des éléments par Sonko",
+        "url": "https://www.alakhbar.info/6b2d463e1d94e1000135134a/"
+      }
+    ],
+    "publishedAt": "2026-12-25T12:07:23.531Z",
+    "dateISO": "2026-12-25",
+    "date": "25 ديسمبر 2026",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  {
+    "id": "news-libya-tripoli-airport-reopening-20261225",
+    "section": "maghreb",
+    "cat": "المغرب العربي · ليبيا",
+    "catFr": "Maghreb · Libye",
+    "title": "ليبيا تعيد افتتاح مطار طرابلس الدولي بعد 12 عامًا",
+    "titleFr": "La Libye rouvre l’aéroport international de Tripoli après douze ans",
+    "desc": "افتتاح أول محطة للركاب في المطار المتضرر من مواجهات 2014 وإطلاق مشروع محطة ثانية.",
+    "descFr": "Inauguration du premier terminal de l’aéroport endommagé en 2014 et lancement d’un deuxième terminal.",
+    "full": "افتتح رئيس حكومة الوحدة الوطنية الليبية عبد الحميد الدبيبة، مساء الخميس 24 ديسمبر، محطة الركاب الأولى بمطار طرابلس الدولي، بعد نحو 12 عامًا من إغلاق المطار إثر الأضرار التي لحقت به خلال مواجهات 2014.\n\nوأعلن الدبيبة بدء تشغيل المطار وإطلاق أعمال المحطة الثانية. ووفق وكالة الأنباء الليبية، تبلغ القدرة التشغيلية المعلنة للمحطة الأولى ستة ملايين مسافر سنويًا، على مساحة 60 ألف متر مربع.\n\nويتوقع أن تخفف إعادة تشغيل المطار الضغط عن مطار معيتيقة، الذي تولى جانبًا كبيرًا من حركة النقل الجوي للعاصمة خلال سنوات الإغلاق. غير أن تدشين المحطة لا يعني استئناف جميع الرحلات الدولية فورًا؛ إذ تظل عودتها مرتبطة ببرامج شركات الطيران والترتيبات التشغيلية.",
+    "fullFr": "Le chef du gouvernement libyen d’union nationale, Abdelhamid Dbeibah, a inauguré jeudi 24 décembre au soir le premier terminal de l’aéroport international de Tripoli, près de douze ans après sa fermeture à la suite des affrontements de 2014.\n\nIl a annoncé le début de l’exploitation et le lancement des travaux du deuxième terminal. Selon l’agence de presse libyenne, la capacité annoncée du premier terminal est de six millions de voyageurs par an, sur une superficie de 60 000 m².\n\nLa réouverture devrait réduire la pression sur l’aéroport de Mitiga, qui a assuré une grande partie du trafic de la capitale pendant cette période. L’inauguration ne signifie toutefois pas la reprise immédiate de toutes les liaisons internationales : celles-ci dépendront de la programmation des compagnies et des dispositions opérationnelles.",
+    "image": "https://lana.gov.ly/images/src/372888.jpg",
+    "imageCreditUrl": "https://lana.gov.ly/post.php?id=372888&lang=ar",
+    "credit": "حفل افتتاح المحطة الأولى، 24 ديسمبر 2026 · وكالة الأنباء الليبية",
+    "creditFr": "Inauguration du premier terminal, 24 décembre 2026 · LANA",
+    "detailMethod": "اعتمدنا الإعلان الرسمي وتغطية رويترز، وميزنا بين تدشين المحطة واستئناف الرحلات على نطاق واسع.",
+    "detailMethodFr": "Annonce officielle et Reuters ; distinction entre inauguration et reprise généralisée des vols.",
+    "source": "وكالة الأنباء الليبية — افتتاح المحطة",
+    "sourceFr": "LANA — Inauguration du terminal",
+    "sourceUrl": "https://lana.gov.ly/post.php?id=372888&lang=ar",
+    "detailSources": [
+      {
+        "label": "وكالة الأنباء الليبية — افتتاح المحطة",
+        "labelFr": "LANA — Inauguration du terminal",
+        "url": "https://lana.gov.ly/post.php?id=372888&lang=ar"
+      },
+      {
+        "label": "رويترز — إعادة تشغيل المطار",
+        "labelFr": "Reuters — Réouverture de l’aéroport",
+        "url": "https://www.reuters.com/world/africa/libyan-authorities-reopen-tripoli-international-airport-after-12-years-closure-2026-12-24/"
+      }
+    ],
+    "publishedAt": "2026-12-25T12:07:23.530Z",
+    "dateISO": "2026-12-25",
+    "date": "25 ديسمبر 2026"
+  },
+  {
+    "id": "news-us-china-ai-chip-export-controls-20261225",
+    "section": "technology",
+    "cat": "تقنية · الولايات المتحدة والصين",
+    "catFr": "Technologie · États-Unis et Chine",
+    "title": "ترامب يعتزم تشديد قيود تصدير رقائق الذكاء الاصطناعي إلى الصين",
+    "titleFr": "Trump entend durcir les restrictions sur les exportations de puces d’IA vers la Chine",
+    "desc": "الرئيس الأميركي يقول إنه سيوقع مشروع قانون يشدد ضوابط الرقائق ومعدات تصنيعها، وبكين تحذر من رد مضاد.",
+    "descFr": "Le président américain promet de signer un texte renforçant les contrôles sur les puces et les équipements de fabrication ; Pékin prévient qu’il réagira.",
+    "full": "أعلن الرئيس الأميركي دونالد ترامب الخميس 24 ديسمبر عزمه توقيع مشروع تشريع يشدد القيود على وصول الصين إلى رقائق الذكاء الاصطناعي الأميركية المتقدمة ومعدات إنتاج أشباه الموصلات.\n\nوبحسب رويترز، يستهدف النص الذي أقره الكونغرس تقوية ضوابط التصدير وتوسيع الرقابة على عمليات بيع الرقائق، في ظل التدقيق المتزايد في تعاملات الشركات الأميركية مع الصين. وحذرت السفارة الصينية في واشنطن من اتخاذ إجراءات مقابلة إذا مضت الولايات المتحدة في هذه الخطوة.\n\nويأتي التصعيد في وقت يسعى فيه البلدان إلى احتواء خلافاتهما التجارية، لكنه يعكس استمرار المنافسة على البنية التقنية التي تحتاج إليها نماذج الذكاء الاصطناعي. وقد يؤثر التشريع عند دخوله حيز التنفيذ في شركات تصنيع الرقائق وموردي المعدات خارج الولايات المتحدة أيضًا.\n\nوحتى وقت التحرير، كان المؤكد هو إعلان ترامب نيته التوقيع، لا اكتمال إجراءات دخوله حيز التنفيذ.",
+    "fullFr": "Le président américain Donald Trump a annoncé jeudi 24 décembre son intention de signer un texte renforçant les restrictions sur l’accès chinois aux puces américaines d’intelligence artificielle avancées et aux équipements de fabrication de semi-conducteurs.\n\nSelon Reuters, le texte adopté par le Congrès vise à renforcer les contrôles à l’exportation et la surveillance des ventes de puces, dans un contexte de vigilance accrue envers les activités des entreprises américaines en Chine. L’ambassade chinoise à Washington a averti qu’elle réagirait si les États-Unis poursuivaient cette démarche.\n\nCette annonce intervient alors que les deux pays cherchent à contenir leurs différends commerciaux, tout en restant engagés dans une compétition pour les infrastructures de l’IA. Le texte pourrait également affecter les fabricants et fournisseurs d’équipements établis hors des États-Unis.\n\nÀ l’heure de la rédaction, l’intention de signer était confirmée, mais pas l’entrée en vigueur du dispositif.",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Nvidia_GM200_GeForce_GTX_980_Ti_die_shot.jpg/960px-Nvidia_GM200_GeForce_GTX_980_Ti_die_shot.jpg",
+    "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Nvidia_GM200_GeForce_GTX_980_Ti_die_shot.jpg",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "credit": "صورة توضيحية لمعالج رسوميات Nvidia من 2018، لا تمثل الرقائق المشمولة تحديدًا · Fritzchens Fritz / CC0",
+    "creditFr": "Illustration d’un processeur graphique Nvidia de 2018, pas nécessairement visé par le texte · Fritzchens Fritz / CC0",
+    "detailMethod": "اعتمدنا تغطية رويترز والأناضول؛ صيغ الخبر بوصفه إعلان نية توقيع لا إعلان نفاذ قانون.",
+    "detailMethodFr": "Reuters et Anadolu ; l’intention de signer ne constitue pas l’entrée en vigueur du texte.",
+    "source": "رويترز — إعلان ترامب ورد بكين",
+    "sourceFr": "Reuters — Annonce de Trump et réaction de Pékin",
+    "sourceUrl": "https://www.reuters.com/world/trump-sign-chip-export-controls-into-law-soon-nbc-news-reports-2026-12-24/",
+    "detailSources": [
+      {
+        "label": "رويترز — إعلان ترامب ورد بكين",
+        "labelFr": "Reuters — Annonce de Trump et réaction de Pékin",
+        "url": "https://www.reuters.com/world/trump-sign-chip-export-controls-into-law-soon-nbc-news-reports-2026-12-24/"
+      },
+      {
+        "label": "الأناضول — تغطية التصريحات الأميركية",
+        "labelFr": "Anadolu — Déclarations américaines",
+        "url": "https://aa.com.tr/en/world/morning-briefing-dec-25-2026/4170572"
+      }
+    ],
+    "publishedAt": "2026-12-25T12:07:23.529Z",
+    "dateISO": "2026-12-25",
+    "date": "25 ديسمبر 2026"
+  },
+  {
+    "id": "news-sudan-ethiopia-border-clashes-20261225",
+    "section": "africa",
+    "cat": "إفريقيا · السودان",
+    "catFr": "Afrique · Soudan",
+    "title": "الجيش السوداني يعلن مواجهات مع الدعم السريع قرب الحدود الإثيوبية",
+    "titleFr": "L’armée soudanaise annonce des affrontements avec les FSR près de la frontière éthiopienne",
+    "desc": "الجيش يقول إن مقاتلين عبروا من إثيوبيا، وسط توتر متزايد بين الخرطوم وأديس أبابا.",
+    "descFr": "L’armée affirme que des combattants sont entrés depuis l’Éthiopie, sur fond de tensions entre Khartoum et Addis-Abeba.",
+    "full": "أعلن الجيش السوداني الجمعة 25 ديسمبر أن قواته تخوض مواجهات مع عناصر من قوات الدعم السريع قال إنها عبرت الحدود من إثيوبيا إلى ولاية القضارف شرقي السودان.\n\nونقلت رويترز عن أحد سكان الجانب الإثيوبي من الحدود قوله إنه سمع إطلاق نار كثيفًا. ولم تحصل الوكالة فورًا على تعليق من قوات الدعم السريع أو الحكومة الإثيوبية على ادعاء الجيش بشأن العبور.\n\nوكانت رئاسة الوزراء الإثيوبية قد أعلنت الخميس أنها طلبت من عناصر الدعم السريع الابتعاد عن المنطقة الحدودية، مؤكدة أن أراضيها لن تستخدم لشن هجمات على السودان. ودعت الخارجية السودانية إلى تحرك إقليمي بشأن التطورات.\n\nوتثير الاتهامات المتبادلة مخاوف من اتساع نطاق الحرب الدائرة منذ أبريل 2023، لكن ادعاء عبور المقاتلين من إثيوبيا لم يُتح التحقق منه بصورة مستقلة حتى وقت التحرير.",
+    "fullFr": "L’armée soudanaise a annoncé vendredi 25 décembre des affrontements avec des éléments des Forces de soutien rapide (FSR), qui seraient entrés depuis l’Éthiopie dans l’État de Gedaref, dans l’est du Soudan.\n\nReuters cite un habitant du côté éthiopien de la frontière qui a dit avoir entendu des tirs nourris. L’agence n’avait pas obtenu de réaction immédiate des FSR ni du gouvernement éthiopien au sujet de l’affirmation sur le franchissement de la frontière.\n\nLa veille, le cabinet du Premier ministre éthiopien avait indiqué avoir demandé aux FSR de s’éloigner de la zone frontalière, affirmant que son territoire ne servirait pas à lancer des attaques contre le Soudan. La diplomatie soudanaise a appelé à une réaction régionale.\n\nCes accusations font craindre un élargissement de la guerre qui dure depuis avril 2023. Le franchissement allégué de la frontière n’a toutefois pas été vérifié de manière indépendante au moment de la rédaction.",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/20190815_08553_Gedarif.jpg/500px-20190815_08553_Gedarif.jpg",
+    "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:20190815_08553_Gedarif.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "credit": "مدينة القضارف، صورة أرشيفية من 2019 لا توثق المواجهات · Mussapedia / CC BY-SA 4.0",
+    "creditFr": "Ville de Gedaref, archive 2019 sans lien direct avec les affrontements · Mussapedia / CC BY-SA 4.0",
+    "detailMethod": "نُسبت رواية العبور إلى الجيش السوداني، وأدرجنا موقف أديس أبابا السابق وحدود التحقق المستقل.",
+    "detailMethodFr": "Franchissement allégué attribué à l’armée ; position antérieure d’Addis-Abeba et limites de la vérification indépendante précisées.",
+    "source": "رويترز — بيان الجيش والتطورات الحدودية",
+    "sourceFr": "Reuters — Déclaration de l’armée et situation frontalière",
+    "sourceUrl": "https://www.reuters.com/world/africa/sudans-military-says-rsf-crossed-border-ethiopia-fighting-continues-2026-12-25/",
+    "detailSources": [
+      {
+        "label": "رويترز — بيان الجيش والتطورات الحدودية",
+        "labelFr": "Reuters — Déclaration de l’armée et situation frontalière",
+        "url": "https://www.reuters.com/world/africa/sudans-military-says-rsf-crossed-border-ethiopia-fighting-continues-2026-12-25/"
+      },
+      {
+        "label": "سودان تريبيون — بيان إثيوبيا",
+        "labelFr": "Sudan Tribune — Déclaration de l’Éthiopie",
+        "url": "https://sudantribune.com/article/322700"
+      },
+      {
+        "label": "الأناضول — تصريحات الجيش",
+        "labelFr": "Anadolu — Déclarations de l’armée",
+        "url": "https://www.aa.com.tr/en/africa/sudanese-army-reports-clashes-with-rsf-fighters-allegedly-crossing-border-from-ethiopia/4170545"
+      }
+    ],
+    "publishedAt": "2026-12-25T12:07:23.528Z",
+    "dateISO": "2026-12-25",
+    "date": "25 ديسمبر 2026"
   }
 ];

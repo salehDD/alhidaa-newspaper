@@ -1,0 +1,37 @@
+{
+  "id": "news-senegal-sonko-ofnac-20261225",
+  "section": "africa",
+  "cat": "إفريقيا · السنغال",
+  "catFr": "Afrique · Sénégal",
+  "title": "تحقيق في السنغال بعد حديث سونكو عن عرض مالي لتمرير قانون",
+  "titleFr": "Le Sénégal enquête après les révélations de Sonko sur une offre d’argent liée à une loi",
+  "desc": "رئيس البرلمان قال إن عرضًا بقيمة 200 مليون فرنك إفريقي شهريًا قُدم له عندما كان وزيرًا أول.",
+  "descFr": "Le président de l’Assemblée affirme s’être vu proposer 200 millions de francs CFA par mois lorsqu’il était Premier ministre.",
+  "full": "أعلن المكتب الوطني لمكافحة الفساد في السنغال فتح تحقيق بشأن تصريحات رئيس الجمعية الوطنية عثمان سونكو عن عرض مالي قال إنه تلقاه عندما كان وزيرًا أول، مقابل تمرير قانون لم يحدد طبيعته علنًا.\n\nوقال سونكو خلال مؤتمر صحفي في داكار الثلاثاء 22 ديسمبر إن شخصًا عرض عليه دفع 200 مليون فرنك إفريقي شهريًا. وأعلن المكتب في اليوم التالي مباشرته التحقيق من تلقاء نفسه، فيما أفاد سونكو الخميس بأنه أحال إلى الهيئة تفاصيل الواقعة وهوية الشخص المعني.\n\nوشدد المكتب على ضرورة احترام قرينة البراءة وسرية التحقيقات. ولم تُعلن نتائج تثبت صحة العرض أو مسؤولية أي شخص حتى وقت التحرير، ولذلك تبقى الوقائع التي رواها سونكو موضوعًا للتحقيق لا حكمًا قضائيًا.",
+  "fullFr": "L’Office national de lutte contre la corruption du Sénégal a annoncé une enquête à la suite de déclarations du président de l’Assemblée nationale, Ousmane Sonko, concernant une offre financière qu’il dit avoir reçue lorsqu’il était Premier ministre, en échange de l’adoption d’une loi non identifiée publiquement.\n\nLors d’une conférence de presse à Dakar le mardi 22 décembre, Sonko a affirmé qu’une personne lui proposait 200 millions de francs CFA par mois. L’Office s’est autosaisi le lendemain. Jeudi, Sonko a indiqué avoir transmis les détails et l’identité de la personne concernée.\n\nL’Office a rappelé le respect de la présomption d’innocence et du secret des enquêtes. Aucun résultat établissant la réalité de l’offre ou la responsabilité d’une personne n’avait été annoncé au moment de la rédaction.",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/F%C3%AAtes_de_l%E2%80%99ind%C3%A9pendance_Premi%C3%A8re_ministre.jpg/960px-F%C3%AAtes_de_l%E2%80%99ind%C3%A9pendance_Premi%C3%A8re_ministre.jpg",
+  "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:F%C3%AAtes_de_l%E2%80%99ind%C3%A9pendance_Premi%C3%A8re_ministre.jpg",
+  "credit": "عثمان سونكو في احتفالات استقلال السنغال، 4 أبريل 2026 (أرشيف) · Bossphotographe / CC BY-SA 4.0",
+  "creditFr": "Ousmane Sonko aux célébrations de l’indépendance, 4 avril 2026 (archive) · Bossphotographe / CC BY-SA 4.0",
+  "detailMethod": "قورنت التغطية مع بيان المكتب المنقول عبر الوكالة السنغالية؛ نُسبت الادعاءات إلى صاحبها وحُفظت قرينة البراءة.",
+  "detailMethodFr": "Recoupement avec le communiqué de l’OFNAC relayé par l’APS ; attribution des allégations et respect de la présomption d’innocence.",
+  "source": "وكالة الأنباء السنغالية — بيان المكتب الوطني لمكافحة الفساد",
+  "sourceFr": "APS — Communiqué de l’OFNAC",
+  "sourceUrl": "https://aps.sn/lofnac-ouvre-deux-enquetes-dont-lune-concerne-ousmane-sonko/",
+  "detailSources": [
+    {
+      "label": "وكالة الأنباء السنغالية — بيان المكتب الوطني لمكافحة الفساد",
+      "labelFr": "APS — Communiqué de l’OFNAC",
+      "url": "https://aps.sn/lofnac-ouvre-deux-enquetes-dont-lune-concerne-ousmane-sonko/"
+    },
+    {
+      "label": "وكالة الأخبار — إفادة سونكو بشأن مراسلة المكتب",
+      "labelFr": "Alakhbar — Transmission des éléments par Sonko",
+      "url": "https://www.alakhbar.info/6b2d463e1d94e1000135134a/"
+    }
+  ],
+  "publishedAt": "2026-12-25T12:07:23.531Z",
+  "dateISO": "2026-12-25",
+  "date": "25 ديسمبر 2026",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+}

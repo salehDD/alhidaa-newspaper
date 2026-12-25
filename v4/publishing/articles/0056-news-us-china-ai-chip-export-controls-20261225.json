@@ -1,0 +1,37 @@
+{
+  "id": "news-us-china-ai-chip-export-controls-20261225",
+  "section": "technology",
+  "cat": "تقنية · الولايات المتحدة والصين",
+  "catFr": "Technologie · États-Unis et Chine",
+  "title": "ترامب يعتزم تشديد قيود تصدير رقائق الذكاء الاصطناعي إلى الصين",
+  "titleFr": "Trump entend durcir les restrictions sur les exportations de puces d’IA vers la Chine",
+  "desc": "الرئيس الأميركي يقول إنه سيوقع مشروع قانون يشدد ضوابط الرقائق ومعدات تصنيعها، وبكين تحذر من رد مضاد.",
+  "descFr": "Le président américain promet de signer un texte renforçant les contrôles sur les puces et les équipements de fabrication ; Pékin prévient qu’il réagira.",
+  "full": "أعلن الرئيس الأميركي دونالد ترامب الخميس 24 ديسمبر عزمه توقيع مشروع تشريع يشدد القيود على وصول الصين إلى رقائق الذكاء الاصطناعي الأميركية المتقدمة ومعدات إنتاج أشباه الموصلات.\n\nوبحسب رويترز، يستهدف النص الذي أقره الكونغرس تقوية ضوابط التصدير وتوسيع الرقابة على عمليات بيع الرقائق، في ظل التدقيق المتزايد في تعاملات الشركات الأميركية مع الصين. وحذرت السفارة الصينية في واشنطن من اتخاذ إجراءات مقابلة إذا مضت الولايات المتحدة في هذه الخطوة.\n\nويأتي التصعيد في وقت يسعى فيه البلدان إلى احتواء خلافاتهما التجارية، لكنه يعكس استمرار المنافسة على البنية التقنية التي تحتاج إليها نماذج الذكاء الاصطناعي. وقد يؤثر التشريع عند دخوله حيز التنفيذ في شركات تصنيع الرقائق وموردي المعدات خارج الولايات المتحدة أيضًا.\n\nوحتى وقت التحرير، كان المؤكد هو إعلان ترامب نيته التوقيع، لا اكتمال إجراءات دخوله حيز التنفيذ.",
+  "fullFr": "Le président américain Donald Trump a annoncé jeudi 24 décembre son intention de signer un texte renforçant les restrictions sur l’accès chinois aux puces américaines d’intelligence artificielle avancées et aux équipements de fabrication de semi-conducteurs.\n\nSelon Reuters, le texte adopté par le Congrès vise à renforcer les contrôles à l’exportation et la surveillance des ventes de puces, dans un contexte de vigilance accrue envers les activités des entreprises américaines en Chine. L’ambassade chinoise à Washington a averti qu’elle réagirait si les États-Unis poursuivaient cette démarche.\n\nCette annonce intervient alors que les deux pays cherchent à contenir leurs différends commerciaux, tout en restant engagés dans une compétition pour les infrastructures de l’IA. Le texte pourrait également affecter les fabricants et fournisseurs d’équipements établis hors des États-Unis.\n\nÀ l’heure de la rédaction, l’intention de signer était confirmée, mais pas l’entrée en vigueur du dispositif.",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Nvidia_GM200_GeForce_GTX_980_Ti_die_shot.jpg/960px-Nvidia_GM200_GeForce_GTX_980_Ti_die_shot.jpg",
+  "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Nvidia_GM200_GeForce_GTX_980_Ti_die_shot.jpg",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "credit": "صورة توضيحية لمعالج رسوميات Nvidia من 2018، لا تمثل الرقائق المشمولة تحديدًا · Fritzchens Fritz / CC0",
+  "creditFr": "Illustration d’un processeur graphique Nvidia de 2018, pas nécessairement visé par le texte · Fritzchens Fritz / CC0",
+  "detailMethod": "اعتمدنا تغطية رويترز والأناضول؛ صيغ الخبر بوصفه إعلان نية توقيع لا إعلان نفاذ قانون.",
+  "detailMethodFr": "Reuters et Anadolu ; l’intention de signer ne constitue pas l’entrée en vigueur du texte.",
+  "source": "رويترز — إعلان ترامب ورد بكين",
+  "sourceFr": "Reuters — Annonce de Trump et réaction de Pékin",
+  "sourceUrl": "https://www.reuters.com/world/trump-sign-chip-export-controls-into-law-soon-nbc-news-reports-2026-12-24/",
+  "detailSources": [
+    {
+      "label": "رويترز — إعلان ترامب ورد بكين",
+      "labelFr": "Reuters — Annonce de Trump et réaction de Pékin",
+      "url": "https://www.reuters.com/world/trump-sign-chip-export-controls-into-law-soon-nbc-news-reports-2026-12-24/"
+    },
+    {
+      "label": "الأناضول — تغطية التصريحات الأميركية",
+      "labelFr": "Anadolu — Déclarations américaines",
+      "url": "https://aa.com.tr/en/world/morning-briefing-dec-25-2026/4170572"
+    }
+  ],
+  "publishedAt": "2026-12-25T12:07:23.529Z",
+  "dateISO": "2026-12-25",
+  "date": "25 ديسمبر 2026"
+}

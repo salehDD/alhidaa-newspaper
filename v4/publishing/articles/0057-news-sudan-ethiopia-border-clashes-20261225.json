@@ -1,0 +1,42 @@
+{
+  "id": "news-sudan-ethiopia-border-clashes-20261225",
+  "section": "africa",
+  "cat": "إفريقيا · السودان",
+  "catFr": "Afrique · Soudan",
+  "title": "الجيش السوداني يعلن مواجهات مع الدعم السريع قرب الحدود الإثيوبية",
+  "titleFr": "L’armée soudanaise annonce des affrontements avec les FSR près de la frontière éthiopienne",
+  "desc": "الجيش يقول إن مقاتلين عبروا من إثيوبيا، وسط توتر متزايد بين الخرطوم وأديس أبابا.",
+  "descFr": "L’armée affirme que des combattants sont entrés depuis l’Éthiopie, sur fond de tensions entre Khartoum et Addis-Abeba.",
+  "full": "أعلن الجيش السوداني الجمعة 25 ديسمبر أن قواته تخوض مواجهات مع عناصر من قوات الدعم السريع قال إنها عبرت الحدود من إثيوبيا إلى ولاية القضارف شرقي السودان.\n\nونقلت رويترز عن أحد سكان الجانب الإثيوبي من الحدود قوله إنه سمع إطلاق نار كثيفًا. ولم تحصل الوكالة فورًا على تعليق من قوات الدعم السريع أو الحكومة الإثيوبية على ادعاء الجيش بشأن العبور.\n\nوكانت رئاسة الوزراء الإثيوبية قد أعلنت الخميس أنها طلبت من عناصر الدعم السريع الابتعاد عن المنطقة الحدودية، مؤكدة أن أراضيها لن تستخدم لشن هجمات على السودان. ودعت الخارجية السودانية إلى تحرك إقليمي بشأن التطورات.\n\nوتثير الاتهامات المتبادلة مخاوف من اتساع نطاق الحرب الدائرة منذ أبريل 2023، لكن ادعاء عبور المقاتلين من إثيوبيا لم يُتح التحقق منه بصورة مستقلة حتى وقت التحرير.",
+  "fullFr": "L’armée soudanaise a annoncé vendredi 25 décembre des affrontements avec des éléments des Forces de soutien rapide (FSR), qui seraient entrés depuis l’Éthiopie dans l’État de Gedaref, dans l’est du Soudan.\n\nReuters cite un habitant du côté éthiopien de la frontière qui a dit avoir entendu des tirs nourris. L’agence n’avait pas obtenu de réaction immédiate des FSR ni du gouvernement éthiopien au sujet de l’affirmation sur le franchissement de la frontière.\n\nLa veille, le cabinet du Premier ministre éthiopien avait indiqué avoir demandé aux FSR de s’éloigner de la zone frontalière, affirmant que son territoire ne servirait pas à lancer des attaques contre le Soudan. La diplomatie soudanaise a appelé à une réaction régionale.\n\nCes accusations font craindre un élargissement de la guerre qui dure depuis avril 2023. Le franchissement allégué de la frontière n’a toutefois pas été vérifié de manière indépendante au moment de la rédaction.",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/20190815_08553_Gedarif.jpg/500px-20190815_08553_Gedarif.jpg",
+  "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:20190815_08553_Gedarif.jpg",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "credit": "مدينة القضارف، صورة أرشيفية من 2019 لا توثق المواجهات · Mussapedia / CC BY-SA 4.0",
+  "creditFr": "Ville de Gedaref, archive 2019 sans lien direct avec les affrontements · Mussapedia / CC BY-SA 4.0",
+  "detailMethod": "نُسبت رواية العبور إلى الجيش السوداني، وأدرجنا موقف أديس أبابا السابق وحدود التحقق المستقل.",
+  "detailMethodFr": "Franchissement allégué attribué à l’armée ; position antérieure d’Addis-Abeba et limites de la vérification indépendante précisées.",
+  "source": "رويترز — بيان الجيش والتطورات الحدودية",
+  "sourceFr": "Reuters — Déclaration de l’armée et situation frontalière",
+  "sourceUrl": "https://www.reuters.com/world/africa/sudans-military-says-rsf-crossed-border-ethiopia-fighting-continues-2026-12-25/",
+  "detailSources": [
+    {
+      "label": "رويترز — بيان الجيش والتطورات الحدودية",
+      "labelFr": "Reuters — Déclaration de l’armée et situation frontalière",
+      "url": "https://www.reuters.com/world/africa/sudans-military-says-rsf-crossed-border-ethiopia-fighting-continues-2026-12-25/"
+    },
+    {
+      "label": "سودان تريبيون — بيان إثيوبيا",
+      "labelFr": "Sudan Tribune — Déclaration de l’Éthiopie",
+      "url": "https://sudantribune.com/article/322700"
+    },
+    {
+      "label": "الأناضول — تصريحات الجيش",
+      "labelFr": "Anadolu — Déclarations de l’armée",
+      "url": "https://www.aa.com.tr/en/africa/sudanese-army-reports-clashes-with-rsf-fighters-allegedly-crossing-border-from-ethiopia/4170545"
+    }
+  ],
+  "publishedAt": "2026-12-25T12:07:23.528Z",
+  "dateISO": "2026-12-25",
+  "date": "25 ديسمبر 2026"
+}
