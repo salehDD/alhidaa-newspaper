@@ -1,4 +1,4 @@
-const CACHE="alhidaa-v4-glass-26";
+const CACHE="alhidaa-v4-glass-27";
 const scope=new URL(self.registration.scope);
 const assets=["./","./index.html","./article.html","./theme.js?v=20261222-1","./research.html","./manifest.webmanifest","./alhidaa-glass-32.png","./alhidaa-glass-180.png","./alhidaa-glass-192.png","./alhidaa-glass-512.png","./news-2026-12-21.js?v=20261225-evening-4","./news-2026-12-24-afternoon.js?v=20261224-dhar-report","./stories-catalog.js?v=20261224-mounir-route","./bulletin-recordings.js?v=20261222-1","./bulletin-player.js?v=20261222-4","./space.html","./space-nav.js?v=20261221-2","./essay-1956.html","./content-share.css?v=20261222-1","./alhidaa-qr.js?v=20261222-1","./content-share.js?v=20261222-1"];
 
