@@ -3310,5 +3310,138 @@ const alhidaaDec21Cards = [
     "publishedAt": "2026-12-25T12:07:23.528Z",
     "dateISO": "2026-12-25",
     "date": "25 ديسمبر 2026"
+  },
+  {
+    "id": "news-mauritania-two-parties-licence-20261225",
+    "section": "mauritania",
+    "cat": "موريتانيا · سياسة",
+    "catFr": "Mauritanie · Politique",
+    "title": "الداخلية تمنح الترخيص النهائي لحزبين سياسيين جديدين",
+    "titleFr": "La Mauritanie accorde l’agrément définitif à deux nouveaux partis politiques",
+    "desc": "حزبا التغيير الجاد والنهضة من أجل العيش المشترك يستكملان إجراءات الاعتراف القانوني بعد نحو خمسة أشهر من حصولهما على الوصل المؤقت.",
+    "descFr": "Le Changement sérieux et la Renaissance pour le vivre-ensemble obtiennent leur reconnaissance définitive, près de cinq mois après leur récépissé provisoire.",
+    "full": "منحت وزارة الداخلية وترقية اللامركزية والتنمية المحلية، الخميس 24 ديسمبر، الترخيص النهائي لحزبي «التغيير الجاد» و«النهضة من أجل العيش المشترك»، بعد استكمال الإجراءات اللازمة لممارسة نشاطهما السياسي بصورة قانونية.\n\nوتتولى بنت وهب بنت رمظان رئاسة حزب التغيير الجاد، الذي يضم في مجلسه التنفيذي النائب محمد الأمين ولد سيدي مولود، فيما يرأس الحزب الثاني با ممادو مصطفى، أحد المنتمين سابقًا إلى التحالف الداعم للمرشح الرئاسي الراحل كان حاميدو بابا.\n\nوكان الحزبان قد تسلّما الوصل المؤقت في 29 يوليو الماضي. ويأتي الاعتراف النهائي في إطار القانون المعدّل لنظام الأحزاب السياسية، الصادر في فبراير 2025، والذي أعاد تنظيم شروط تأسيس الأحزاب وترخيصها.\n\nويمثّل الترخيص انتقال الحزبين من مرحلة استكمال الإجراءات الإدارية إلى ممارسة العمل السياسي، فيما ستتضح خلال المرحلة المقبلة طبيعة حضورهما في المشهد السياسي وخياراتهما التنظيمية.",
+    "fullFr": "Le ministère de l’Intérieur, de la Décentralisation et du Développement local a accordé jeudi 24 décembre l’agrément définitif au Changement sérieux et à la Renaissance pour le vivre-ensemble, après l’accomplissement des formalités nécessaires à l’exercice légal de leurs activités politiques.\n\nLe premier parti est présidé par Bent Weheb Mint Ramdane et compte notamment le député Mohamed Lemine Ould Sidi Mouloud au sein de son conseil exécutif. Le second est dirigé par Ba Mamadou Moustapha, ancien membre de la coalition qui avait soutenu le défunt candidat à la présidentielle Kane Hamidou Baba.\n\nLes deux formations avaient reçu leur récépissé provisoire le 29 juillet. Leur reconnaissance intervient dans le cadre de la loi de février 2025 modifiant le régime des partis politiques et les conditions de leur constitution.\n\nCet agrément leur permet de passer de la phase administrative à l’activité politique. Leur place dans le paysage politique et leurs choix d’organisation se préciseront au cours des prochains mois.",
+    "image": "https://b3002856.assetcdn.net/2.0/3002856/wp-content/uploads/2026/12/images-11.jpg?lossy=2&strip=1&webp=1",
+    "imageCreditUrl": "https://saharamedias.net/272037/",
+    "credit": "مقر وزارة الداخلية الموريتانية (أرشيف) · الصورة المنشورة مع خبر صحراء ميديا",
+    "creditFr": "Siège du ministère mauritanien de l’Intérieur (archives) · Photo publiée par Sahara Médias",
+    "detailMethod": "قورنت التغطيتان المنشورتان في 24 و25 ديسمبر، مع تقاطع تفاصيل الترخيص وتاريخ الوصل المؤقت وأسماء قيادات الحزبين. نُقل إعلان رئيسة الحزب عبر التغطية الصحفية، لا من معاينة مباشرة لصفحتها.",
+    "detailMethodFr": "Recoupement des informations publiées les 24 et 25 décembre : agrément, récépissé provisoire et dirigeants. L’annonce de la présidente a été relayée par la presse, sans consultation directe de sa page.",
+    "source": "صحراء ميديا — الترخيص للحزبين",
+    "sourceFr": "Sahara Médias — agrément des deux partis",
+    "sourceUrl": "https://saharamedias.net/272037/",
+    "detailSources": [
+      {
+        "label": "تكنت — تفاصيل الوصل النهائي والإطار القانوني",
+        "labelFr": "Tig — récépissé définitif et cadre légal",
+        "url": "https://tig.mr/contents/article/65467"
+      },
+      {
+        "label": "مدار — تغطية 25 ديسمبر",
+        "labelFr": "Madar — couverture du 25 décembre",
+        "url": "https://madar.mr/mauritanie/mauritania-interior-ministry-final-licence-two-new-parties-serious-change-renaissance-living-together-20261225"
+      }
+    ],
+    "publishedAt": "2026-12-25T20:05:11.418Z",
+    "dateISO": "2026-12-25",
+    "date": "25 ديسمبر 2026"
+  },
+  {
+    "id": "news-mauritania-algeria-military-communications-20261225",
+    "section": "mauritania",
+    "cat": "موريتانيا · دفاع وأمن",
+    "catFr": "Mauritanie · Défense et sécurité",
+    "title": "نواكشوط والجزائر تعززان التنسيق العسكري لتأمين حدودهما المشتركة",
+    "titleFr": "Nouakchott et Alger renforcent leur coordination militaire aux frontières",
+    "desc": "اختتم وفد عسكري جزائري زيارة عمل لموريتانيا، تركزت على تطوير الاتصالات العسكرية وتبادل الخبرات بين جيشي البلدين.",
+    "descFr": "Une délégation militaire algérienne a achevé une visite de travail en Mauritanie consacrée aux communications militaires et aux échanges d’expertise.",
+    "full": "اختتم وفد عسكري جزائري، الأربعاء 23 ديسمبر، زيارة عمل إلى موريتانيا استمرت خمسة أيام، ضمن مساعٍ لتطوير التعاون العسكري بين البلدين وتعزيز التنسيق على الحدود المشتركة.\n\nوشارك الوفد، برئاسة العميد بن حديد فريد، في الدورة السابعة والعشرين لخبراء الاتصالات، التي نظمت في إطار اللجنة العسكرية المشتركة، بحضور ممثلين عن مديرية الاتصالات والنظم المعلوماتية في الجيش الموريتاني.\n\nووفق بيان قيادة الأركان العامة للجيوش، تركز العمل على تبادل الخبرات الفنية والتقنية في مجال الاتصالات العسكرية وتطوير التنسيق لمواجهة الإرهاب والجريمة العابرة للحدود. وشملت الزيارة أيضًا الاطلاع على برامج التكوين في مجمع بوليتكنيك.\n\nوتعكس اللقاءات المتعاقبة بين المؤسستين العسكريتين استمرار الاهتمام بتأمين الشريط الحدودي وتطوير التعاون الثنائي. ولم يعلن البيان عن إبرام اتفاق جديد أو تغيير في طبيعة الانتشار العسكري على الحدود.",
+    "fullFr": "Une délégation militaire algérienne a achevé mercredi 23 décembre une visite de travail de cinq jours en Mauritanie, destinée à développer la coopération militaire et la coordination entre les deux pays sur leur frontière commune.\n\nConduite par le général Ben Hadid Farid, la délégation a participé à la 27e session des experts en communications, organisée dans le cadre de la commission militaire mixte, avec des représentants de la direction mauritanienne des communications et des systèmes d’information.\n\nSelon le communiqué de l’état-major général des armées, les travaux ont porté sur les échanges d’expertise technique en communications militaires et l’amélioration de la coordination contre le terrorisme et la criminalité transfrontalière. La visite a également inclus une présentation des formations du complexe Polytechnique.\n\nCes rencontres successives témoignent de l’attention accordée à la sécurisation de la frontière et au développement de la coopération bilatérale. Le communiqué n’annonce ni nouvel accord ni modification du dispositif militaire frontalier.",
+    "image": "https://tig.mr/r7b/r62450.jpg/xl",
+    "imageCreditUrl": "https://tig.mr/contents/article/65494",
+    "credit": "صورة جماعية للوفدين العسكريين المنشورة مع تغطية اللقاء · تكنت",
+    "creditFr": "Photo de groupe des délégations militaires publiée avec la couverture de la rencontre · Tig",
+    "detailMethod": "اعتمدنا بيان الجيش الوطني عن الزيارة المنتهية في 23 ديسمبر، وقارنّاه بالتغطيات المنشورة يومي 24 و25 ديسمبر. لم يُستنتج من اللقاء توقيع اتفاق أو ترتيبات ميدانية جديدة.",
+    "detailMethodFr": "Le communiqué de l’armée nationale sur la visite achevée le 23 décembre a été recoupé avec les couvertures des 24 et 25 décembre. Aucun nouvel accord ni arrangement opérationnel n’a été déduit.",
+    "source": "الجيش الوطني الموريتاني — بيان الزيارة",
+    "sourceFr": "Armée nationale mauritanienne — communiqué de visite",
+    "sourceUrl": "https://www.armee.mr/node/4266",
+    "detailSources": [
+      {
+        "label": "الأخبار — اختتام زيارة الوفد",
+        "labelFr": "Alakhbar — fin de la visite",
+        "url": "https://www.alakhbar.info/6b2cfe891d94e100013512a9/"
+      },
+      {
+        "label": "تكنت — التنسيق العسكري",
+        "labelFr": "Tig — coordination militaire",
+        "url": "https://tig.mr/contents/article/65494"
+      }
+    ],
+    "publishedAt": "2026-12-25T20:05:11.417Z",
+    "dateISO": "2026-12-25",
+    "date": "25 ديسمبر 2026"
+  },
+  {
+    "id": "news-mauritania-eu-budget-support-20261225",
+    "section": "economy",
+    "cat": "اقتصاد · موريتانيا",
+    "catFr": "Économie · Mauritanie",
+    "title": "الاتحاد الأوروبي يقرّ صرف 35 مليون يورو لدعم ميزانية موريتانيا",
+    "titleFr": "L’Union européenne approuve 35 millions d’euros d’appui budgétaire à la Mauritanie",
+    "desc": "المبلغ يعادل نحو 1.55 مليار أوقية جديدة، بعد تقييم تنفيذ التزامات متفق عليها في سبعة مؤشرات قطاعية.",
+    "descFr": "Le montant représente environ 1,55 milliard de nouvelles ouguiyas, après évaluation des engagements portant sur sept indicateurs sectoriels.",
+    "full": "وافق الاتحاد الأوروبي، الأربعاء 23 ديسمبر، على صرف 35 مليون يورو لدعم الميزانية الموريتانية، أي ما يعادل نحو مليار و550 مليون أوقية جديدة، ضمن برنامج الشراكة الموسعة الذي بدأ عام 2024.\n\nوجاء القرار عقب تقييم تقدم موريتانيا في تنفيذ إصلاحات شملت النمو الاقتصادي، وتطوير منظومة الهيدروجين الأخضر، وإدارة الهجرة وحماية اللاجئين، وتعزيز الصندوق الوطني للتضامن الصحي.\n\nوأفادت بعثة الاتحاد الأوروبي في نواكشوط بأن استيفاء الأهداف المحددة لسبعة مؤشرات قطاعية أتاح الموافقة على كامل المبلغ المبرمج لسنة 2026. واعتبر وزير الشؤون الاقتصادية والتنمية أن القرار يعكس ثقة الشركاء الأوروبيين في الإصلاحات الجارية ونتائجها.\n\nويختلف هذا التمويل عن تمويل مشروع بعينه، إذ يوجه إلى دعم الميزانية العامة وفق التزامات البرنامج. وتبقى متابعة أثر هذه الموارد على الخدمات والإصلاحات إحدى المسائل التي ستحدد نتائج الشراكة خلال الأعوام المقبلة.",
+    "fullFr": "L’Union européenne a approuvé mercredi 23 décembre le décaissement de 35 millions d’euros d’appui budgétaire à la Mauritanie, soit environ 1,55 milliard de nouvelles ouguiyas, dans le cadre du partenariat renforcé lancé en 2024.\n\nCette décision intervient après une évaluation des progrès accomplis en matière de croissance économique, de développement de l’hydrogène vert, de gestion des migrations, de protection des réfugiés et de consolidation de la Caisse nationale de solidarité en santé.\n\nLa délégation de l’Union européenne à Nouakchott a précisé que les engagements relatifs à sept indicateurs sectoriels avaient été remplis, permettant l’approbation de l’intégralité du montant programmé pour 2026. Le ministre des Affaires économiques et du Développement y a vu un signe de confiance des partenaires européens dans les réformes entreprises et leurs résultats.\n\nContrairement au financement d’un projet précis, cette enveloppe est destinée au soutien du budget général, conformément aux engagements du programme. L’impact de ces ressources sur les services et les réformes constituera un enjeu de suivi au cours des prochaines années.",
+    "image": "https://www.eeas.europa.eu/sites/default/files/styles/hero_inside_content2/public/2026/image_medium_resolution/EU%E2%80%93Mauritania%20Partnership%20in%20Action.png?itok=XMB7dJa8",
+    "imageCreditUrl": "https://www.eeas.europa.eu/delegations/mauritania/union-europeenne-mauritanie-communique-de-presse-programme-pour-un-partenariat-global-renforce-avec_en",
+    "credit": "تصميم توضيحي رسمي للشراكة بين موريتانيا والاتحاد الأوروبي · بعثة الاتحاد الأوروبي بموريتانيا",
+    "creditFr": "Illustration officielle du partenariat UE–Mauritanie · Délégation de l’Union européenne en Mauritanie",
+    "detailMethod": "استندت المادة إلى البيان المؤرخ 23 ديسمبر لبعثة الاتحاد الأوروبي. حُفظ الفرق بين الموافقة على الصرف والتحويل البنكي الموثق، ولم يُنسب التمويل إلى مشروع مستقل.",
+    "detailMethodFr": "Le communiqué de la délégation de l’UE du 23 décembre sert de référence. La distinction entre approbation du décaissement et transfert bancaire confirmé est conservée.",
+    "source": "بعثة الاتحاد الأوروبي — البيان الرسمي",
+    "sourceFr": "Délégation de l’Union européenne — communiqué officiel",
+    "sourceUrl": "https://www.eeas.europa.eu/delegations/mauritania/union-europeenne-mauritanie-communique-de-presse-programme-pour-un-partenariat-global-renforce-avec_en",
+    "detailSources": [
+      {
+        "label": "تكنت — تفاصيل الدعم وأهداف البرنامج",
+        "labelFr": "Tig — détails de l’appui et objectifs",
+        "url": "https://tig.mr/contents/article/65405"
+      },
+      {
+        "label": "طواري — متابعة الإعلان",
+        "labelFr": "Tawari — suivi de l’annonce",
+        "url": "https://www.tawari.info/article/21477"
+      }
+    ],
+    "publishedAt": "2026-12-25T20:05:11.416Z",
+    "dateISO": "2026-12-25",
+    "date": "25 ديسمبر 2026"
+  },
+  {
+    "id": "news-mauritania-gold-miners-demands-20261225",
+    "section": "mauritania",
+    "cat": "موريتانيا · اقتصاد ومجتمع",
+    "catFr": "Mauritanie · Économie et société",
+    "title": "بعد رحلة من ازويرات.. منقب يعلن وصول مطالب المنقبين إلى الرئاسة",
+    "titleFr": "Après un trajet depuis Zouerate, un orpailleur annonce que leurs revendications sont parvenues à la présidence",
+    "desc": "المنقب عرفات ولد الصفرة يقول إنه سلّم 14 مطلبًا لوزير المعادن والصناعة تتعلق بمواقع التنقيب وحقوق العاملين فيها.",
+    "descFr": "L’orpailleur Arafat Ould Sefra affirme avoir remis quatorze revendications au ministre des Mines et de l’Industrie, portant sur les sites et les droits des travailleurs.",
+    "full": "قال المنقب عرفات ولد الصفرة، الخميس 24 ديسمبر، إن مطالب العاملين في التنقيب التقليدي عن الذهب وصلت إلى الرئاسة الموريتانية، بعدما سلّمها إلى وزير المعادن والصناعة، الدي ولد الزين، خلال لقاء في نواكشوط.\n\nوكان ولد الصفرة قد قطع مسافة طويلة من مدينة ازويرات إلى العاصمة في مسعى لإيصال مطالب المنقبين، وقال إن الوزير التقاه بصفته مبعوثًا من الرئيس محمد ولد الشيخ الغزواني، دون أن يلتقي الرئيس شخصيًا.\n\nوأوضح المنقب أن الوثيقة تضم 14 مطلبًا، من بينها السماح بالعودة إلى مواقع النشاط في منطقة البير، ومراجعة الرخص الصناعية التي تتداخل مع مواقع التنقيب التقليدي، وتسوية النزاعات بشأن حقوق استغلالها.\n\nكما يدعو مقدمو المطالب إلى تنظيم الانتقال نحو أشكال أكثر تطورًا من التعدين، مع ضمان استمرار نشاط المنقبين وفق ضوابط واضحة. ويكشف الملف عن تحدي التوفيق بين الاستثمار الصناعي وسبل عيش العاملين في القطاع التقليدي.\n\nولم يتسنّ التحقق بصورة مستقلة من وصول الوثيقة إلى مكتب الرئيس، كما لم يتضمن التصريح إعلان قرار حكومي بشأن المطالب. ويظل ما ستسفر عنه متابعة الملف رهينًا بالموقف الرسمي من هذه المطالب.",
+    "fullFr": "L’orpailleur Arafat Ould Sefra a affirmé jeudi 24 décembre que les revendications des travailleurs de l’orpaillage étaient parvenues à la présidence mauritanienne après leur remise au ministre des Mines et de l’Industrie, Adi Ould Zein, lors d’une rencontre à Nouakchott.\n\nOuld Sefra avait parcouru une longue distance depuis Zouerate pour transmettre ces doléances. Il a déclaré que le ministre l’avait reçu en qualité d’émissaire du président Mohamed Ould Cheikh El Ghazouani, sans rencontrer personnellement le chef de l’État.\n\nSelon lui, le document contient quatorze revendications, dont le retour sur les sites d’activité dans la zone d’El Bir, la révision des permis industriels chevauchant des sites artisanaux et le règlement des différends concernant les droits d’exploitation.\n\nLes auteurs demandent également un cadre permettant une évolution progressive vers des formes d’exploitation plus développées, tout en préservant l’activité des orpailleurs. Le dossier met en lumière la difficulté de concilier investissement industriel et moyens de subsistance des travailleurs du secteur artisanal.\n\nLa remise du document au bureau présidentiel n’a pas pu être vérifiée indépendamment. La déclaration ne fait état d’aucune décision gouvernementale sur les revendications. Les suites dépendront de la réponse officielle.",
+    "image": "https://b3002856.assetcdn.net/2.0/3002856/wp-content/uploads/2026/12/e53d8bd6-910e-46b5-b6f2-a6f11d4e6eca-1024x555.jpg?lossy=2&strip=1&webp=1",
+    "imageCreditUrl": "https://saharamedias.net/272029/",
+    "credit": "عرفات ولد الصفرة خلال حديثه إلى صحراء 24 · صحراء ميديا / صحراء 24",
+    "creditFr": "Arafat Ould Sefra lors de son entretien avec Sahara 24 · Sahara Médias / Sahara 24",
+    "detailMethod": "نُسب وصول المطالب ومضمون اللقاء إلى تصريح المنقب، مع بيان حدود التحقق المستقل وعدم إعلان استجابة حكومية. تجنبنا رقم المسافة لاختلافه بين عنوان التغطية ونصها.",
+    "detailMethodFr": "La transmission des revendications et le contenu de la rencontre sont attribués à l’orpailleur. Les limites de la vérification indépendante et l’absence de réponse officielle sont précisées. La distance n’est pas chiffrée en raison d’une divergence dans la couverture.",
+    "source": "صحراء ميديا — تصريح عرفات ولد الصفرة لصحراء 24",
+    "sourceFr": "Sahara Médias — entretien d’Arafat Ould Sefra avec Sahara 24",
+    "sourceUrl": "https://saharamedias.net/272029/",
+    "detailSources": [],
+    "publishedAt": "2026-12-25T20:05:11.415Z",
+    "dateISO": "2026-12-25",
+    "date": "25 ديسمبر 2026"
   }
 ];
