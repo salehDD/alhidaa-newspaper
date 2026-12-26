@@ -3649,5 +3649,239 @@ const alhidaaDec21Cards = [
     "date": "26 ديسمبر 2026",
     "weeklyPickFrom": "2026-12-26T11:06:13Z",
     "weeklyPickUntil": "2027-01-02T11:06:13.000Z"
+  },
+  {
+    "id": "news-mauritania-octopus-price-crisis-20261226",
+    "section": "mauritania",
+    "cat": "موريتانيا · اقتصاد",
+    "catFr": "Mauritanie · Économie",
+    "title": "انهيار أسعار الأخطبوط يربك الصيد التقليدي في نواذيبو",
+    "titleFr": "La chute du prix du poulpe fragilise la pêche artisanale à Nouadhibou",
+    "desc": "عاملون في القطاع يشكون تراجع سعر الكيلوغرام بنحو 45% مقارنة بالموسم السابق، وسط تقلبات الأسواق الخارجية.",
+    "descFr": "Des professionnels signalent une baisse d’environ 45 % du prix au kilo par rapport à la saison précédente, sur fond de fluctuations des marchés extérieurs.",
+    "full": "يواجه قطاع الصيد التقليدي في نواذيبو ضغوطًا متزايدة مع تراجع أسعار الأخطبوط، أحد أبرز منتجات الصيد الموريتاني الموجهة للتصدير، فيما يحاول أصحاب القوارب والمصانع التوصل إلى ترتيبات تخفف آثار الأزمة.\n\nوقال المستثمر في القطاع الشيخ الحضرامي ولد الحاج، في حديث نشرته وكالة الأخبار المستقلة في 26 ديسمبر، إن سعر الكيلوغرام انخفض من 4900 في الموسم الماضي إلى 2700 حاليًا، أي بنحو 45% وفق الأرقام التي أوردها. وتعكس هذه المقارنة تقدير أحد الفاعلين في القطاع، وليست مؤشرًا رسميًا للأسعار؛ كما لم يحدد المصدر ما إذا كانت الأرقام بالأوقية القديمة أم الجديدة.\n\nوعزا مسؤول في أحد المصانع التراجع إلى المنافسة السعرية في الأسواق الأوروبية وتقلبات الطلب الخارجي. وعقد مهنيون اجتماعًا الخميس انتهى، بحسب التغطية، إلى التفاهم على استقبال المصانع للمصطادات، من دون إعلان اتفاق بشأن الأسعار.\n\nويهدد استمرار الفجوة بين تكاليف الرحلات وعائدات البيع قدرة الصيادين على مواصلة نشاطهم، فيما تظل استعادة السوق توازنها مرتبطة بحركة الطلب والتصدير والتفاهمات بين حلقات الإنتاج.",
+    "fullFr": "La pêche artisanale à Nouadhibou subit une pression croissante avec le recul du prix du poulpe, l’un des produits mauritaniens de la mer destinés à l’exportation. Les propriétaires d’embarcations et les usines cherchent des arrangements pour limiter les conséquences de cette situation.\n\nDans un entretien publié le 26 décembre par l’agence Al Akhbar, l’investisseur Cheikh El Hadrami Ould El Hadj indique que le prix au kilogramme serait passé de 4 900 la saison précédente à 2 700 actuellement, soit une baisse d’environ 45 % selon ses chiffres. Cette comparaison reflète le témoignage d’un professionnel et non un indice officiel des prix ; la source ne précise pas s’il s’agit d’anciennes ou de nouvelles ouguiyas.\n\nUn responsable d’usine attribue le recul à la concurrence sur les marchés européens et aux fluctuations de la demande extérieure. Une réunion de professionnels jeudi a débouché, selon la couverture, sur un accord pour réceptionner les captures, sans annonce d’un accord sur les prix.\n\nSi l’écart entre les coûts des sorties en mer et le produit des ventes persiste, la poursuite de l’activité des pêcheurs pourrait être fragilisée. Un rééquilibrage dépendra notamment de la demande, des exportations et des relations entre les différents acteurs de la filière.",
+    "source": "وكالة الأخبار المستقلة",
+    "sourceFr": "Agence Al Akhbar",
+    "sourceUrl": "https://www.alakhbar.info/6b2f13101d94e100013514d4/",
+    "detailSources": [
+      {
+        "label": "مدار — تراجع الأسعار واجتماع المهنيين",
+        "labelFr": "Madar — baisse des prix et réunion des professionnels",
+        "url": "https://madar.mr/mauritanie/mauritania-nouadhibou-octopus-price-slump-artisanal-fishermen-4900-2700-factories-meeting-20261226"
+      }
+    ],
+    "detailMethod": "حُسبت نسبة التراجع من الأرقام المنسوبة للمستثمر دون تعميمها على السوق.",
+    "detailMethodFr": "La baisse a été calculée à partir des chiffres attribués à l’investisseur, sans les généraliser au marché.",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Nouadhibou%2CPortArtisanal1.jpg/960px-Nouadhibou%2CPortArtisanal1.jpg",
+    "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Nouadhibou%2CPortArtisanal1.jpg",
+    "credit": "ميناء الصيد التقليدي بنواذيبو، أرشيف 2010 · Bertramz / CC BY-SA 3.0",
+    "creditFr": "Port de pêche artisanale de Nouadhibou, archives 2010 · Bertramz / CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "publishedAt": "2026-12-26T11:22:01Z",
+    "dateISO": "2026-12-26",
+    "date": "26 ديسمبر 2026"
+  },
+  {
+    "id": "news-mauritania-local-pharma-production-20261226",
+    "section": "mauritania",
+    "cat": "موريتانيا · صحة واقتصاد",
+    "catFr": "Mauritanie · Santé et économie",
+    "title": "موريتانيا تتحرك لتوطين صناعة الأدوية",
+    "titleFr": "La Mauritanie avance vers la production locale de médicaments",
+    "desc": "مباحثات مع المركز الإفريقي لمكافحة الأمراض لدعم مشروع مصنع «ريم فارما» وتقليل الاعتماد على الاستيراد.",
+    "descFr": "Des discussions avec Africa CDC portent sur le projet d’usine Rim Pharma et la réduction de la dépendance aux importations.",
+    "full": "بحث وفد من المركز الإفريقي لمكافحة الأمراض والوقاية منها، خلال زيارة لشركة شنقيط فارما في نواكشوط الخميس 24 ديسمبر، سبل دعم مشروع مصنع «ريم فارما» لتصنيع الأدوية محليًا.\n\nوتأتي المباحثات في سياق جهود موريتانيا لتعزيز أمنها الدوائي، بعد انضمامها إلى الآلية الإفريقية للشراء الموحد للأدوية. كما سبق أن شهد المشروع اتصالات بشأن التمويل مع مؤسسة التمويل الدولية في نوفمبر، وتعاونًا مع مجموعة صيدال الجزائرية بموجب مذكرة تفاهم في أبريل 2025.\n\nويمثل تطوير قدرة محلية للتصنيع فرصة لتقليص التبعية للأسواق الخارجية وتحسين انتظام التزويد، غير أن نجاح المشروع سيظل مرتبطًا بتوفير التمويل ونقل الخبرة والامتثال لمعايير الجودة والرقابة الدوائية.\n\nولم تعلن التغطيات المنشورة حتى الآن حجم تمويل جديد أو موعدًا محددًا لدخول المصنع مرحلة الإنتاج.",
+    "fullFr": "Une délégation des Centres africains de contrôle et de prévention des maladies (Africa CDC) a examiné, lors d’une visite à Chinguitty Pharma à Nouakchott jeudi 24 décembre, les moyens de soutenir le projet d’usine Rim Pharma destinée à la production locale de médicaments.\n\nCes échanges s’inscrivent dans les efforts mauritaniens pour renforcer la sécurité de l’approvisionnement pharmaceutique, après l’adhésion du pays au mécanisme africain d’achats groupés. Le projet a déjà fait l’objet de discussions de financement avec la Société financière internationale en novembre, et d’une coopération avec le groupe algérien Saidal dans le cadre d’un protocole d’accord signé en avril 2025.\n\nLe développement de capacités locales pourrait réduire la dépendance à l’égard des marchés étrangers et améliorer la régularité de l’approvisionnement. Sa réussite dépendra notamment du financement, du transfert de savoir-faire et du respect des normes de qualité et de contrôle pharmaceutiques.\n\nLes informations publiées n’indiquent à ce stade ni nouveau montant de financement ni date précise de démarrage de la production.",
+    "source": "الشروق ميديا",
+    "sourceFr": "Echourouq Média",
+    "sourceUrl": "https://echourouqmedia.net/?q=node/29046",
+    "detailSources": [
+      {
+        "label": "الأخبار — زيارة وفد المركز الإفريقي",
+        "labelFr": "Al Akhbar — visite de la délégation d’Africa CDC",
+        "url": "https://www.alakhbar.info/6b2da4911d94e100013513a5/"
+      },
+      {
+        "label": "نواكشوط — مباحثات التصنيع الدوائي",
+        "labelFr": "NKT — discussions sur la production pharmaceutique",
+        "url": "https://nkt.mr/posts/77148"
+      }
+    ],
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Pharmaceutical_Factory.jpg/960px-Pharmaceutical_Factory.jpg",
+    "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Pharmaceutical_Factory.jpg",
+    "credit": "داخل مصنع للأدوية، صورة توضيحية وليست لمشروع ريم فارما · Habin Zhang / CC BY-SA 4.0",
+    "creditFr": "Intérieur d’une usine pharmaceutique, illustration hors projet Rim Pharma · Habin Zhang / CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "publishedAt": "2026-12-26T11:22:00Z",
+    "dateISO": "2026-12-26",
+    "date": "26 ديسمبر 2026"
+  },
+  {
+    "id": "news-mauritania-atar-security-meeting-20261226",
+    "section": "mauritania",
+    "cat": "موريتانيا · أمن وحكامة",
+    "catFr": "Mauritanie · Sécurité et gouvernance",
+    "title": "تحركات أمنية وإدارية في شمال موريتانيا وتكانت",
+    "titleFr": "Mobilisation sécuritaire et administrative dans le nord mauritanien et le Tagant",
+    "desc": "وزير الداخلية يجتمع في أطار بمسؤولين محليين وأمنيين من أربع ولايات لبحث التنسيق وتحديات التنمية.",
+    "descFr": "À Atar, le ministre de l’Intérieur réunit des responsables administratifs et sécuritaires de quatre régions pour examiner la coordination et les enjeux de développement.",
+    "full": "ترأس وزير الداخلية وترقية اللامركزية والتنمية المحلية، المختار أحمد بوسيف، مساء الجمعة 25 ديسمبر في أطار، اجتماعًا ضم سلطات محلية وجهوية ومسؤولين أمنيين ومنتخبين من ولايات آدرار وتكانت وتيرس زمور وإنشيري.\n\nووفق ما أوردته الوكالة الموريتانية للأنباء صباح السبت، تناول الاجتماع قضايا الأمن والتنسيق الإداري في الولايات المعنية، إلى جانب التحديات المرتبطة بالتعدين الأهلي وتوفير المياه ومكافحة التصحر وتطوير الخدمات المحلية.\n\nوتكتسب هذه المباحثات أهمية بالنظر إلى اتساع المناطق الصحراوية وتداخل احتياجات السكان الاقتصادية والاجتماعية مع متطلبات الإدارة والأمن. ومن شأن تحسين التنسيق بين الجهات المعنية أن يدعم معالجة المشكلات التي تتجاوز الحدود الإدارية لكل ولاية.\n\nولم يتضمن البيان إعلانًا عن عملية أمنية بعينها أو قرارات تنفيذية جديدة، فيما ستتضح نتائج الاجتماع من خلال الإجراءات التي تعلنها الجهات المختصة لاحقًا.",
+    "fullFr": "Le ministre de l’Intérieur, de la Promotion de la décentralisation et du Développement local, Mokhtar Ahmed Bousseyf, a présidé vendredi soir 25 décembre à Atar une réunion avec les autorités locales et régionales, des responsables sécuritaires et des élus de l’Adrar, du Tagant, du Tiris Zemmour et de l’Inchiri.\n\nSelon l’Agence mauritanienne d’information, qui a rendu compte de la réunion samedi matin, les échanges ont porté sur la sécurité et la coordination administrative dans les régions concernées, ainsi que sur les défis de l’exploitation minière artisanale, de l’accès à l’eau, de la désertification et des services locaux.\n\nCes discussions interviennent dans des territoires désertiques étendus où les besoins économiques et sociaux de la population se croisent avec les impératifs de gestion administrative et de sécurité. Une meilleure coordination pourrait faciliter la réponse aux difficultés qui dépassent les limites de chaque région.\n\nLe communiqué ne fait état ni d’une opération sécuritaire particulière ni de nouvelles décisions opérationnelles. Les suites de la réunion dépendront des mesures annoncées par les autorités compétentes.",
+    "source": "الوكالة الموريتانية للأنباء",
+    "sourceFr": "Agence mauritanienne d’information",
+    "sourceUrl": "https://ami.mr/category/%D8%A3%D9%86%D8%B4%D8%B7%D8%A9-%D8%AD%D9%83%D9%88%D9%85%D9%8A%D8%A9/article/209778-%D9%88%D8%B2%D9%8A%D8%B1-%D8%A7%D9%84%D8%AF%D8%A7%D8%AE%D9%84%D9%8A%D8%A9-%D9%8A%D8%AC%D8%AA%D9%85%D8%B9-%D8%A8%D8%A7%D9%84%D8%B3%D9%84%D8%B7%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D8%AD%D9%84%D9%8A%D8%A9-%D9%88%D8%A7%D9%84%D8%AC%D9%87%D9%88%D9%8A%D8%A9-%D9%81%D9%8A-%D9%88%D9%84%D8%A7%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D8%B4%D9%85%D8%A7%D9%84-%D9%88%D8%AA%D9%83%D8%A7%D9%86%D8%AA",
+    "detailSources": [
+      {
+        "label": "الأخبار — اجتماع سلطات الولايات في أطار",
+        "labelFr": "Al Akhbar — réunion des autorités régionales à Atar",
+        "url": "https://www.alakhbar.info/6b2f91341d94e1000135150f/"
+      }
+    ],
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Atar%2Cmarket_street1.jpg/960px-Atar%2Cmarket_street1.jpg",
+    "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Atar%2Cmarket_street1.jpg",
+    "credit": "مدينة أطار، صورة أرشيفية من 2010 وليست للاجتماع · Bertramz / CC BY-SA 3.0",
+    "creditFr": "Atar, photographie d’archives de 2010, hors réunion · Bertramz / CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "publishedAt": "2026-12-26T11:21:59Z",
+    "dateISO": "2026-12-26",
+    "date": "26 ديسمبر 2026"
+  },
+  {
+    "id": "news-mauritania-preacher-solidarity-20261226",
+    "section": "mauritania",
+    "cat": "موريتانيا · مجتمع وقضاء",
+    "catFr": "Mauritanie · Société et justice",
+    "title": "وقفة تضامنية تطالب بإطلاق سراح الداعية ولد أحمد عبدي",
+    "titleFr": "Un rassemblement réclame la libération du prédicateur Ould Ahmed Abdi",
+    "desc": "مشاركون في وقفة بنواكشوط يطالبون بالإفراج عنه بعد قرار إيداعه السجن على ذمة القضية.",
+    "descFr": "À Nouakchott, des participants à un rassemblement réclament sa libération après la décision de placement en détention dans le cadre de l’affaire.",
+    "full": "نظم ناشطون وممثلون عن هيئات مدنية وسياسية، الجمعة 25 ديسمبر، وقفة أمام السجن المدني في نواكشوط تضامنًا مع الداعية محمد المختار ولد أحمد عبدي، وللمطالبة بإطلاق سراحه، وفق ما نشره موقع المراقب.\n\nورفع المشاركون لافتات وصورًا للداعية، معبرين عن رفضهم لاستمرار احتجازه. وتأتي الوقفة غداة قرار غرفة الاتهام بمحكمة الاستئناف إيداعه السجن، إثر استئناف النيابة العامة قرار قاضي التحقيق السابق بوضعه تحت الرقابة القضائية.\n\nوكانت النيابة قد وجهت إليه اتهامات تتعلق بالمحتوى المنشور عبر الإنترنت، من بينها التحريض على العنف ونشر معلومات مضللة. وتظل هذه اتهامات قيد النظر القضائي، ولا تمثل حكمًا نهائيًا بالإدانة.\n\nوتسلط القضية الضوء على النقاش المتواصل بشأن حدود حرية التعبير وتطبيق القوانين المتعلقة بالنشر الرقمي وضمانات المحاكمة العادلة. ولم يرد في المصادر التي اطلعت عليها الصحيفة ما يفيد صدور قرار قضائي جديد بعد الوقفة.",
+    "fullFr": "Des militants et des représentants d’organisations civiles et politiques ont organisé vendredi 25 décembre un rassemblement devant la prison civile de Nouakchott, en solidarité avec le prédicateur Mohamed El Mokhtar Ould Ahmed Abdi et pour demander sa libération, selon le site El Mouragheb.\n\nLes participants ont brandi des pancartes et des portraits du prédicateur, exprimant leur opposition à son maintien en détention. Le rassemblement intervient au lendemain de la décision de la chambre d’accusation de la cour d’appel de le placer en détention, après l’appel du parquet contre la précédente décision du juge d’instruction de le placer sous contrôle judiciaire.\n\nLe parquet lui reproche des faits liés à des contenus publiés sur Internet, notamment l’incitation à la violence et la diffusion d’informations trompeuses. Ces accusations restent soumises à l’examen de la justice et ne constituent pas une condamnation définitive.\n\nL’affaire alimente le débat sur les limites de la liberté d’expression, l’application des lois relatives aux publications numériques et les garanties d’un procès équitable. Les sources consultées ne font pas état d’une nouvelle décision judiciaire après le rassemblement.",
+    "source": "المراقب",
+    "sourceFr": "El Mouragheb",
+    "sourceUrl": "https://elmourageb.com/node/26411",
+    "detailSources": [
+      {
+        "label": "الأخبار — قرار غرفة الاتهام بإيداعه السجن",
+        "labelFr": "Al Akhbar — décision de placement en détention",
+        "url": "https://www.alakhbar.info/6b2d45171d94e1000135133d/"
+      },
+      {
+        "label": "تجكجة إنفو — تطورات القضية",
+        "labelFr": "Tidjikja Info — développements de l’affaire",
+        "url": "https://tig.mr/contents/article/65460"
+      }
+    ],
+    "detailMethod": "نُسبت المطالب إلى المحتجين والاتهامات إلى النيابة، مع مراعاة قرينة البراءة.",
+    "detailMethodFr": "Les revendications sont attribuées aux manifestants et les accusations au parquet, dans le respect de la présomption d’innocence.",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Portail_d%27entr%C3%A9e_du_palais_de_justice_de_Nouakchott%2C_Mauritanie.jpg/960px-Portail_d%27entr%C3%A9e_du_palais_de_justice_de_Nouakchott%2C_Mauritanie.jpg",
+    "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Portail_d'entr%C3%A9e_du_palais_de_justice_de_Nouakchott%2C_Mauritanie.jpg",
+    "credit": "قصر العدل بنواكشوط، أرشيف 2011، وليست صورة الوقفة · Magharebia / CC BY 2.0",
+    "creditFr": "Palais de justice de Nouakchott, archives 2011, hors rassemblement · Magharebia / CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "publishedAt": "2026-12-26T11:21:58Z",
+    "dateISO": "2026-12-26",
+    "date": "26 ديسمبر 2026"
+  },
+  {
+    "id": "news-mauritania-social-equity-demands-20261226",
+    "section": "mauritania",
+    "cat": "موريتانيا · حقوق ومجتمع",
+    "catFr": "Mauritanie · Droits et société",
+    "title": "مطالب بتحويل الإنصاف الاجتماعي إلى إجراءات ملموسة",
+    "titleFr": "Des appels à traduire l’équité sociale en mesures concrètes",
+    "desc": "منظمة نجدة العبيد تدعو إلى برامج واضحة تعالج آثار الإقصاء التاريخي وتضمن تكافؤ الفرص.",
+    "descFr": "SOS-Esclaves appelle à des programmes transparents pour remédier aux effets de l’exclusion historique et garantir l’égalité des chances.",
+    "full": "دعت منظمة نجدة العبيد (SOS-Esclaves)، في بيان نشر الجمعة 25 ديسمبر، إلى ترجمة الاعتراف بأوجه الظلم الاجتماعي والاقتصادي التاريخية إلى سياسات عملية تضمن المساواة في الفرص وتواجه التفاوتات القائمة.\n\nورحبت المنظمة بما اعتبرته اعترافًا من رئيس الجمهورية بالمظالم التاريخية التي تعرضت لها فئات من المجتمع الموريتاني، لكنها شددت على أن الخطاب وحده لا يكفي لمعالجة آثار التهميش، مطالبة ببرامج واضحة وشفافة يمكن تتبع نتائجها.\n\nويعيد البيان طرح مسألة الوصول المنصف إلى التعليم والعمل والخدمات والموارد، بوصفها عناصر أساسية في انتقال سياسات الاندماج الاجتماعي من الإعلانات العامة إلى التنفيذ القابل للقياس.\n\nوتظل هذه المطالب موقفًا صادرًا عن المنظمة؛ ولم تتضمن التغطيات التي اطلعت عليها الحِداء إعلانًا حكوميًا عن برنامج جديد يجيب عنها بصورة مباشرة.",
+    "fullFr": "L’organisation SOS-Esclaves a appelé, dans un communiqué publié vendredi 25 décembre, à traduire la reconnaissance des injustices socio-économiques historiques en politiques concrètes garantissant l’égalité des chances et répondant aux disparités existantes.\n\nElle a salué ce qu’elle considère comme une reconnaissance, par le président de la République, des injustices historiques subies par certaines composantes de la société mauritanienne. Elle estime toutefois que les déclarations ne suffisent pas à remédier aux effets de la marginalisation et demande des programmes clairs, transparents et dont les résultats peuvent être suivis.\n\nLe communiqué remet au premier plan l’accès équitable à l’éducation, à l’emploi, aux services et aux ressources, autant d’éléments essentiels pour passer des annonces générales à des politiques d’inclusion mesurables.\n\nCes revendications expriment la position de l’organisation. Les informations consultées par Alhidaa ne font pas état d’un nouveau programme gouvernemental répondant directement à ces demandes.",
+    "source": "وكالة الأخبار المستقلة",
+    "sourceFr": "Agence Al Akhbar",
+    "sourceUrl": "https://www.alakhbar.info/6b2e633a1d94e10001351458/",
+    "detailSources": [
+      {
+        "label": "التقدمي — بيان نجدة العبيد",
+        "labelFr": "Taqadoumy — communiqué de SOS-Esclaves",
+        "url": "https://ar.taqadoumy.mr/archives/92222"
+      },
+      {
+        "label": "الريادة — مطالب المنظمة",
+        "labelFr": "Arriyadah — revendications de l’organisation",
+        "url": "https://arriyada.net/240088"
+      }
+    ],
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/110407_Mauritanian_activists_push_for_action_on_slavery_-_%D8%A7%D9%84%D9%86%D8%A7%D8%B4%D8%B7%D9%88%D9%86_%D8%A7%D9%84%D9%85%D9%88%D8%B1%D9%8A%D8%AA%D8%A7%D9%86%D9%8A%D9%88%D9%86_%D9%8A%D8%B7%D8%A7%D9%84%D8%A8%D9%88%D9%86_%D8%A8%D8%A5%D8%AC%D8%B1%D8%A7%D8%A1%D8%A7%D8%AA_%D8%B6%D8%AF_%D8%A7%D9%84%D8%B9%D8%A8%D9%88%D8%AF%D9%8A%D8%A9_-_%285706899229%29.jpg/960px-thumbnail.jpg",
+    "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:110407_Mauritanian_activists_push_for_action_on_slavery_-_%D8%A7%D9%84%D9%86%D8%A7%D8%B4%D8%B7%D9%88%D9%86_%D8%A7%D9%84%D9%85%D9%88%D8%B1%D9%8A%D8%AA%D8%A7%D9%86%D9%8A%D9%88%D9%86_%D9%8A%D8%B7%D8%A7%D9%84%D8%A8%D9%88%D9%86_%D8%A8%D8%A5%D8%AC%D8%B1%D8%A7%D8%A1%D8%A7%D8%AA_%D8%B6%D8%AF_%D8%A7%D9%84%D8%B9%D8%A8%D9%88%D8%AF%D9%8A%D8%A9_-_(5706899229).jpg",
+    "credit": "نشاط حقوقي موريتاني عام 2011، صورة أرشيفية لا تعود للبيان الحالي · Magharebia / CC BY 2.0",
+    "creditFr": "Activité de défense des droits en Mauritanie en 2011, archives sans lien avec le communiqué actuel · Magharebia / CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "publishedAt": "2026-12-26T11:21:57Z",
+    "dateISO": "2026-12-26",
+    "date": "26 ديسمبر 2026"
+  },
+  {
+    "id": "news-syria-damascus-reconstruction-20261226",
+    "section": "middleeast",
+    "cat": "الشرق الأوسط · اقتصاد",
+    "catFr": "Moyen-Orient · Économie",
+    "title": "عرض استثماري بـ26 مليار دولار لإعادة إعمار مناطق في دمشق",
+    "titleFr": "Une proposition de 26 milliards de dollars pour reconstruire des zones de Damas",
+    "desc": "مشروع «بوابة دمشق» المقترح يشمل أحياء متضررة، وسط تساؤلات بشأن التمويل وحقوق أصحاب العقارات.",
+    "descFr": "Le projet proposé « Porte de Damas » concerne des quartiers sinistrés, avec des questions sur le financement et les droits des propriétaires.",
+    "full": "كشفت محافظة دمشق مساء الخميس 24 ديسمبر عن عرض استثماري بقيمة تقديرية تبلغ 26 مليار دولار، تحت اسم «بوابة دمشق»، يستهدف إعادة تطوير مناطق تضررت خلال سنوات الحرب في العاصمة السورية ومحيطها.\n\nويشارك في العرض تحالف يضم مجموعة الأصول القطرية، وحسن علام القابضة المصرية، ومجموعة FTG التركية. وتشمل المناطق المقترحة جوبر والقابون وشرق باب شرقي وجزءًا من حرستا، وفق ما نشرته وكالة الأنباء السورية.\n\nوتتحدث التصورات الأولية عن تنفيذ يمتد ما بين ثماني وعشر سنوات، مع بدء تسليم وحدات سكنية في مراحل لاحقة، وتوقعات بتوفير فرص عمل كبيرة. وهي تقديرات مرتبطة بتحقق المشروع، وليست نتائج تحققت على الأرض.\n\nوأكدت المحافظة أن العرض لا يرتب التزامًا على أصحاب العقارات، مشيرة إلى مهلة شهر لتقديم الاعتراضات. ويظل ضمان حقوق الملكية وعودة السكان المتضررين من أبرز القضايا التي سيحدد التعامل معها مدى نجاح إعادة الإعمار.\n\nولا يعني الإعلان أن التمويل تأمّن أو أن التنفيذ بدأ؛ إذ يبقى العرض رهن استكمال الدراسات والإجراءات والتوافقات المطلوبة.",
+    "fullFr": "Le gouvernorat de Damas a dévoilé jeudi soir 24 décembre une proposition d’investissement estimée à 26 milliards de dollars, baptisée « Porte de Damas », visant le réaménagement de zones touchées par les années de guerre dans la capitale syrienne et ses environs.\n\nL’offre est portée par un consortium comprenant le groupe qatari Assets, l’égyptien Hassan Allam Holding et le groupe turc FTG. Les secteurs envisagés comprennent Jobar, Qaboun, l’est de Bab Charqi et une partie de Harasta, selon l’agence syrienne SANA.\n\nLes premières projections évoquent une réalisation sur huit à dix ans, la remise de logements lors de phases ultérieures et la création de nombreux emplois. Ces chiffres sont des prévisions conditionnées à la réalisation du projet, et non des résultats déjà enregistrés.\n\nLe gouvernorat a affirmé que l’offre n’imposait aucun engagement aux propriétaires et a indiqué un délai d’un mois pour formuler des objections. La protection des droits de propriété et le retour des habitants sinistrés seront des enjeux majeurs pour la réussite de la reconstruction.\n\nL’annonce ne signifie ni que le financement est assuré ni que les travaux ont commencé. La proposition reste soumise aux études, procédures et accords nécessaires.",
+    "source": "وكالة الأنباء السورية (سانا)",
+    "sourceFr": "Agence syrienne SANA",
+    "sourceUrl": "https://sana.sy/governorates/damascus/2674511/",
+    "detailSources": [
+      {
+        "label": "سانا — تفاصيل العرض وحقوق الملاك",
+        "labelFr": "SANA — détails de l’offre et droits des propriétaires",
+        "url": "https://sana.sy/locals/2674537/"
+      },
+      {
+        "label": "العربي الجديد — عرض الاستثمار ومآلاته",
+        "labelFr": "Al Araby Al Jadeed — proposition et perspectives",
+        "url": "https://www.alaraby.co.uk/economy/%D8%A8%D9%88%D8%A7%D8%A8%D8%A9-%D8%AF%D9%85%D8%B4%D9%82-%D8%AA%D9%81%D8%AA%D8%AD-%D8%A8%D8%A7%D8%A8-%D8%A7%D9%84%D8%B9%D9%88%D8%AF%D8%A9-%D9%85%D9%86-%D8%A7%D9%84%D8%B1%D9%83%D8%A7%D9%85-%D8%A8%D8%A7%D8%B3%D8%AA%D8%AB%D9%85%D8%A7%D8%B1-26-%D9%85%D9%84%D9%8A%D8%A7%D8%B1-%D8%AF%D9%88%D9%84%D8%A7%D8%B1"
+      }
+    ],
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/View_of_Mount_Qasioun_from_Damascus_Orchards.jpg/960px-View_of_Mount_Qasioun_from_Damascus_Orchards.jpg",
+    "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:View_of_Mount_Qasioun_from_Damascus_Orchards.jpg",
+    "credit": "مشهد لدمشق وجبل قاسيون، مارس 2026، وليس صورة للمشروع · Mohamad Emad Basha / CC BY-SA 4.0",
+    "creditFr": "Vue de Damas et du mont Qassioun, mars 2026, hors projet · Mohamad Emad Basha / CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "publishedAt": "2026-12-26T11:21:56Z",
+    "dateISO": "2026-12-26",
+    "date": "26 ديسمبر 2026"
+  },
+  {
+    "id": "news-world-economy-resilience-20261226",
+    "section": "economy",
+    "cat": "العالم · اقتصاد",
+    "catFr": "Monde · Économie",
+    "title": "الاقتصاد العالمي يصمد أمام صدمة الطاقة في 2026",
+    "titleFr": "L’économie mondiale résiste au choc énergétique en 2026",
+    "desc": "تقرير لبنك قطر الوطني يشير إلى صمود النمو رغم صدمات الطاقة، في ظل دور متزايد للاستثمارات التقنية وتفاوت أداء الاقتصادات.",
+    "descFr": "Selon un rapport de QNB, la croissance résiste malgré les chocs énergétiques, soutenue notamment par les investissements technologiques, avec des performances inégales.",
+    "full": "قال بنك قطر الوطني (QNB)، في تقريره الأسبوعي الذي نقلته وكالة الأنباء القطرية السبت 26 ديسمبر، إن الاقتصاد العالمي أظهر قدرة على الصمود في 2026 رغم الضغوط الناجمة عن صدمة الطاقة وتفاوت ظروف الاقتصادات الكبرى.\n\nواستند التقرير إلى تطورات توقعات النمو العالمية. فقد توقع صندوق النقد الدولي في آفاق الاقتصاد العالمي الصادرة في أكتوبر نموًا عالميًا قدره 3.1% في 2026 و3.4% في 2027. وتظل هذه الأرقام توقعات وليست حسابات نهائية للنمو المحقق.\n\nويشير التقرير إلى دور الاستثمارات في الذكاء الاصطناعي والتكنولوجيا، إلى جانب الصادرات والإنفاق العام، في دعم النشاط خلال العام، في حين ظلت الاقتصادات المعتمدة على استيراد الطاقة أكثر تعرضًا لضغوط الكلفة.\n\nولا يعني هذا الصمود زوال المخاطر. فالتفاوت بين الاقتصادات، واستمرار احتمالات اضطراب أسواق الطاقة، ومدى تحول الاستثمار التقني إلى إنتاجية حقيقية، عوامل ستؤثر في مسار الاقتصاد العالمي خلال 2027.",
+    "fullFr": "Dans son rapport hebdomadaire relayé samedi 26 décembre par l’agence qatarie QNA, Qatar National Bank (QNB) estime que l’économie mondiale a fait preuve de résilience en 2026 malgré les pressions liées au choc énergétique et les situations contrastées des grandes économies.\n\nLe rapport s’appuie sur l’évolution des perspectives de croissance. Dans ses Perspectives de l’économie mondiale d’octobre, le Fonds monétaire international prévoyait une hausse du PIB mondial de 3,1 % en 2026 et de 3,4 % en 2027. Ces chiffres restent des prévisions, et non des mesures définitives de la croissance réalisée.\n\nLe rapport souligne le rôle des investissements en intelligence artificielle et en technologies, ainsi que des exportations et de la dépense publique, dans le soutien de l’activité. Les économies dépendantes des importations d’énergie sont restées plus exposées aux pressions sur les coûts.\n\nCette résilience ne signifie pas la disparition des risques. Les divergences entre économies, les perturbations possibles des marchés énergétiques et la capacité de l’investissement technologique à se traduire en gains réels de productivité pèseront sur les perspectives de 2027.",
+    "source": "وكالة الأنباء القطرية — تقرير QNB",
+    "sourceFr": "Agence de presse qatarie — rapport QNB",
+    "sourceUrl": "https://qna.org.qa/ar-QA/news/news-details?date=26%2F12%2F2026&id=%D8%A8%D9%86%D9%83-%D9%82%D8%B7%D8%B1-%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A-%D8%A7%D9%84%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF-%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85%D9%8A-%D9%8A%D8%B5%D9%85%D8%AF-%D8%AE%D9%84%D8%A7%D9%84-2026-%D8%B1%D8%BA%D9%85-%D8%B5%D8%AF%D9%85%D8%A9-%D8%A7%D9%84%D8%B7%D8%A7%D9%82%D8%A9",
+    "detailSources": [
+      {
+        "label": "صندوق النقد الدولي — آفاق الاقتصاد العالمي، أكتوبر 2026",
+        "labelFr": "FMI — Perspectives de l’économie mondiale, octobre 2026",
+        "url": "https://www.imf.org/en/Publications/WEO/issues/2026/10/13/world-economic-outlook-october-2026"
+      }
+    ],
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Container_am_Umschlagbahnhof_Kornwestheim_2026-12-09.jpg/960px-Container_am_Umschlagbahnhof_Kornwestheim_2026-12-09.jpg",
+    "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Container_am_Umschlagbahnhof_Kornwestheim_2026-12-09.jpg",
+    "credit": "حاويات في محطة شحن بألمانيا، 9 ديسمبر 2026 · Ötzi99 / CC BY 4.0",
+    "creditFr": "Conteneurs dans un terminal de fret allemand, 9 décembre 2026 · Ötzi99 / CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "publishedAt": "2026-12-26T11:21:55Z",
+    "dateISO": "2026-12-26",
+    "date": "26 ديسمبر 2026"
   }
 ];
