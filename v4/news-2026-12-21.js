@@ -2221,7 +2221,7 @@ const alhidaaDec21Cards = [
     "dateISO": "2026-12-22",
     "date": "22 ديسمبر 2026",
     "weeklyPickFrom": "2026-12-21T00:00:00Z",
-    "weeklyPickUntil": "2026-12-28T00:00:00Z"
+    "weeklyPickUntil": "2026-12-26T11:06:13Z"
   },
   {
     "id": "news-saudi-shura-mauritania-20261222",
@@ -3521,5 +3521,133 @@ const alhidaaDec21Cards = [
     "publishedAt": "2026-12-26T01:48:39Z",
     "dateISO": "2026-12-26",
     "date": "26 ديسمبر 2026"
+  },
+  {
+    "id": "alhidaa-report-global-economy-risks-2027",
+    "section": "economy",
+    "cat": "تقارير صحيفة الحِداء · الاقتصاد العالمي",
+    "catFr": "Rapports d’ALHIDAA · Économie mondiale",
+    "title": "الاقتصاد العالمي في 2027.. خمسة مخاطر تهدد النمو",
+    "titleFr": "Économie mondiale en 2027 : cinq risques pour la croissance",
+    "desc": "بين الرهان على الذكاء الاصطناعي وصدمة الطاقة وضغوط الديون والمناخ والأمن السيبراني، كيف يدخل العالم العام الجديد؟ قراءة في الأرقام وما قد تعنيه لموريتانيا.",
+    "descFr": "Investissements dans l’IA, choc énergétique, dettes, climat et cybersécurité : cinq vulnérabilités à l’aube de 2027, et leurs implications possibles pour la Mauritanie.",
+    "full": "نواكشوط | تقرير الحِداء\n\nلا يحتاج الاقتصاد العالمي إلى ركود حتى يشعر الناس بتدهوره. يكفي أن ترتفع كلفة الغذاء والوقود أسرع من دخولهم، وأن تتردد الشركات في الاستثمار مع ارتفاع كلفة الاقتراض. وفي نهاية 2026، تبدو الصورة مفارقة: استثمارات التكنولوجيا تدفع النمو، فيما تضغط الطاقة والغذاء والديون على القدرة الشرائية.\n\nفي توقعاته الصادرة في أكتوبر، قدّر صندوق النقد الدولي نمو الاقتصاد العالمي بـ3.1% في 2026، و3.4% في 2027، مع تراجع التضخم العالمي المتوقع من 4.7% إلى 4.1%. لكن تلك الأرقام تمثل السيناريو الأساسي وفق المعلومات المتاحة آنذاك، وليست ضمانًا لما سيحدث. وفي 26 ديسمبر، طرحت الغارديان خمسة أسئلة عن صلابة هذا التعافي. وتقرأ الحِداء هذه المخاطر في ضوء بيانات مستقلة من مؤسسات اقتصادية ومناخية، وبخاصة أثرها المحتمل على الاقتصادات المستوردة للغذاء والوقود.",
+    "fullFr": "Nouakchott | Dossier d’ALHIDAA\n\nUne récession n’est pas nécessaire pour que les ménages ressentent une dégradation de l’économie. Il suffit que l’alimentation et le carburant renchérissent plus vite que les revenus et que les entreprises reportent leurs investissements face au coût du crédit. Fin 2026, le tableau est paradoxal : la technologie soutient l’activité, tandis que l’énergie, l’alimentation et la dette pèsent sur le pouvoir d’achat.\n\nDans ses perspectives d’octobre, le FMI anticipe une croissance mondiale de 3,1 % en 2026 et de 3,4 % en 2027, ainsi qu’un recul de l’inflation mondiale de 4,7 % à 4,1 %. Ces projections reposent sur les informations alors disponibles : elles ne constituent pas une garantie. Le 26 décembre, The Guardian a soulevé cinq interrogations sur la solidité de la reprise. ALHIDAA les examine à partir de données économiques et climatiques indépendantes, en tenant compte des pays importateurs de denrées et d’énergie.",
+    "detailFacts": [
+      {
+        "label": "النمو العالمي المتوقع في 2027 (صندوق النقد)",
+        "value": "3.4%",
+        "labelFr": "Croissance mondiale prévue en 2027 (FMI)",
+        "valueFr": "3,4 %"
+      },
+      {
+        "label": "التضخم العالمي المتوقع في 2027 (صندوق النقد)",
+        "value": "4.1%",
+        "labelFr": "Inflation mondiale prévue en 2027 (FMI)",
+        "valueFr": "4,1 %"
+      },
+      {
+        "label": "الدين العام الفرنسي نهاية الربع الثالث من 2026 (INSEE)",
+        "value": "119.6% من الناتج",
+        "labelFr": "Dette publique française fin T3 2026 (INSEE)",
+        "valueFr": "119,6 % du PIB"
+      },
+      {
+        "label": "إمدادات النفط العالمية المتوقعة في 2027 (وكالة الطاقة الدولية)",
+        "value": "106.9 ملايين برميل يوميًا",
+        "labelFr": "Offre mondiale de pétrole prévue en 2027 (AIE)",
+        "valueFr": "106,9 millions de barils/jour"
+      }
+    ],
+    "detailSections": [
+      {
+        "heading": "الذكاء الاصطناعي.. اختبار العائد",
+        "headingFr": "IA : l’épreuve de la rentabilité",
+        "text": "جعل الإنفاق على مراكز البيانات والرقائق والشبكات من الذكاء الاصطناعي محركًا للنشاط في 2026. غير أن اتساع الاستثمار يرفع في الوقت نفسه سقف الأرباح التي تنتظرها الأسواق. وإذا جاءت الإيرادات دون التوقعات، فقد تعيد الشركات حساباتها وتؤجل مشروعات جديدة؛ وعندئذ لا يبقى الأثر محصورًا في البورصات الأمريكية، بل ينتقل إلى موردي المعدات والرقائق والشحن والائتمان.\n\nيشير صندوق النقد إلى أن تركز الاستثمارات التكنولوجية في عدد محدود من الشركات والقطاعات يزيد هشاشة النمو، لكنه يرى أيضًا إمكان تحقيق مكاسب إنتاجية إذا تحولت هذه الأموال إلى استخدامات منتجة. الفارق بين السيناريوهين لا يتحدد بحجم الإنفاق فقط، بل بقدرته على توليد إيرادات وتحسين إنتاجية الشركات خارج القطاع التقني.",
+        "textFr": "Les dépenses dans les centres de données, les semi-conducteurs et les réseaux ont soutenu l’activité en 2026. Mais leur progression accroît les bénéfices attendus par les marchés. Si les recettes déçoivent, les entreprises pourraient reporter des projets ; les conséquences toucheraient alors non seulement les actions américaines, mais aussi les fournisseurs, le transport et le crédit.\n\nLe FMI souligne la concentration des investissements technologiques dans quelques entreprises et secteurs, tout en reconnaissant leur potentiel de productivité. La différence entre ces deux scénarios dépendra de la capacité de ces dépenses à générer des recettes et à améliorer l’efficacité au-delà du seul secteur numérique."
+      },
+      {
+        "heading": "الطاقة.. كلفة عبور الأزمات",
+        "headingFr": "Énergie : le coût des chocs",
+        "text": "تظل أسعار النفط والغاز إحدى أكثر القنوات سرعة في نقل التوترات إلى حياة المستهلك. فارتفاع كلفة الوقود يرفع نفقات النقل والزراعة والتصنيع، وقد يدفع المصارف المركزية للإبقاء على تشدد نقدي يبطئ النشاط.\n\nوفي تقرير ديسمبر، قدرت وكالة الطاقة الدولية أن الإمدادات النفطية العالمية انخفضت في نوفمبر بـ2.3 مليون برميل يوميًا مقارنة بأكتوبر لتبلغ 103.1 ملايين برميل يوميًا. وتتوقع ارتفاع متوسط الإمدادات إلى 106.9 ملايين برميل يوميًا في 2027، بعدما خفضت توقعها السابق. وهذا التعافي المفترض لا يعني أن الأسعار ستتراجع حتمًا؛ فمسار الإنتاج والطلب وأمن الممرات البحرية وتكلفة الشحن سيظل حاسمًا.",
+        "textFr": "Les cours du pétrole et du gaz transmettent rapidement les tensions internationales aux consommateurs. Le renchérissement du carburant augmente les coûts de transport, d’agriculture et de production, et peut prolonger le resserrement monétaire.\n\nDans son rapport de décembre, l’AIE estime que l’offre mondiale a reculé de 2,3 millions de barils par jour en novembre par rapport à octobre, à 103,1 millions. Elle prévoit une offre moyenne de 106,9 millions en 2027, après révision à la baisse. Cette reprise anticipée ne garantit pas une baisse des prix : production, demande, sécurité des voies maritimes et coûts de fret demeurent déterminants."
+      },
+      {
+        "heading": "فرنسا.. امتحان الدين الأوروبي",
+        "headingFr": "France : l’épreuve de la dette",
+        "text": "مع اقتراب الانتخابات الرئاسية الفرنسية في 2027، لا يتعلق القلق الاقتصادي بهوية الفائز فحسب، وإنما بقدرة المؤسسات على إقرار مسار مالي قابل للاستمرار. وأعلن المعهد الوطني للإحصاء في 18 ديسمبر أن الدين العام الفرنسي بلغ 3,631.2 مليار يورو، أي 119.6% من الناتج المحلي الإجمالي، نهاية الربع الثالث.\n\nوتتوقع منظمة التعاون الاقتصادي والتنمية نموًا فرنسيًا لا يتجاوز 0.5% في 2027 وعجزًا عامًا يعادل 5.5% من الناتج. فإذا تعثرت الموازنة وارتفعت علاوة المخاطر المفروضة على السندات الفرنسية، قد يمتد أثر ارتفاع العوائد إلى التمويل في بقية منطقة اليورو. وليست الأزمة حتمية؛ لكنها تُظهر ضيق الحيز المتاح لتمويل دعم الأسر والاستثمار وخدمة الدين في آن واحد.",
+        "textFr": "À l’approche de la présidentielle française de 2027, l’enjeu économique ne se résume pas au vainqueur : il concerne la capacité des institutions à mettre en œuvre une trajectoire budgétaire soutenable. Le 18 décembre, l’Insee a évalué la dette publique française à 3 631,2 milliards d’euros, soit 119,6 % du PIB fin septembre.\n\nL’OCDE prévoit une croissance française de 0,5 % en 2027 et un déficit public de 5,5 % du PIB. Un blocage budgétaire et une hausse de la prime de risque des emprunts français pourraient se répercuter sur les conditions de financement de la zone euro. Une crise n’est pas certaine, mais ces tensions illustrent la difficulté de financer simultanément le soutien aux ménages, l’investissement et le service de la dette."
+      },
+      {
+        "heading": "المناخ.. من الحقل إلى المائدة",
+        "headingFr": "Climat : du champ à l’assiette",
+        "text": "تتوقع المنظمة العالمية للأرصاد الجوية استمرار ظاهرة النينيو القوية في موسم ديسمبر 2026 إلى فبراير 2027، وأن تبلغ ذروتها الحرارية حول ديسمبر ويناير. وتشير توقعاتها إلى أن متوسط الاحترار في منطقة Niño 3.4 من المحيط الهادئ الاستوائي قد يبلغ نحو 3.7 درجات مئوية فوق المعتاد. وهذه قيمة لحرارة سطح البحر في منطقة محددة، لا لمتوسط حرارة الأرض.\n\nتختلف آثار الظاهرة من بلد إلى آخر، وقد تتضرر المحاصيل في بعض مناطق الإنتاج من الجفاف، وفي مناطق أخرى من الأمطار المفرطة. وإذا تزامن تراجع المعروض مع زيادة كلفة الأسمدة والوقود، تصبح فاتورة الغذاء أكثر عرضة للصدمات. وقد يكون المستهلك محدود الدخل أول المتضررين، إذ يصعب عليه استبدال السلع الأساسية أو امتصاص ارتفاع أسعارها.",
+        "textFr": "L’Organisation météorologique mondiale prévoit la persistance d’un puissant El Niño de décembre 2026 à février 2027, avec un pic du réchauffement autour de décembre et janvier. Ses modèles anticipent une anomalie moyenne d’environ 3,7 °C dans la zone Niño 3.4 du Pacifique équatorial. Cette mesure concerne la température de surface marine d’une région précise, et non la température moyenne de la planète.\n\nLes effets diffèrent selon les territoires : sécheresse ici, pluies excessives ailleurs. Si la baisse de la production agricole coïncide avec le renchérissement des engrais et du combustible, les prix alimentaires deviendront plus vulnérables. Les ménages modestes disposent de peu de marge pour remplacer les produits essentiels ou absorber leur coût."
+      },
+      {
+        "heading": "الخطر السيبراني.. حين يتوقف المال",
+        "headingFr": "Cyberrisque : quand les services financiers s’arrêtent",
+        "text": "لم تعد الخسارة السيبرانية محصورة في سرقة الأموال أو البيانات. فقد يؤدي تعطّل نظام مشترك تعتمد عليه مؤسسات عديدة إلى تأخر التحويلات والمدفوعات واضطراب اختبارات الأمان، وربما تراجع الثقة وتقييد الائتمان إذا طال الانقطاع.\n\nوقدّرت منظمة التعاون الاقتصادي والتنمية، في نماذج سيناريوهات للولايات المتحدة، أن الاضطرابات عالية العواقب المتصلة بالذكاء الاصطناعي قد تكلف ما بين 11 و85 مليار دولار للحادث الواحد، اعتمادًا على نوع الحادث ومدة التعافي. وهذه تقديرات افتراضية لشدة الخسارة الممكنة وليست تنبؤًا بعدد الحوادث أو حصيلة خسائر 2027. ويعني ذلك أن الاستثمار في استمرارية الخدمات والنسخ الاحتياطي والرقابة البشرية بات جزءًا من حماية الاستقرار الاقتصادي، لا مجرد شأن تقني.",
+        "textFr": "Les dommages cyber ne se limitent plus au vol de fonds ou de données. Une défaillance d’un système commun à de nombreuses institutions pourrait retarder virements et paiements, altérer la confiance et restreindre le crédit si l’interruption se prolonge.\n\nL’OCDE estime, dans des scénarios modélisés pour les États-Unis, que certaines perturbations graves liées à l’IA pourraient occasionner des pertes de 11 à 85 milliards de dollars par événement, selon le type d’incident et le délai de reprise. Il s’agit d’ordres de grandeur hypothétiques de gravité, et non de probabilités ni d’une prévision des pertes de 2027. La continuité des services, les sauvegardes et la supervision humaine font ainsi partie de la protection de la stabilité économique."
+      },
+      {
+        "heading": "موريتانيا في مرمى التقلبات",
+        "headingFr": "La Mauritanie face aux chocs",
+        "text": "بالنسبة إلى موريتانيا، قد تنتقل هذه المخاطر عبر الاستيراد والصادرات والتمويل. فارتفاع الحبوب والوقود والشحن يمكن أن يضغط على أسعار التجزئة وعلى كلفة النقل، بينما قد يؤثر ضعف الطلب الصناعي العالمي في عائدات صادرات المعادن. وفي المقابل، قد تستفيد صادرات الطاقة من ارتفاع الأسعار، لكن ذلك لا يلغي كلفة واردات الوقود والسلع على الأسر والشركات، ولا يحدد تلقائيًا صافي أثر الأزمة في الميزانية.\n\nهذه قنوات محتملة لا توقعات رقمية خاصة بموريتانيا. ولفهم اتجاه الأثر خلال 2027 ينبغي مراقبة فاتورة الاستيراد وأسعار الصرف وحجم صادرات المعادن والطاقة ومداخيلها، إلى جانب أسعار المواد الأساسية والقدرة الفعلية على حماية الفئات الهشة. وبين نمو عالمي مرتقب ومخاطر لا تعرف الحدود، يبقى السؤال: هل ستتمكن الاقتصادات الصغيرة من تحويل عام التعافي المحتمل إلى تحسن محسوس في حياة المواطنين، أم أن مكاسب النمو ستظل حبيسة المؤشرات؟",
+        "textFr": "Pour la Mauritanie, les risques pourraient se transmettre par les importations, les exportations et le financement. Le renchérissement des céréales, des carburants et du fret peut peser sur les prix de détail et le transport, tandis qu’une faiblesse de la demande industrielle mondiale pourrait affecter les recettes minières. À l’inverse, des prix énergétiques plus élevés pourraient soutenir certaines recettes d’exportation, sans effacer le coût des importations de carburants et de biens pour les ménages et les entreprises ni déterminer automatiquement le solde budgétaire net.\n\nIl s’agit de canaux possibles, non de projections chiffrées propres au pays. Pour mesurer les effets en 2027, il faudra observer la facture des importations, le change, les volumes et recettes d’exportation minière et énergétique, les prix des produits essentiels et la capacité à protéger les plus vulnérables. La reprise mondiale annoncée améliorera-t-elle concrètement la vie des citoyens des petites économies, ou restera-t-elle cantonnée aux indicateurs ?"
+      }
+    ],
+    "detailSources": [
+      {
+        "label": "صندوق النقد الدولي – آفاق الاقتصاد العالمي، أكتوبر 2026",
+        "labelFr": "FMI – Perspectives de l’économie mondiale, octobre 2026",
+        "url": "https://www.imf.org/en/Publications/WEO/issues/2026/10/13/world-economic-outlook-october-2026"
+      },
+      {
+        "label": "الغارديان – خمسة مخاطر محتملة في 2027",
+        "labelFr": "The Guardian – Cinq risques potentiels en 2027",
+        "url": "https://www.theguardian.com/business/2026/dec/26/ai-crash-el-nino-threats-global-economy-2027"
+      },
+      {
+        "label": "وكالة الطاقة الدولية – تقرير سوق النفط، ديسمبر 2026",
+        "labelFr": "AIE – Rapport sur le marché pétrolier, décembre 2026",
+        "url": "https://www.iea.org/reports/oil-market-report-december-2026?language=pt"
+      },
+      {
+        "label": "المعهد الفرنسي للإحصاء – الدين العام",
+        "labelFr": "Insee – Dette publique au T3 2026",
+        "url": "https://www.insee.fr/fr/statistiques/9203481"
+      },
+      {
+        "label": "منظمة التعاون الاقتصادي والتنمية – توقعات فرنسا",
+        "labelFr": "OCDE – Perspectives pour la France",
+        "url": "https://www.oecd.org/fr/publications/2026/12/oecd-economic-outlook-volume-2026-issue-2_a0662bef/full-report/france_d3efb097.html"
+      },
+      {
+        "label": "المنظمة العالمية للأرصاد – توقعات المناخ الموسمية",
+        "labelFr": "OMM – Perspectives climatiques saisonnières",
+        "url": "https://public.wmo.int/resources/publication-series/global-seasonal-climate-updates/gscu-d2026-jf2027"
+      },
+      {
+        "label": "منظمة التعاون الاقتصادي والتنمية – مكاسب ومخاطر الذكاء الاصطناعي",
+        "labelFr": "OCDE – Gains et risques liés à l’IA",
+        "url": "https://www.oecd.org/en/publications/2026/12/oecd-economic-outlook-volume-2026-issue-2_a0662bef/full-report/adopting-artificial-intelligence-from-technological-promise-to-economic-gains_0eaa0e7c.html?trk=public_post_comment-text"
+      }
+    ],
+    "detailMethod": "تحليل أصلي من الحِداء يستند إلى تقارير المؤسسات المذكورة والمتاحة حتى 26 ديسمبر 2026. الأرقام الخاصة بعام 2027 توقعات أو سيناريوهات مشروطة وليست نتائج محققة. قراءة تداعياتها على موريتانيا تحليل تحريري لا ينسب توقعات رقمية إلى الجهات المذكورة.",
+    "detailMethodFr": "Analyse originale d’ALHIDAA fondée sur les publications disponibles au 26 décembre 2026. Les données de 2027 sont des projections ou des scénarios conditionnels, non des résultats acquis. Les implications mauritaniennes relèvent de l’analyse de la rédaction.",
+    "source": "صندوق النقد الدولي · وكالة الطاقة الدولية · المعهد الفرنسي للإحصاء · OECD · WMO · الغارديان",
+    "sourceFr": "FMI · AIE · Insee · OCDE · OMM · The Guardian",
+    "sourceUrl": "https://www.imf.org/en/Publications/WEO/issues/2026/10/13/world-economic-outlook-october-2026",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/New_York_Stock_Exchange_%28NYSE%29_%2855314070579%29.jpg/960px-New_York_Stock_Exchange_%28NYSE%29_%2855314070579%29.jpg",
+    "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:New_York_Stock_Exchange_(NYSE)_(55314070579).jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "credit": "بورصة نيويورك، 26 مايو 2026 (صورة أرشيفية) · Ajay Suresh / Wikimedia Commons · CC BY 4.0",
+    "creditFr": "Bourse de New York, 26 mai 2026 (archives) · Ajay Suresh / Wikimedia Commons · CC BY 4.0",
+    "publishedAt": "2026-12-26T11:06:13Z",
+    "dateISO": "2026-12-26",
+    "date": "26 ديسمبر 2026",
+    "weeklyPickFrom": "2026-12-26T11:06:13Z",
+    "weeklyPickUntil": "2027-01-02T11:06:13.000Z"
   }
 ];
