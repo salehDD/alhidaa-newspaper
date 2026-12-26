@@ -1131,7 +1131,8 @@ body:not(.day) .weekly-card{background:linear-gradient(145deg,rgba(255,255,255,.
 body header.masthead{
  padding-block:26px 22px;
 }
-body header.masthead.is-gathering{overflow:visible}
+body header.masthead.is-gathering,
+body header.masthead.is-settling{overflow:visible}
 body header.masthead .name,
 body header.masthead .name-word,
 body header.masthead .name-letter{
@@ -1159,13 +1160,20 @@ body header.masthead .name{
 }
 body header.masthead .name-word{
  display:inline-block;
- color:inherit;
- background:inherit;
+ color:#f4ecff;
+ background:linear-gradient(180deg,#ffffff 0%,#f3e9ff 14%,#c9a4ff 32%,#ffffff 46%,#8f5fe0 58%,#d4b8ff 78%,#f8f3ff 100%);
  -webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;
- -webkit-text-stroke:inherit;
+ -webkit-text-stroke:.55px rgba(255,255,255,.5);
+ filter:drop-shadow(0 1px 0 rgba(255,255,255,.62)) drop-shadow(0 10px 18px rgba(122,78,214,.36)) drop-shadow(0 0 24px rgba(176,140,255,.3));
+}
+body.day header.masthead .name-word{
+ color:#3d216f;
+ background:linear-gradient(180deg,#5a3498 0%,#7a4fc0 18%,#b388ea 36%,#3a1d68 48%,#6d43b4 66%,#2c1654 100%);
+ -webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;
+ -webkit-text-stroke:.45px rgba(255,255,255,.38);
+ filter:drop-shadow(0 1px 0 rgba(255,255,255,.7)) drop-shadow(0 8px 14px rgba(92,58,168,.22)) drop-shadow(0 0 16px rgba(154,118,230,.18));
 }
 body.day header.masthead .name,
-body.day header.masthead .name-word,
 body.day header.masthead .name-letter{
  color:#3d216f;
  background:linear-gradient(180deg,#5a3498 0%,#7a4fc0 18%,#b388ea 36%,#3a1d68 48%,#6d43b4 66%,#2c1654 100%);
@@ -1175,29 +1183,46 @@ body.day header.masthead .name-letter{
 }
 body.high-contrast header.masthead .name,
 body.day.high-contrast header.masthead .name,
+body.high-contrast header.masthead .name-word,
+body.day.high-contrast header.masthead .name-word,
 body.high-contrast header.masthead .name-letter,
 body.day.high-contrast header.masthead .name-letter{
  color:currentColor;background:none;-webkit-text-fill-color:currentColor;-webkit-text-stroke:0;filter:none;
 }
 @media(forced-colors:active){
  body header.masthead .name,body.day header.masthead .name,
+ body header.masthead .name-word,body.day header.masthead .name-word,
  body header.masthead .name-letter,body.day header.masthead .name-letter{
   color:CanvasText;background:none;-webkit-text-fill-color:CanvasText;-webkit-text-stroke:0;filter:none;
  }
 }
+html.wordmark-await header.masthead .name{opacity:0}
+html.wordmark-await header.masthead .name.is-gathering,
+html.wordmark-await header.masthead .name.is-settling{opacity:1}
 body header.masthead .name.is-gathering,
+body header.masthead .name.is-settling{
+ background:none;-webkit-text-fill-color:transparent;-webkit-text-stroke:0;filter:none;
+}
 body header.masthead .name.is-gathering .name-word{
- color:transparent;background:none;-webkit-text-fill-color:transparent;-webkit-text-stroke:0;filter:none;
+ opacity:0;
+}
+body header.masthead .name.is-settling .name-word{
+ opacity:0;
+}
+body header.masthead .name-word{
+ transform-origin:center center;
 }
 body header.masthead .name-flight{
  position:absolute;inset:0;pointer-events:none;overflow:visible;
 }
 body header.masthead .name-letter{
  position:absolute;display:grid;place-items:center;margin:0;padding:0;line-height:1;white-space:pre;
+ overflow:visible;
  background:linear-gradient(180deg,#ffffff 0%,#f3e9ff 14%,#c9a4ff 32%,#ffffff 46%,#8f5fe0 58%,#d4b8ff 78%,#f8f3ff 100%);
  -webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;
  -webkit-text-stroke:.55px rgba(255,255,255,.5);
  filter:drop-shadow(0 1px 0 rgba(255,255,255,.62)) drop-shadow(0 8px 14px rgba(122,78,214,.32));
+ opacity:0;
  will-change:transform,opacity,filter;
 }
 @media(max-width:680px){
@@ -1213,15 +1238,17 @@ body header.masthead .name-letter{
  }
 }
 @media(prefers-reduced-motion:reduce){
+ html.wordmark-await header.masthead .name{opacity:1}
  body header.masthead .name-flight{display:none!important}
- body header.masthead .name.is-gathering,
- body header.masthead .name.is-gathering .name-word{
-  color:inherit;background:inherit;-webkit-text-fill-color:transparent;filter:inherit;
+ body header.masthead .name.is-gathering .name-word,
+ body header.masthead .name.is-settling .name-word{
+  opacity:1;filter:none;transition:none;
  }
+ body header.masthead.is-settling{overflow:hidden}
 }
 </style>
 </head>
-<body class="day"><script src="./theme.js?v=20261222-1"></script>
+<body class="day"><script>try{if(!window.matchMedia("(prefers-reduced-motion: reduce)").matches)document.documentElement.classList.add("wordmark-await")}catch(e){}</script><script src="./theme.js?v=20261222-1"></script>
 <dialog id="alhidaaLanguageGate" aria-labelledby="alhidaaGateTitle" dir="rtl">
  <div class="gate-frame">
   <div class="gate-orb one" aria-hidden="true"></div><div class="gate-orb two" aria-hidden="true"></div>
@@ -1796,9 +1823,11 @@ if(stage)stage.addEventListener("pointermove",e=>{if(e.pointerType!=="mouse"||dr
   return Array.from(text);
  }
  function waitForFonts(){
-  const ready=document.fonts?.ready||Promise.resolve();
-  const load=document.fonts?.load?document.fonts.load('400 120px "Rakkas"').catch(()=>{}):Promise.resolve();
-  return Promise.all([ready,load]);
+  if(!document.fonts?.load)return Promise.resolve();
+  if(document.fonts.check('400 120px "Rakkas"',"الحِداء"))return Promise.resolve();
+  const load=document.fonts.load('400 120px "Rakkas"',"الحِداء").catch(()=>{});
+  const timeout=new Promise(resolve=>setTimeout(resolve,280));
+  return Promise.race([load,timeout]);
  }
  function waitForGate(){
   const gate=document.getElementById("alhidaaLanguageGate");
@@ -1810,13 +1839,86 @@ if(stage)stage.addEventListener("pointermove",e=>{if(e.pointerType!=="mouse"||dr
   });
  }
  function restoreJoined(){
-  name.classList.remove("is-gathering");
-  masthead.classList.remove("is-gathering");
+  name.classList.remove("is-gathering","is-settling","is-awaiting-gather");
+  masthead.classList.remove("is-gathering","is-settling");
+  document.documentElement.classList.remove("wordmark-await");
   name.querySelector(".name-flight")?.remove();
   const word=name.querySelector(".name-word");
-  if(word)word.replaceWith(document.createTextNode(WORD));
-  else if(name.textContent.trim()!==WORD)name.textContent=WORD;
+  if(word){
+   word.getAnimations().forEach(animation=>animation.cancel());
+   word.style.opacity="";
+   word.style.filter="";
+   word.style.transform="";
+   word.replaceWith(document.createTextNode(WORD));
+  }else if(name.textContent.trim()!==WORD)name.textContent=WORD;
+  name.getAnimations().forEach(animation=>animation.cancel());
+  name.style.opacity="";
+  name.style.transform="";
+  name.style.filter="";
   name.setAttribute("aria-label",WORD);
+ }
+ function wait(ms){return new Promise(resolve=>setTimeout(resolve,ms))}
+ function easeInOut(t){return t<.5?4*t*t*t:1-Math.pow(-2*t+2,3)/2}
+ function smoothstep(t){const x=Math.max(0,Math.min(1,t));return x*x*(3-2*x)}
+ function curveControl(from,index){
+  const bend=index%2===0?12:-12;
+  const lift=from.y<0?16:11;
+  return{cx:from.x*.42+bend,cy:from.y*.22-lift};
+ }
+ function curvePoint(from,index,t){
+  const travel=easeInOut(t);
+  const u=1-travel;
+  const control=curveControl(from,index);
+  return{
+   x:u*u*from.x+2*u*travel*control.cx,
+   y:u*u*from.y+2*u*travel*control.cy,
+   travel:travel
+  };
+ }
+ function flightFrames(from,index,glow){
+  const frames=[];
+  const steps=36;
+  const shadow=glow&&glow!=="none"?glow:"";
+  for(let step=0;step<=steps;step++){
+   const t=step/steps;
+   const point=curvePoint(from,index,t);
+   const r=from.r*(1-point.travel);
+   const s=from.s+(1-from.s)*point.travel;
+   const blur=(1-smoothstep(Math.min(1,t/.62)))*1.15;
+   const fade=.46+.54*smoothstep(Math.min(1,t/.2));
+   frames.push({
+    offset:t,
+    transform:"translate("+point.x.toFixed(2)+"px,"+point.y.toFixed(2)+"px) rotate("+r.toFixed(2)+"deg) scale("+s.toFixed(3)+")",
+    opacity:Number(fade.toFixed(3)),
+    filter:(shadow?shadow+" ":"")+"blur("+blur.toFixed(2)+"px)"
+   });
+  }
+  return frames;
+ }
+ function pathFits(from,index,box,bounds,markRect){
+  const pad=8;
+  const slack=8;
+  for(let step=0;step<=18;step++){
+   const point=curvePoint(from,index,step/18);
+   const left=box.left+point.x-slack;
+   const right=box.right+point.x+slack;
+   const top=box.top+point.y-slack;
+   const bottom=box.bottom+point.y+slack;
+   if(left<bounds.left+pad||right>bounds.right-pad||top<bounds.top+pad||bottom>bounds.bottom-pad)return false;
+   if(markRect&&right>markRect.left-14&&left<markRect.right+6&&bottom>markRect.top-6&&top<markRect.bottom+6)return false;
+  }
+  return true;
+ }
+ function fitScatter(from,index,box,bounds,markRect){
+  let scale=1;
+  for(let attempt=0;attempt<14;attempt++){
+   const candidate={x:from.x*scale,y:from.y*scale,r:from.r,s:from.s};
+   if(pathFits(candidate,index,box,bounds,markRect))return candidate;
+   scale*=.84;
+  }
+  const fallback={x:0,y:from.y<0?-10:8,r:from.r*.4,s:from.s};
+  if(pathFits(fallback,index,box,bounds,markRect))return fallback;
+  return{x:0,y:0,r:0,s:1};
  }
  function measureSlots(wordEl,letters){
   const textNode=wordEl.firstChild;
@@ -1846,55 +1948,125 @@ if(stage)stage.addEventListener("pointermove",e=>{if(e.pointerType!=="mouse"||dr
   word.className="name-word";
   word.textContent=WORD;
   name.appendChild(word);
-  await new Promise(resolve=>requestAnimationFrame(()=>requestAnimationFrame(resolve)));
+  await new Promise(resolve=>requestAnimationFrame(resolve));
   const slots=measureSlots(word,letters);
   if(!slots){restoreJoined();return}
   const flight=document.createElement("span");
   flight.className="name-flight";
   flight.setAttribute("aria-hidden","true");
   const nameRect=name.getBoundingClientRect();
+  const mastRect=masthead.getBoundingClientRect();
+  const markRect=masthead.querySelector(".mark")?.getBoundingClientRect();
+  const fontSize=getComputedStyle(name).fontSize;
+  const compact=mastRect.width<520;
+  const spread=compact?.7:Math.max(.78,Math.min(1,nameRect.width/360));
   const scatter=[
-   {x:34,y:-58,r:10,s:.84},
-   {x:-30,y:-70,r:-8,s:.88},
-   {x:46,y:38,r:9,s:.86},
-   {x:-42,y:34,r:-11,s:.9},
-   {x:24,y:-46,r:7,s:.85},
-   {x:-28,y:48,r:-6,s:.9}
-  ];
+   {x:-22,y:-44,r:5.4,s:.935},
+   {x:-40,y:-50,r:-6.2,s:.94},
+   {x:30,y:28,r:6.6,s:.93},
+   {x:-32,y:30,r:-5.8,s:.94},
+   {x:24,y:-38,r:5.1,s:.935},
+   {x:-26,y:36,r:-5.4,s:.945}
+  ].map(point=>({x:point.x*spread,y:point.y*spread,r:point.r,s:point.s}));
+  const glyphs=letters.map(letter=>{
+   const probe=document.createElement("span");
+   probe.className="name-letter";
+   probe.textContent=letter;
+   probe.style.visibility="hidden";
+   probe.style.opacity="1";
+   probe.style.fontSize=fontSize;
+   probe.style.left="0";
+   probe.style.top="0";
+   name.appendChild(probe);
+   const rect=probe.getBoundingClientRect();
+   probe.remove();
+   return{width:Math.max(rect.width,1),height:Math.max(rect.height,1)};
+  });
+  const lift=Math.round(parseFloat(fontSize)*.02);
   const nodes=letters.map((letter,index)=>{
+   const glyph=glyphs[index];
+   const width=glyph.width;
+   const height=glyph.height;
    const slot=slots[index];
+   const left=(slot.left+slot.width/2-width/2)-nameRect.left;
+   const top=(slot.top+slot.height/2-height/2)-nameRect.top-lift;
    const node=document.createElement("span");
    node.className="name-letter";
    node.textContent=letter;
-   node.style.left=(slot.left-nameRect.left)+"px";
-   node.style.top=(slot.top-nameRect.top)+"px";
-   node.style.width=Math.max(slot.width,1)+"px";
-   node.style.height=Math.max(slot.height,1)+"px";
-   node.style.fontSize=getComputedStyle(name).fontSize;
+   node.style.left=left+"px";
+   node.style.top=top+"px";
+   node.style.width=width+"px";
+   node.style.height=height+"px";
+   node.style.fontSize=fontSize;
    flight.appendChild(node);
+   const restLeft=nameRect.left+left;
+   const restTop=nameRect.top+top;
+   node._rest={left:restLeft,top:restTop,right:restLeft+width,bottom:restTop+height};
    return node;
   });
   name.appendChild(flight);
+  word.style.opacity="0";
+  const glow=getComputedStyle(nodes[0]).filter;
+  const starts=nodes.map((node,index)=>{
+   const raw=scatter[index]||scatter[index%scatter.length];
+   const from=fitScatter(raw,index,node._rest,mastRect,markRect);
+   node.style.opacity=".46";
+   node.style.transform="translate("+from.x.toFixed(2)+"px,"+from.y.toFixed(2)+"px) rotate("+from.r.toFixed(2)+"deg) scale("+from.s.toFixed(3)+")";
+   return from;
+  });
   name.classList.add("is-gathering");
   masthead.classList.add("is-gathering");
-  const animations=nodes.map((node,index)=>{
-   const from=scatter[index]||scatter[index%scatter.length];
-   return node.animate([
-    {transform:"translate("+from.x+"px,"+from.y+"px) rotate("+from.r+"deg) scale("+from.s+")",opacity:0,filter:"blur(7px)"},
-    {transform:"translate("+(from.x*.28)+"px,"+(from.y*.22)+"px) rotate("+(from.r*.35)+"deg) scale(1.03)",opacity:1,filter:"blur(1.5px)",offset:.62},
-    {transform:"translate(0,0) rotate(0deg) scale(1)",opacity:1,filter:"blur(0)"}
-   ],{duration:1280,delay:70+index*78,easing:"cubic-bezier(.16,1,.3,1)",fill:"both"});
-  });
+  const animations=nodes.map((node,index)=>node.animate(flightFrames(starts[index],index,glow),{duration:1760,delay:index*38,easing:"linear",fill:"both"}));
   const finished=Promise.all(animations.map(animation=>animation.finished.catch(()=>{})));
-  const timeout=new Promise(resolve=>setTimeout(resolve,2400));
+  const timeout=new Promise(resolve=>setTimeout(resolve,3400));
   await Promise.race([finished,timeout]);
+  if(motionReduced()){restoreJoined();return}
+  nodes.forEach(node=>{
+   node.style.transform="translate(0,0) rotate(0deg) scale(1)";
+   node.style.opacity="1";
+   node.style.filter=glow;
+  });
+  await wait(16);
+  if(motionReduced()){restoreJoined();return}
+  word.style.opacity="0";
+  name.classList.remove("is-gathering");
+  name.classList.add("is-settling");
+  masthead.classList.add("is-settling");
+  const letterGlow=glow&&glow!=="none"?glow:"";
+  const wordGlow=getComputedStyle(word).filter;
+  const wordShadow=wordGlow&&wordGlow!=="none"?wordGlow:"";
+  const mid=(nodes.length-1)/2;
+  const settles=nodes.map((node,index)=>{
+   node.getAnimations().forEach(animation=>animation.cancel());
+   const drift=(index-mid)*1.15;
+   return node.animate([
+    {opacity:1,filter:letterGlow||"none",transform:"translate(0,0) rotate(0deg) scale(1)",offset:0},
+    {opacity:.78,filter:(letterGlow?letterGlow+" ":"")+"blur(1.6px)",transform:"translate("+(drift*.35).toFixed(2)+"px,-.6px) rotate(0deg) scale(.997)",offset:.24},
+    {opacity:.34,filter:(letterGlow?letterGlow+" ":"")+"blur(3.8px)",transform:"translate("+(drift*.8).toFixed(2)+"px,-1.2px) rotate(0deg) scale(.992)",offset:.58},
+    {opacity:0,filter:(letterGlow?letterGlow+" ":"")+"blur(6.2px)",transform:"translate("+drift.toFixed(2)+"px,-1.6px) rotate(0deg) scale(.986)",offset:1}
+   ],{duration:680,delay:index*10,easing:"cubic-bezier(.4,0,.2,1)",fill:"forwards"});
+  });
+  const join=word.animate([
+   {opacity:0,filter:(wordShadow?wordShadow+" ":"")+"blur(7px)",transform:"translateY(2px) scale(1.008)",offset:0},
+   {opacity:.18,filter:(wordShadow?wordShadow+" ":"")+"blur(5.2px)",transform:"translateY(1.4px) scale(1.005)",offset:.22},
+   {opacity:.62,filter:(wordShadow?wordShadow+" ":"")+"blur(2.2px)",transform:"translateY(.5px) scale(1.002)",offset:.58},
+   {opacity:1,filter:wordShadow||"none",transform:"translateY(0) scale(1)",offset:1}
+  ],{duration:820,delay:40,easing:"cubic-bezier(.22,.61,.36,1)",fill:"forwards"});
+  await Promise.all([...settles.map(animation=>animation.finished.catch(()=>{})),join.finished.catch(()=>{})]);
+  if(motionReduced()){restoreJoined();return}
+  word.style.opacity="1";
+  word.style.filter="";
+  word.style.transform="";
+  word.getAnimations().forEach(animation=>animation.cancel());
+  flight.remove();
   restoreJoined();
  }
  const start=()=>{
   gatherWordmark().catch(()=>restoreJoined());
-  setTimeout(()=>{if(name.querySelector(".name-flight")||name.classList.contains("is-gathering"))restoreJoined()},3200);
+  setTimeout(()=>{if(document.documentElement.classList.contains("wordmark-await")||name.querySelector(".name-flight")||name.classList.contains("is-gathering")||name.classList.contains("is-settling"))restoreJoined()},7200);
  };
- if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",start,{once:true});
+ if(name.getClientRects().length)start();
+ else if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",start,{once:true});
  else start();
 })();
 </script>
