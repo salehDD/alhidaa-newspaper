@@ -125,7 +125,8 @@ body.day .intro p{color:#555777}
 
 /* 2026 LIQUID GLASS SYSTEM — navigation glass, content clarity, adaptive light */
 :root{--lg-blur:30px;--lg-sat:185%;--lg-edge:rgba(255,255,255,.46);--lg-glow:rgba(151,139,255,.26);--lg-shadow:0 22px 65px rgba(0,0,0,.28)}
-html{scroll-behavior:smooth;scroll-padding-top:92px}
+html{scroll-behavior:smooth;scroll-padding-top:92px;overflow-x:hidden}
+body{overflow-x:hidden}
 body{isolation:isolate}
 .top{position:relative}
 .head{position:relative}
@@ -917,6 +918,214 @@ body header.masthead .name{font-size:clamp(104px,10vw,144px)}
 }
 @media(max-width:360px){body header.masthead .name{font-size:clamp(34px,34cqw,72px)}}
 </style>
+<style id="alhidaa-v4-layout-polish">
+/* Compact glass masthead, readable carousel, even editorial picks, calmer phone layout. */
+body header.masthead{
+ min-height:0;
+ padding:22px 26px 20px;
+ align-items:center;
+ align-content:center;
+ gap:18px;
+}
+body header.masthead .mark{width:92px;height:92px;flex-basis:92px;border-radius:26px;font-size:72px}
+body header.masthead .name{font-size:clamp(78px,8.2vw,118px)}
+body header.masthead .tag{font-size:13px}
+body header.masthead .brand-motto{max-width:520px;font-size:12px;line-height:1.7}
+.kicker#introLine{margin:18px auto 14px}
+
+.stage{
+ width:100vw;
+ max-width:100vw;
+ margin-inline:calc(50% - 50vw);
+ height:548px;
+ overflow:hidden;
+}
+.card{width:min(500px,42vw);height:418px;border-radius:30px}
+.card>img,.card>.card-image-fallback,.card>.infantino-cover{height:64%;flex-basis:64%;object-fit:cover}
+.card .copy{padding:12px 18px 14px}
+.card-image-fallback{min-height:0;height:64%;flex:0 0 64%}
+
+.lead-story{margin-bottom:22px}
+.lead-copy p{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+
+.weekly-grid{align-items:stretch;gap:14px}
+.weekly-card{
+ min-height:100%;
+ height:auto;
+ padding:12px;
+ border-radius:22px;
+ background:linear-gradient(145deg,rgba(255,255,255,.46),rgba(232,234,255,.22));
+}
+body:not(.day) .weekly-card{background:linear-gradient(145deg,rgba(255,255,255,.16),rgba(255,255,255,.06))}
+.weekly-card img,.weekly-card img:not([hidden]){
+ width:100%;
+ aspect-ratio:16/10;
+ object-fit:cover;
+ object-position:center;
+ background:linear-gradient(145deg,#d9dcff,#eef0ff);
+}
+#weeklyPhoto img{object-fit:cover!important;background:linear-gradient(145deg,#cfd6f4,#e8ebff)}
+.weekly-card strong{
+ display:block;
+ overflow:visible;
+ -webkit-line-clamp:unset;
+ font-size:14px;
+ line-height:1.55;
+}
+.weekly-card .photo-why-title{margin-top:4px;writing-mode:horizontal-tb;transform:none}
+.weekly-card .photo-why{font-size:12px;line-height:1.75;overflow:visible}
+.weekly-card .photo-credit,.weekly-card small{font-size:11px;line-height:1.55}
+.weekly-note{font-size:12px;line-height:1.75}
+
+.stage .card:not(.is-active) .copy{opacity:0;pointer-events:none}
+.stage .card:not(.is-active) .editorial-card-labels{opacity:.92}
+.hub-bubbles{justify-content:center;align-items:stretch;gap:10px}
+.hub-bubbles .hub-tile{min-height:52px;align-items:center}
+.foot{
+ display:grid;
+ grid-template-columns:minmax(0,1.5fr) minmax(0,1.2fr) auto;
+ align-items:start;
+ font-size:13px;
+ line-height:1.75;
+ gap:10px 24px;
+}
+.foot span{max-width:none}
+
+@media(max-width:680px){
+ body header.masthead{
+  min-height:0;
+  padding:16px 14px 14px;
+  row-gap:12px;
+ }
+ body header.masthead .mark{width:72px;height:72px;flex-basis:72px;border-radius:22px;font-size:58px}
+ body header.masthead .name{font-size:clamp(42px,13vw,64px)}
+ body header.masthead .brand-motto{max-width:100%;font-size:11px}
+ .kicker#introLine{margin:12px auto 10px}
+
+ .lead-story{padding:8px;border-radius:24px}
+ .lead-media{
+  display:flex;
+  flex-direction:column;
+  height:auto;
+  min-height:0;
+  background:transparent;
+ }
+ .lead-media>img{
+  position:relative;
+  inset:auto;
+  width:100%;
+  height:208px;
+  border-radius:18px;
+  object-fit:cover;
+ }
+ .lead-shade{display:none}
+ .lead-tag{top:12px;inset-inline-end:12px;right:auto}
+ html[dir="rtl"] .lead-tag{right:12px;left:auto}
+ html[dir="ltr"] .lead-tag{left:12px;right:auto}
+ .lead-copy{
+  position:relative;
+  right:auto;left:auto;bottom:auto;
+  padding:13px 6px 4px;
+  color:var(--ink-strong);
+ }
+ body .lead-copy h1,body.day .lead-copy h1{
+  color:var(--ink-strong);
+  text-shadow:none;
+  font-size:22px;
+  line-height:1.45;
+  margin:0 0 8px;
+ }
+ body .lead-copy p,body.day .lead-copy p{
+  color:var(--ink-secondary);
+  text-shadow:none;
+  font-size:13px;
+  line-height:1.7;
+  -webkit-line-clamp:4;
+ }
+ .lead-footer{padding:8px 6px 4px}
+ .lead-footer time{white-space:normal;line-height:1.45}
+ .lead-footer-bottom{align-items:center;gap:10px}
+
+ .stage{
+  width:100vw;
+  max-width:100vw;
+  margin-inline:calc(50% - 50vw);
+  height:448px;
+ }
+ .card{width:min(268px,68vw);height:372px;border-radius:26px}
+ .card>img,.card>.card-image-fallback,.card>.infantino-cover{height:62%;flex-basis:62%}
+ .card .copy h3,html[lang="ar"] body .card .copy h3{font-size:18px;line-height:1.4}
+
+ .weekly-grid{grid-template-columns:1fr;gap:12px}
+ .weekly-card,
+ .weekly-card#weeklyPhoto{
+  display:flex;
+  flex-direction:column;
+  align-items:stretch;
+  gap:8px;
+  min-height:0;
+  padding:12px;
+ }
+ .weekly-card .weekly-label{order:0}
+ .weekly-card img,
+ .weekly-card img:not([hidden]){
+  order:1;
+  grid-column:auto;
+  grid-row:auto;
+  width:100%;
+  height:auto;
+  aspect-ratio:16/10;
+  border-radius:16px;
+ }
+ .weekly-card strong,
+ .weekly-card small,
+ .weekly-card .photo-why-title,
+ .weekly-card .photo-why,
+ .weekly-card .photo-credit{order:2;grid-column:auto}
+ .weekly-card .photo-why-title{
+  writing-mode:horizontal-tb;
+  text-orientation:mixed;
+  transform:none;
+  margin-top:2px;
+ }
+ .weekly-card strong{font-size:15px;line-height:1.55}
+
+ .hub{padding:16px 14px;border-radius:24px}
+ .hub-head{flex-direction:column;align-items:flex-start;gap:4px}
+ .weekly-title{flex-direction:column;align-items:flex-start;gap:4px}
+ .hub-bubbles{
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:10px;
+ }
+ .hub-bubbles .hub-tile{
+  width:100%;
+  min-height:56px;
+  height:100%;
+  justify-content:center;
+  padding:10px 12px;
+ }
+ .hub-bubbles .hub-tile strong{white-space:normal;text-align:center;line-height:1.35}
+ #spaceNavLink.hub-space-link{align-self:center;margin-inline:auto}
+
+ .foot{
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  justify-content:flex-start;
+  text-align:center;
+  font-size:12.5px;
+  line-height:1.8;
+  gap:8px;
+  padding:18px 8px 28px;
+ }
+ .foot span{flex:0 0 auto;max-width:100%}
+}
+@media(max-width:360px){
+ body header.masthead .name{font-size:clamp(36px,12vw,48px)}
+ .card{width:min(248px,70vw);height:352px}
+}
+</style>
 </head>
 <body class="day"><script src="./theme.js?v=20261222-1"></script>
 <dialog id="alhidaaLanguageGate" aria-labelledby="alhidaaGateTitle" dir="rtl">
@@ -1157,7 +1366,7 @@ function renderWeekly(){
  const validPhoto=!!photo&&Date.now()>=Date.parse(photo.approved_at)&&Date.now()<Date.parse(photo.expires_at);const photoCard=document.getElementById("weeklyPhoto");photoCard.hidden=!validPhoto;
  const photoImg=document.getElementById("weeklyPhotoImg");
  if(validPhoto){
-  if(photoImg){if(photoImg.getAttribute("src")!==photo.image)photoImg.src=photo.image;photoImg.alt=lang==="ar"?photo.title:photo.titleFr;photoImg.style.objectFit="contain";photoImg.hidden=false;photoImg.onerror=()=>{photoCard.hidden=true};photoImg.onclick=e=>{e.stopPropagation();window.open(photo.source,"_blank","noopener,noreferrer")}}
+  if(photoImg){if(photoImg.getAttribute("src")!==photo.image)photoImg.src=photo.image;photoImg.alt=lang==="ar"?photo.title:photo.titleFr;photoImg.style.objectFit="cover";photoImg.loading="eager";photoImg.hidden=false;photoImg.onerror=()=>{photoCard.hidden=true};photoImg.onclick=e=>{e.stopPropagation();window.open(photo.source,"_blank","noopener,noreferrer")}}
   document.getElementById("weeklyPhotoTitle").textContent=lang==="ar"?photo.title:photo.titleFr;
   photoCard.onclick=()=>window.open(photo.source,"_blank","noopener,noreferrer");
   const why=document.getElementById("weeklyPhotoWhy");if(why)why.textContent=lang==="ar"?photo.why:photo.whyFr;
@@ -1179,9 +1388,9 @@ function render(){const shown=filteredStories(),seenImages=new Set();
  if(active>0&&cardRenderFilter===activeFilter&&cardRenderSelection){const found=shown.findIndex(s=>(s.id||s.title)===cardRenderSelection);if(found>=0)active=found}
  active=Math.max(0,Math.min(active,shown.length-1));
  resetCardDrag();
- const fragment=document.createDocumentFragment();["cardShare","cardStory"].forEach(id=>{document.getElementById(id).disabled=!shown.length});shown.forEach((s,i)=>{let card=document.createElement("a");card.className="card glass";card.draggable=false;card.href=articleHref(s);card.style.color="inherit";card.style.textDecoration="none";card.setAttribute("aria-label",s.title);const imageUrl=s.image||"",duplicate=!!imageUrl&&seenImages.has(imageUrl);if(imageUrl&&!duplicate)seenImages.add(imageUrl);const media=duplicate||!imageUrl?'<div class="card-image-fallback" role="img" aria-label="'+(lang==="ar"?"صورة غير متاحة لهذا الخبر":"Image indisponible pour cet article")+'"><span>'+(lang==="ar"?"الحِداء":"ALHIDAA")+'</span><small>'+(lang==="ar"?"صورة غير متاحة":"Image indisponible")+'</small></div>':'';card.innerHTML=media+'<div class="copy"><time class="card-date" datetime="'+(s.publishedAt||s.dateISO||"") +'">'+(formatAlhidaaPublication(s)|| (lang==="ar"?"التاريخ غير محدد":"Date non précisée"))+" · "+formatRelativePublication(s)+'</time><h3 class="headline-marker">'+(lang==="ar"?s.title:s.titleFr)+'</h3></div>';if(imageUrl&&!duplicate){const img=document.createElement("img");img.draggable=false;img.dataset.src=imageUrl;img.alt=lang==="ar"?s.title:(s.titleFr||s.title);img.decoding="async";img.loading="lazy";img.addEventListener("error",()=>{const fallback=document.createElement("div");fallback.className="card-image-fallback";fallback.textContent=lang==="ar"?"صورة غير متاحة":"Image indisponible";img.replaceWith(fallback)},{once:true});card.prepend(img)}const reportCard=isEditorialReportCard(s);if(reportCard)card.dataset.report="alhidaa";card.appendChild(createEditorialCardLabels(s,lang));card.setAttribute("aria-label",[(reportCard?(lang==="ar"?"تقرير":"Reportage"):""),cardCategoryText(s,lang),(lang==="ar"?s.title:(s.titleFr||s.title))].filter(Boolean).join(" · "));card.onclick=e=>{if(suppressCardClick)e.preventDefault()};card.onkeydown=e=>{if(e.key===" "){e.preventDefault();openArticle(s)}};fragment.appendChild(card)});stage.replaceChildren(fragment);if(!shown.length){cardRenderSignature=signature;cardRenderFilter=activeFilter;stage.innerHTML='<p class="empty glass">'+(lang==="ar"?"لا توجد أخبار منشورة في هذا القسم حاليًا.":"Aucune actualité publiée dans cette rubrique pour le moment.")+'</p>';return}active=Math.min(active,shown.length-1);update(false);cardRenderSignature=signature;cardRenderFilter=activeFilter}
-function cardShift(){return Math.min(440,Math.max(215,stage.clientWidth*.36))}
-function update(haptic){let shown=filteredStories(),n=shown.length;if(!n)return;let shift=cardShift();[...stage.children].forEach((c,i)=>{let d=i-active;if(d>n/2)d-=n;if(d< -n/2)d+=n;let a=Math.abs(d);c.style.transform='translateX(calc('+(d*shift)+'px + var(--drag-x, 0px))) translateZ('+(-a*95)+'px) rotateY('+(-d*31)+'deg) scale('+(a?Math.max(.68,1-a*.16):1)+')';c.style.opacity=a>1?0:a?0.72:1;c.style.filter=a&&a<=2?'brightness(.68) saturate(.78)':'none';c.style.zIndex=10-a;c.style.pointerEvents=a>1?'none':'auto';c.classList.toggle('is-active',i===active);c.classList.toggle('is-near',a<=2);c.tabIndex=a>1?-1:0;c.setAttribute("aria-hidden",a>1?"true":"false");
+ const fragment=document.createDocumentFragment();["cardShare","cardStory"].forEach(id=>{document.getElementById(id).disabled=!shown.length});shown.forEach((s,i)=>{let card=document.createElement("a");card.className="card glass";card.draggable=false;card.href=articleHref(s);card.style.color="inherit";card.style.textDecoration="none";card.setAttribute("aria-label",s.title);const imageUrl=s.image||"";if(imageUrl)seenImages.add(imageUrl);const media=!imageUrl?'<div class="card-image-fallback" role="img" aria-label="'+(lang==="ar"?"صورة غير متاحة لهذا الخبر":"Image indisponible pour cet article")+'"><span>'+(lang==="ar"?"الحِداء":"ALHIDAA")+'</span><small>'+(lang==="ar"?"صورة غير متاحة":"Image indisponible")+'</small></div>':'';card.innerHTML=media+'<div class="copy"><time class="card-date" datetime="'+(s.publishedAt||s.dateISO||"") +'">'+(formatAlhidaaPublication(s)|| (lang==="ar"?"التاريخ غير محدد":"Date non précisée"))+" · "+formatRelativePublication(s)+'</time><h3 class="headline-marker">'+(lang==="ar"?s.title:s.titleFr)+'</h3></div>';if(imageUrl){const img=document.createElement("img");img.draggable=false;img.dataset.src=imageUrl;img.alt=lang==="ar"?s.title:(s.titleFr||s.title);img.decoding="async";img.loading="lazy";img.addEventListener("error",()=>{const fallback=document.createElement("div");fallback.className="card-image-fallback";fallback.textContent=lang==="ar"?"صورة غير متاحة":"Image indisponible";img.replaceWith(fallback)},{once:true});card.prepend(img)}const reportCard=isEditorialReportCard(s);if(reportCard)card.dataset.report="alhidaa";card.appendChild(createEditorialCardLabels(s,lang));card.setAttribute("aria-label",[(reportCard?(lang==="ar"?"تقرير":"Reportage"):""),cardCategoryText(s,lang),(lang==="ar"?s.title:(s.titleFr||s.title))].filter(Boolean).join(" · "));card.onclick=e=>{if(suppressCardClick)e.preventDefault()};card.onkeydown=e=>{if(e.key===" "){e.preventDefault();openArticle(s)}};fragment.appendChild(card)});stage.replaceChildren(fragment);if(!shown.length){cardRenderSignature=signature;cardRenderFilter=activeFilter;stage.innerHTML='<p class="empty glass">'+(lang==="ar"?"لا توجد أخبار منشورة في هذا القسم حاليًا.":"Aucune actualité publiée dans cette rubrique pour le moment.")+'</p>';return}active=Math.min(active,shown.length-1);update(false);cardRenderSignature=signature;cardRenderFilter=activeFilter}
+function cardShift(){const w=stage.clientWidth||window.innerWidth;if(w<700)return Math.round(Math.min(128,Math.max(96,w*.27)));return Math.round(Math.min(292,Math.max(196,w*.205)))}
+function update(haptic){let shown=filteredStories(),n=shown.length;if(!n)return;let shift=cardShift(),compact=stage.clientWidth<700,tilt=compact?12:16,sideScale=compact?.92:.9;[...stage.children].forEach((c,i)=>{let d=i-active;if(d>n/2)d-=n;if(d< -n/2)d+=n;let a=Math.abs(d);c.style.transform='translateX(calc('+(d*shift)+'px + var(--drag-x, 0px))) translateZ('+(-a*(compact?48:78))+'px) rotateY('+(-d*tilt)+'deg) scale('+(a?Math.max(sideScale,1-a*(compact?.08:.12)):1)+')';c.style.opacity=a>1?0:a?(compact?.88:.8):1;c.style.filter=a&&a<=2?'brightness(.78) saturate(.86)':'none';c.style.zIndex=10-a;c.style.pointerEvents=a>1?'none':'auto';c.classList.toggle('is-active',i===active);c.classList.toggle('is-near',a<=2);c.tabIndex=a>1?-1:0;c.setAttribute("aria-hidden",a>1?"true":"false");
  const img=c.querySelector("img[data-src]");if(img&&a<=2){img.loading="eager";img.fetchPriority=a===0?"high":"low";img.src=img.dataset.src;delete img.dataset.src}
  });let s=shown[active];cardRenderSelection=s.id||s.title;document.getElementById("count").textContent=String(active+1).padStart(2,"0")+" / "+String(n).padStart(2,"0");document.getElementById("detailCategory").textContent=lang==="ar"?s.cat:s.catFr;document.getElementById("detailTitle").textContent=lang==="ar"?s.title:s.titleFr;const pubDate=document.getElementById("detailDate");if(pubDate)pubDate.textContent=(lang==="ar"?"نُشر في الحِداء: ":"Publié par Alhidaa : ")+(formatAlhidaaPublication(s)|| (lang==="ar"?"غير محدد":"Non précisée"));document.getElementById("detailText").textContent=lang==="ar"?s.desc:s.descFr;const detail=document.getElementById("detailMore");if(detail){detail.textContent=lang==="ar"?s.full:s.fullFr;detail.style.whiteSpace="pre-line"}paintRating(s);if(haptic||lastRegisteredSelection!==cardRenderSelection){registerVisit(s);lastRegisteredSelection=cardRenderSelection}if(haptic&&navigator.vibrate){try{navigator.vibrate(12)}catch(e){}}}
 function move(d){let n=filteredStories().length;if(n<2)return;active=(active+d+n)%n;update(true)}
