@@ -1380,12 +1380,12 @@ const alhidaaDec21Cards = [
     "section": "mauritania",
     "cat": "موريتانيا · اقتصاد وبنية تحتية",
     "catFr": "Mauritanie · Économie et infrastructures",
-    "title": "موريتانيا تعتمد مقترح إسناد صفقة تجهيز وتشغيل ميناء نواذيبو للمياه العميقة",
-    "titleFr": "Nouadhibou : la Mauritanie valide la proposition d’attribution des superstructures du port en eaux profondes",
-    "desc": "صادقت لجنة وزارية برئاسة المختار ولد اجاي على اختيار المتعهد المقترح لتمويل وإنجاز واستغلال وصيانة منشآت البنية الفوقية للميناء، ضمن مسار منفصل عن عقد البنية التحتية.",
-    "descFr": "Le comité ministériel présidé par Mokhtar Ould Djay a validé la proposition de sélection du partenaire chargé du financement, de la réalisation, de l’exploitation et de l’entretien des superstructures du port.",
-    "full": "صادقت اللجنة الوزارية المكلفة بالشراكة بين القطاعين العام والخاص في موريتانيا، مساء الاثنين 21 ديسمبر 2026، على مقترح إسناد عقد منشآت البنية الفوقية لميناء المياه العميقة في نواذيبو. وترأس الاجتماع الوزير الأول المختار ولد اجاي في مقر الوزارة الأولى، وفق إذاعة موريتانيا.\n\nويشمل نطاق الصفقة تمويل المنشآت وإنجازها وتشغيلها وصيانتها. وجاءت الموافقة بعد دراسة العرض الذي قدمته اللجنة الفنية، مع اشتراط إدخال الملاحظات الواردة في توصياتها لحماية المصالح الوطنية. ولم يسمّ الإيجاز الرسمي المنشور المتعهد المقترح أو يكشف القيمة المالية لهذه الصفقة أو مدة الاستغلال.\n\nويأتي القرار في أعقاب توقيع عقد آخر يتعلق بالبنى التحتية البحرية للميناء، تولى توقيعه الطرف الموريتاني وائتلاف شركتي BESIX وJan De Nul البلجيكيتين. وبلغت تكلفة عقد البنية التحتية، وفق الوكالة الموريتانية للأنباء، 260.9 مليون يورو، بما يعادل في التقدير الرسمي نحو 125 مليار أوقية قديمة (12.5 مليار أوقية جديدة). ويشمل العقد الإنجاز والتمويل المصرفي المصاحب وفق صيغة EPC+F. ولا يمثل هذا الرقم تكلفة الصفقة الجديدة أو التكلفة النهائية لجميع أجزاء المشروع.\n\nوتعتزم موريتانيا إقامة ميناء متعدد الاستخدامات لاستقبال السفن الكبيرة ومناولة الحاويات والبضائع والمنتجات السمكية. وتضم الأعمال المعلنة رصيفاً رئيسياً بطول 650 متراً وعمق يصل إلى 16 متراً، ومنصة مينائية بمساحة تقارب 21 هكتاراً، إلى جانب تحسين الطرق وشبكات الخدمات اللازمة للتشغيل.\n\nوتقول السلطات إن المشروع يستهدف تطوير قدرات التصدير والصيد والنقل البحري، وتقليص تكاليف المناولة والانتظار. ومن المقرر أن يكتمل مسار الصفقة الجديدة وفق الإجراءات والتوصيات التي وافقت عليها اللجنة؛ ولم تعلن في إيجازها موعد توقيع العقد النهائي أو بدء تشغيل الميناء.",
-    "fullFr": "Le comité ministériel mauritanien chargé des partenariats public-privé a validé, lundi 21 décembre 2026, la proposition d’attribution du contrat des superstructures du futur port en eaux profondes de Nouadhibou. La réunion, présidée par le Premier ministre Mokhtar Ould Djay, s’est tenue à la Primature, selon Radio Mauritanie.\n\nLe marché porte sur le financement, la réalisation, l’exploitation et l’entretien de ces installations. Le comité a examiné la proposition technique et l’a acceptée sous réserve de la prise en compte de recommandations destinées à préserver les intérêts nationaux. Le communiqué ne précise ni l’identité du candidat retenu, ni le montant du marché, ni la durée d’exploitation.\n\nCette décision succède à la signature d’un contrat distinct, consacré aux infrastructures maritimes. D’après l’Agence mauritanienne d’information, le groupement belge BESIX–Jan De Nul réalisera ces travaux pour 260,9 millions d’euros, soit environ 125 milliards d’anciennes ouguiyas (12,5 milliards de nouvelles ouguiyas) selon l’estimation officielle. Le contrat EPC+F associe réalisation et financement bancaire. Ce montant ne correspond ni au nouveau marché ni au coût définitif de l’ensemble du projet.\n\nLe futur port polyvalent doit accueillir de grands navires, des conteneurs et diverses marchandises, notamment les produits de la pêche. Le programme annoncé comprend un quai principal de 650 mètres, une profondeur maximale de 16 mètres et une plateforme d’environ 21 hectares, ainsi que des aménagements routiers et des réseaux de services.\n\nLes autorités présentent le projet comme un moyen d’accroître les capacités d’exportation et de réduire les coûts et délais logistiques. Le communiqué du 21 décembre n’annonce pas de date de signature définitive du nouveau marché ni de mise en service.",
+    "title": "260.9 مليون يورو لإنشاء ميناء المياه العميقة بنواذيبو",
+    "titleFr": "260,9 millions d’euros pour les infrastructures du port en eaux profondes de Nouadhibou",
+    "desc": "عقد للبنية التحتية البحرية يشمل رصيفًا بطول 650 مترًا ومنصة تبلغ 21 هكتارًا، وسط متابعة دولية لرهان موريتانيا اللوجستي.",
+    "descFr": "Le contrat d’infrastructure prévoit un quai de 650 mètres et une plateforme de 21 hectares, sur fond d’ambitions logistiques régionales.",
+    "full": "أعاد تقرير اقتصادي نُشر في 24 ديسمبر تسليط الضوء على مشروع ميناء المياه العميقة في نواذيبو، الذي وقعت موريتانيا في 17 ديسمبر عقد إنجاز بنيته التحتية بتكلفة تبلغ 260.9 مليون يورو، أي نحو 12.5 مليار أوقية جديدة وفق التقدير الرسمي.\n\nويتولى ائتلاف الشركتين البلجيكيتين BESIX وJan De Nul تنفيذ الأعمال وفق صيغة تشمل الهندسة والتوريد والإنجاز وترتيب التمويل المصرفي. ويضم المشروع رصيفًا رئيسيًا بطول 650 مترًا وعمقًا يصل إلى 16 مترًا، فضلًا عن منصة مينائية تقارب 21 هكتارًا.\n\nويستهدف الميناء توسيع الطاقة الاستيعابية للسفن الكبيرة ومناولة الحاويات والبضائع العامة والمنتجات السمكية، وتعزيز موقع نواذيبو في التجارة البحرية بين شمال وغرب إفريقيا. ويعتمد تحقق هذه الأهداف على تكامل الميناء مع شبكات النقل والخدمات اللوجستية.\n\nوفي 21 ديسمبر، وافقت لجنة وزارية على مقترح إسناد صفقة منفصلة تخص تمويل وإنجاز وتشغيل وصيانة منشآت البنية الفوقية للميناء. ولم يحدد الإعلان الرسمي قيمة هذه الصفقة أو هوية المتعهد المقترح. لذلك لا يمثل مبلغ 260.9 مليون يورو تكلفة جميع أجزاء المشروع، بل قيمة عقد البنية التحتية الموقّع في 17 ديسمبر.\n\nتحديث لتغطية الحِداء المنشورة في 22 ديسمبر، في ضوء التقرير الاقتصادي الصادر في 24 ديسمبر.",
+    "fullFr": "Un article économique paru le 24 décembre revient sur le projet de port en eaux profondes de Nouadhibou. La Mauritanie a signé le 17 décembre un contrat d’infrastructures d’un montant de 260,9 millions d’euros, soit environ 12,5 milliards de nouvelles ouguiyas selon l’estimation officielle.\n\nLe groupement belge BESIX–Jan De Nul doit réaliser les travaux selon une formule associant ingénierie, approvisionnement, construction et mobilisation d’un financement bancaire. Le projet comprend un quai principal de 650 mètres, une profondeur maximale de 16 mètres et une plateforme portuaire d’environ 21 hectares.\n\nLe port vise à accueillir de grands navires, des conteneurs, du fret général et des produits halieutiques, et à renforcer la place de Nouadhibou dans le commerce maritime entre l’Afrique du Nord et l’Afrique de l’Ouest. La réalisation de ces ambitions dépendra de l’intégration des réseaux de transport et de logistique.\n\nLe 21 décembre, un comité ministériel a validé la proposition d’attribution d’un marché distinct portant sur le financement, la réalisation, l’exploitation et la maintenance des superstructures. Le communiqué ne précise ni le montant ni le candidat retenu. Les 260,9 millions d’euros concernent donc le contrat d’infrastructure signé le 17 décembre, et non le coût total de toutes les composantes.\n\nMise à jour de l’article d’Alhidaa du 22 décembre à la lumière du rapport économique du 24 décembre.",
     "source": "إذاعة موريتانيا · الوكالة الموريتانية للأنباء",
     "sourceFr": "Radio Mauritanie · Agence mauritanienne d’information",
     "sourceUrl": "https://www.radiomauritanie.mr/ar/node/6750",
@@ -1427,6 +1427,16 @@ const alhidaaDec21Cards = [
         "label": "الوكالة الموريتانية للأنباء: عقد البنية التحتية وتفاصيل المشروع",
         "labelFr": "AMI : contrat d’infrastructure et caractéristiques du projet",
         "url": "https://ami.mr/category/%D8%A3%D9%86%D8%B4%D8%B7%D8%A9-%D8%B1%D8%A6%D8%A7%D8%B3%D9%8A%D8%A9/article/209435-%D8%B1%D8%A6%D9%8A%D8%B3-%D8%A7%D9%84%D8%AC%D9%85%D9%87%D9%88%D8%B1%D9%8A%D8%A9-%D9%8A%D8%B4%D8%B1%D9%81-%D8%B9%D9%84%D9%89-%D8%AA%D9%88%D9%82%D9%8A%D8%B9-%D8%B9%D9%82%D8%AF-%D8%A5%D9%86%D8%B4%D8%A7%D8%A1-%D8%A7%D9%84%D8%A8%D9%86%D9%89-%D8%A7%D9%84%D8%AA%D8%AD%D8%AA%D9%8A%D8%A9-%D8%A7%D9%84%D9%85%D9%8A%D9%86%D8%A7%D8%A6%D9%8A%D8%A9-%D9%84%D9%85%D8%B4%D8%B1%D9%88%D8%B9-%D9%85%D9%8A%D9%86%D8%A7%D8%A1-%D9%86%D9%88%D8%A7"
+      },
+      {
+        "label": "وزارة الصيد والبنى التحتية البحرية — عقد 17 ديسمبر",
+        "labelFr": "Ministère de la Pêche — contrat du 17 décembre",
+        "url": "https://peches.gov.mr/?le-president-de-la-republique-preside-l-inauguration-et-le-lancement-de-quatre-projets-strategiques-visant-a-renforcer-les-infrastructures-maritimes-et-portuaires-dans-la-ville-de-nouadhibou="
+      },
+      {
+        "label": "Africa Business Insight — تقرير 24 ديسمبر",
+        "labelFr": "Africa Business Insight — article du 24 décembre",
+        "url": "https://africabusinessinsight.com/mauritania-signs-us273m-deal-for-deepwater-port-to-boost-regional-trade/"
       }
     ],
     "image": "https://upload.wikimedia.org/wikipedia/commons/4/42/Nouadhibou%2CPortArtisanal1.jpg",
@@ -1434,9 +1444,10 @@ const alhidaaDec21Cards = [
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
     "credit": "ميناء الصيد التقليدي في نواذيبو، أكتوبر 2010 (أرشيف؛ ليس الميناء الجديد) · Bertramz / Wikimedia Commons · CC BY-SA 3.0",
     "creditFr": "Port artisanal de Nouadhibou, octobre 2010 (archives ; pas le nouveau port) · Bertramz / Wikimedia Commons · CC BY-SA 3.0",
-    "publishedAt": "2026-12-22T17:23:52.726Z",
-    "dateISO": "2026-12-22",
-    "date": "22 ديسمبر 2026"
+    "publishedAt": "2026-12-26T14:22:05Z",
+    "dateISO": "2026-12-26",
+    "date": "26 ديسمبر 2026",
+    "originalPublishedAt": "2026-12-22T17:23:52.726Z"
   },
   {
     "id": "news-morocco-inflation-november-20261222",
@@ -3026,12 +3037,12 @@ const alhidaaDec21Cards = [
     "section": "mauritania",
     "cat": "موريتانيا · التكوين والتقنية",
     "catFr": "Mauritanie · Formation et numérique",
-    "title": "لجنة مشتركة لتوظيف الذكاء الاصطناعي في التكوين المهني",
-    "titleFr": "Une commission conjointe pour intégrer l’IA à la formation professionnelle",
-    "desc": "وزارتا التكوين المهني والتحول الرقمي تتفقان على تحديد الأولويات والمشاريع التقنية القابلة للتنفيذ.",
-    "descFr": "Les deux ministères conviennent d’identifier les priorités et les projets numériques réalisables.",
-    "full": "اتفق قطاعا التكوين المهني والتحول الرقمي خلال اجتماع بنواكشوط الخميس 24 ديسمبر على إنشاء لجنة فنية مشتركة لدراسة أوجه إدماج التكنولوجيا الحديثة والذكاء الاصطناعي في منظومة التكوين المهني والصناعة التقليدية.\n\nوناقش الاجتماع، الذي جمع وزير التكوين المهني والصناعة التقليدية والحرف بوزير التحول الرقمي وعصرنة الإدارة، فرص تطوير أدوات التدريب وتحسين كفاءة العمل بما يتلاءم مع احتياجات سوق العمل.\n\nوتتمثل مهمة اللجنة في بلورة الأولويات واقتراح المشاريع الممكن تنفيذها. ولم يتضمن الإعلان جدولًا زمنيًا محددًا أو ميزانية أو إطلاقًا فوريًا لمنصة ذكاء اصطناعي؛ إذ يتعلق الأمر في هذه المرحلة بتنسيق فني بين القطاعين.",
-    "fullFr": "Lors d’une réunion à Nouakchott le jeudi 24 décembre, les départements chargés de la formation professionnelle et de la transformation numérique ont convenu de créer une commission technique conjointe pour étudier l’intégration des technologies modernes et de l’intelligence artificielle dans la formation et l’artisanat.\n\nLes deux ministres ont examiné les possibilités d’améliorer les outils pédagogiques et l’efficacité des services afin de mieux répondre aux besoins du marché du travail.\n\nLa commission devra identifier les priorités et proposer des projets réalisables. L’annonce ne fixe ni calendrier ni budget, et ne constitue pas le lancement immédiat d’une plateforme d’IA.",
+    "title": "موريتانيا تتجه لإدماج الذكاء الاصطناعي في التكوين المهني",
+    "titleFr": "La Mauritanie prépare l’intégration de l’IA à la formation professionnelle",
+    "desc": "لجنة فنية مشتركة لتحديد الأولويات والمشاريع الرقمية في التكوين المهني والصناعة التقليدية.",
+    "descFr": "Une commission technique conjointe doit définir les priorités et projets numériques de la formation professionnelle et de l’artisanat.",
+    "full": "اتفق قطاعا التكوين المهني والتحول الرقمي خلال اجتماع بنواكشوط الخميس 24 ديسمبر على إنشاء لجنة فنية مشتركة لدراسة أوجه إدماج التكنولوجيا الحديثة والذكاء الاصطناعي في منظومة التكوين المهني والصناعة التقليدية.\n\nوناقش الاجتماع، الذي جمع وزير التكوين المهني والصناعة التقليدية والحرف بوزير التحول الرقمي وعصرنة الإدارة، فرص تطوير أدوات التدريب وتحسين كفاءة العمل بما يتلاءم مع احتياجات سوق العمل.\n\nوتتمثل مهمة اللجنة في بلورة الأولويات واقتراح المشاريع الممكن تنفيذها. ولم يتضمن الإعلان جدولًا زمنيًا محددًا أو ميزانية أو إطلاقًا فوريًا لمنصة ذكاء اصطناعي؛ إذ يتعلق الأمر في هذه المرحلة بتنسيق فني بين القطاعين.\n\nوقد تساعد التطبيقات الرقمية، إذا طُوّرت وفق احتياجات المؤسسات، على تحديث المحتوى التدريبي وتحسين متابعة المتدربين. لكن الاتفاق لا يعني اعتماد خدمات ذكاء اصطناعي بعينها بعد. سبق نشر أصل الخبر في الحِداء يوم 25 ديسمبر، وأعيد عرضه في 26 ديسمبر.",
+    "fullFr": "Lors d’une réunion à Nouakchott le jeudi 24 décembre, les départements chargés de la formation professionnelle et de la transformation numérique ont convenu de créer une commission technique conjointe pour étudier l’intégration des technologies modernes et de l’intelligence artificielle dans la formation et l’artisanat.\n\nLes deux ministres ont examiné les possibilités d’améliorer les outils pédagogiques et l’efficacité des services afin de mieux répondre aux besoins du marché du travail.\n\nLa commission devra identifier les priorités et proposer des projets réalisables. L’annonce ne fixe ni calendrier ni budget, et ne constitue pas le lancement immédiat d’une plateforme d’IA.\n\nDes applications adaptées aux établissements pourraient moderniser les contenus pédagogiques et le suivi des apprenants. L’accord ne signifie toutefois pas que des outils d’IA précis ont déjà été adoptés. Première publication dans Alhidaa le 25 décembre, remise en avant le 26 décembre.",
     "image": "https://ami.mr/_img?u=https%3A%2F%2Fami.mr%2Fsecure%2Fapi%2Fpublic%2Fimages%2Fnews%2F294ddf589ff24e13bf95c0d843d3e37a.webp&w=1000",
     "imageCreditUrl": "https://ami.mr/category/%D8%A3%D9%86%D8%B4%D8%B7%D8%A9-%D8%AD%D9%83%D9%88%D9%85%D9%8A%D8%A9/article/209750-%D9%88%D8%B2%D9%8A%D8%B1%D8%A7-%D8%A7%D9%84%D8%AA%D9%83%D9%88%D9%8A%D9%86-%D8%A7%D9%84%D9%85%D9%87%D9%86%D9%8A-%D9%88%D8%A7%D9%84%D8%AA%D8%AD%D9%88%D9%84-%D8%A7%D9%84%D8%B1%D9%82%D9%85%D9%8A-%D9%8A%D8%A8%D8%AD%D8%AB%D8%A7%D9%86-%D8%B3%D8%A8%D9%84-%D8%AA%D9%88%D8%B8%D9%8A%D9%81-%D8%A7%D9%84%D8%AA%D9%82%D9%86%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D8%AB%D8%A9",
     "credit": "اجتماع القطاعين في نواكشوط، 24 ديسمبر 2026 · الوكالة الموريتانية للأنباء",
@@ -3048,9 +3059,10 @@ const alhidaaDec21Cards = [
         "url": "https://ami.mr/category/%D8%A3%D9%86%D8%B4%D8%B7%D8%A9-%D8%AD%D9%83%D9%88%D9%85%D9%8A%D8%A9/article/209750-%D9%88%D8%B2%D9%8A%D8%B1%D8%A7-%D8%A7%D9%84%D8%AA%D9%83%D9%88%D9%8A%D9%86-%D8%A7%D9%84%D9%85%D9%87%D9%86%D9%8A-%D9%88%D8%A7%D9%84%D8%AA%D8%AD%D9%88%D9%84-%D8%A7%D9%84%D8%B1%D9%82%D9%85%D9%8A-%D9%8A%D8%A8%D8%AD%D8%AB%D8%A7%D9%86-%D8%B3%D8%A8%D9%84-%D8%AA%D9%88%D8%B8%D9%8A%D9%81-%D8%A7%D9%84%D8%AA%D9%82%D9%86%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D8%AB%D8%A9"
       }
     ],
-    "publishedAt": "2026-12-25T12:07:23.535Z",
-    "dateISO": "2026-12-25",
-    "date": "25 ديسمبر 2026"
+    "publishedAt": "2026-12-26T14:22:05Z",
+    "dateISO": "2026-12-26",
+    "date": "26 ديسمبر 2026",
+    "originalPublishedAt": "2026-12-25T12:07:23.535Z"
   },
   {
     "id": "news-amjad-poetry-paris-20261225",
@@ -3918,6 +3930,113 @@ const alhidaaDec21Cards = [
     "creditFr": "Champ de pommes de terre au Kenya (illustration, hors projet) · Cut angles / CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
     "publishedAt": "2026-12-26T14:15:55Z",
+    "dateISO": "2026-12-26",
+    "date": "26 ديسمبر 2026"
+  },
+  {
+    "id": "news-mauritania-public-hospital-laser-surgery-20261226",
+    "section": "mauritania",
+    "cat": "موريتانيا · صحة",
+    "catFr": "Mauritanie · Santé",
+    "title": "أول علاج للدوالي بالليزر في مستشفى عمومي بموريتانيا",
+    "titleFr": "Première intervention au laser contre les varices dans le secteur public mauritanien",
+    "desc": "قطب الامتياز بمركز الاستطباب الوطني يبدأ نشاطه الجراحي بتدخل طبي لتوسيع خيارات العلاج داخل البلاد.",
+    "descFr": "Le pôle d’excellence du Centre hospitalier national débute son activité chirurgicale avec une intervention destinée à élargir l’offre locale de soins.",
+    "full": "أجرى مركز الاستطباب الوطني في نواكشوط، الجمعة 25 ديسمبر، أول تدخل لعلاج دوالي الأطراف السفلية باستخدام الليزر في المؤسسات الصحية العمومية الموريتانية، بالتزامن مع بدء النشاط الجراحي في قطب الامتياز التابع لتوسعته الجديدة.\n\nوأفادت إدارة المركز بنجاح التدخل واستقرار الحالة الصحية للمريضة بعد العملية، مع استمرار متابعتها الطبية. ونفذ العملية فريق من المركز بالتعاون مع طاقم طبي وتقني تونسي، في إطار مهمة تشمل تدريب الكوادر الموريتانية على التقنية الجديدة.\n\nوكان المركز قد أعلن برمجة 15 تدخلًا جراحيًا يومي 25 و26 ديسمبر ضمن مرحلة تشغيل القطب، الذي يهدف إلى تطوير الرعاية التخصصية والحد من الحاجة إلى الإحالات للعلاج في الخارج.\n\nويظل الأثر الفعلي لهذه الخطوة مرتبطًا باستمرارية الخدمة وتوفير الكفاءات والتجهيزات اللازمة، فضلًا عن قدرة المرضى على الوصول إليها. ولا يعني بدء النشاط الجراحي أن التقنية أصبحت متاحة بعد في جميع المستشفيات العمومية.",
+    "fullFr": "Le Centre hospitalier national de Nouakchott a réalisé, vendredi 25 décembre, la première intervention au laser contre les varices des membres inférieurs dans les établissements publics de Mauritanie, à l’occasion du démarrage de l’activité chirurgicale de son nouveau pôle d’excellence.\n\nLa direction du centre a annoncé le succès de l’intervention et un état stable de la patiente, qui reste sous surveillance médicale. L’équipe chirurgicale locale a collaboré avec une équipe médicale et technique tunisienne dans le cadre d’une mission qui comprend également la formation des professionnels mauritaniens.\n\nLe centre a programmé 15 interventions les 25 et 26 décembre pour accompagner la mise en service du pôle, destiné à développer les soins spécialisés et à réduire le recours aux évacuations sanitaires à l’étranger.\n\nL’impact réel dépendra de la continuité du service, de la disponibilité du personnel et des équipements ainsi que de l’accessibilité pour les patients. Ce démarrage ne signifie pas que la technique est déjà disponible dans tous les hôpitaux publics.",
+    "source": "تكنت — نقلًا عن إدارة المركز ووزارة الصحة",
+    "sourceFr": "Tiguent — d’après le centre et le ministère de la Santé",
+    "sourceUrl": "https://tig.mr/contents/article/65503",
+    "detailSources": [
+      {
+        "label": "الوئام — إيجاز مركز الاستطباب الوطني",
+        "labelFr": "Al Wiam — communiqué du Centre hospitalier national",
+        "url": "https://alwiam.info/ar/54311"
+      }
+    ],
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/ONE_OF_THE_OPERATING_ROOMS.jpg/960px-ONE_OF_THE_OPERATING_ROOMS.jpg",
+    "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:ONE_OF_THE_OPERATING_ROOMS.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "credit": "غرفة عمليات (صورة توضيحية لا توثق التدخل في نواكشوط) · Alliancehospital / CC BY-SA 4.0",
+    "creditFr": "Bloc opératoire (illustration, hors intervention de Nouakchott) · Alliancehospital / CC BY-SA 4.0",
+    "publishedAt": "2026-12-26T14:22:05Z",
+    "dateISO": "2026-12-26",
+    "date": "26 ديسمبر 2026"
+  },
+  {
+    "id": "news-mauritania-mining-budget-revenue-2027-20261226",
+    "section": "mauritania",
+    "cat": "موريتانيا · اقتصاد ومعادن",
+    "catFr": "Mauritanie · Économie et mines",
+    "title": "التعدين مرشح لتمويل أكثر من خُمس إيرادات ميزانية 2027",
+    "titleFr": "Le secteur extractif devrait fournir plus d’un cinquième des recettes publiques en 2027",
+    "desc": "توقعات حكومية ترفع إيرادات القطاع الاستخراجي المعدني إلى 32.13 مليار أوقية جديدة، وسط حساسية الميزانية لأسعار المعادن.",
+    "descFr": "Les projections officielles portent les recettes minières extractives à 32,13 milliards de MRU, avec une exposition accrue aux prix des minerais.",
+    "full": "تتوقع وزارة المالية الموريتانية أن تصل إيرادات الميزانية المتأتية من القطاع الاستخراجي المعدني إلى 32.13 مليار أوقية جديدة في مشروع قانون المالية الأولي لعام 2027، بما يمثل 21.1% من إجمالي الإيرادات، بحسب تقرير الوزارة حول تنفيذ الاتفاقيات المتعلقة باستغلال الموارد الطبيعية.\n\nوتعادل هذه التقديرات زيادة بنسبة 69.2% مقارنة بالمبلغ المدرج في قانون المالية الأصلي لسنة 2026، والبالغ 18.99 مليار أوقية جديدة. وتوزعت الإيرادات المرتقبة بين 15.42 مليار أوقية من الإيرادات الجبائية و16.71 مليارًا من الإيرادات غير الجبائية، التي تشمل الإتاوات والأرباح الموزعة وغيرها.\n\nوتكشف بيانات الوزارة عن مفارقة في أداء القطاع: ارتفعت مبيعات سنيم من الحديد من 14.226 مليون طن في 2024 إلى 14.7 مليونًا في 2025، بينما تراجعت نتيجة الشركة الصافية بنسبة 24%، وانخفض إنتاج تازيازت من الذهب بنحو 19.1% في الفترة نفسها.\n\nوتبرز هذه المؤشرات حجم الرهان المالي على قطاع تتأثر عوائده بأسعار المعادن والإنتاج وتكاليف التشغيل. فارتفاع الكميات المصدرة لا يضمن بالضرورة ارتفاع الأرباح والموارد العامة. وتبقى أرقام 2027 توقعات ميزانية وليست إيرادات محققة، فيما تقارن نسبة الزيادة بقانون المالية الأصلي لعام 2026 لا بالتحصيل الفعلي.",
+    "fullFr": "Le ministère mauritanien des Finances prévoit 32,13 milliards de nouvelles ouguiyas de recettes budgétaires provenant du secteur extractif minier dans le projet de loi de finances initiale pour 2027, soit 21,1 % des recettes de l’État, selon son rapport sur l’exécution des conventions d’exploitation des ressources naturelles.\n\nCette projection représente une hausse de 69,2 % par rapport aux 18,99 milliards inscrits dans la loi de finances initiale de 2026. Elle comprend 15,42 milliards de recettes fiscales et 16,71 milliards de recettes non fiscales, notamment les redevances et dividendes.\n\nLes données du ministère mettent en évidence une situation contrastée : les ventes de minerai de fer de la SNIM ont progressé de 14,226 millions de tonnes en 2024 à 14,7 millions en 2025, alors que son résultat net reculait de 24 %. La production d’or de Tasiast a baissé de 19,1 % sur la même période.\n\nCes chiffres soulignent le poids budgétaire d’un secteur sensible aux cours des minerais, à la production et aux coûts. Une hausse des volumes exportés ne garantit pas une amélioration des bénéfices ni des recettes publiques. Les montants de 2027 sont des projections et non des recettes réalisées ; le taux de hausse se rapporte à la loi de finances initiale de 2026, et non aux encaissements effectifs.",
+    "source": "وزارة المالية — تقرير تنفيذ اتفاقيات الموارد الطبيعية، ص 7–8",
+    "sourceFr": "Ministère des Finances — rapport sur les conventions de ressources naturelles, p. 7–8",
+    "sourceUrl": "https://finances.gov.mr/sites/default/files/2026-11/RN%2015%20AR%20.pdf#page=7",
+    "detailSources": [
+      {
+        "label": "تقدمي — تحليل 23 ديسمبر",
+        "labelFr": "Taqadoumy — analyse du 23 décembre",
+        "url": "https://ar.taqadoumy.mr/archives/92072"
+      },
+      {
+        "label": "مدار — قراءة توقعات المالية العامة",
+        "labelFr": "Madar — projections budgétaires",
+        "url": "https://eng.madar.mr/maghreb/mauritania/mauritania-mining-revenues-2027-budget-up-69-percent-finance-ministry-report-20261203"
+      }
+    ],
+    "detailMethod": "عُدنا مباشرة إلى تقرير وزارة المالية، ص 7 و8، بدل الاكتفاء بالتحليل المنشور، وميّزنا التوقعات عن الإيرادات الفعلية.",
+    "detailMethodFr": "Vérification directe aux pages 7 et 8 du rapport du ministère ; distinction entre projections et encaissements.",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Transport_ferroviaire_en_Mauritanie.jpg",
+    "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Transport_ferroviaire_en_Mauritanie.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "credit": "قطار سنيم لنقل الحديد في موريتانيا (أرشيف 2019) · Mohamed Natti / CC BY-SA 4.0",
+    "creditFr": "Train minéralier de la SNIM en Mauritanie (archives, 2019) · Mohamed Natti / CC BY-SA 4.0",
+    "publishedAt": "2026-12-26T14:22:05Z",
+    "dateISO": "2026-12-26",
+    "date": "26 ديسمبر 2026"
+  },
+  {
+    "id": "news-china-africa-talent-education-careers-20261226",
+    "section": "africa",
+    "cat": "إفريقيا · تعليم واقتصاد",
+    "catFr": "Afrique · Éducation et économie",
+    "title": "الصين توسع استقطاب الكفاءات الإفريقية عبر التعليم والتكوين",
+    "titleFr": "La Chine attire davantage de talents africains par l’éducation et la formation",
+    "desc": "المنح الجامعية والتدريب المهني المرتبط بالمشاريع الاقتصادية يعززان حضور بكين، فيما تبقى فرص العمل داخل الصين محدودة.",
+    "descFr": "Bourses et formations liées aux projets économiques renforcent l’attractivité de Pékin, tandis que l’accès à l’emploi en Chine reste limité.",
+    "full": "تتزايد جاذبية الصين لدى الشباب الإفريقي الراغب في الدراسة واكتساب المهارات التقنية، في ظل توسع برامج المنح والتبادل الجامعي والتكوين المهني المرتبط بالشراكات الاقتصادية بين بكين ودول القارة. وأعاد تقرير إعلامي نُشر السبت 26 ديسمبر طرح هذا التحول بوصفه أحد أبعاد المنافسة الدولية على الكفاءات الإفريقية.\n\nوتتحول بعض المبادرات من التعليم الأكاديمي وحده إلى نماذج تجمع الدراسة والتدريب داخل المؤسسات. ومن أمثلتها برنامج «مستقبل إفريقيا» الذي قدمته مجموعة Haitian الصينية، ويستهدف مسارات دراسية تطبيقية وتدريبًا صناعيًا وربط الخريجين بفرص العمل في بلدانهم بعد التخرج.\n\nوتشير دراسة نشرها المعهد الألماني للشؤون الدولية والأمنية في يونيو إلى حضور تخصصات الهندسة والأعمال ضمن مسارات الدارسين الأفارقة في الصين، وارتباط بعض وظائف العائدين بقطاعات تتصل بالمشروعات الصينية في القارة.\n\nلكن جاذبية التعليم لا تعني تلقائيًا سهولة الحصول على وظيفة داخل الصين؛ فالتقارير تشير إلى أن كثيرًا من الخريجين يتجهون إلى أسواق بلدانهم، حيث يمكن توظيف اللغة والخبرة والعلاقات المهنية المكتسبة. وتطرح هذه الدينامية سؤالًا حول قدرة الدول الإفريقية على تحويل الشراكات التعليمية إلى فرص عمل محلية مستدامة ونقل فعلي للمعرفة.",
+    "fullFr": "La Chine gagne en attractivité auprès des jeunes Africains souhaitant étudier et acquérir des compétences techniques, grâce aux bourses, aux échanges universitaires et aux formations professionnelles liées aux partenariats économiques entre Pékin et le continent. Un article paru samedi 26 décembre revient sur cette dimension de la concurrence internationale pour les talents africains.\n\nCertaines initiatives combinent désormais enseignement académique et stages en entreprise. Le programme « Future Africa », présenté par le groupe chinois Haitian, vise notamment des cursus appliqués, des stages industriels et des débouchés dans les pays d’origine des diplômés.\n\nUne étude publiée en juin par l’Institut allemand des affaires internationales et de sécurité souligne la présence des disciplines d’ingénierie et de gestion dans les parcours des étudiants africains en Chine, et le lien entre certains emplois des diplômés de retour en Afrique et les projets soutenus par la Chine.\n\nL’attractivité des études ne garantit toutefois pas l’accès à l’emploi en Chine. De nombreux diplômés se tournent vers leur pays d’origine, où les compétences linguistiques, l’expérience et les réseaux acquis peuvent être valorisés. L’enjeu pour les pays africains consiste à transformer ces partenariats éducatifs en emplois locaux durables et en transfert effectif de connaissances.",
+    "source": "البوابة الحكومية لقوانغتشو — التعاون في التكوين المهني",
+    "sourceFr": "Portail officiel de Guangzhou — coopération en formation professionnelle",
+    "sourceUrl": "https://www.eguangzhou.gov.cn/gzlatest/content/post_43846.html",
+    "detailSources": [
+      {
+        "label": "الجزيرة عبر مرصد — تقرير 26 ديسمبر",
+        "labelFr": "Al Jazeera via Marsad — article du 26 décembre",
+        "url": "https://marsad.app/news/6b2f77e08e5589a966090a12/"
+      },
+      {
+        "label": "المعهد الألماني للشؤون الدولية والأمنية — دراسة يونيو 2026",
+        "labelFr": "SWP — étude de juin 2026",
+        "url": "https://www.swp-berlin.org/en/publication/mta-spotlight-73-african-scholars-in-china-education-mobility-as-soft-power"
+      },
+      {
+        "label": "South China Morning Post — الدراسة وفرص التوظيف",
+        "labelFr": "South China Morning Post — études et emploi",
+        "url": "https://www.scmp.com/news/china/diplomacy/article/3377626/why-african-students-are-choosing-china-degrees-not-jobs"
+      }
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/d/db/Campus_of_Peking_University.jpg",
+    "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Campus_of_Peking_University.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "credit": "حرم جامعة بكين (صورة أرشيفية توضيحية) · Ryan_xm / CC BY-SA 2.0",
+    "creditFr": "Campus de l’université de Pékin (archives, illustration) · Ryan_xm / CC BY-SA 2.0",
+    "publishedAt": "2026-12-26T14:22:05Z",
     "dateISO": "2026-12-26",
     "date": "26 ديسمبر 2026"
   }
