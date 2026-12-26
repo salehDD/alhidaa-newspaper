@@ -3443,5 +3443,83 @@ const alhidaaDec21Cards = [
     "publishedAt": "2026-12-25T20:05:11.415Z",
     "dateISO": "2026-12-25",
     "date": "25 ديسمبر 2026"
+  },
+  {
+    "id": "news-mauritania-pristine-mineral-permits-20261226",
+    "section": "mauritania",
+    "cat": "موريتانيا · اقتصاد ومعادن",
+    "catFr": "Mauritanie · Économie et mines",
+    "title": "شركة بريطانية تدرس الاستحواذ على أربع رخص معدنية في موريتانيا",
+    "titleFr": "Une société britannique étudie l’acquisition de quatre permis miniers en Mauritanie",
+    "desc": "بريستين كابيتال المدرجة في لندن تقيّم مشاريع للتنقيب عن الذهب ومعادن أخرى على مساحة 1,726 كيلومترًا مربعًا شمال غربي البلاد.",
+    "descFr": "Pristine Capital, cotée à Londres, évalue des projets d’exploration d’or et d’autres minerais sur 1 726 km² dans le nord-ouest du pays.",
+    "full": "أعلنت شركة بريستين كابيتال البريطانية المدرجة في بورصة لندن، في إفصاح تنظيمي يوم الأربعاء 23 ديسمبر، توقيع اتفاق مبدئي غير ملزم مع مجموعة أوروم روك القابضة، لتقييم أربعة تراخيص للتنقيب المعدني في شمال غربي موريتانيا تمهيدًا لاستحواذ محتمل عليها.\n\nوتملك أوروم روك التراخيص عبر شركتها التابعة في موريتانيا. ووفق البيانات المنشورة على موقعها، تغطي المشاريع مساحة إجمالية قدرها 1,726 كيلومترًا مربعًا في منطقة الدرع الركيباتي، موزعة على ثلاث رخص في اصفاريات ورخصة في ازدنس، مع التركيز على الذهب ودراسة إمكانات معادن أخرى، بينها معادن مجموعة البلاتين.\n\nويمتد التقييم نحو تسعة أشهر كحد أقصى، ويبدأ بإعداد تقريرين فنيين أوليين يُنتظر صدورهما في يناير 2027. وإذا شجعت النتائج الطرفين على المضي قدمًا، ستُعد دراسة لتقدير الموارد المعدنية وفق معايير دولية، قبل بحث شروط شراء المشاريع أو الشركة المالكة لها.\n\nوطلبت بريستين كابيتال تعليق تداول أسهمها في السوق الرئيسي لبورصة لندن بالتزامن مع الإعلان، نظرًا إلى طبيعة الصفقة المحتملة. وفي حال اكتمالها، قد تتيح العملية إدراج أصول معدنية موريتانية في السوق المالية البريطانية، بعد الحصول على الموافقات اللازمة.\n\nولم يتفق الطرفان حتى الآن على قيمة الصفقة أو هيكلها، ولا يعد الاتفاق استحواذًا منجزًا أو إثباتًا لوجود احتياطيات قابلة للاستغلال التجاري. وستكون التقارير الفنية المرتقبة أول مؤشر على إمكانية الانتقال إلى مراحل استثمارية لاحقة.",
+    "fullFr": "La société britannique Pristine Capital, cotée à Londres, a annoncé mercredi 23 décembre dans un communiqué réglementaire avoir signé un accord préliminaire non contraignant avec AurumRock Holdings pour évaluer quatre permis d’exploration minière dans le nord-ouest de la Mauritanie en vue d’une acquisition éventuelle.\n\nAurumRock détient les permis par sa filiale mauritanienne. Selon les données publiées par le groupe, les projets couvrent 1 726 km² sur le bouclier du Reguibat, avec trois permis à Sfariat et un à Zednes. L’or constitue la cible principale, avec l’étude du potentiel d’autres minerais, notamment ceux du groupe du platine.\n\nL’évaluation doit durer neuf mois au maximum. Deux rapports techniques préliminaires sont attendus en janvier 2027. Si les résultats incitent les parties à poursuivre, une estimation des ressources selon des normes internationales sera préparée avant toute négociation sur l’acquisition des projets ou de leur société détentrice.\n\nPristine Capital a demandé la suspension de la cotation et des échanges de ses actions sur le marché principal de Londres lors de l’annonce, compte tenu de la nature de l’opération envisagée. Si elle aboutit, celle-ci pourrait permettre l’introduction d’actifs miniers mauritaniens sur le marché financier britannique, sous réserve des autorisations nécessaires.\n\nAucun prix ni structure de transaction n’a été arrêté. L’accord ne constitue ni une acquisition réalisée ni une preuve de réserves commercialement exploitables. Les rapports attendus seront un premier indicateur de la possibilité de passer à d’autres étapes d’investissement.",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Mine_near_Zou%C3%A9rat,_aerial_photograph.jpg/960px-Mine_near_Zou%C3%A9rat,_aerial_photograph.jpg",
+    "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Mine_near_Zou%C3%A9rat,_aerial_photograph.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "credit": "صورة توضيحية أرشيفية لمنجم قرب ازويرات، لا لأحد مواقع الرخص المذكورة · Acediscovery / Wikimedia Commons · CC BY 4.0",
+    "creditFr": "Photo d’illustration d’une mine près de Zouerate, et non d’un des permis concernés · Acediscovery / Wikimedia Commons · CC BY 4.0",
+    "source": "إفصاح بريستين كابيتال عبر خدمة أخبار بورصة لندن (RNS)",
+    "sourceFr": "Communiqué réglementaire de Pristine Capital (RNS)",
+    "sourceUrl": "https://www.lse.co.uk/rns/PRIS/potential-transaction-suspension-of-listing-a2t4d0kx536jr2f.html",
+    "detailSources": [
+      {
+        "label": "أوروم روك — بيانات التراخيص",
+        "labelFr": "AurumRock — données des permis",
+        "url": "https://aurumrock.com/projects.html"
+      },
+      {
+        "label": "تقدمي — التغطية المحلية",
+        "labelFr": "Taqadoumy — couverture locale",
+        "url": "https://ar.taqadoumy.mr/archives/92170"
+      }
+    ],
+    "detailMethod": "استُند إلى الإفصاح التنظيمي للشركة وبيانات التراخيص المنشورة لدى مالكها، مع التمييز بين مرحلة التقييم والاستحواذ النهائي، والتنبيه إلى عدم تحديد قيمة الصفقة وعدم ثبوت احتياطيات تجارية.",
+    "detailMethodFr": "Le communiqué réglementaire a été recoupé avec les données des permis publiées par leur détenteur. L’évaluation est distinguée d’une acquisition définitive, sans prix arrêté ni réserves commerciales prouvées.",
+    "publishedAt": "2026-12-26T01:48:38Z",
+    "dateISO": "2026-12-26",
+    "date": "26 ديسمبر 2026"
+  },
+  {
+    "id": "news-mauritania-gogas-investment-20261226",
+    "section": "mauritania",
+    "cat": "موريتانيا · اقتصاد وطاقة",
+    "catFr": "Mauritanie · Économie et énergie",
+    "title": "جوجاس تكشف عن استثمارات بـ1.3 مليار دولار في موريتانيا",
+    "titleFr": "GoGas annonce des investissements de 1,3 milliard de dollars en Mauritanie",
+    "desc": "مشروع لتطوير حقلَي باندا وتيفيت الغازيين وإنشاء محطة لإنتاج الكهرباء في نواكشوط، بقدرة مستهدفة تصل إلى 365 ميغاوات.",
+    "descFr": "Le projet prévoit de développer les champs gaziers de Banda et Tevet et une centrale électrique à Nouakchott, d’une capacité cible de 365 MW.",
+    "full": "كشف خالد أبو بكر، أحد مؤسسي مجموعة جوجاس القابضة المصرية الإماراتية، عن استثمارات تبلغ نحو 1.3 مليار دولار في قطاع الطاقة الموريتاني، خلال زيارة وفد من رجال الأعمال المصريين إلى نواكشوط، رافق وزير الصناعة المصري في الفترة من 20 إلى 22 ديسمبر الجاري.\n\nويرتبط المشروع بتطوير حقلَي باندا وتيفيت البحريين واستغلال الغاز المحلي في إنتاج الكهرباء، بعدما وقعت جوجاس اتفاقيات مع الشركة الموريتانية للكهرباء (صوملك) والشركة الموريتانية للمحروقات في مايو 2024. وفي مارس 2026، وقعت المجموعة اتفاقية تطوير مشترك مع مجموعة مدكور لإنشاء محطة كهربائية في نواكشوط.\n\nوتستهدف الخطة تشغيل المرحلة الأولى بنهاية 2028 بقدرة 200 ميغاوات، ترتفع لاحقًا إلى 365 ميغاوات. ومن شأن المشروع، إذا اكتمل، أن يدعم إمدادات الطاقة للأنشطة الصناعية ويزيد القيمة المضافة للغاز الموريتاني داخل البلاد.\n\nوكان مجلس الوزراء قد أقر في الثاني من ديسمبر الجاري تمديد فترة البحث في حوض باندا وتيفيت عشرة أشهر، قابلة للتمديد شهرين إضافيين، بما يسمح باستكمال الاتفاقيات التجارية وترتيبات التمويل تمهيدًا لاتخاذ القرار النهائي للاستثمار.\n\nويمثل مبلغ 1.3 مليار دولار حجم الاستثمارات المعلن عنه من جانب المجموعة، وليس تأكيدًا لصرف المبلغ بالكامل. ويظل التنفيذ الفعلي والجدول الزمني مرتبطين باستكمال الترتيبات المالية والتجارية للمشروع.",
+    "fullFr": "Khaled Aboubakr, cofondateur du groupe égypto-émirati GoGas Holding, a annoncé des investissements d’environ 1,3 milliard de dollars dans le secteur énergétique mauritanien, à l’occasion de la visite à Nouakchott d’une délégation d’entreprises accompagnant le ministre égyptien de l’Industrie du 20 au 22 décembre.\n\nLe projet concerne le développement des champs offshore de Banda et Tevet et l’utilisation du gaz local pour produire de l’électricité. GoGas avait conclu des accords avec la Société mauritanienne d’électricité (SOMELEC) et la Société mauritanienne des hydrocarbures en mai 2024. En mars 2026, le groupe a signé un accord de développement conjoint avec Madkour pour construire une centrale à Nouakchott.\n\nLa première phase vise une mise en service fin 2028, avec 200 MW de capacité, puis une montée à 365 MW. S’il aboutit, le projet pourrait soutenir l’approvisionnement des activités industrielles et accroître la valeur ajoutée du gaz mauritanien dans le pays.\n\nLe 2 décembre, le Conseil des ministres a approuvé une prolongation de dix mois de la période d’exploration du bloc Banda-Tevet, avec une extension supplémentaire possible de deux mois, afin de finaliser les accords commerciaux et le montage financier avant la décision finale d’investissement.\n\nLe montant de 1,3 milliard de dollars annoncé par le groupe ne signifie pas que l’intégralité des fonds a déjà été dépensée. La réalisation et le calendrier du projet restent liés à l’achèvement des arrangements commerciaux et financiers.",
+    "image": "https://madkour.com.eg/sites/default/files/2026-03/IMG_5463.JPG_0.jpeg",
+    "imageCreditUrl": "https://madkour.com.eg/node/207",
+    "credit": "توقيع اتفاقية التطوير المشترك بين جوجاس ومدكور في مارس 2026 (أرشيف) · مجموعة مدكور",
+    "creditFr": "Signature de l’accord de développement conjoint GoGas–Madkour en mars 2026 (archives) · Madkour Holding",
+    "source": "الهيئة العامة للاستعلامات المصرية",
+    "sourceFr": "Service d’information de l’État égyptien",
+    "sourceUrl": "https://sis.gov.eg/en/media-center/news/egyptian-uae-gogas-holding-reports-13-bn-in-mauritania-investments/",
+    "detailSources": [
+      {
+        "label": "وزارة الطاقة والنفط الموريتانية — تمديد فترة البحث",
+        "labelFr": "Ministère mauritanien de l’Énergie et du Pétrole — prolongation de l’exploration",
+        "url": "https://www.energies.gov.mr/index.php/fr/node/2739"
+      },
+      {
+        "label": "مدكور القابضة — اتفاق تطوير المحطة",
+        "labelFr": "Madkour Holding — accord de développement de la centrale",
+        "url": "https://madkour.com.eg/node/207"
+      },
+      {
+        "label": "جريدة البورصة — تصريح خالد أبو بكر",
+        "labelFr": "Al Borsa — déclaration de Khaled Aboubakr",
+        "url": "https://alborsaanews.com/2026/12/23/2015879"
+      }
+    ],
+    "detailMethod": "قورنت تصريحات الشركة المنشورة في التغطية المصرية ببيان الوزارة الموريتانية بشأن المرحلة الحالية من المشروع وباتفاقية مدكور؛ وفُصل بين قيمة الاستثمارات المعلنة والإنفاق الفعلي.",
+    "detailMethodFr": "Les déclarations publiées en Égypte ont été recoupées avec le communiqué ministériel mauritanien et l’accord de Madkour. Les investissements annoncés sont distingués des dépenses effectivement réalisées.",
+    "publishedAt": "2026-12-26T01:48:39Z",
+    "dateISO": "2026-12-26",
+    "date": "26 ديسمبر 2026"
   }
 ];
