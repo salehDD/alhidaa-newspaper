@@ -541,29 +541,6 @@ body.day .lead-footer{color:#36365f}
 @media(min-width:850px){.report-list{grid-template-columns:repeat(2,minmax(0,1fr))}}
 
 
-/* Alhidaa signature typography: calligraphic masthead, confident editorial headlines. */
-body header.masthead .name{
- font-family:"Aref Ruqaa","Noto Naskh Arabic","Geeza Pro",serif;
- font-weight:700;line-height:1.34;letter-spacing:normal;transform:none;
- padding-block:.025em .12em;
-}
-html[lang="ar"] body :is(.card .copy h3,.lead-copy h1,.detail-stack h3,.archive-heading h2,.archive-item strong,.weekly-card strong,.report-entry-body strong){
- font-family:"IBM Plex Sans Arabic","Noto Sans Arabic","Geeza Pro",sans-serif;
- font-weight:700;letter-spacing:normal;text-wrap:pretty;
-}
-html[lang="ar"] body .card.glass .copy{align-items:flex-start;text-align:start}
-html[lang="ar"] body .card .copy h3{width:100%;font-size:clamp(19px,2.2vw,25px);line-height:1.38}
-html[lang="ar"] body .lead-copy h1{line-height:1.4}
-html[lang="ar"] body .detail-stack h3{line-height:1.5}
-@media(max-width:680px){
- html[lang="ar"] body .card .copy h3{font-size:19px;line-height:1.35}
- body header.masthead .name{font-size:clamp(35px,36cqw,61px);transform:none}
-}
-@media(max-width:360px){
- body header.masthead .name{font-size:clamp(32px,37cqw,47px)}
- html[lang="ar"] body .card .copy h3{font-size:18px}
-}
-
 </style><style>#categoryNav a[href*="space.html"]{flex:0 0 auto;border:1px solid transparent;background:transparent;color:var(--fg);padding:12px 18px;border-radius:999px;white-space:nowrap;font:inherit;font-size:13px;text-decoration:none}#categoryNav a[href*="space.html"]:hover,#categoryNav a[href*="space.html"]:focus-visible{background:linear-gradient(130deg,#9a8fff55,#526fe455);border-color:#ffffff70}body.day #categoryNav a[href*="space.html"]{color:#202044}</style><style>.card .alhidaa-report-badge{position:absolute;z-index:6;inset-block-start:12px;inset-inline-start:12px;display:inline-flex;align-items:center;max-width:calc(100% - 24px);padding:7px 12px;border-radius:999px;border:1px solid rgba(255,255,255,.58);background:rgba(24,25,56,.82);color:#fff;box-shadow:0 4px 16px #0004,inset 0 1px 0 #ffffff50;-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);font:650 12px/1.35 "IBM Plex Sans Arabic",Manrope,sans-serif;white-space:nowrap;pointer-events:none}@media(max-width:480px){.card .alhidaa-report-badge{inset-block-start:9px;inset-inline-start:9px;padding:6px 9px;font-size:11px;max-width:calc(100% - 18px)}}</style><style id="v4-editorial-clear-glass">
 /* ALHIDAA V4 — transparent editorial glass, readable labels, gentle ambient motion. */
 body{isolation:isolate;--ambient-violet:rgba(142,110,255,.42);--ambient-blue:rgba(72,145,255,.42);--surface-1:rgba(238,234,255,.15);--surface-2:rgba(126,145,235,.065);--surface-edge:rgba(230,232,255,.47);--surface-shadow:0 17px 52px rgba(4,9,35,.25);--ink-strong:#fbfaff;--ink-secondary:#d1d5f2}
@@ -876,6 +853,36 @@ body .stage .card .editorial-card-labels .alhidaa-report-badge::before{content:"
  body .stage .card .editorial-card-labels{inset-block-start:9px;inset-inline:9px;gap:5px}
  body .stage .card .editorial-card-labels :is(.card-category,.alhidaa-report-badge){padding:5px 8px;font-size:11px;line-height:1.45}
  body .stage .card .editorial-card-labels .alhidaa-report-badge::before{width:8px;height:8px;flex-basis:8px}
+}
+</style>
+<style id="alhidaa-shared-editorial-type">
+/* Independent Arabic calligraphic identity — last in cascade on both pages. */
+body header.masthead .name{
+ font-family:"Aref Ruqaa","Noto Naskh Arabic","Geeza Pro",serif;
+ font-weight:700;line-height:1.35;letter-spacing:normal;transform:none;
+ padding-block:.04em .12em;background:none;
+ color:#f8f6ff;-webkit-text-fill-color:currentColor;
+ text-shadow:none;filter:none;
+}
+body.day header.masthead .name{background:none;color:#252043;-webkit-text-fill-color:currentColor;filter:none}
+@media(forced-colors:active){body header.masthead .name{color:CanvasText}}
+
+body header.masthead .name{font-size:clamp(72px,7.8vw,104px)}
+html[lang="ar"] body :is(.card .copy h3,.lead-copy h1,.detail-stack h3,.archive-heading h2,.archive-item strong,.weekly-card strong,.report-entry-body strong){
+ font-family:"IBM Plex Sans Arabic","Noto Sans Arabic","Geeza Pro",sans-serif;
+ font-weight:700;letter-spacing:normal;text-wrap:pretty;
+}
+html[lang="ar"] body .card.glass .copy{align-items:flex-start;text-align:start}
+html[lang="ar"] body .card .copy h3{width:100%;font-size:clamp(19px,2.2vw,25px);line-height:1.38}
+html[lang="ar"] body .lead-copy h1{line-height:1.4}
+html[lang="ar"] body .detail-stack h3{line-height:1.5}
+@media(max-width:680px){
+ body header.masthead .name{font-size:clamp(36px,38cqw,65px)}
+ html[lang="ar"] body .card .copy h3{font-size:19px;line-height:1.35}
+}
+@media(max-width:360px){
+ body header.masthead .name{font-size:clamp(31px,37cqw,47px)}
+ html[lang="ar"] body .card .copy h3{font-size:18px}
 }
 </style>
 </head>
