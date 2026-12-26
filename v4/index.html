@@ -6,7 +6,7 @@
 <meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="apple-mobile-web-app-title" content="الحِداء">
 <link rel="manifest" href="./manifest.webmanifest"><link rel="icon" type="image/png" sizes="32x32" href="./alhidaa-glass-32.png"><link rel="icon" type="image/png" sizes="192x192" href="./alhidaa-glass-192.png"><link rel="apple-touch-icon" sizes="180x180" href="./alhidaa-glass-180.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Aref+Ruqaa:wght@700&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Noto+Naskh+Arabic:wght@500;600;700&family=Manrope:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Aref+Ruqaa:wght@700&family=Rakkas&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Noto+Naskh+Arabic:wght@500;600;700&family=Manrope:wght@400;600;700;800&display=swap" rel="stylesheet">
 <title>الحِداء | صحيفة رقمية مستقلة في موريتانيا</title>
 <link rel="canonical" href="https://alhidaa-v4.pages.dev/">
 <meta property="og:type" content="website">
@@ -884,6 +884,38 @@ html[lang="ar"] body .detail-stack h3{line-height:1.5}
  body header.masthead .name{font-size:clamp(31px,37cqw,47px)}
  html[lang="ar"] body .card .copy h3{font-size:18px}
 }
+</style>
+<style id="alhidaa-purple-wordmark">
+/* Distinct glass-purple Arabic display wordmark. */
+body header.masthead .name{
+ font-family:"Rakkas","Aref Ruqaa","Noto Naskh Arabic",serif;
+ font-weight:400;line-height:1.27;letter-spacing:normal;transform:none;
+ display:block;width:max-content;max-width:100%;white-space:nowrap;
+ padding-block:.07em .13em;
+ color:#e6d8ff;
+ background:linear-gradient(167deg,#fbf8ff 5%,#c2a4ff 34%,#e9dfff 47%,#a07be9 53%,#d5c2ff 87%);
+ -webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;
+ -webkit-text-stroke:.35px rgba(230,215,255,.30);
+ text-shadow:none;filter:drop-shadow(0 3px 5px rgba(142,91,237,.32));
+}
+body.day header.masthead .name{
+ color:#4b267f;background:linear-gradient(166deg,#2f185a 8%,#6241a0 35%,#9775d2 47%,#56348f 53%,#30194f 94%);
+ -webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;
+ -webkit-text-stroke:.3px rgba(79,48,134,.25);filter:drop-shadow(0 3px 4px rgba(99,62,170,.20));
+}
+body.high-contrast header.masthead .name,body.day.high-contrast header.masthead .name{
+ color:currentColor;background:none;-webkit-text-fill-color:currentColor;-webkit-text-stroke:0;filter:none;
+}
+@media(forced-colors:active){body header.masthead .name,body.day header.masthead .name{color:CanvasText;background:none;-webkit-text-fill-color:CanvasText;-webkit-text-stroke:0;filter:none}}
+
+body header.masthead .name{font-size:clamp(104px,10vw,144px)}
+@media(max-width:680px){
+ body header.masthead{grid-template-columns:minmax(0,1fr);row-gap:10px}
+ body header.masthead .identity{width:100%}
+ body header.masthead .actions{justify-self:end}
+ body header.masthead .name{font-size:clamp(39px,34cqw,86px)}
+}
+@media(max-width:360px){body header.masthead .name{font-size:clamp(34px,34cqw,72px)}}
 </style>
 </head>
 <body class="day"><script src="./theme.js?v=20261222-1"></script>
