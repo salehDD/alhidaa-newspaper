@@ -771,7 +771,31 @@ body{
 </style>
 <style id="alhidaa-home-navigation-refinement">
 /* More breathing room beneath the brand; keep the home control in its original logical position. */
-body header.masthead{min-height:220px;padding-block-start:30px;padding-block-end:55px}
+body header.masthead{
+ display:grid;grid-template-columns:minmax(0,1fr) auto;align-content:start;align-items:center;
+ min-height:340px;padding-block-start:36px;padding-block-end:106px;
+}
+body header.masthead .identity{min-width:0}
+body header.masthead .identity>span:last-child{min-width:0;flex:1 1 0;container-type:inline-size}
+body header.masthead .actions{flex-shrink:0}
+body header.masthead .name{
+ display:block;width:max-content;max-width:100%;white-space:nowrap;
+ font-family:"Noto Naskh Arabic","Geeza Pro","IBM Plex Sans Arabic",serif;
+ font-size:clamp(66px,7vw,92px);font-weight:700;line-height:1.18;letter-spacing:normal;
+ margin:0 0 .035em;padding-block:.025em .09em;
+ transform:scaleX(1.12);transform-origin:right center;
+ color:#f9f7ff;background:linear-gradient(112deg,#fdfcff 9%,#d2ccff 48%,#a8c9ff 95%);
+ -webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;
+ text-shadow:none;filter:drop-shadow(0 4px 14px rgba(128,119,232,.29));
+}
+html[dir="ltr"] body header.masthead .name{transform-origin:left center}
+body.day header.masthead .name{
+ color:#26204c;background-image:linear-gradient(112deg,#241c47 5%,#44318b 50%,#304b90 98%);
+ -webkit-text-fill-color:transparent;filter:drop-shadow(0 2px 9px rgba(84,69,156,.13));
+}
+body.high-contrast header.masthead .name{background:none;-webkit-text-fill-color:currentColor;filter:none}
+@media(forced-colors:active){body header.masthead .name{background:none;-webkit-text-fill-color:currentColor;filter:none}}
+
 body #categoryNav.nav.glass,body.scrolled #categoryNav.nav.glass,body.day #categoryNav.nav.glass{
  justify-content:flex-start;align-items:center;overflow:visible;
  background:none!important;border-color:transparent!important;box-shadow:none!important;
@@ -801,7 +825,17 @@ body #categoryNav button.active:focus-visible{outline-offset:4px}
 #spaceNavLink.hub-space-link{display:inline-flex;align-items:center;justify-content:center;align-self:flex-start;padding:8px 13px;margin-top:10px;border-radius:999px;text-decoration:none;font-size:12px;font-weight:650;color:var(--ink-strong);border:1px solid var(--surface-edge);background:linear-gradient(145deg,rgba(255,255,255,.17),rgba(160,163,236,.09));}
 #spaceNavLink.hub-space-link:focus-visible{outline:2px solid #7674db;outline-offset:3px}
 @media(max-width:680px){
- body header.masthead{min-height:185px;padding-block-start:20px;padding-block-end:43px}
+ body header.masthead{min-height:300px;padding-block-start:24px;padding-block-end:100px;column-gap:9px}
+ body header.masthead .identity{gap:10px}
+ body header.masthead .name{font-size:clamp(39px,12.3vw,56px);font-size:clamp(34px,36cqw,61px);transform:scaleX(1.09)}
+}
+@media(max-width:360px){
+ body header.masthead{min-height:275px;padding-inline:11px;column-gap:7px}
+ body header.masthead .identity{gap:7px}
+ body header.masthead .mark{width:66px;height:66px;flex-basis:66px;font-size:56px}
+ body header.masthead .name{font-size:clamp(34px,11.9vw,43px);font-size:clamp(32px,37cqw,47px);transform:scaleX(1.03)}
+ body header.masthead .actions{gap:4px}
+ body header.masthead .actions .btn{padding-inline:8px}
 }
 @media(prefers-reduced-transparency:reduce){
  body #categoryNav button.active{background:#303866!important}
