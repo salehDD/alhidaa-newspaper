@@ -4503,5 +4503,146 @@ const alhidaaDec21Cards = [
     "publishedAt": "2026-12-27T11:03:40Z",
     "dateISO": "2026-12-27",
     "date": "27 ديسمبر 2026"
+  },
+  {
+    "id": "alhidaa-report-third-mandate-20261227",
+    "section": "mauritania",
+    "cat": "تقارير صحيفة الحِداء · سياسة",
+    "catFr": "Rapports d’ALHIDAA · Politique",
+    "title": "موريتانيا أمام استحقاق 2029.. هل يحتاج الاستقرار إلى مأمورية ثالثة؟",
+    "titleFr": "Mauritanie à l’horizon 2029 : la stabilité exige-t-elle un troisième mandat ?",
+    "desc": "بين حصيلة سبع سنوات من الحكم والضمانات الدستورية للتناوب، يعود سؤال المأمورية الثالثة إلى النقاش السياسي في موريتانيا.",
+    "descFr": "Entre le bilan de sept années de pouvoir et les garanties constitutionnelles de l’alternance, le débat sur un troisième mandat resurgit en Mauritanie.",
+    "full": "نواكشوط ـ قبل نحو ثلاث سنوات من انتهاء المأمورية الثانية للرئيس محمد ولد الشيخ الغزواني، يعود الحديث عن مستقبل السلطة في موريتانيا إلى الواجهة، في نقاش لم يعد مقتصرا على هوية من سيحكم البلاد بعد عام 2029، بقدر ما يتعلق بطبيعة الاستقرار الذي عرفته خلال السنوات الأخيرة وقدرة الدولة على المحافظة عليه في مرحلة ما بعد الغزواني.\n\nوفي مقال للكاتب الموريتاني الشيخ ولد السالك، نشرته صحيفة العرب اللندنية وأعادت صحراء ميديا نشره في 27 ديسمبر، يبرز طرح يستند إلى حصيلة الحكم في مواجهة أزمات دولية وإقليمية متلاحقة، وإلى السياسات الاجتماعية التي اتبعتها الدولة منذ وصول الغزواني إلى السلطة.\n\nوتستند هذه القراءة إلى واقع إقليمي شهد تغيرات عميقة. فمنذ أغسطس 2019، واجهت موريتانيا، على غرار دول المنطقة، تداعيات جائحة كورونا واضطرابات أسواق الغذاء والطاقة، في وقت تعاقبت فيه الانقلابات العسكرية في عدد من دول الساحل واتسعت التحديات الأمنية قرب حدودها. وفي مقابل ذلك، حافظت نواكشوط على قدر من الاستقرار السياسي والأمني، وواصلت توسيع علاقاتها الخارجية وبرامج الحماية الاجتماعية والاستثمارات في البنية التحتية.\n\nلكن الاستقرار، على أهميته، لا يقدم بمفرده صورة كاملة عن حصيلة الحكم، ولا يكفي للحكم على قدرة الاقتصاد على تحسين حياة المواطنين. فبينما تشير بعض المؤشرات إلى تحسن مرتقب في النشاط الاقتصادي بفعل إنتاج الغاز والذهب، لا تزال القدرة الشرائية وتوفير فرص العمل والحد من الفقر تمثل تحديات أساسية.\n\nوتشير تقديرات البنك الدولي إلى أن نمو الاقتصاد الموريتاني تباطأ من 5.9% في 2024 إلى 3.6% في 2025، قبل أن يتوقع البنك ارتفاعه إلى 4.6% في 2026، مدفوعا بزيادة إنتاج الغاز والذهب واستمرار نشاط الخدمات. غير أن ارتفاع أسعار الغذاء والوقود وضعف النمو الزراعي قد يدفع معدل الفقر، وفق خط 4.20 دولارات يوميا بتعادل القوة الشرائية لعام 2021، من 23.6% في 2025 إلى 24.1% في 2026. وهذه توقعات وليست حصيلة نهائية للعام الجاري.\n\nويكشف هذا التباين أن تحسين المؤشرات الكلية لا يعني بالضرورة تحسنا مماثلا في مستوى معيشة المواطنين، وأن نجاح السياسات العامة يظل رهينا بقدرتها على تحويل الموارد والعائدات الجديدة إلى فرص اقتصادية وخدمات مستدامة. كما أن المقارنات الدولية للأجور التي يستند إليها مقال العرب تحتاج إلى بيانات قابلة للمقارنة عن تكاليف المعيشة وأسعار الصرف وطبيعة الوظائف قبل استخلاص نتائج حاسمة بشأن مستوى الرفاه.\n\nوبقدر ما يثير هذا النقاش أسئلة عن حصيلة سبع سنوات من الحكم، فإنه يعيد إلى الواجهة حدود السلطة التي رسمها الدستور الموريتاني. فقد حددت المادة 26 مدة الرئاسة بخمس سنوات، وأجازت المادة 28 إعادة انتخاب الرئيس مرة واحدة. وتلزم المادة 29 الرئيس في يمينه بعدم دعم أي مبادرة تغير هذه الأحكام، فيما تحظر المادة 99 المساس بمبدأ التناوب الديمقراطي وبالحد الدستوري للمأموريات.\n\nوقد أعيد انتخاب الغزواني في يونيو 2024 بنسبة 56.12% من الأصوات المعبر عنها، وفقا للنتائج النهائية المعلنة، لتبدأ مأموريته الثانية التي يترقب أن تنتهي في 2029 وفق الدستور الحالي. كما أعلن الرئيس خلال 2026 عدم رغبته في مأمورية ثالثة، ونفى في تصريحات صحفية وجود نية لتعديل الدستور لهذا الغرض.\n\nولا يعني حضور المسألة في النقاش العام وجود مشروع رسمي للتمديد. غير أن هذا النقاش يضع الأغلبية الحاكمة أمام مسؤولية الاستعداد لمرحلة سياسية جديدة، ويطرح على المعارضة بدورها سؤال القدرة على تقديم بدائل سياسية واقتصادية مقنعة، كما يضع مؤسسات الدولة أمام اختبار ضمان انتقال السلطة دون الإخلال باستمرارية السياسات العمومية والمكتسبات الأمنية.\n\nومن هذه الزاوية، قد يصبح استحقاق 2029 محطة أكثر أهمية من مجرد انتخاب رئيس جديد، إذ سيتيح قياس مدى تحول الاستقرار الذي عرفته موريتانيا في عهد الغزواني إلى استقرار مؤسسي قادر على الصمود أمام تغير القيادات والظروف الإقليمية.\n\nفهل تتمكن موريتانيا من تحويل استقرار مرحلة سياسية إلى استقرار دائم تحميه المؤسسات، أم تجد نفسها مجددا أمام معادلة تربط مستقبل الدولة باستمرار شخص واحد في السلطة؟",
+    "fullFr": "Nouakchott — À près de trois ans de l’achèvement du deuxième mandat du président Mohamed Ould Cheikh El Ghazouani, le débat sur l’avenir du pouvoir revient au premier plan. Au-delà de l’identité de celui qui dirigera le pays après 2029, il pose la question de la nature de la stabilité observée ces dernières années et de la capacité de l’État à la préserver après Ghazouani.\n\nDans une tribune du journaliste mauritanien Cheikh Ould Salek, publiée par le quotidien londonien Al-Arab et reprise le 27 décembre par Sahara Médias, l’auteur met en avant la résistance du pays aux crises internationales et régionales ainsi que les politiques sociales engagées depuis l’arrivée du président au pouvoir.\n\nCette lecture s’inscrit dans une région profondément transformée. Depuis août 2019, la Mauritanie, comme les autres pays de la région, a subi les effets de la pandémie de Covid-19 et des perturbations des marchés alimentaires et énergétiques, alors que plusieurs pays du Sahel connaissaient des coups d’État et des défis sécuritaires croissants. Nouakchott a néanmoins préservé une certaine stabilité politique et sécuritaire, tout en poursuivant le développement de ses relations extérieures, de la protection sociale et des infrastructures.\n\nAussi importante soit-elle, cette stabilité ne suffit cependant pas à apprécier l’ensemble du bilan ni à mesurer la capacité de l’économie à améliorer la vie quotidienne. Les perspectives de hausse de la production de gaz et d’or coexistent avec les défis du pouvoir d’achat, de l’emploi et de la pauvreté.\n\nSelon les estimations de la Banque mondiale, la croissance mauritanienne a ralenti, passant de 5,9 % en 2024 à 3,6 % en 2025, avant un rebond attendu à 4,6 % en 2026, porté notamment par le gaz, l’or et les services. En revanche, la hausse des coûts alimentaires et énergétiques et la faiblesse de la croissance agricole pourraient faire passer le taux de pauvreté, au seuil de 4,20 dollars par jour en parité de pouvoir d’achat de 2021, de 23,6 % en 2025 à 24,1 % en 2026. Il s’agit de projections, et non d’un bilan définitif.\n\nCe contraste rappelle que l’amélioration des indicateurs macroéconomiques ne garantit pas une amélioration équivalente des conditions de vie. La réussite des politiques publiques dépend de leur capacité à convertir les recettes et ressources nouvelles en débouchés économiques et en services durables. Les comparaisons internationales de rémunérations évoquées par la tribune d’Al-Arab nécessitent également des données comparables sur le coût de la vie, les taux de change et les emplois avant de tirer des conclusions sur le bien-être.\n\nLe débat sur le bilan de sept années de pouvoir conduit aussi à examiner les limites constitutionnelles de la présidence. L’article 26 fixe la durée du mandat à cinq ans et l’article 28 autorise une seule réélection. L’article 29 engage le président, par son serment, à ne pas soutenir une initiative visant à modifier ces dispositions ; l’article 99 protège l’alternance démocratique et la limitation des mandats contre une révision constitutionnelle.\n\nGhazouani a été réélu en juin 2024 avec 56,12 % des suffrages exprimés, selon les résultats définitifs. Son second mandat doit s’achever en 2029 selon la Constitution en vigueur. En 2026, il a déclaré ne pas souhaiter briguer un troisième mandat et a écarté, lors de déclarations à la presse, l’intention de modifier la Constitution à cette fin.\n\nLa présence de la question dans le débat public ne prouve pas l’existence d’un projet officiel de prolongation. Elle place néanmoins la majorité devant la nécessité de préparer une nouvelle étape politique, l’opposition devant celle de présenter des alternatives politiques et économiques crédibles, et les institutions devant le défi d’assurer une succession sans compromettre la continuité des politiques publiques ni les acquis sécuritaires.\n\nL’échéance de 2029 pourrait ainsi constituer bien davantage que l’élection d’un nouveau président. Elle permettra d’apprécier dans quelle mesure la stabilité observée sous Ghazouani est devenue une stabilité institutionnelle capable de résister au changement de dirigeants et aux évolutions régionales.\n\nLa Mauritanie parviendra-t-elle à transformer la stabilité d’une période politique en une stabilité durable garantie par ses institutions, ou se retrouvera-t-elle face à une équation associant de nouveau l’avenir de l’État au maintien d’un seul homme au pouvoir ?",
+    "source": "الحِداء · العرب اللندنية (إعادة نشر صحراء ميديا)؛ المجلس الدستوري؛ البنك الدولي",
+    "sourceFr": "ALHIDAA · Al-Arab (reprise par Sahara Médias) ; Conseil constitutionnel ; Banque mondiale",
+    "sourceUrl": "https://saharamedias.net/272255/",
+    "detailSources": [
+      {
+        "label": "مقال الشيخ ولد السالك في العرب اللندنية، كما أعادت نشره صحراء ميديا، 27 ديسمبر",
+        "labelFr": "Tribune de Cheikh Ould Salek dans Al-Arab, reprise par Sahara Médias le 27 décembre",
+        "url": "https://saharamedias.net/272255/"
+      },
+      {
+        "label": "المجلس الدستوري — الدستور الموريتاني، المواد 26 و28 و29 و99",
+        "labelFr": "Conseil constitutionnel — Constitution, articles 26, 28, 29 et 99",
+        "url": "https://conseil-constitutionnel.mr/?p=465"
+      },
+      {
+        "label": "المجلس الدستوري — نتائج رئاسيات 2024",
+        "labelFr": "Conseil constitutionnel — résultats de la présidentielle 2024",
+        "url": "https://conseil-constitutionnel.mr/?p=940"
+      },
+      {
+        "label": "الاتحاد الإفريقي — بعثة مراقبة رئاسيات 2024",
+        "labelFr": "Union africaine — mission d’observation de la présidentielle 2024",
+        "url": "https://www.au.int/sites/default/files/documents/44061-doc-Rapport_final_Election_Presidentielle_-_Mauritanie_2024.pdf#page=29"
+      },
+      {
+        "label": "البنك الدولي — الآفاق الاقتصادية والفقر، أكتوبر 2026",
+        "labelFr": "Banque mondiale — perspectives macroéconomiques et de pauvreté, octobre 2026",
+        "url": "https://documents.worldbank.org/en/publication/documents-reports/documentdetail/099652510162627556"
+      },
+      {
+        "label": "البنك الدولي — بيانات النمو والفقر",
+        "labelFr": "Banque mondiale — données sur la croissance et la pauvreté",
+        "url": "https://thedocs.worldbank.org/en/doc/bae48ff2fefc5a869546775b3f010735-0500062021/related/mpo-mrt.pdf#page=1"
+      },
+      {
+        "label": "الأخبار — تصريحات الغزواني بشأن المأمورية الثالثة",
+        "labelFr": "Alakhbar — déclarations de Ghazouani sur un troisième mandat",
+        "url": "https://www.alakhbar.info/69cebe86b3773b0001ce6529/"
+      },
+      {
+        "label": "رؤيا بوست — المؤتمر الصحفي للرئيس",
+        "labelFr": "Rouya Post — conférence de presse du président",
+        "url": "https://royapost.info/75167/"
+      }
+    ],
+    "detailMethod": "تقرير تحليلي أصلي مستند إلى مقال رأي أعادت صحراء ميديا نشره عن العرب اللندنية، دون الوصول المباشر إلى الصفحة الأصلية، وإلى الدستور والنتائج الرسمية وتقديرات البنك الدولي. الاحتمالات قراءة تحليلية لا تنبؤات. لا توجد مقابلات خاصة.",
+    "detailMethodFr": "Analyse originale fondée sur une tribune d’Al-Arab reprise par Sahara Médias (page originale non accessible), la Constitution, les résultats officiels et les estimations de la Banque mondiale. Les perspectives sont analytiques et non prédictives.",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/8/82/President_Mohamed_Ould_Ghazouani_%282026-03-26%29_%28cropped%29.jpg",
+    "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:President_Mohamed_Ould_Ghazouani_(2026-03-26)_(cropped).jpg",
+    "licenseUrl": "https://eur-lex.europa.eu/eli/dec/2011/833/oj",
+    "credit": "الرئيس محمد ولد الشيخ الغزواني، 26 مارس 2026 (أرشيف، صورة مقتصة) · © الاتحاد الأوروبي، 1998–2026",
+    "creditFr": "Mohamed Ould Cheikh El Ghazouani, 26 mars 2026 (archives, image recadrée) · © Union européenne, 1998–2026",
+    "publishedAt": "2026-12-27T13:18:27.707Z",
+    "dateISO": "2026-12-27",
+    "date": "27 ديسمبر 2026"
+  },
+  {
+    "id": "news-algeria-sahel-chad-niger-20261227",
+    "section": "maghreb",
+    "cat": "المغرب العربي · سياسة",
+    "catFr": "Maghreb · Politique",
+    "title": "الجزائر تكثف تحركاتها الدبلوماسية بشأن أمن الساحل",
+    "titleFr": "L’Algérie intensifie ses démarches diplomatiques pour la sécurité au Sahel",
+    "desc": "مباحثات جزائرية مع تشاد والنيجر لتعزيز التنسيق الأمني وسط توتر العلاقات بين نيامي ونجامينا.",
+    "descFr": "Des entretiens avec le Tchad et le Niger visent à renforcer la coordination sécuritaire sur fond de tensions entre Niamey et N’Djamena.",
+    "full": "أجرى وزير الخارجية الجزائري أحمد عطاف، السبت 26 ديسمبر، مباحثات في الجزائر العاصمة مع نظيريه التشادي أحمد كغري والنيجري باكاري ياو سانغاري، تناولت سبل تعزيز التعاون والتنسيق لمواجهة التحديات الأمنية في منطقة الساحل.\n\nوبحسب بيان للخارجية الجزائرية، عقد عطاف لقاءات منفصلة مع الوزيرين قبل توسيع المحادثات لتشمل أعضاء الوفود، في إطار جهود لتعزيز أمن المنطقة واستقرارها والعمل المشترك بين دولها.\n\nوتأتي هذه التحركات في ظل توتر العلاقات بين نيامي ونجامينا على خلفية خلافات أمنية وسياسية، فيما لم يعلن البيان الأول عن اتفاق محدد لتسوية الخلافات بين البلدين.\n\nوتحظى هذه المساعي باهتمام دول الجوار، ومن بينها موريتانيا، بالنظر إلى الترابط المتزايد بين التحديات الأمنية في الساحل واستقرار المنطقة ككل.",
+    "fullFr": "Le ministre algérien des Affaires étrangères Ahmed Attaf s’est entretenu samedi 26 décembre à Alger avec ses homologues tchadien Ahmed Kogri et nigérien Bakary Yaou Sangaré, afin de renforcer la coopération et la coordination face aux défis sécuritaires au Sahel.\n\nSelon le ministère algérien des Affaires étrangères, les entretiens bilatéraux ont ensuite été élargis aux délégations, dans le cadre des efforts visant à renforcer la sécurité, la stabilité et l’action commune dans la région.\n\nCes démarches interviennent sur fond de tensions sécuritaires et politiques entre Niamey et N’Djamena. Le premier communiqué n’a pas annoncé d’accord précis visant à régler les différends entre les deux pays.\n\nCes efforts intéressent les États voisins, dont la Mauritanie, compte tenu de l’interdépendance croissante des enjeux sécuritaires et de la stabilité du Sahel.",
+    "source": "وكالة الأنباء الجزائرية؛ الخبر",
+    "sourceFr": "Agence Algérie Presse Service ; El Khabar",
+    "sourceUrl": "https://www.aps.dz/algerie/actualite-nationale/my4rwiw3-%D8%B9%D8%B7%D8%A7%D9%81-%D9%8A%D9%84%D8%AA%D9%82%D9%8A-%D8%A8%D9%86%D8%B8%D9%8A%D8%B1%D9%8A%D9%87-%D8%A7%D9%84%D8%AA%D8%B4%D8%A7%D8%AF%D9%8A-%D9%88%D8%A7%D9%84%D9%86%D9%8A%D8%AC%D8%B1%D9%8A",
+    "detailSources": [
+      {
+        "label": "وكالة الأنباء الجزائرية — بيان الخارجية، 26 ديسمبر",
+        "labelFr": "APS — communiqué des Affaires étrangères, 26 décembre",
+        "url": "https://www.aps.dz/algerie/actualite-nationale/my4rwiw3-%D8%B9%D8%B7%D8%A7%D9%81-%D9%8A%D9%84%D8%AA%D9%82%D9%8A-%D8%A8%D9%86%D8%B8%D9%8A%D8%B1%D9%8A%D9%87-%D8%A7%D9%84%D8%AA%D8%B4%D8%A7%D8%AF%D9%8A-%D9%88%D8%A7%D9%84%D9%86%D9%8A%D8%AC%D8%B1%D9%8A"
+      },
+      {
+        "label": "الخبر — خلفية التوتر بين تشاد والنيجر",
+        "labelFr": "El Khabar — contexte des tensions entre le Tchad et le Niger",
+        "url": "https://www.elkhabar.com/nation/%D8%AA%D8%AD%D8%B1%D9%83-%D8%AC%D8%B2%D8%A7%D8%A6%D8%B1%D9%8A-%D8%AC%D8%AF%D9%8A%D8%AF-%D9%81%D9%8A-%D8%A7%D9%84%D8%B3%D8%A7%D8%AD%D9%84-277455"
+      }
+    ],
+    "detailMethod": "تحرير موجز يستند إلى البيان الرسمي والتغطية الصحفية، مع التمييز بين المباحثات وما قد تسفر عنه. الصورة أرشيفية وليست من لقاء 26 ديسمبر.",
+    "detailMethodFr": "Synthèse du communiqué officiel et de la couverture de presse, distinguant les entretiens de leurs éventuels résultats. Photo d’archives, sans lien avec la réunion du 26 décembre.",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Ahmed_Attaf_%282024%29.jpg/960px-Ahmed_Attaf_%282024%29.jpg",
+    "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Ahmed_Attaf_(2024).jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/pl/deed.en",
+    "credit": "وزير الخارجية الجزائري أحمد عطاف، وارسو، يونيو 2024 (أرشيف، صورة مقتصة) · Konrad Laskowski / MFA / Gov.pl · CC BY 3.0 PL",
+    "creditFr": "Ahmed Attaf, ministre algérien des Affaires étrangères, Varsovie, juin 2024 (archives, image recadrée) · Konrad Laskowski / MFA / Gov.pl · CC BY 3.0 PL",
+    "publishedAt": "2026-12-27T13:18:27.707Z",
+    "dateISO": "2026-12-27",
+    "date": "27 ديسمبر 2026"
+  },
+  {
+    "id": "news-morocco-anti-normalization-protests-20261227",
+    "section": "maghreb",
+    "cat": "المغرب العربي · مجتمع",
+    "catFr": "Maghreb · Société",
+    "title": "مظاهرات في مدن مغربية رفضا للتطبيع مع إسرائيل",
+    "titleFr": "Manifestations dans plusieurs villes marocaines contre la normalisation avec Israël",
+    "desc": "وقفات في الرباط والدار البيضاء ومراكش ومدن أخرى في الذكرى السادسة لاستئناف العلاقات، تضامنا مع الشعب الفلسطيني.",
+    "descFr": "Des rassemblements à Rabat, Casablanca, Marrakech et ailleurs, six ans après la reprise des relations, en solidarité avec les Palestiniens.",
+    "full": "شهدت عدة مدن مغربية، مساء الثلاثاء 22 ديسمبر، وقفات احتجاجية رفضا لاستمرار التطبيع مع إسرائيل وتضامنا مع الشعب الفلسطيني، بمناسبة مرور ست سنوات على استئناف العلاقات بين البلدين.\n\nوشملت التحركات، التي دعت إليها الجبهة المغربية لدعم فلسطين ومناهضة التطبيع، العاصمة الرباط والدار البيضاء ومراكش والجديدة وبنسليمان. وفي الرباط، تجمع محتجون أمام البرلمان رافعين الأعلام الفلسطينية ومطالبين بإلغاء اتفاقيات التطبيع وإغلاق مكتب الاتصال الإسرائيلي.\n\nوجاءت الاحتجاجات بعد أيام من تعيين المغرب سفيرة لدى إسرائيل، في خطوة انتقدتها هيئات مغربية مناهضة للتطبيع.\n\nوكان المغرب وإسرائيل والولايات المتحدة قد وقعوا في 22 ديسمبر 2020 إعلانا مشتركا في الرباط استؤنفت بموجبه العلاقات الدبلوماسية بين المغرب وإسرائيل.",
+    "fullFr": "Plusieurs villes marocaines ont accueilli, mardi soir 22 décembre, des rassemblements contre la poursuite de la normalisation avec Israël et en solidarité avec le peuple palestinien, à l’occasion du sixième anniversaire de la reprise des relations entre les deux pays.\n\nÀ l’appel du Front marocain de soutien à la Palestine et contre la normalisation, des rassemblements ont notamment eu lieu à Rabat, Casablanca, Marrakech, El Jadida et Benslimane. À Rabat, des manifestants réunis devant le Parlement ont brandi des drapeaux palestiniens et réclamé l’annulation des accords de normalisation ainsi que la fermeture du bureau de liaison israélien.\n\nCes manifestations sont intervenues quelques jours après la nomination par le Maroc d’une ambassadrice auprès d’Israël, une décision critiquée par des organisations marocaines opposées à la normalisation.\n\nLe Maroc, Israël et les États-Unis avaient signé le 22 décembre 2020 à Rabat une déclaration commune actant la reprise des relations diplomatiques entre le Maroc et Israël.",
+    "source": "الأناضول؛ وكالة صفا",
+    "sourceFr": "Anadolu ; agence Safa",
+    "sourceUrl": "https://mobil.aa.com.tr/ar/%D8%A7%D9%84%D8%AF%D9%88%D9%84-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9/%D8%A7%D9%84%D9%85%D8%BA%D8%B1%D8%A8-%D9%88%D9%82%D9%81%D8%A7%D8%AA-%D8%A7%D8%AD%D8%AA%D8%AC%D8%A7%D8%AC%D9%8A%D8%A9-%D9%81%D9%8A-%D8%A7%D9%84%D8%B0%D9%83%D8%B1%D9%89-%D8%A7%D9%84%D8%B3%D8%A7%D8%AF%D8%B3%D8%A9-%D9%84%D8%AA%D8%B7%D8%A8%D9%8A%D8%B9-%D8%A7%D9%84%D8%B9%D9%84%D8%A7%D9%82%D8%A7%D8%AA-%D9%85%D8%B9-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84/4167897",
+    "detailSources": [
+      {
+        "label": "الأناضول — تقرير 23 ديسمبر عن وقفات 22 ديسمبر",
+        "labelFr": "Anadolu — reportage du 23 décembre sur les rassemblements du 22",
+        "url": "https://mobil.aa.com.tr/ar/%D8%A7%D9%84%D8%AF%D9%88%D9%84-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9/%D8%A7%D9%84%D9%85%D8%BA%D8%B1%D8%A8-%D9%88%D9%82%D9%81%D8%A7%D8%AA-%D8%A7%D8%AD%D8%AA%D8%AC%D8%A7%D8%AC%D9%8A%D8%A9-%D9%81%D9%8A-%D8%A7%D9%84%D8%B0%D9%83%D8%B1%D9%89-%D8%A7%D9%84%D8%B3%D8%A7%D8%AF%D8%B3%D8%A9-%D9%84%D8%AA%D8%B7%D8%A8%D9%8A%D8%B9-%D8%A7%D9%84%D8%B9%D9%84%D8%A7%D9%82%D8%A7%D8%AA-%D9%85%D8%B9-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84/4167897"
+      },
+      {
+        "label": "صفا — تغطية 23 ديسمبر",
+        "labelFr": "Safa — couverture du 23 décembre",
+        "url": "https://safa.ps/post/427387/%D9%88%D9%82%D9%81%D8%A7%D8%AA-%D8%A7%D8%AD%D8%AA%D8%AC%D8%A7%D8%AC%D9%8A%D8%A9-%D9%81%D9%8A-%D8%A7%D9%84%D9%85%D8%BA%D8%B1%D8%A8-%D8%AA%D9%86%D8%AF%D8%AF-%D8%A8%D8%A7%D9%84%D8%AA%D8%B7%D8%A8%D9%8A%D8%B9-%D9%85%D8%B9-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84"
+      }
+    ],
+    "detailMethod": "تغطية موثقة لاحتجاجات 22 ديسمبر، وليس لحدث وقع اليوم. صورة تضامن مع فلسطين في المغرب من الأرشيف، لا من وقفات 2026.",
+    "detailMethodFr": "Rassemblements du 22 décembre, et non un événement de ce jour. Photo d’archives d’une manifestation de solidarité au Maroc, non des rassemblements de 2026.",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Manifestation_Casablanca_2014.jpg",
+    "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Manifestation_Casablanca_2014.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "credit": "مظاهرة تضامنية مع فلسطين في الدار البيضاء، 27 يوليو 2014 (أرشيف، ليست من وقفات ديسمبر 2026) · mustapha_ennaimi / Flickr / Wikimedia Commons · CC BY 2.0",
+    "creditFr": "Manifestation de solidarité avec la Palestine, Casablanca, 27 juillet 2014 (archives, hors rassemblements de décembre 2026) · mustapha_ennaimi / Flickr / Wikimedia Commons · CC BY 2.0",
+    "publishedAt": "2026-12-27T13:18:27.707Z",
+    "dateISO": "2026-12-27",
+    "date": "27 ديسمبر 2026"
   }
 ];
