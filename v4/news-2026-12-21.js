@@ -4419,11 +4419,11 @@ const alhidaaDec21Cards = [
     ],
     "detailMethod": "تمت مقارنة التغطية المحلية بشرح المفوضية والنشرة الحكومية، والفصل بين الأثر المحتمل والقرار الفعلي.",
     "detailMethodFr": "La couverture locale a été recoupée avec les explications de la Commission et les données publiques ; le risque potentiel est distingué d’une décision effective.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f2/Back_from_octopus_fishing_-_Mauritania.jpg/1280px-Back_from_octopus_fishing_-_Mauritania.jpg",
-    "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Back_from_octopus_fishing_-_Mauritania.jpg",
-    "credit": "عودة صيادين من رحلة صيد الأخطبوط بموريتانيا، أرشيف 2012 · Uzabiaga / CC BY-SA 4.0",
-    "creditFr": "Retour de pêche au poulpe en Mauritanie, archives 2012 · Uzabiaga / CC BY-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Banderas_europeas_en_la_Comisi%C3%B3n_Europea.jpg/1280px-Banderas_europeas_en_la_Comisi%C3%B3n_Europea.jpg",
+    "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Banderas_europeas_en_la_Comisi%C3%B3n_Europea.jpg",
+    "credit": "أعلام الاتحاد الأوروبي أمام مقر المفوضية ببروكسل، أرشيف · Amio Cajander / CC BY-SA 2.0",
+    "creditFr": "Drapeaux de l’Union européenne devant la Commission à Bruxelles, archives · Amio Cajander / CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
     "publishedAt": "2026-12-27T11:03:42Z",
     "dateISO": "2026-12-27",
     "date": "27 ديسمبر 2026"
@@ -4454,11 +4454,10 @@ const alhidaaDec21Cards = [
         "url": "https://www.tawari.info/article/21986"
       }
     ],
-    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Nouakchott_olympStadion_20221027_301dpi.jpg/960px-Nouakchott_olympStadion_20221027_301dpi.jpg",
-    "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Nouakchott_olympStadion_20221027_301dpi.jpg",
-    "credit": "الملعب الأولمبي بنواكشوط، صورة أرشيفية 2022 توضح جانب البنية الرياضية، وليست لحفل إطلاق البرنامج · Zenwort / CC BY-SA 4.0",
-    "creditFr": "Stade olympique de Nouakchott, archives 2022, illustration des infrastructures sportives, hors lancement · Zenwort / CC BY-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "image": "https://ami.mr/secure/api/public/images/news/290fed59290e490db60716d25dd2d5f0.webp",
+    "imageCreditUrl": "https://ami.mr/category/%D8%A3%D9%86%D8%B4%D8%B7%D8%A9-%D8%AD%D9%83%D9%88%D9%85%D9%8A%D8%A9/article/209805-%D9%88%D8%B2%D9%8A%D8%B1-%D8%AA%D9%85%D9%83%D9%8A%D9%86-%D8%A7%D9%84%D8%B4%D8%A8%D8%A7%D8%A8-%D9%8A%D8%B7%D9%84%D9%82-%D8%A7%D9%84%D9%85%D9%83%D9%88%D9%86%D8%A9-%D8%A7%D9%84%D9%86%D9%85%D9%88%D8%B0%D8%AC%D9%8A%D8%A9-%D8%AF%D8%A7%D8%B1-%D8%A7%D9%84%D9%86%D8%B9%D9%8A%D9%85-%D8%AE%D8%A7%D9%84%D9%8A%D8%A9-%D9%85%D9%86-%D8%A7%D9%84%D9%85%D8%AE%D8%AF%D8%B1%D8%A7%D8%AA",
+    "credit": "حفل إطلاق برنامج «دار النعيم خالية من المخدرات»، 26 ديسمبر 2026 · الوكالة الموريتانية للأنباء (AMI)",
+    "creditFr": "Lancement du programme « Dar Naïm sans drogue », le 26 décembre 2026 · Agence mauritanienne d’information (AMI)",
     "publishedAt": "2026-12-27T11:03:41Z",
     "dateISO": "2026-12-27",
     "date": "27 ديسمبر 2026"
