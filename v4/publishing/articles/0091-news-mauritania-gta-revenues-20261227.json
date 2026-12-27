@@ -1,0 +1,42 @@
+{
+  "id": "news-mauritania-gta-revenues-20261227",
+  "section": "economy",
+  "cat": "موريتانيا · اقتصاد",
+  "catFr": "Mauritanie · Économie",
+  "title": "25.14 مليون دولار حصة موريتانيا من غاز آحميم في 2025",
+  "titleFr": "GTA : 25,14 millions de dollars de recettes pour l’État mauritanien en 2025",
+  "desc": "وثيقة لوزارة المالية تكشف ارتفاع الحصيلة إلى 46.88 مليون دولار حتى مطلع سبتمبر 2026، مع توقعات بتجاوز 64 مليونا في 2027.",
+  "descFr": "Un rapport du ministère des Finances fait état de 46,88 millions de dollars encaissés au début de septembre 2026 et de prévisions dépassant 64 millions en 2027.",
+  "full": "بلغت الإيرادات التي حصلت عليها الدولة الموريتانية مباشرة من مشروع «السلحفاة الكبرى آحميم» المشترك مع السنغال، خلال 2025، نحو 25.14 مليون دولار، وفق تقرير وزارة المالية المرفق بمشروع قانون المالية لسنة 2027.\n\nوتوزعت هذه الحصيلة، المسجلة في أول أعوام تصدير الغاز المسال من الحقل، بين 22.33 مليون دولار من الغاز الطبيعي المسال و2.81 مليون دولار من المكثفات. وتُودع حصة الدولة في الصندوق الوطني لعائدات المحروقات.\n\nوبحلول الثاني من سبتمبر 2026، بلغت الإيرادات المحصلة 46.88 مليون دولار، فيما بقيت 3.6 ملايين دولار قيد السداد. ويتوقع التقرير أن تبلغ الحصيلة السنوية 56.05 مليون دولار في 2026، وترتفع إلى 64.11 مليون دولار في 2027.\n\nولا تشمل هذه الأرقام حصة الشركة الموريتانية للمحروقات، التي يعرضها التقرير بشكل منفصل. ويظل ما ينعكس فعليا من تلك الإيرادات على الموازنة العامة والاقتصاد المحلي مرتبطا بكيفية إدارتها وتطور الإنتاج والأسعار.",
+  "fullFr": "L’État mauritanien a encaissé directement 25,14 millions de dollars en 2025 au titre du projet gazier Grand Tortue Ahmeyim (GTA), partagé avec le Sénégal, selon le rapport du ministère des Finances annexé au projet de loi de finances pour 2027.\n\nCes recettes, enregistrées lors de la première année d’exportation de gaz naturel liquéfié du gisement, se répartissent entre 22,33 millions de dollars provenant du GNL et 2,81 millions issus des condensats. La part de l’État est versée au Fonds national des revenus des hydrocarbures.\n\nAu 2 septembre 2026, les recettes encaissées atteignaient 46,88 millions de dollars, tandis que 3,6 millions restaient à percevoir. Le rapport prévoit 56,05 millions pour l’ensemble de 2026 et 64,11 millions pour 2027.\n\nCes montants excluent la part de la Société mauritanienne des hydrocarbures, présentée séparément. Leurs effets sur les finances publiques et l’économie nationale dépendront notamment de leur gestion, de la production et des cours.",
+  "source": "وزارة المالية الموريتانية؛ الحرية نت",
+  "sourceFr": "Ministère mauritanien des Finances ; El Hourriya",
+  "sourceUrl": "https://www.finances.gov.mr/sites/default/files/2026-11/RN%2015%20AR%20.pdf#page=14",
+  "detailSources": [
+    {
+      "label": "وزارة المالية — تقرير اتفاقيات الموارد الطبيعية، ص. 14",
+      "labelFr": "Ministère des Finances — rapport sur les conventions de ressources naturelles, p. 14",
+      "url": "https://www.finances.gov.mr/sites/default/files/2026-11/RN%2015%20AR%20.pdf#page=14"
+    },
+    {
+      "label": "وزارة المالية — النسخة الفرنسية، ص. 13",
+      "labelFr": "Ministère des Finances — version française, p. 13",
+      "url": "https://www.finances.gov.mr/sites/default/files/2026-11/RN%2015%20FR%20.pdf#page=13"
+    },
+    {
+      "label": "الحرية نت — مقارنة العائدات",
+      "labelFr": "El Hourriya — comparaison des recettes",
+      "url": "https://elhourriya.net/?p=147666"
+    }
+  ],
+  "detailMethod": "تحقق من جدول وزارة المالية الأصلي. الأرقام تخص حصة الدولة المحصلة، وليست إجمالي مبيعات المشروع؛ أرقام السنة الكاملة 2026 و2027 توقعات. الصورة لناقلة غاز توضيحية خارج المشروع.",
+  "detailMethodFr": "Vérification dans le tableau original du ministère. Les montants concernent la part encaissée par l’État, non les ventes totales du projet ; les chiffres annuels 2026 et 2027 sont des prévisions. Photo illustrative d’un méthanier étranger au projet.",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/LNG_Tanker_ARCTIC_PRINCESS_vor_Hammerfest_%28N%29_-_Juni_2015.jpg/960px-LNG_Tanker_ARCTIC_PRINCESS_vor_Hammerfest_%28N%29_-_Juni_2015.jpg",
+  "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:LNG_Tanker_ARCTIC_PRINCESS_vor_Hammerfest_(N)_-_Juni_2015.jpg",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "credit": "ناقلة الغاز المسال Arctic Princess في النرويج، يونيو 2015 (صورة توضيحية ليست من مشروع آحميم) · JoachimKohler-HB / Wikimedia Commons · CC BY-SA 4.0",
+  "creditFr": "Méthanier Arctic Princess en Norvège, juin 2015 (illustration, hors projet GTA) · JoachimKohler-HB / Wikimedia Commons · CC BY-SA 4.0",
+  "publishedAt": "2026-12-27T21:04:52Z",
+  "dateISO": "2026-12-27",
+  "date": "27 ديسمبر 2026"
+}

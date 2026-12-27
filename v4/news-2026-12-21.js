@@ -4576,35 +4576,40 @@ const alhidaaDec21Cards = [
     "section": "maghreb",
     "cat": "المغرب العربي · سياسة",
     "catFr": "Maghreb · Politique",
-    "title": "الجزائر تكثف تحركاتها الدبلوماسية بشأن أمن الساحل",
-    "titleFr": "L’Algérie intensifie ses démarches diplomatiques pour la sécurité au Sahel",
-    "desc": "مباحثات جزائرية مع تشاد والنيجر لتعزيز التنسيق الأمني وسط توتر العلاقات بين نيامي ونجامينا.",
-    "descFr": "Des entretiens avec le Tchad et le Niger visent à renforcer la coordination sécuritaire sur fond de tensions entre Niamey et N’Djamena.",
-    "full": "أجرى وزير الخارجية الجزائري أحمد عطاف، السبت 26 ديسمبر، مباحثات في الجزائر العاصمة مع نظيريه التشادي أحمد كغري والنيجري باكاري ياو سانغاري، تناولت سبل تعزيز التعاون والتنسيق لمواجهة التحديات الأمنية في منطقة الساحل.\n\nوبحسب بيان للخارجية الجزائرية، عقد عطاف لقاءات منفصلة مع الوزيرين قبل توسيع المحادثات لتشمل أعضاء الوفود، في إطار جهود لتعزيز أمن المنطقة واستقرارها والعمل المشترك بين دولها.\n\nوتأتي هذه التحركات في ظل توتر العلاقات بين نيامي ونجامينا على خلفية خلافات أمنية وسياسية، فيما لم يعلن البيان الأول عن اتفاق محدد لتسوية الخلافات بين البلدين.\n\nوتحظى هذه المساعي باهتمام دول الجوار، ومن بينها موريتانيا، بالنظر إلى الترابط المتزايد بين التحديات الأمنية في الساحل واستقرار المنطقة ككل.",
-    "fullFr": "Le ministre algérien des Affaires étrangères Ahmed Attaf s’est entretenu samedi 26 décembre à Alger avec ses homologues tchadien Ahmed Kogri et nigérien Bakary Yaou Sangaré, afin de renforcer la coopération et la coordination face aux défis sécuritaires au Sahel.\n\nSelon le ministère algérien des Affaires étrangères, les entretiens bilatéraux ont ensuite été élargis aux délégations, dans le cadre des efforts visant à renforcer la sécurité, la stabilité et l’action commune dans la région.\n\nCes démarches interviennent sur fond de tensions sécuritaires et politiques entre Niamey et N’Djamena. Le premier communiqué n’a pas annoncé d’accord précis visant à régler les différends entre les deux pays.\n\nCes efforts intéressent les États voisins, dont la Mauritanie, compte tenu de l’interdépendance croissante des enjeux sécuritaires et de la stabilité du Sahel.",
-    "source": "وكالة الأنباء الجزائرية؛ الخبر",
-    "sourceFr": "Agence Algérie Presse Service ; El Khabar",
-    "sourceUrl": "https://www.aps.dz/algerie/actualite-nationale/my4rwiw3-%D8%B9%D8%B7%D8%A7%D9%81-%D9%8A%D9%84%D8%AA%D9%82%D9%8A-%D8%A8%D9%86%D8%B8%D9%8A%D8%B1%D9%8A%D9%87-%D8%A7%D9%84%D8%AA%D8%B4%D8%A7%D8%AF%D9%8A-%D9%88%D8%A7%D9%84%D9%86%D9%8A%D8%AC%D8%B1%D9%8A",
+    "title": "الجزائر تتوسط لاحتواء التوتر بين تشاد والنيجر",
+    "titleFr": "L’Algérie mène une médiation entre le Tchad et le Niger",
+    "desc": "تبون يستقبل وزيري خارجية البلدين في إطار مشاورات ثلاثية لتقريب المواقف والتحضير للقاء على مستوى الرؤساء.",
+    "descFr": "Tebboune reçoit les deux ministres des Affaires étrangères dans le cadre de consultations tripartites visant à rapprocher les positions et préparer une rencontre au sommet.",
+    "full": "استقبل الرئيس الجزائري عبد المجيد تبون، الأحد، وزيري خارجية تشاد أحمد كغري والنيجر باكاري ياو سانغاري، ضمن تحرك دبلوماسي ترعاه الجزائر لتخفيف التوتر بين نجامينا ونيامي.\n\nوجاء اللقاء عقب مشاورات ثلاثية استضافتها العاصمة الجزائرية بمشاركة وزير الخارجية أحمد عطاف، وتركزت على العلاقات بين البلدين وقضايا الأمن والتعاون الاقتصادي والإنساني في الساحل.\n\nوأعلن وزير الخارجية التشادي أن المحادثات أحرزت تقدما بشأن مشروع إعلان الجزائر، مع مواصلة الاتصالات تمهيدا لاجتماع على مستوى رؤساء الدول. ولم يُعلن عن تسوية نهائية للخلافات.\n\nوتسعى الجزائر عبر هذه الوساطة إلى تعزيز الحوار في منطقة تتداخل فيها الخلافات السياسية مع التحديات الأمنية العابرة للحدود.",
+    "fullFr": "Le président algérien Abdelmadjid Tebboune a reçu dimanche les ministres des Affaires étrangères du Tchad, Ahmed Kogri, et du Niger, Bakary Yaou Sangaré, dans le cadre d’une démarche diplomatique visant à apaiser les tensions entre N’Djamena et Niamey.\n\nLa rencontre a suivi des consultations tripartites à Alger avec le ministre algérien Ahmed Attaf, portant sur les relations bilatérales et les questions de sécurité ainsi que de coopération économique et humanitaire au Sahel.\n\nLe chef de la diplomatie tchadienne a fait état d’avancées sur un projet de déclaration d’Alger et de la poursuite des contacts en vue d’une rencontre des chefs d’État. Aucun règlement définitif des différends n’a été annoncé.\n\nCette médiation s’inscrit dans les efforts d’Alger en faveur du dialogue dans une région où les divergences politiques se conjuguent aux enjeux sécuritaires transfrontaliers.",
+    "source": "وكالة الأنباء الجزائرية؛ الأناضول",
+    "sourceFr": "Algérie Presse Service ; Anadolu",
+    "sourceUrl": "https://www.aps.dz/presidence-news/my60790v-",
     "detailSources": [
       {
-        "label": "وكالة الأنباء الجزائرية — بيان الخارجية، 26 ديسمبر",
-        "labelFr": "APS — communiqué des Affaires étrangères, 26 décembre",
-        "url": "https://www.aps.dz/algerie/actualite-nationale/my4rwiw3-%D8%B9%D8%B7%D8%A7%D9%81-%D9%8A%D9%84%D8%AA%D9%82%D9%8A-%D8%A8%D9%86%D8%B8%D9%8A%D8%B1%D9%8A%D9%87-%D8%A7%D9%84%D8%AA%D8%B4%D8%A7%D8%AF%D9%8A-%D9%88%D8%A7%D9%84%D9%86%D9%8A%D8%AC%D8%B1%D9%8A"
+        "label": "وكالة الأنباء الجزائرية — استقبال الرئيس",
+        "labelFr": "APS — audience présidentielle",
+        "url": "https://www.aps.dz/presidence-news/my60790v-"
       },
       {
-        "label": "الخبر — خلفية التوتر بين تشاد والنيجر",
-        "labelFr": "El Khabar — contexte des tensions entre le Tchad et le Niger",
-        "url": "https://www.elkhabar.com/nation/%D8%AA%D8%AD%D8%B1%D9%83-%D8%AC%D8%B2%D8%A7%D8%A6%D8%B1%D9%8A-%D8%AC%D8%AF%D9%8A%D8%AF-%D9%81%D9%8A-%D8%A7%D9%84%D8%B3%D8%A7%D8%AD%D9%84-277455"
+        "label": "وكالة الأنباء الجزائرية — تصريح وزير خارجية تشاد",
+        "labelFr": "APS — déclaration du ministre tchadien",
+        "url": "https://www.aps.dz/algerie/actualite-nationale/my6470cb-%D9%85%D9%85%D8%AA%D9%86%D9%88%D9%86-%D9%84%D9%84%D8%B3%D9%8A%D8%AF-%D8%A7%D9%84%D8%B1%D9%8A%D9%94%D9%8A%D8%B3-%D8%B9%D8%A8%D8%AF-%D8%A7%D9%84%D9%85%D8%AC%D9%8A%D8%AF-%D8%AA%D8%A8%D9%88%D9%86-%D9%88%D9%85%D8%AA%D9%85%D8%B3%D9%83%D9%88%D9%86-%D8%A8%D8%A7%D9%84%D8%A7%D9%94%D8%AE%D9%88%D8%A9-%D9%85%D8%B9-%D8%A7%D9%84%D9%86%D9%8A%D8%AC%D8%B1-%D9%88%D8%A7%D9%84%D8%AA%D8%B3%D9%88%D9%8A%D8%A9-%D8%A7%D9%84%D8%B3%D9%84%D9%85%D9%8A%D8%A9-%D9%84%D9%84%D9%86%D8%B2%D8%A7%D8%B9%D8%A7%D8%AA"
+      },
+      {
+        "label": "الأناضول — مستجدات المشاورات",
+        "labelFr": "Anadolu — évolution des consultations",
+        "url": "https://www.aa.com.tr/ar/%D8%A7%D9%84%D8%AF%D9%88%D9%84-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9/%D8%A7%D9%84%D8%AC%D8%B2%D8%A7%D8%A6%D8%B1-%D8%AA%D9%82%D9%88%D8%AF-%D9%85%D8%B4%D8%A7%D9%88%D8%B1%D8%A7%D8%AA-%D9%84%D8%AA%D9%82%D8%B1%D9%8A%D8%A8-%D9%88%D8%AC%D9%87%D8%A7%D8%AA-%D8%A7%D9%84%D9%86%D8%B8%D8%B1-%D8%A8%D9%8A%D9%86-%D8%AA%D8%B4%D8%A7%D8%AF-%D9%88%D8%A7%D9%84%D9%86%D9%8A%D8%AC%D8%B1/4172675"
       }
     ],
-    "detailMethod": "تحرير موجز يستند إلى البيان الرسمي والتغطية الصحفية، مع التمييز بين المباحثات وما قد تسفر عنه. الصورة أرشيفية وليست من لقاء 26 ديسمبر.",
-    "detailMethodFr": "Synthèse du communiqué officiel et de la couverture de presse, distinguant les entretiens de leurs éventuels résultats. Photo d’archives, sans lien avec la réunion du 26 décembre.",
-    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Ahmed_Attaf_%282024%29.jpg/960px-Ahmed_Attaf_%282024%29.jpg",
-    "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Ahmed_Attaf_(2024).jpg",
-    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/pl/deed.en",
-    "credit": "وزير الخارجية الجزائري أحمد عطاف، وارسو، يونيو 2024 (أرشيف، صورة مقتصة) · Konrad Laskowski / MFA / Gov.pl · CC BY 3.0 PL",
-    "creditFr": "Ahmed Attaf, ministre algérien des Affaires étrangères, Varsovie, juin 2024 (archives, image recadrée) · Konrad Laskowski / MFA / Gov.pl · CC BY 3.0 PL",
-    "publishedAt": "2026-12-27T13:18:27.707Z",
+    "detailMethod": "تحديث للخبر المنشور سابقا عن مشاورات 26 ديسمبر بإضافة لقاء 27 ديسمبر والتطورات المعلنة؛ لم تُعلن تسوية نهائية. الصورة أرشيفية للرئيس تبون.",
+    "detailMethodFr": "Mise à jour de l’article sur les consultations du 26 décembre avec l’audience du 27 et les évolutions annoncées ; aucun règlement définitif n’a été annoncé. Portrait d’archives du président Tebboune.",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Abdelmadjid_Tebboune_%282023%29.jpg/960px-Abdelmadjid_Tebboune_%282023%29.jpg",
+    "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Abdelmadjid_Tebboune_(2023).jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "credit": "عبد المجيد تبون، يونيو 2023 (أرشيف، ليس من لقاء 27 ديسمبر 2026) · Duma.gov.ru / Wikimedia Commons · CC BY 4.0",
+    "creditFr": "Abdelmadjid Tebboune, juin 2023 (archives, hors audience du 27 décembre 2026) · Duma.gov.ru / Wikimedia Commons · CC BY 4.0",
+    "publishedAt": "2026-12-27T21:04:52Z",
     "dateISO": "2026-12-27",
     "date": "27 ديسمبر 2026"
   },
@@ -4642,6 +4647,154 @@ const alhidaaDec21Cards = [
     "credit": "مظاهرة تضامنية مع فلسطين في الدار البيضاء، 27 يوليو 2014 (أرشيف، ليست من وقفات ديسمبر 2026) · mustapha_ennaimi / Flickr / Wikimedia Commons · CC BY 2.0",
     "creditFr": "Manifestation de solidarité avec la Palestine, Casablanca, 27 juillet 2014 (archives, hors rassemblements de décembre 2026) · mustapha_ennaimi / Flickr / Wikimedia Commons · CC BY 2.0",
     "publishedAt": "2026-12-27T13:18:27.707Z",
+    "dateISO": "2026-12-27",
+    "date": "27 ديسمبر 2026"
+  },
+  {
+    "id": "news-mauritania-gta-revenues-20261227",
+    "section": "economy",
+    "cat": "موريتانيا · اقتصاد",
+    "catFr": "Mauritanie · Économie",
+    "title": "25.14 مليون دولار حصة موريتانيا من غاز آحميم في 2025",
+    "titleFr": "GTA : 25,14 millions de dollars de recettes pour l’État mauritanien en 2025",
+    "desc": "وثيقة لوزارة المالية تكشف ارتفاع الحصيلة إلى 46.88 مليون دولار حتى مطلع سبتمبر 2026، مع توقعات بتجاوز 64 مليونا في 2027.",
+    "descFr": "Un rapport du ministère des Finances fait état de 46,88 millions de dollars encaissés au début de septembre 2026 et de prévisions dépassant 64 millions en 2027.",
+    "full": "بلغت الإيرادات التي حصلت عليها الدولة الموريتانية مباشرة من مشروع «السلحفاة الكبرى آحميم» المشترك مع السنغال، خلال 2025، نحو 25.14 مليون دولار، وفق تقرير وزارة المالية المرفق بمشروع قانون المالية لسنة 2027.\n\nوتوزعت هذه الحصيلة، المسجلة في أول أعوام تصدير الغاز المسال من الحقل، بين 22.33 مليون دولار من الغاز الطبيعي المسال و2.81 مليون دولار من المكثفات. وتُودع حصة الدولة في الصندوق الوطني لعائدات المحروقات.\n\nوبحلول الثاني من سبتمبر 2026، بلغت الإيرادات المحصلة 46.88 مليون دولار، فيما بقيت 3.6 ملايين دولار قيد السداد. ويتوقع التقرير أن تبلغ الحصيلة السنوية 56.05 مليون دولار في 2026، وترتفع إلى 64.11 مليون دولار في 2027.\n\nولا تشمل هذه الأرقام حصة الشركة الموريتانية للمحروقات، التي يعرضها التقرير بشكل منفصل. ويظل ما ينعكس فعليا من تلك الإيرادات على الموازنة العامة والاقتصاد المحلي مرتبطا بكيفية إدارتها وتطور الإنتاج والأسعار.",
+    "fullFr": "L’État mauritanien a encaissé directement 25,14 millions de dollars en 2025 au titre du projet gazier Grand Tortue Ahmeyim (GTA), partagé avec le Sénégal, selon le rapport du ministère des Finances annexé au projet de loi de finances pour 2027.\n\nCes recettes, enregistrées lors de la première année d’exportation de gaz naturel liquéfié du gisement, se répartissent entre 22,33 millions de dollars provenant du GNL et 2,81 millions issus des condensats. La part de l’État est versée au Fonds national des revenus des hydrocarbures.\n\nAu 2 septembre 2026, les recettes encaissées atteignaient 46,88 millions de dollars, tandis que 3,6 millions restaient à percevoir. Le rapport prévoit 56,05 millions pour l’ensemble de 2026 et 64,11 millions pour 2027.\n\nCes montants excluent la part de la Société mauritanienne des hydrocarbures, présentée séparément. Leurs effets sur les finances publiques et l’économie nationale dépendront notamment de leur gestion, de la production et des cours.",
+    "source": "وزارة المالية الموريتانية؛ الحرية نت",
+    "sourceFr": "Ministère mauritanien des Finances ; El Hourriya",
+    "sourceUrl": "https://www.finances.gov.mr/sites/default/files/2026-11/RN%2015%20AR%20.pdf#page=14",
+    "detailSources": [
+      {
+        "label": "وزارة المالية — تقرير اتفاقيات الموارد الطبيعية، ص. 14",
+        "labelFr": "Ministère des Finances — rapport sur les conventions de ressources naturelles, p. 14",
+        "url": "https://www.finances.gov.mr/sites/default/files/2026-11/RN%2015%20AR%20.pdf#page=14"
+      },
+      {
+        "label": "وزارة المالية — النسخة الفرنسية، ص. 13",
+        "labelFr": "Ministère des Finances — version française, p. 13",
+        "url": "https://www.finances.gov.mr/sites/default/files/2026-11/RN%2015%20FR%20.pdf#page=13"
+      },
+      {
+        "label": "الحرية نت — مقارنة العائدات",
+        "labelFr": "El Hourriya — comparaison des recettes",
+        "url": "https://elhourriya.net/?p=147666"
+      }
+    ],
+    "detailMethod": "تحقق من جدول وزارة المالية الأصلي. الأرقام تخص حصة الدولة المحصلة، وليست إجمالي مبيعات المشروع؛ أرقام السنة الكاملة 2026 و2027 توقعات. الصورة لناقلة غاز توضيحية خارج المشروع.",
+    "detailMethodFr": "Vérification dans le tableau original du ministère. Les montants concernent la part encaissée par l’État, non les ventes totales du projet ; les chiffres annuels 2026 et 2027 sont des prévisions. Photo illustrative d’un méthanier étranger au projet.",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/LNG_Tanker_ARCTIC_PRINCESS_vor_Hammerfest_%28N%29_-_Juni_2015.jpg/960px-LNG_Tanker_ARCTIC_PRINCESS_vor_Hammerfest_%28N%29_-_Juni_2015.jpg",
+    "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:LNG_Tanker_ARCTIC_PRINCESS_vor_Hammerfest_(N)_-_Juni_2015.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "credit": "ناقلة الغاز المسال Arctic Princess في النرويج، يونيو 2015 (صورة توضيحية ليست من مشروع آحميم) · JoachimKohler-HB / Wikimedia Commons · CC BY-SA 4.0",
+    "creditFr": "Méthanier Arctic Princess en Norvège, juin 2015 (illustration, hors projet GTA) · JoachimKohler-HB / Wikimedia Commons · CC BY-SA 4.0",
+    "publishedAt": "2026-12-27T21:04:52Z",
+    "dateISO": "2026-12-27",
+    "date": "27 ديسمبر 2026"
+  },
+  {
+    "id": "news-mauritania-condemns-lake-chad-attack-20261227",
+    "section": "mauritania",
+    "cat": "موريتانيا · سياسة",
+    "catFr": "Mauritanie · Politique",
+    "title": "موريتانيا تدين هجوما على دورية عسكرية تشادية",
+    "titleFr": "La Mauritanie condamne une attaque contre une patrouille militaire tchadienne",
+    "desc": "نواكشوط تعبر عن تضامنها مع تشاد وتجدد رفضها للإرهاب والعنف.",
+    "descFr": "Nouakchott exprime sa solidarité avec le Tchad et réaffirme son rejet du terrorisme et de la violence.",
+    "full": "أدانت موريتانيا، الأحد، الهجوم الذي استهدف دورية عسكرية تشادية في منطقة بحيرة تشاد، وأسفر عن سقوط ضحايا بين أفراد القوات المسلحة التشادية.\n\nوأكدت وزارة الخارجية الموريتانية، في بيان، دعم نواكشوط لتشاد في جهودها لمواجهة الإرهاب وحماية أمنها واستقرارها وسيادة أراضيها، معربة عن تعازيها لأسر الضحايا وتمنياتها بالشفاء للمصابين.\n\nويأتي الموقف في ظل استمرار التحديات الأمنية التي تواجه دول حوض بحيرة تشاد ومنطقة الساحل.",
+    "fullFr": "La Mauritanie a condamné dimanche l’attaque contre une patrouille militaire dans la région du lac Tchad, qui a fait des victimes au sein des forces armées tchadiennes.\n\nDans un communiqué, le ministère mauritanien des Affaires étrangères a réaffirmé le soutien de Nouakchott au Tchad dans ses efforts de lutte contre le terrorisme et de préservation de sa sécurité, de sa stabilité et de son intégrité territoriale. Il a présenté ses condoléances aux familles des victimes et souhaité un prompt rétablissement aux blessés.\n\nCette prise de position intervient alors que les pays du bassin du lac Tchad et du Sahel font face à des défis sécuritaires persistants.",
+    "source": "وزارة الخارجية عبر الوكالة الموريتانية للأنباء؛ صحراء ميديا",
+    "sourceFr": "Ministère des Affaires étrangères via l’AMI ; Sahara Médias",
+    "sourceUrl": "https://ami.mr/category/%D8%A3%D9%86%D8%B4%D8%B7%D8%A9-%D8%AD%D9%83%D9%88%D9%85%D9%8A%D8%A9/article/209815-%D9%85%D9%88%D8%B1%D9%8A%D8%AA%D8%A7%D9%86%D9%8A%D8%A7-%D8%AA%D8%AF%D9%8A%D9%86-%D8%A7%D9%84%D9%87%D8%AC%D9%88%D9%85-%D8%A7%D9%84%D8%A5%D8%B1%D9%87%D8%A7%D8%A8%D9%8A-%D8%B9%D9%84%D9%89-%D8%AF%D9%88%D8%B1%D9%8A%D8%A9-%D8%B9%D8%B3%D9%83%D8%B1%D9%8A%D8%A9-%D8%A8%D9%85%D9%86%D8%B7%D9%82%D8%A9-%D8%A8%D8%AD%D9%8A%D8%B1%D8%A9-%D8%AA%D8%B4%D8%A7%D8%AF",
+    "detailSources": [
+      {
+        "label": "الوكالة الموريتانية للأنباء — بيان الخارجية",
+        "labelFr": "AMI — communiqué des Affaires étrangères",
+        "url": "https://ami.mr/category/%D8%A3%D9%86%D8%B4%D8%B7%D8%A9-%D8%AD%D9%83%D9%88%D9%85%D9%8A%D8%A9/article/209815-%D9%85%D9%88%D8%B1%D9%8A%D8%AA%D8%A7%D9%86%D9%8A%D8%A7-%D8%AA%D8%AF%D9%8A%D9%86-%D8%A7%D9%84%D9%87%D8%AC%D9%88%D9%85-%D8%A7%D9%84%D8%A5%D8%B1%D9%87%D8%A7%D8%A8%D9%8A-%D8%B9%D9%84%D9%89-%D8%AF%D9%88%D8%B1%D9%8A%D8%A9-%D8%B9%D8%B3%D9%83%D8%B1%D9%8A%D8%A9-%D8%A8%D9%85%D9%86%D8%B7%D9%82%D8%A9-%D8%A8%D8%AD%D9%8A%D8%B1%D8%A9-%D8%AA%D8%B4%D8%A7%D8%AF"
+      },
+      {
+        "label": "صحراء ميديا — الموقف الموريتاني",
+        "labelFr": "Sahara Médias — réaction mauritanienne",
+        "url": "https://saharamedias.net/272269/"
+      }
+    ],
+    "detailMethod": "ملخص لبيان الخارجية الموريتانية وتغطية محلية. الصورة لبحيرة تشاد وليست من الهجوم.",
+    "detailMethodFr": "Synthèse du communiqué mauritanien et de la couverture locale. Image du lac Tchad, non de l’attaque.",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Lake_Chad_satellite.jpg",
+    "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Lake_Chad_satellite.jpg",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/Template:PD-USGov-NASA",
+    "credit": "بحيرة تشاد من الفضاء، سبتمبر 2015 (صورة أرشيفية) · NASA / Wikimedia Commons · ملك عام",
+    "creditFr": "Lac Tchad vu de l’espace, septembre 2015 (archives) · NASA / Wikimedia Commons · domaine public",
+    "publishedAt": "2026-12-27T21:04:52Z",
+    "dateISO": "2026-12-27",
+    "date": "27 ديسمبر 2026"
+  },
+  {
+    "id": "news-mauritania-energy-economic-challenges-20261227",
+    "section": "economy",
+    "cat": "موريتانيا · اقتصاد",
+    "catFr": "Mauritanie · Économie",
+    "title": "الطاقة وغلاء المعيشة أبرز تحديات موريتانيا في 2026",
+    "titleFr": "Énergie et coût de la vie : les grands défis de la Mauritanie en 2026",
+    "desc": "أزمة الكهرباء وارتفاع أسعار الغذاء والمحروقات يضعان القدرة الشرائية في صلب الرهانات الاقتصادية للعام المقبل.",
+    "descFr": "Pannes d’électricité et hausse des prix alimentaires et des carburants placent le pouvoir d’achat au cœur des enjeux de 2027.",
+    "full": "تختتم موريتانيا عام 2026 على وقع ضغوط متزامنة في قطاع الطاقة وتكاليف المعيشة، رغم نمو النشاط الاقتصادي في قطاعات الخدمات والغاز والتعدين، بحسب مراجعة سنوية نشرتها صحراء ميديا الأحد.\n\nوأعادت اضطرابات الكهرباء التي شهدتها نواكشوط في أغسطس الماضي ملف جاهزية الشبكات والصيانة إلى الواجهة، بعدما امتدت آثارها إلى خدمات المياه والاتصالات. وفي الوقت ذاته، زادت تقلبات أسعار الوقود من كلفة النقل والإمدادات الغذائية.\n\nوبحسب بيانات الإحصاء التي أوردتها المراجعة، بلغ التضخم السنوي 8.5% في يوليو، بينما ارتفعت أسعار الغذاء والمشروبات غير الكحولية 1.1% مقارنة بالشهر السابق. وهذه أرقام تخص يوليو وليست حصيلة التضخم لكامل السنة.\n\nوتراهن الحكومة على إجراءات لدعم الأسر ومراجعة الأجور والأسعار، في حين يبقى تحسين انتظام الخدمات وحماية القدرة الشرائية من أبرز اختبارات السياسات الاقتصادية في 2027.",
+    "fullFr": "La Mauritanie s’apprête à clore l’année 2026 sous la pression des difficultés énergétiques et du coût de la vie, malgré la croissance de l’activité dans les services, le gaz et les mines, selon un bilan annuel publié dimanche par Sahara Médias.\n\nLes perturbations électriques d’août à Nouakchott ont ravivé les questions liées à la fiabilité des réseaux et à leur maintenance, avec des répercussions sur l’eau et les télécommunications. Parallèlement, les fluctuations du prix des carburants ont renchéri le transport et l’approvisionnement alimentaire.\n\nD’après les données statistiques citées dans ce bilan, l’inflation annuelle atteignait 8,5 % en juillet, tandis que les prix des aliments et boissons non alcoolisées progressaient de 1,1 % sur un mois. Ces chiffres portent sur juillet, et non sur l’ensemble de l’année.\n\nLe gouvernement mise sur des mesures de soutien aux ménages et d’ajustement des salaires et des prix. La continuité des services et la préservation du pouvoir d’achat demeureront parmi les principaux défis économiques de 2027.",
+    "source": "صحراء ميديا — حصيلة 2026",
+    "sourceFr": "Sahara Médias — bilan 2026",
+    "sourceUrl": "https://saharamedias.net/272245/",
+    "detailSources": [
+      {
+        "label": "صحراء ميديا — قراءة في التحديات الاقتصادية والطاقوية",
+        "labelFr": "Sahara Médias — bilan des défis économiques et énergétiques",
+        "url": "https://saharamedias.net/272245/"
+      }
+    ],
+    "detailMethod": "خبر موجز عن حصيلة صحراء ميديا المنشورة في 27 ديسمبر؛ بيانات يوليو منسوبة إلى المراجعة ولا تمثل التضخم السنوي النهائي. الصورة أرشيفية لسوق في نواكشوط.",
+    "detailMethodFr": "Synthèse du bilan de Sahara Médias du 27 décembre ; les données de juillet sont attribuées à ce bilan et ne constituent pas le taux d’inflation définitif de l’année. Photo d’archives d’un marché de Nouakchott.",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Nouakchott%2CQuinquieme1.jpg/960px-Nouakchott%2CQuinquieme1.jpg",
+    "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Nouakchott,Quinquieme1.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "credit": "سوق في الحي الخامس بنواكشوط، أكتوبر 2010 (أرشيف) · Bertramz / Wikimedia Commons · CC BY-SA 3.0",
+    "creditFr": "Marché du Cinquième Quartier de Nouakchott, octobre 2010 (archives) · Bertramz / Wikimedia Commons · CC BY-SA 3.0",
+    "publishedAt": "2026-12-27T21:04:52Z",
+    "dateISO": "2026-12-27",
+    "date": "27 ديسمبر 2026"
+  },
+  {
+    "id": "news-tamchekett-camel-festival-20261227",
+    "section": "culture",
+    "cat": "موريتانيا · ثقافة",
+    "catFr": "Mauritanie · Culture",
+    "title": "تامشكط تحتضن أول مهرجان للناقة وثقافة الصحراء",
+    "titleFr": "Tamchekett accueille son premier festival de la chamelle et de la culture saharienne",
+    "desc": "تظاهرة ثقافية في الحوض الغربي تحتفي بموروث الإبل ومكانتها في الذاكرة الصحراوية.",
+    "descFr": "Une manifestation culturelle dans le Hodh El Gharbi met en valeur le patrimoine camelin et la mémoire du Sahara.",
+    "full": "انطلقت مساء السبت بمدينة تامشكط، في ولاية الحوض الغربي، فعاليات الدورة الأولى من مهرجان الناقة لثقافة الصحراء، بحضور وزير الثقافة محمد ولد ببانه ووالي الحوض الغربي محمد ولد أحمد مولود.\n\nوتسلط التظاهرة، الممتدة حتى 28 ديسمبر، الضوء على مكانة الإبل في تاريخ المنطقة وحياة سكانها، من خلال برنامج يضم أنشطة ثقافية وفنية مرتبطة بالموروث الصحراوي.\n\nوأكد وزير الثقافة خلال الافتتاح أهمية المبادرات المحلية في حفظ التراث وتوثيق الذاكرة الثقافية، فيما اعتبر عمدة تامشكط أن المهرجان فرصة لتعزيز التبادل الثقافي والاقتصادي وإبراز خصوصية المدينة.",
+    "fullFr": "La première édition du festival de la chamelle et de la culture saharienne a débuté samedi soir à Tamchekett, dans le Hodh El Gharbi, en présence du ministre de la Culture Mohamed Ould Bebenna et du wali Mohamed Ould Ahmed Mouloud.\n\nLa manifestation, qui se poursuit jusqu’au 28 décembre, met en lumière la place des camelins dans l’histoire de la région et la vie de ses habitants, à travers des activités culturelles et artistiques consacrées au patrimoine saharien.\n\nLors de l’ouverture, le ministre a souligné l’importance des initiatives locales pour préserver et documenter le patrimoine. Le maire de Tamchekett a présenté le festival comme une occasion de favoriser les échanges culturels et économiques et de valoriser l’identité de la ville.",
+    "source": "الوكالة الموريتانية للأنباء؛ الحرية نت",
+    "sourceFr": "AMI ; El Hourriya",
+    "sourceUrl": "https://ami.mr/category/%D8%A3%D9%86%D8%B4%D8%B7%D8%A9-%D8%AD%D9%83%D9%88%D9%85%D9%8A%D8%A9/article/209812-%D8%AA%D8%A7%D9%85%D8%B4%D9%83%D8%B7%3A-%D8%A7%D9%81%D8%AA%D8%AA%D8%A7%D8%AD-%D8%A7%D9%84%D9%86%D8%B3%D8%AE%D8%A9-%D8%A7%D9%84%D8%A3%D9%88%D9%84%D9%89-%D9%85%D9%86-%D9%85%D9%87%D8%B1%D8%AC%D8%A7%D9%86-%D8%A7%D9%84%D9%86%D8%A7%D9%82%D8%A9-%D9%84%D8%AB%D9%82%D8%A7%D9%81%D8%A9-%D8%A7%D9%84%D8%B5%D8%AD%D8%B1%D8%A7%D8%A1",
+    "detailSources": [
+      {
+        "label": "الوكالة الموريتانية للأنباء — افتتاح المهرجان",
+        "labelFr": "AMI — ouverture du festival",
+        "url": "https://ami.mr/category/%D8%A3%D9%86%D8%B4%D8%B7%D8%A9-%D8%AD%D9%83%D9%88%D9%85%D9%8A%D8%A9/article/209812-%D8%AA%D8%A7%D9%85%D8%B4%D9%83%D8%B7%3A-%D8%A7%D9%81%D8%AA%D8%AA%D8%A7%D8%AD-%D8%A7%D9%84%D9%86%D8%B3%D8%AE%D8%A9-%D8%A7%D9%84%D8%A3%D9%88%D9%84%D9%89-%D9%85%D9%86-%D9%85%D9%87%D8%B1%D8%AC%D8%A7%D9%86-%D8%A7%D9%84%D9%86%D8%A7%D9%82%D8%A9-%D9%84%D8%AB%D9%82%D8%A7%D9%81%D8%A9-%D8%A7%D9%84%D8%B5%D8%AD%D8%B1%D8%A7%D8%A1"
+      },
+      {
+        "label": "الحرية نت — برنامج المهرجان وموعده",
+        "labelFr": "El Hourriya — programme et dates",
+        "url": "https://elhourriya.net/?p=147689"
+      }
+    ],
+    "detailMethod": "تحرير يستند إلى الوكالة الرسمية وتغطية محلية. الصورة لجمل في آدرار وليست من المهرجان.",
+    "detailMethodFr": "Synthèse de la dépêche officielle et de la couverture locale. Photo d’un dromadaire dans l’Adrar, non du festival.",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Adrar-Camel_%281%29.jpg/960px-Adrar-Camel_%281%29.jpg",
+    "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Adrar-Camel_(1).jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "credit": "جمل في آدرار الموريتانية، يناير 2010 (صورة توضيحية لا توثق المهرجان) · Ji-Elle / Wikimedia Commons · CC BY-SA 3.0",
+    "creditFr": "Dromadaire dans l’Adrar mauritanien, janvier 2010 (illustration, non du festival) · Ji-Elle / Wikimedia Commons · CC BY-SA 3.0",
+    "publishedAt": "2026-12-27T21:04:52Z",
     "dateISO": "2026-12-27",
     "date": "27 ديسمبر 2026"
   }
