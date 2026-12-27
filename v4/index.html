@@ -1248,8 +1248,14 @@ body header.masthead .name-unit{
  body header.masthead.is-settling{overflow:hidden}
 }
 </style>
+<style id="alhidaa-wordmark-flight-v2">
+body header.masthead .brand-assembly{position:absolute;display:block;pointer-events:none;z-index:4;overflow:visible}
+body header.masthead .brand-assembly-piece{position:absolute;inset:0;display:block;pointer-events:none;transform-origin:50% 50%;will-change:transform,opacity}
+body header.masthead .brand-assembly-piece .brand-assembly-ink{position:absolute;inset:0;display:block;box-sizing:border-box;margin:0;max-width:none;opacity:1!important;transform:none;pointer-events:none}
+@media(prefers-reduced-motion:reduce){body header.masthead .brand-assembly{display:none!important}}
+</style>
 </head>
-<body class="day"><script>try{if(!window.matchMedia("(prefers-reduced-motion: reduce)").matches)document.documentElement.classList.add("wordmark-await")}catch(e){}</script><script src="./theme.js?v=20261222-1"></script>
+<body class="day"><script>try{if(!window.matchMedia("(prefers-reduced-motion: reduce)").matches){document.documentElement.classList.add("wordmark-await");setTimeout(()=>document.documentElement.classList.remove("wordmark-await"),3500)}}catch(e){}</script><script src="./theme.js?v=20261222-1"></script>
 <dialog id="alhidaaLanguageGate" aria-labelledby="alhidaaGateTitle" dir="rtl">
  <div class="gate-frame">
   <div class="gate-orb one" aria-hidden="true"></div><div class="gate-orb two" aria-hidden="true"></div>
@@ -1811,360 +1817,81 @@ if(stage)stage.addEventListener("pointermove",e=>{if(e.pointerType!=="mouse"||dr
 <script>
 (function(){
  "use strict";
- const WORD="الحِداء";
- const name=document.querySelector("header.masthead .name");
- const masthead=name?.closest("header.masthead");
- if(!name||!masthead)return;
- name.setAttribute("aria-label",WORD);
- function motionReduced(){
-  return document.body.classList.contains("reduce-motion")||window.matchMedia("(prefers-reduced-motion: reduce)").matches;
- }
- function waitForFonts(){
-  if(!document.fonts?.load)return Promise.resolve();
-  const load=Promise.all([
-   document.fonts.load('400 120px "Rakkas"',"الحِداء").catch(()=>{}),
-   document.fonts.ready.catch(()=>{})
-  ]);
-  const timeout=new Promise(resolve=>setTimeout(resolve,700));
-  return Promise.race([load,timeout]);
+ const name=document.querySelector("header.masthead .name"), masthead=name?.closest("header.masthead");
+ const root=document.documentElement;
+ if(!name||!masthead){root.classList.remove("wordmark-await");return}
+ const reduced=()=>document.body.classList.contains("reduce-motion")||matchMedia("(prefers-reduced-motion: reduce)").matches;
+ let flight=null, parent=null, oldPosition="", active=[];
+ function restore(){
+  active.forEach(a=>a.cancel());active=[];
+  flight?.remove();flight=null;
+  if(parent)parent.style.position=oldPosition;
+  name.style.opacity="";
+  masthead.classList.remove("is-gathering");
+  root.classList.remove("wordmark-await");
  }
  function waitForGate(){
   const gate=document.getElementById("alhidaaLanguageGate");
-  if(!gate||!gate.open)return Promise.resolve();
-  return new Promise(resolve=>{
-   const done=()=>{gate.removeEventListener("close",done);window.removeEventListener("alhidaa:language-choice",done);resolve()};
-   gate.addEventListener("close",done,{once:true});
-   window.addEventListener("alhidaa:language-choice",done,{once:true});
-  });
+  return gate?.open?new Promise(resolve=>gate.addEventListener("close",resolve,{once:true})):Promise.resolve();
  }
- function restoreJoined(){
-  name.classList.remove("is-gathering","is-settling","is-joining","is-awaiting-gather");
-  masthead.classList.remove("is-gathering","is-settling","is-joining");
-  document.documentElement.classList.remove("wordmark-await");
-  name.querySelector(".name-flight")?.remove();
-  const word=name.querySelector(".name-word");
-  if(word){
-   word.getAnimations().forEach(animation=>animation.cancel());
-   word.style.opacity="";
-   word.style.filter="";
-   word.style.transform="";
-   word.replaceWith(document.createTextNode(WORD));
-  }else if(name.textContent.trim()!==WORD)name.textContent=WORD;
-  name.getAnimations().forEach(animation=>animation.cancel());
-  name.style.opacity="";
-  name.style.transform="";
-  name.style.filter="";
-  name.setAttribute("aria-label",WORD);
- }
- function wait(ms){return new Promise(resolve=>setTimeout(resolve,ms))}
- function easeInOut(t){return t<.5?4*t*t*t:1-Math.pow(-2*t+2,3)/2}
- function smoothstep(t){const x=Math.max(0,Math.min(1,t));return x*x*(3-2*x)}
- function curveControl(from,index){
-  const bend=Math.abs(from.x)<1?0:(index%2===0?12:-12);
-  const lift=from.y<0?8:6;
-  return{cx:from.x*.42+bend,cy:from.y*.22-lift};
- }
- function curvePoint(from,index,t){
-  const travel=easeInOut(t);
-  const u=1-travel;
-  const control=curveControl(from,index);
-  return{
-   x:u*u*from.x+2*u*travel*control.cx,
-   y:u*u*from.y+2*u*travel*control.cy,
-   travel:travel
-  };
- }
- function flightFrames(from,index,glow){
-  const frames=[];
-  const steps=42;
-  for(let step=0;step<=steps;step++){
-   const t=step/steps;
-   const point=curvePoint(from,index,t);
-   const r=from.r*(1-point.travel);
-   const s=from.s+(1-from.s)*point.travel;
-   const fade=.5+.5*smoothstep(Math.min(1,t/.18));
-   frames.push({
-    offset:t,
-    transform:"translate("+point.x.toFixed(2)+"px,"+point.y.toFixed(2)+"px) rotate("+r.toFixed(2)+"deg) scale("+s.toFixed(3)+")",
-    opacity:Number(fade.toFixed(3))
-   });
-  }
-  return frames;
- }
- function glassInk(ctx,nameRect,pad){
-  const day=document.body.classList.contains("day");
-  const plain=document.body.classList.contains("high-contrast")||window.matchMedia("(forced-colors: active)").matches;
-  ctx.lineJoin="round";
-  ctx.lineCap="round";
-  if(plain){
-   ctx.fillStyle=getComputedStyle(document.body).color||"#1a1a37";
-   ctx.strokeStyle="transparent";
-   ctx.lineWidth=0;
-   return;
-  }
-  const gradient=ctx.createLinearGradient(0,pad,0,pad+nameRect.height);
-  if(day){
-   gradient.addColorStop(0,"#5a3498");
-   gradient.addColorStop(.18,"#7a4fc0");
-   gradient.addColorStop(.36,"#b388ea");
-   gradient.addColorStop(.48,"#3a1d68");
-   gradient.addColorStop(.66,"#6d43b4");
-   gradient.addColorStop(1,"#2c1654");
-   ctx.strokeStyle="rgba(255,255,255,.38)";
-   ctx.lineWidth=.45;
-  }else{
-   gradient.addColorStop(0,"#ffffff");
-   gradient.addColorStop(.14,"#f3e9ff");
-   gradient.addColorStop(.32,"#c9a4ff");
-   gradient.addColorStop(.46,"#ffffff");
-   gradient.addColorStop(.58,"#8f5fe0");
-   gradient.addColorStop(.78,"#d4b8ff");
-   gradient.addColorStop(1,"#f8f3ff");
-   ctx.strokeStyle="rgba(255,255,255,.5)";
-   ctx.lineWidth=.55;
-  }
-  ctx.fillStyle=gradient;
- }
- function writtenUnits(wordEl,nameEl){
-  const cs=getComputedStyle(nameEl);
-  const range=document.createRange();
-  range.selectNodeContents(wordEl);
-  const word=range.getBoundingClientRect();
-  const nameRect=nameEl.getBoundingClientRect();
-  if(!word.width||!word.height||!nameRect.width||!nameRect.height)return null;
-  const scale=2;
-  const fontSize=parseFloat(cs.fontSize);
-  const pad=Math.max(10,Math.ceil(fontSize*.12));
-  const canvas=document.createElement("canvas");
-  canvas.width=Math.ceil((nameRect.width+pad*2)*scale);
-  canvas.height=Math.ceil((nameRect.height+pad*2)*scale);
-  const ctx=canvas.getContext("2d",{willReadFrequently:true});
-  if(!ctx)return null;
-  const paint=(target,inkOnly)=>{
-   target.setTransform(scale,0,0,scale,0,0);
-   target.font=cs.font;
-   if("letterSpacing" in target)target.letterSpacing=cs.letterSpacing;
-   target.direction="rtl";
-   target.textAlign="right";
-   target.textBaseline="alphabetic";
-   const metrics=target.measureText(WORD);
-   const baseline=pad+(word.top-nameRect.top)+(metrics.fontBoundingBoxAscent||metrics.actualBoundingBoxAscent||fontSize);
-   const x=pad+(word.right-nameRect.left);
-   if(inkOnly){
-    target.fillStyle="#000";
-    target.strokeStyle="#000";
-    target.lineWidth=.7;
-    target.lineJoin="round";
-    target.strokeText(WORD,x,baseline);
-    target.fillText(WORD,x,baseline);
-   }else{
-    glassInk(target,nameRect,pad);
-    if(target.lineWidth)target.strokeText(WORD,x,baseline);
-    target.fillText(WORD,x,baseline);
-   }
-   return baseline;
-  };
-  const baseline=paint(ctx,false)-pad;
-  const ink=document.createElement("canvas");
-  ink.width=canvas.width;
-  ink.height=canvas.height;
-  const inkCtx=ink.getContext("2d",{willReadFrequently:true});
-  if(!inkCtx)return null;
-  paint(inkCtx,true);
-  const image=inkCtx.getImageData(0,0,ink.width,ink.height);
-  const painted=ctx.getImageData(0,0,canvas.width,canvas.height);
-  const W=canvas.width,H=canvas.height;
-  const alpha=(x,y)=>image.data[(y*W+x)*4+3]>16;
-  const comp=new Int32Array(W*H).fill(-1);
-  const boxes=[];
-  for(let y=0;y<H;y++)for(let x=0;x<W;x++){
-   const start=y*W+x;
-   if(!alpha(x,y)||comp[start]>=0)continue;
-   const id=boxes.length;
-   const stack=[x,y];
-   comp[start]=id;
-   let minX=x,maxX=x,minY=y,maxY=y,count=0;
-   while(stack.length){
-    const cy=stack.pop(),cx=stack.pop();
-    count++;
-    if(cx<minX)minX=cx;if(cx>maxX)maxX=cx;if(cy<minY)minY=cy;if(cy>maxY)maxY=cy;
-    for(let dy=-1;dy<=1;dy++)for(let dx=-1;dx<=1;dx++){
-     if(!dx&&!dy)continue;
-     const nx=cx+dx,ny=cy+dy;
-     if(nx<0||ny<0||nx>=W||ny>=H)continue;
-     const ni=ny*W+nx;
-     if(comp[ni]>=0||!alpha(nx,ny))continue;
-     comp[ni]=id;stack.push(nx,ny);
-    }
-   }
-   boxes.push({id,count,minX,maxX,minY,maxY});
-  }
-  if(boxes.length<5)return null;
-  const kasra=boxes.find(box=>(box.minY/scale-pad)>baseline+3);
-  const body=boxes.filter(box=>box!==kasra).sort((a,b)=>b.maxX-a.maxX);
-  if(!kasra||body.length<4)return null;
-  const alef=body[0],hamza=body[body.length-1],alef2=body[body.length-2];
-  const joined=body.find(box=>box!==alef&&box!==hamza&&box!==alef2);
-  if(!joined||joined.count<alef.count)return null;
-  const groups=[[alef.id],[joined.id,kasra.id],[alef2.id],[hamza.id]];
-  const units=[];
-  for(const ids of groups){
-   const belong=new Uint8Array(W*H);
-   let minX=W,maxX=0,minY=H,maxY=0,count=0;
-   for(let y=0;y<H;y++)for(let x=0;x<W;x++){
-    if(!ids.includes(comp[y*W+x]))continue;
-    count++;
-    for(let dy=-2;dy<=2;dy++)for(let dx=-2;dx<=2;dx++){
-     const nx=x+dx,ny=y+dy;
-     if(nx<0||ny<0||nx>=W||ny>=H)continue;
-     belong[ny*W+nx]=1;
-     if(nx<minX)minX=nx;if(nx>maxX)maxX=nx;if(ny<minY)minY=ny;if(ny>maxY)maxY=ny;
-    }
-   }
-   if(count<12)return null;
-   const piece=document.createElement("canvas");
-   piece.width=maxX-minX+1;
-   piece.height=maxY-minY+1;
-   const pieceCtx=piece.getContext("2d");
-   const out=pieceCtx.createImageData(piece.width,piece.height);
-   for(let y=minY;y<=maxY;y++)for(let x=minX;x<=maxX;x++){
-    if(!belong[y*W+x])continue;
-    const si=(y*W+x)*4;
-    const di=((y-minY)*piece.width+(x-minX))*4;
-    out.data[di]=painted.data[si];
-    out.data[di+1]=painted.data[si+1];
-    out.data[di+2]=painted.data[si+2];
-    out.data[di+3]=painted.data[si+3];
-   }
-   pieceCtx.putImageData(out,0,0);
-   const left=minX/scale-pad;
-   const top=minY/scale-pad;
-   const width=piece.width/scale;
-   const height=piece.height/scale;
-   units.push({
-    url:piece.toDataURL(),
-    left,top,width,height,
-    rest:{
-     left:nameRect.left+left,
-     top:nameRect.top+top,
-     right:nameRect.left+left+width,
-     bottom:nameRect.top+top+height
-    }
-   });
-  }
-  return units;
- }
- function pathFits(from,index,box,bounds,markRect){
-  const pad=8;
-  const slack=8;
-  for(let step=0;step<=18;step++){
-   const point=curvePoint(from,index,step/18);
-   const left=box.left+point.x-slack;
-   const right=box.right+point.x+slack;
-   const top=box.top+point.y-slack;
-   const bottom=box.bottom+point.y+slack;
-   const floor=bounds.bottom-(bounds.width<520?78:36);
-   if(left<bounds.left+pad||right>bounds.right-pad||top<bounds.top+pad||bottom>floor)return false;
-   if(markRect&&right>markRect.left-14&&left<markRect.right+6&&bottom>markRect.top-6&&top<markRect.bottom+6)return false;
-  }
-  return true;
- }
- function fitScatter(from,index,box,bounds,markRect){
-  let scale=1;
-  for(let attempt=0;attempt<14;attempt++){
-   const candidate={x:from.x*scale,y:from.y*scale,r:from.r,s:from.s};
-   if(pathFits(candidate,index,box,bounds,markRect))return candidate;
-   scale*=.84;
-  }
-  const fallback={x:0,y:from.y<0?-10:8,r:from.r*.4,s:from.s};
-  if(pathFits(fallback,index,box,bounds,markRect))return fallback;
-  return{x:0,y:0,r:0,s:1};
- }
- async function gatherWordmark(){
-  if(motionReduced()){restoreJoined();return}
+ async function start(){
+  if(reduced()){restore();return}
   await waitForGate();
-  await waitForFonts();
-  if(motionReduced()){restoreJoined();return}
-  name.textContent="";
-  const word=document.createElement("span");
-  word.className="name-word";
-  word.textContent=WORD;
-  name.appendChild(word);
-  await new Promise(resolve=>requestAnimationFrame(resolve));
-  const units=writtenUnits(word,name);
-  if(!units||units.length!==4){restoreJoined();return}
-  const flight=document.createElement("span");
-  flight.className="name-flight";
-  flight.setAttribute("aria-hidden","true");
-  const nameRect=name.getBoundingClientRect();
-  const mastRect=masthead.getBoundingClientRect();
-  const markRect=masthead.querySelector(".mark")?.getBoundingClientRect();
-  const compact=mastRect.width<520;
-  const rise=compact?7:11;
-  const scatter=[
-   {x:0,y:-rise,r:-1.1,s:.985},
-   {x:0,y:-rise*.82,r:.8,s:.988},
-   {x:0,y:-rise,r:-.9,s:.985},
-   {x:0,y:rise*.55,r:.7,s:.982}
+  await Promise.race([document.fonts?.load('400 120px "Rakkas"',"الحِداء").catch(()=>{}),new Promise(r=>setTimeout(r,700))]);
+  if(reduced()||typeof name.animate!=="function"){restore();return}
+  await new Promise(r=>requestAnimationFrame(r));
+  const rect=name.getBoundingClientRect(), hdr=masthead.getBoundingClientRect();
+  if(!rect.width||!rect.height){restore();return}
+  parent=name.parentElement;oldPosition=parent.style.position;
+  if(getComputedStyle(parent).position==="static")parent.style.position="relative";
+  const origin=parent.getBoundingClientRect();
+  const compact=innerWidth<680, distance=Math.min(compact?41:104,rect.width*.23);
+  const rise=Math.min(compact?30:72,rect.height*.36);
+  // Each fragment is clipped from a complete, shaped word, never an isolated Arabic letter.
+  const paths=[
+   "polygon(0% 0%,19% 0%,27% 100%,0% 100%)",
+   "polygon(19% 0%,39% 0%,45% 100%,27% 100%)",
+   "polygon(39% 0%,61% 0%,58% 100%,45% 100%)",
+   "polygon(61% 0%,81% 0%,75% 100%,58% 100%)",
+   "polygon(81% 0%,100% 0%,100% 100%,75% 100%)"
   ];
-  const nodes=units.map(unit=>{
-   const node=document.createElement("img");
-   node.className="name-unit";
-   node.alt="";
-   node.draggable=false;
-   node.src=unit.url;
-   node.style.left=unit.left+"px";
-   node.style.top=unit.top+"px";
-   node.style.width=unit.width+"px";
-   node.style.height=unit.height+"px";
-   node.style.transformOrigin="50% 50%";
-   node.style.opacity="0";
-   flight.appendChild(node);
-   node._rest=unit.rest;
-   return node;
-  });
-  name.appendChild(flight);
-  word.style.opacity="0";
-  const starts=nodes.map((node,index)=>fitScatter(scatter[index],index,node._rest,mastRect,markRect));
-  name.classList.add("is-gathering");
+  const offsets=[[-1.10,-.70,-12],[.12,.96,11],[-.32,-1.25,-8],[.32,.65,9],[1.10,-.72,12]];
+  flight=document.createElement("span");
+  flight.className="brand-assembly";flight.setAttribute("aria-hidden","true");
+  Object.assign(flight.style,{left:(rect.left-origin.left)+"px",top:(rect.top-origin.top)+"px",width:rect.width+"px",height:rect.height+"px"});
+  parent.appendChild(flight);
   masthead.classList.add("is-gathering");
-  const flightMs=compact?640:760;
-  const stagger=compact?210:250;
-  const animations=nodes.map((node,index)=>new Promise(resolve=>{
-   window.setTimeout(()=>{
-    if(motionReduced()){resolve();return}
-    const from=starts[index];
-    node.style.opacity=".46";
-    node.style.transform="translate("+from.x.toFixed(2)+"px,"+from.y.toFixed(2)+"px) rotate("+from.r.toFixed(2)+"deg) scale("+from.s.toFixed(3)+")";
-    const animation=node.animate(flightFrames(from,index),{duration:flightMs,easing:"linear",fill:"forwards"});
-    animation.finished.then(()=>resolve()).catch(()=>resolve());
-   },index*stagger);
-  }));
-  const finished=Promise.all(animations);
-  const timeout=new Promise(resolve=>setTimeout(resolve,flightMs+stagger*nodes.length+900));
-  await Promise.race([finished,timeout]);
-  if(motionReduced()){restoreJoined();return}
-  nodes.forEach(node=>{
-   node.getAnimations().forEach(animation=>animation.cancel());
-   node.style.transform="translate(0,0) rotate(0deg) scale(1)";
-   node.style.opacity="1";
+  name.style.opacity="0";
+  root.classList.remove("wordmark-await");
+  const parts=paths.map((path,i)=>{
+   const piece=document.createElement("span");piece.className="brand-assembly-piece";piece.style.clipPath=path;
+   const ink=document.createElement("span");ink.className="name brand-assembly-ink";ink.textContent=name.textContent;
+   Object.assign(ink.style,{width:rect.width+"px",height:rect.height+"px"});
+   piece.appendChild(ink);flight.appendChild(piece);
+   const [dx,dy,rotation]=offsets[i];
+   const low=Math.max(-distance,10-rect.left-rect.width*(i/5));
+   const high=Math.min(distance,innerWidth-10-rect.left-rect.width*((i+1)/5));
+   const x=Math.max(low,Math.min(high,dx*distance));
+   const y=Math.max(10-rect.top,Math.min(hdr.bottom-rect.bottom+rise*.45,dy*rise));
+   const transform=(a,b,r,z)=>"translate3d("+a+"px,"+b+"px,0) rotate("+r+"deg) scale("+z+")";
+   const animation=piece.animate([
+    {transform:transform(x,y,rotation,.91),opacity:.72,offset:0},
+    {transform:transform(x*.55,y*.83-rise*.14,rotation*.48,.98),opacity:1,offset:.38},
+    {transform:transform(x*.09,y*.12,rotation*.06,1),opacity:1,offset:.78},
+    {transform:transform(0,0,0,1),opacity:1,offset:1}
+   ],{duration:compact?1030:1180,delay:i*38,easing:"cubic-bezier(.22,.72,.20,1)",fill:"both"});
+   active.push(animation);return animation.finished.catch(()=>{});
   });
-  name.classList.add("is-settling");
-  masthead.classList.add("is-settling");
-  word.style.opacity="1";
-  const settle=flight.animate([{opacity:1},{opacity:0}],{duration:220,easing:"ease",fill:"forwards"});
-  await settle.finished.catch(()=>{});
-  if(motionReduced()){restoreJoined();return}
-  flight.remove();
-  restoreJoined();
+  await Promise.all(parts);
+  if(reduced()){restore();return}
+  name.style.opacity="1";
+  const dissolve=flight.animate([{opacity:1},{opacity:0}],{duration:160,easing:"ease-out",fill:"forwards"});
+  active.push(dissolve);await dissolve.finished.catch(()=>{});restore();
  }
- const start=()=>{
-  gatherWordmark().catch(()=>restoreJoined());
-  setTimeout(()=>{if(document.documentElement.classList.contains("wordmark-await")||name.querySelector(".name-flight")||name.classList.contains("is-gathering")||name.classList.contains("is-settling")||name.classList.contains("is-joining"))restoreJoined()},7200);
- };
- if(name.getClientRects().length)start();
- else if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",start,{once:true});
- else start();
+ const media=matchMedia("(prefers-reduced-motion: reduce)");
+ media.addEventListener?.("change",()=>{if(reduced())restore()});
+ window.addEventListener("resize",()=>{if(flight)restore()},{passive:true});
+ start().catch(restore);
 })();
 </script>
 <script src="./space-nav.js?v=20261221-2" defer></script><script src="./alhidaa-analytics.js?v=20261224-1" defer></script></body></html>
