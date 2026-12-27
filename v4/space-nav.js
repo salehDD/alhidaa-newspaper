@@ -7,7 +7,8 @@
   if (!link) return;
   const sync = () => {
     const fr = document.documentElement.lang === "fr";
-    link.textContent = fr ? link.dataset.fr : link.dataset.ar;
+    const label = link.querySelector("[data-ar]") || link;
+    label.textContent = fr ? label.dataset.fr : label.dataset.ar;
     link.href = "./space.html" + (fr ? "?lang=fr" : "");
   };
   if (new URLSearchParams(location.search).get("lang") === "fr" && document.documentElement.lang !== "fr") {
