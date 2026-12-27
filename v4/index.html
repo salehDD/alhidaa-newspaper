@@ -1382,7 +1382,7 @@ function selectEditorialCards(source,now,policy=editorialCardPolicy){
  const cutoff=now-policy.lifetimeHours*60*60*1000;
  const withdrawn=new Set(policy.withdrawnCardKeys);
  const eligible=source.filter(s=>!withdrawn.has(s.id||s.title)).sort((a,b)=>storyPublishedAt(b)-storyPublishedAt(a));
- const lead=policy.leadId?eligible.find(s=>s.id===policy.leadId)||null:null;
+ const lead=policy.leadId?eligible.find(s=>s.id===policy.leadId&&storyPublishedAt(s)>0&&storyPublishedAt(s)<=now)||null:null;
  const cards=eligible.filter(s=>{const at=storyPublishedAt(s);return s===lead||(at>0&&at<=now&&(at>cutoff||isInstitutionReport(s)))});
  return {sorted:eligible,lead,cards};
 }

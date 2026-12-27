@@ -139,7 +139,11 @@ test("Home daily-photo normalizer rejects stale approvals and unsafe image URLs"
 test("V4 service worker prefers network, uses exact offline URLs, and ignores other services",async()=>{
   const handlers={};
   const own=new Map();
-  const deleted=[];
+  const deleted=[],opened=[];
+  const worker=read("v4/sw.js");
+  const activeCache=worker.match(/const CACHE="([^"]+)"/)?.[1];
+  assert(activeCache?.startsWith("alhidaa-v4-"));
+  const oldKeys=["alhidaa-v4-glass-11","alhidaa-v4-glass-17","alhidaa-v4-glass-27"].filter(k=>k!==activeCache);
   let mode="online",claimed=false,skipped=false,cacheWriteFailure=false,networkOptions;
   const scope="https://example.org/v4/";
   const key=req=>typeof req==="string"?req:req.url;
@@ -147,13 +151,13 @@ test("V4 service worker prefers network, uses exact offline URLs, and ignores ot
   const ctx=vm.createContext({
     URL,Request,Response,
     self:{registration:{scope},addEventListener(type,fn){handlers[type]=fn},async skipWaiting(){skipped=true},clients:{async claim(){claimed=true}}},
-    caches:{async open(){return cache},async keys(){return ["alhidaa-v4-glass-11","alhidaa-v4-glass-12","alhidaa-v4-glass-13","alhidaa-v4-glass-14","alhidaa-v4-glass-15","alhidaa-v4-glass-16","alhidaa-v4-glass-17","alhidaa-v3-glass","other"]},async delete(name){deleted.push(name)}},
+    caches:{async open(name){opened.push(name);return cache},async keys(){return [...oldKeys,activeCache,"alhidaa-v3-glass","other"]},async delete(name){deleted.push(name)}},
     async fetch(req,opts){networkOptions=opts;if(mode==="offline")throw Error("offline");if(mode==="404")return new Response("not found",{status:404});return new Response("fresh "+key(req))}
   });
-  vm.runInContext(read("v4/sw.js"),ctx);
+  vm.runInContext(worker,ctx);
   let work;
   handlers.install({waitUntil(p){work=p}});await work;assert(skipped);
-  handlers.activate({waitUntil(p){work=p}});await work;assert(claimed);assert.deepEqual(deleted,["alhidaa-v4-glass-11","alhidaa-v4-glass-12","alhidaa-v4-glass-13","alhidaa-v4-glass-14","alhidaa-v4-glass-15","alhidaa-v4-glass-16"]);
+  handlers.activate({waitUntil(p){work=p}});await work;assert(claimed);assert.deepEqual(deleted,oldKeys);assert.deepEqual([...new Set(opened)],[activeCache]);
   const url=scope+"space-nav.js?v=20261221-2";
   own.set(url,new Response("stale"));
   const request=path=>new Request(path);
@@ -178,7 +182,7 @@ test("Editorial cards expire at 20 hours; institutional reports and the selected
  const at=home.indexOf("function storyPublishedAt("),end=home.indexOf("function formatRelativePublication(",at);
  const policyStart=home.indexOf("const editorialCardPolicy="),policyEnd=home.indexOf("function rebuildStoryCollections()",policyStart);
  assert(at>=0&&end>at&&policyStart>=0&&policyEnd>policyStart);
- const context=vm.createContext({reviewEditorialId:"lead",Date});
+ const context=vm.createContext({Date});
  vm.runInContext(home.slice(at,end)+"\n"+home.slice(policyStart,policyEnd),context);
  const now=Date.parse("2026-12-22T01:30:00Z"),hours=h=>new Date(now-h*3600000).toISOString();
  const entries=[
@@ -193,22 +197,27 @@ test("Editorial cards expire at 20 hours; institutional reports and the selected
  {id:"alhidaa-report-future",publishedAt:hours(-1)}
  ];
  context.entries=entries;context.now=now;
- const visible=vm.runInContext("JSON.stringify(selectEditorialCards(entries,now).cards.map(s=>s.id))",context);
- assert.deepEqual(JSON.parse(visible),["lead","fresh","19h59","alhidaa-report-1","report-by-category"]);
+ const visible=vm.runInContext("JSON.stringify(selectEditorialCards(entries,now,{lifetimeHours:20,leadId:'lead',withdrawnCardKeys:[]}).cards.map(s=>s.id))",context);
+ assert.deepEqual(JSON.parse(visible),["fresh","19h59","lead","alhidaa-report-1","report-by-category"]);
  const manual=vm.runInContext('JSON.stringify(selectEditorialCards(entries,now,{lifetimeHours:20,leadId:"fresh",withdrawnCardKeys:["lead","alhidaa-report-1"]}).cards.map(s=>s.id))',context);
  assert.deepEqual(JSON.parse(manual),["fresh","19h59","report-by-category"]);
+ const futureLead=vm.runInContext('selectEditorialCards(entries,now,{lifetimeHours:20,leadId:"scheduled",withdrawnCardKeys:[]}).lead',context);
+ assert.equal(futureLead,null);
  const catalog=read("v4/stories-catalog.js");
  const actual=vm.createContext({Date});
  vm.runInContext(read("v4/news-2026-12-21.js")+"\n"+catalog+"\n"+home.slice(at,end)+"\n"+home.slice(policyStart,policyEnd),actual);
  const selected=JSON.parse(vm.runInContext('JSON.stringify(selectEditorialCards(stories,Date.parse("2027-01-01T00:00:00Z")).cards.map(s=>s.id))',actual));
- assert.equal(selected[0],"e2a6d6fa-31a3-4df7-827f-5f00bbaf85a0");
+ const leadId=vm.runInContext("editorialCardPolicy.leadId",actual);
+ assert.equal(vm.runInContext('selectEditorialCards(stories,Date.parse("2027-01-01T00:00:00Z")).lead?.id',actual),leadId);
+ assert(selected.includes(leadId));
+ assert(vm.runInContext('selectEditorialCards(stories,Date.parse("2027-01-01T00:00:00Z")).cards.every((s,i,a)=>!i||storyPublishedAt(a[i-1])>=storyPublishedAt(s))',actual),"Cards must remain newest first");
  // Assert that every published institution report is retained, not a fixed editorial count.
  const reportIds=JSON.parse(vm.runInContext('JSON.stringify(stories.filter(s=>typeof s.id==="string"&&s.id.startsWith("alhidaa-report-")&&storyPublishedAt(s)>0&&storyPublishedAt(s)<=Date.parse("2027-01-01T00:00:00Z")).map(s=>s.id))',actual));
  assert(reportIds.length>=7,"Original institutional reports must remain present");
  assert(reportIds.includes("alhidaa-report-snim-sales-20261222"),"SNIM institutional report must remain present");
  assert.deepEqual(selected.filter(id=>typeof id==="string"&&id.startsWith("alhidaa-report-")).sort(),reportIds.sort());
  assert.equal(new Set(selected).size,selected.length);
- assert.equal(selected.length,reportIds.length+1);
+ assert.equal(selected.length,new Set([...reportIds,leadId]).size);
 });
 
 test("Audio bulletin chooses the selected lead and newest published summaries, never full texts or stale releases",()=>{
