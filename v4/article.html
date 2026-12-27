@@ -517,42 +517,78 @@ html[lang="ar"] body .article-research h2,html[lang="ar"] body .article-research
 @media(max-width:680px){body header.masthead .name{font-size:clamp(36px,12vw,52px)}}
 @media(max-width:360px){body header.masthead .name{font-size:36px}}
 </style>
-<style id="alhidaa-purple-wordmark">
-/* Distinct glass-purple Arabic display wordmark. */
-body header.masthead .name{
- font-family:"Rakkas","Aref Ruqaa","Noto Naskh Arabic",serif;
- font-weight:400;line-height:1.27;letter-spacing:normal;transform:none;
- display:block;width:max-content;max-width:100%;white-space:nowrap;
- padding-block:.07em .13em;
- color:#e6d8ff;
- background:linear-gradient(167deg,#fbf8ff 5%,#c2a4ff 34%,#e9dfff 47%,#a07be9 53%,#d5c2ff 87%);
- -webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;
- -webkit-text-stroke:.35px rgba(230,215,255,.30);
- text-shadow:none;filter:drop-shadow(0 3px 5px rgba(142,91,237,.32));
+<style id="alhidaa-static-editorial-masthead">
+/* The approved, static Alhidaa signature; original Arabic lettering, independent of web fonts. */
+body header.masthead{
+ display:grid;grid-template-columns:minmax(0,1fr);align-content:start;align-items:center;
+ gap:12px;margin-block:3px 12px;padding:20px 24px 18px;min-height:0;overflow:hidden;
 }
-body.day header.masthead .name{
- color:#4b267f;background:linear-gradient(166deg,#2f185a 8%,#6241a0 35%,#9775d2 47%,#56348f 53%,#30194f 94%);
- -webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;
- -webkit-text-stroke:.3px rgba(79,48,134,.25);filter:drop-shadow(0 3px 4px rgba(99,62,170,.20));
+body .top{min-height:34px;height:auto;padding-block:6px;gap:8px;letter-spacing:normal}
+body header.masthead .identity{display:grid;gap:9px;min-width:0;width:100%;text-align:center}
+body header.masthead .brand-top{display:grid;grid-template-columns:minmax(0,1fr) clamp(26px,6.3vw,56px);align-items:center;gap:clamp(9px,2vw,23px);direction:rtl;width:100%;max-width:900px;margin-inline:auto;min-width:0}
+/* The tiny calligraphic signature is separated from the title and sits just above its baseline. */
+body header.masthead .brand-signature{
+ display:grid;place-items:center;inline-size:100%;aspect-ratio:1/1.04;align-self:end;margin-block-end:clamp(12px,3vw,52px);
+ position:relative;isolation:isolate;flex:none;overflow:visible;
+ border-radius:50% 46% 52% 48% / 47% 49% 51% 53%;
+ background:radial-gradient(ellipse at 22% 16%,#ffffffa8 0%,#ffffff37 21%,transparent 53%),radial-gradient(ellipse at 60% 65%,#ffffff30,transparent 76%);
+ box-shadow:inset 0 1px 1.5px #ffffffcc,inset 0 -1px 3px #aaa6e52f,0 2px 6px #2c215226;
+ -webkit-backdrop-filter:blur(5px) saturate(116%);backdrop-filter:blur(5px) saturate(116%);
 }
-body.high-contrast header.masthead .name,body.day.high-contrast header.masthead .name{
- color:currentColor;background:none;-webkit-text-fill-color:currentColor;-webkit-text-stroke:0;filter:none;
+body header.masthead .brand-signature svg{display:block;width:67%;height:76%;overflow:visible;fill:#151219;flex:none;transform:none;animation:none;transition:none}
+body:not(.day) header.masthead .brand-signature{background:radial-gradient(ellipse at 23% 18%,#fefcff 0%,#dedcffdf 38%,#b8c0e0b8 100%);box-shadow:inset 0 1px 2px #fff,inset 0 -1px 3px #d2d5ff90,0 2px 8px #090b2b66}
+@media(forced-colors:active){body header.masthead .brand-signature{background:Canvas;box-shadow:none;border:1px solid CanvasText}body header.masthead .brand-signature svg{fill:CanvasText}}
+body header.masthead .name,body.day header.masthead .name{
+ display:block;position:relative;width:100%;max-width:100%;min-width:0;margin:0;padding:0;
+ font-size:1rem;line-height:1;transform:none;letter-spacing:normal;white-space:normal;
+ color:inherit;background:none;-webkit-text-fill-color:currentColor;
+ -webkit-text-stroke:0;filter:none;text-shadow:none;opacity:1;animation:none!important;transition:none!important;
 }
-@media(forced-colors:active){body header.masthead .name,body.day header.masthead .name{color:CanvasText;background:none;-webkit-text-fill-color:CanvasText;-webkit-text-stroke:0;filter:none}}
-
-body header.masthead .name{font-size:clamp(83px,9vw,116px)}
-body header.masthead .identity{min-width:0}
-body header.masthead .identity>span:last-child{min-width:0;flex:1 1 0;container-type:inline-size}
-body header.masthead .actions{flex-shrink:0}
+body header.masthead .brand-wordmark{display:block;width:100%;height:auto;overflow:visible;--ink-top:#f9f5ff;--ink-mid:#c5a8ff;--ink-bottom:#9b69ff;--kasra:#c3a3ff}
+body.day header.masthead .brand-wordmark{--ink-top:#100b19;--ink-mid:#1a0c2a;--ink-bottom:#7f16e8;--kasra:#6816d8}
+body header.masthead .brand-wordmark .ink-top{stop-color:var(--ink-top)}
+body header.masthead .brand-wordmark .ink-mid{stop-color:var(--ink-mid)}
+body header.masthead .brand-wordmark .ink-bottom{stop-color:var(--ink-bottom)}
+body header.masthead .brand-wordmark .wordmark-kasra{fill:var(--kasra)}
+body.high-contrast header.masthead .brand-wordmark .wordmark-ink,body.high-contrast header.masthead .brand-wordmark .wordmark-kasra{fill:currentColor}
+@media(forced-colors:active){body header.masthead .brand-wordmark .wordmark-ink,body header.masthead .brand-wordmark .wordmark-kasra{fill:CanvasText}}
+body header.masthead .wordmark-label{position:absolute;inline-size:1px;block-size:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+body header.masthead .brand-copy{display:grid;gap:4px;text-align:center;min-width:0}
+body header.masthead .tag{display:block;font-weight:650;font-size:clamp(14px,2.1vw,20px);margin:0;line-height:1.5;color:inherit}
+body header.masthead .brand-motto{display:block;max-width:100%;margin:0;font-size:clamp(12px,1.65vw,16px);line-height:1.65}
+body header.masthead .actions{display:flex;flex-wrap:wrap;gap:7px;justify-self:left;align-items:center}
+body header.masthead .actions .btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:8px 13px;font-size:12px}
+body header.masthead .actions .settings-trigger{width:44px;height:44px;padding:0}
+body header.masthead .settings-trigger svg{width:21px;height:21px;display:block;fill:currentColor}
+body header.masthead .settings-trigger[aria-expanded="true"]{border-color:#bca9ff;box-shadow:inset 0 1px 0 #fff,0 0 15px #9274ff66}
+main>.hub-panel[data-active-panel="settings"]:not([hidden]){margin:0 0 12px;scroll-margin-top:8px}
 @media(max-width:680px){
- body header.masthead{display:grid;grid-template-columns:minmax(0,1fr);row-gap:10px}
- body header.masthead .identity{width:100%}
- body header.masthead .actions{justify-self:end}
- body header.masthead .name{font-size:clamp(39px,34cqw,74px)}
+ body header.masthead{padding:13px 12px 12px;margin-block:2px 10px;gap:10px}
+ body header.masthead .brand-top{grid-template-columns:minmax(0,1fr) clamp(25px,7.4vw,37px);gap:9px}
+ body header.masthead .brand-signature{margin-block-end:clamp(12px,3.5vw,25px)}
+ body header.masthead .identity{gap:7px}
+ body header.masthead .tag{font-size:clamp(13px,3.8vw,17px)}
+ body header.masthead .brand-motto{font-size:clamp(11px,3vw,13px)}
+ body header.masthead .actions{gap:7px}
+ body header.masthead .actions .btn{min-height:42px;padding:8px 12px}
+ body header.masthead .actions .settings-trigger{width:42px;height:42px;padding:0}
 }
-@media(max-width:360px){body header.masthead .name{font-size:clamp(34px,34cqw,64px)}}
+@media(max-width:360px){body header.masthead{padding-inline:10px}body header.masthead .brand-top{gap:6px}body .top{font-size:10px}}
 </style>
-</head><body class="day"><script src="./theme.js?v=20261222-1"></script><main class="wrap article-page"><div class="top"><span data-ar="الحِداء · قراءة معمّقة" data-fr="ALHIDAA · LECTURE APPROFONDIE">الحِداء · قراءة معمّقة</span><span>ALHIDAA / STORY</span></div><header class="head glass masthead"><a class="identity" href="./index.html"><span class="mark">ح</span><span><h1 class="name">الحِداء</h1><span class="tag" data-ar="صحافة واضحة. معرفة أعمق." data-fr="Une information claire. Une lecture approfondie.">صحافة واضحة. معرفة أعمق.</span></span></a><div class="actions"><button class="btn" id="theme">◐ ليلي</button></div></header><div class="article-toolbar"><a class="article-back" href="./index.html" id="articleBack">← العودة إلى الصفحة الرئيسية</a><button type="button" id="articleShareTop" class="ah-share-icon" aria-label="مشاركة الخبر" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 16V3m-5 5 5-5 5 5M5 13H3v8h18v-8h-2"/></svg></button><span class="count">STORY / DETAIL</span></div><article class="article-shell" id="articleShell" hidden><div class="article-cover"><img id="cover" alt=""><span class="article-cover-credit" id="credit"></span></div><div class="article-content"><div class="article-category" id="category"></div><h1 class="article-title headline-marker" id="title"></h1><div class="article-meta"><span id="date"></span><span>صحيفة الحِداء</span></div><p class="article-lead" id="lead"></p><section class="ah-reader-tools" id="ahReaderTools" hidden><div class="ah-reader-buttons" role="group" aria-label="أدوات القراءة"><button type="button" id="ahReadSmart" aria-expanded="false" aria-controls="ahReadPanel">قراءة ذكية</button><button type="button" id="ahReadProof" aria-expanded="false" aria-controls="ahProofPanel">شفافية التحرير</button></div><div class="ah-reader-panel" id="ahReadPanel" role="region" aria-labelledby="ahReadSmart" hidden></div><div class="ah-reader-panel" id="ahProofPanel" role="region" aria-labelledby="ahReadProof" hidden></div></section><section class="editorial-photo-note" id="editorialPhotoNote" hidden><strong data-ar="لماذا؟" data-fr="Pourquoi ?">لماذا؟</strong><p id="editorialPhotoWhy"></p></section><div class="article-body" id="body"></div><section class="article-research" id="articleResearch" hidden><h2 id="researchHeading"></h2><div class="research-facts" id="researchFacts"></div><div class="research-sections" id="researchSections"></div></section><div class="reader-reactions" id="readerReactions"><button type="button" id="reactLike" aria-pressed="false"><span class="reaction-icon like-icon" aria-hidden="true">👍</span><span id="reactLikeText">إعجاب</span></button><button type="button" id="reactDislike" aria-pressed="false"><span class="reaction-icon dislike-icon" aria-hidden="true">👎</span><span id="reactDislikeText">عدم إعجاب</span></button><button type="button" id="reactSave" aria-pressed="false"><span class="reaction-icon save-icon" aria-hidden="true">🔖</span><span id="reactSaveText">حفظ الخبر</span></button></div><p class="reaction-note" id="reactionNote">تُحفظ اختياراتك على هذا الجهاز، وتُسجل إحصاءات تفاعل مجمّعة دون اسم.</p><div class="article-rating"><div class="article-rating-title" id="articleRatingTitle">قيّم هذا الخبر</div><div class="article-stars" id="stars" role="group" aria-label="تقييم من نجمة إلى خمس نجوم"><button data-star="1">★</button><button data-star="2">★</button><button data-star="3">★</button><button data-star="4">★</button><button data-star="5">★</button></div><div class="article-rating-note" id="ratingNote">اختر تقييمك من نجمة إلى خمس نجوم. يُحفظ على هذا الجهاز.</div></div><div class="article-actions"><button type="button" id="share">مشاركة الخبر</button><button type="button" id="copy">نسخ رابط الخبر</button><button type="button" id="articleStory">ستوري</button></div></div></article><footer class="foot"><span>© 2026 ALHIDAA · جميع الحقوق محفوظة لصحيفة الحِداء، مع حفظ حقوق أصحاب الصور والمواد المنسوبة إليهم</span><span>صحيفة رقمية مستقلة · الحِداء</span></footer></main><script src="./news-2026-12-21.js?v=20261227-photo-review-2"></script><script src="./news-2026-12-24-afternoon.js?v=20261224-dhar-report"></script><script src="./stories-catalog.js?v=20261224-mounir-route"></script><script src="./alhidaa-qr.js?v=20261222-1"></script><script src="./content-share.js?v=20261222-1"></script>
+<style id="alhidaa-article-masthead-compact">
+/* Same exact wordmark and signature as the front page; keep the reading masthead compact. */
+body main.article-page header.masthead{padding:15px 20px 13px;gap:9px}
+body main.article-page header.masthead .brand-top{max-width:600px;grid-template-columns:minmax(0,1fr) clamp(27px,4.5vw,42px);gap:clamp(9px,1.7vw,18px)}
+body main.article-page header.masthead .brand-signature{margin-block-end:clamp(12px,2.4vw,34px)}
+body main.article-page header.masthead .tag{font-size:clamp(13px,1.8vw,16px)}
+@media(max-width:680px){
+ body main.article-page header.masthead{padding:12px 12px 10px;gap:8px}
+ body main.article-page header.masthead .brand-top{grid-template-columns:minmax(0,1fr) clamp(25px,7.4vw,37px);gap:9px}
+ body main.article-page header.masthead .brand-signature{margin-block-end:clamp(12px,3.5vw,25px)}
+}
+@media(max-width:360px){body main.article-page header.masthead{padding-inline:10px}body main.article-page header.masthead .brand-top{gap:6px}}
+</style>
+</head><body class="day"><script src="./theme.js?v=20261222-1"></script><main class="wrap article-page"><div class="top"><span data-ar="الحِداء · قراءة معمّقة" data-fr="ALHIDAA · LECTURE APPROFONDIE">الحِداء · قراءة معمّقة</span><span>ALHIDAA / STORY</span></div><header class="head glass masthead"><a class="identity" href="./index.html"><div class="brand-top"><div class="name"><span class="wordmark-label">الحِداء</span><svg class="brand-wordmark" viewBox="64 257 858 303" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="alhidaa-signature-ink" gradientUnits="userSpaceOnUse" x1="0" y1="266" x2="0" y2="525"><stop class="ink-top" offset="0"/><stop class="ink-mid" offset=".59"/><stop class="ink-bottom" offset="1"/></linearGradient></defs><g class="wordmark-ink" fill="url(#alhidaa-signature-ink)"><path d="M858 309 L910 266 L910 444 C909 474 889 505 856 525 L856 319 Q856 312 858 309 Z"/><path d="M787 309 L841 266 L841 444 C839 494 817 521 783 523 C750 525 725 510 711 480 C675 515 624 523 568 523 L451 523 C431 523 415 513 406 495 C396 515 373 524 346 523 C310 523 294 509 298 480 L312 421 Q314 414 323 417 C319 439 334 448 361 446 L395 441 L364 376 L398 326 L445 429 Q454 445 475 445 L558 445 C607 445 654 444 696 436 C670 424 640 411 618 414 C598 416 583 427 568 435 C589 385 612 349 653 356 C688 363 732 391 776 404 L753 438 C766 446 780 447 791 438 L787 319 Z"/><path d="M238 310 L291 266 L291 445 C288 480 270 508 244 525 L244 420 L238 318 Q237 313 238 310 Z"/><path d="M74 541 C84 510 95 480 115 467 C99 453 98 436 108 413 C119 386 143 359 176 358 C193 358 207 365 217 381 L194 426 C181 418 170 412 155 414 C144 415 132 420 134 425 C140 438 186 444 230 429 L214 476 L177 491 C142 505 108 522 74 541 Z"/></g><path class="wordmark-kasra" d="M583 543 L640 532 L636 544 L579 557 Z"/></svg></div><span class="brand-signature" aria-hidden="true"><svg viewBox="112 28 235 324" focusable="false" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><path fill-rule="evenodd" d="M319 52 C277 46 205 38 161 40 C132 40 116 61 126 83 C134 101 164 122 185 139 Q192 151 196 148 L198 132 C225 109 274 91 310 77 Z M136 69 C166 65 230 66 268 73 C242 85 214 100 190 116 C172 101 153 82 136 69 Z"/><path d="M189 122 C163 141 146 168 136 197 C113 265 126 320 176 337 C242 358 317 315 334 251 C349 196 316 168 281 164 L155 158 C149 157 143 154 140 157 C158 180 192 188 230 190 L280 193 C311 195 331 214 329 237 C324 276 280 303 241 310 C201 318 165 309 146 285 C125 258 142 208 152 183 C161 161 178 142 197 128 Z"/><path class="signature-kasra" d="M202 281 L246 260 L244 272 L199 293 Z"/></svg></span></div><div class="brand-copy"><span class="tag" data-ar="صحافة واضحة. معرفة أعمق." data-fr="Une information claire. Une lecture approfondie.">صحافة واضحة. معرفة أعمق.</span></div></a><div class="actions"><button class="btn" id="theme" type="button">◐ ليلي</button></div></header><div class="article-toolbar"><a class="article-back" href="./index.html" id="articleBack">← العودة إلى الصفحة الرئيسية</a><button type="button" id="articleShareTop" class="ah-share-icon" aria-label="مشاركة الخبر" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 16V3m-5 5 5-5 5 5M5 13H3v8h18v-8h-2"/></svg></button><span class="count">STORY / DETAIL</span></div><article class="article-shell" id="articleShell" hidden><div class="article-cover"><img id="cover" alt=""><span class="article-cover-credit" id="credit"></span></div><div class="article-content"><div class="article-category" id="category"></div><h1 class="article-title headline-marker" id="title"></h1><div class="article-meta"><span id="date"></span><span>صحيفة الحِداء</span></div><p class="article-lead" id="lead"></p><section class="ah-reader-tools" id="ahReaderTools" hidden><div class="ah-reader-buttons" role="group" aria-label="أدوات القراءة"><button type="button" id="ahReadSmart" aria-expanded="false" aria-controls="ahReadPanel">قراءة ذكية</button><button type="button" id="ahReadProof" aria-expanded="false" aria-controls="ahProofPanel">شفافية التحرير</button></div><div class="ah-reader-panel" id="ahReadPanel" role="region" aria-labelledby="ahReadSmart" hidden></div><div class="ah-reader-panel" id="ahProofPanel" role="region" aria-labelledby="ahReadProof" hidden></div></section><section class="editorial-photo-note" id="editorialPhotoNote" hidden><strong data-ar="لماذا؟" data-fr="Pourquoi ?">لماذا؟</strong><p id="editorialPhotoWhy"></p></section><div class="article-body" id="body"></div><section class="article-research" id="articleResearch" hidden><h2 id="researchHeading"></h2><div class="research-facts" id="researchFacts"></div><div class="research-sections" id="researchSections"></div></section><div class="reader-reactions" id="readerReactions"><button type="button" id="reactLike" aria-pressed="false"><span class="reaction-icon like-icon" aria-hidden="true">👍</span><span id="reactLikeText">إعجاب</span></button><button type="button" id="reactDislike" aria-pressed="false"><span class="reaction-icon dislike-icon" aria-hidden="true">👎</span><span id="reactDislikeText">عدم إعجاب</span></button><button type="button" id="reactSave" aria-pressed="false"><span class="reaction-icon save-icon" aria-hidden="true">🔖</span><span id="reactSaveText">حفظ الخبر</span></button></div><p class="reaction-note" id="reactionNote">تُحفظ اختياراتك على هذا الجهاز، وتُسجل إحصاءات تفاعل مجمّعة دون اسم.</p><div class="article-rating"><div class="article-rating-title" id="articleRatingTitle">قيّم هذا الخبر</div><div class="article-stars" id="stars" role="group" aria-label="تقييم من نجمة إلى خمس نجوم"><button data-star="1">★</button><button data-star="2">★</button><button data-star="3">★</button><button data-star="4">★</button><button data-star="5">★</button></div><div class="article-rating-note" id="ratingNote">اختر تقييمك من نجمة إلى خمس نجوم. يُحفظ على هذا الجهاز.</div></div><div class="article-actions"><button type="button" id="share">مشاركة الخبر</button><button type="button" id="copy">نسخ رابط الخبر</button><button type="button" id="articleStory">ستوري</button></div></div></article><footer class="foot"><span>© 2026 ALHIDAA · جميع الحقوق محفوظة لصحيفة الحِداء، مع حفظ حقوق أصحاب الصور والمواد المنسوبة إليهم</span><span>صحيفة رقمية مستقلة · الحِداء</span></footer></main><script src="./news-2026-12-21.js?v=20261227-photo-review-2"></script><script src="./news-2026-12-24-afternoon.js?v=20261224-dhar-report"></script><script src="./stories-catalog.js?v=20261224-mounir-route"></script><script src="./alhidaa-qr.js?v=20261222-1"></script><script src="./content-share.js?v=20261222-1"></script>
 <script>
 (async()=>{
 const params=new URLSearchParams(location.search),lang=params.get("lang")==="fr"?"fr":"ar",id=params.get("id"),storyParam=params.get("story")||"";
