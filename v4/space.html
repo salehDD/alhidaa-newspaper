@@ -70,7 +70,24 @@ body{
   }
  }
 }
-</style><link rel="stylesheet" href="./alhidaa-history.css"></head>
+</style><link rel="stylesheet" href="./alhidaa-history.css"><style id="alhidaa-editorial-signatures">/* The original Alhidaa signature, reused without redrawing or animation. */
+.editorial-signature{
+ --sig-size:32px;display:grid;place-items:center;position:relative;isolation:isolate;flex:0 0 var(--sig-size);
+ width:var(--sig-size);height:calc(var(--sig-size)*1.04);padding:0;
+ border-radius:50% 46% 52% 48% / 47% 49% 51% 53%;
+ background:radial-gradient(ellipse at 23% 18%,rgba(255,255,255,.97),rgba(239,234,255,.87) 43%,rgba(199,202,230,.72) 100%);
+ border:1px solid rgba(255,255,255,.75);
+ box-shadow:inset 0 1px 1.5px #fff,inset 0 -1px 2px #aaa6e53f,0 2px 6px #15112735;
+ pointer-events:none;user-select:none;-webkit-user-select:none;
+ transform:none;animation:none;transition:none;
+}
+.editorial-signature svg{display:block;width:67%;height:76%;overflow:visible;fill:#151219;stroke:none;transform:none;animation:none;transition:none}
+.editorial-signature svg path{fill:#151219;stroke:none}
+body:not(.day) .editorial-signature{background:radial-gradient(ellipse at 23% 18%,#fefcff 0%,#dedcffdf 38%,#b8c0e0c9 100%)}
+@media(forced-colors:active){.editorial-signature{background:Canvas;border:1px solid CanvasText;box-shadow:none}.editorial-signature svg path{fill:CanvasText}}
+#weeklyEditorialLink{position:relative}#weeklyEditorialLink>.editorial-signature{--sig-size:27px;position:absolute;inset-inline-start:27px;inset-block-start:27px;z-index:3}
+@media(max-width:650px){#weeklyEditorialLink>.editorial-signature{inset-inline-start:24px;inset-block-start:24px;--sig-size:25px}}
+</style></head>
 <body class="day">
 <main class="wrap">
 <header class="glass">
@@ -79,7 +96,7 @@ body{
 </header>
 <nav class="glass" id="spaceNav" aria-label="التنقل"><a id="homeLink" href="./index.html">الرئيسية</a><a class="active" id="spaceLink" href="./space.html" aria-current="page">المساحة</a><a id="researchLink" href="./research.html">البحث</a></nav>
 <section class="hero glass"><div class="eyebrow">ALHIDAA · MEDIA SPACE</div><h1 id="heroTitle">مساحة الصحافة والإعلام</h1><p id="heroDesc">قراءة في حرية الصحافة، وتحولات الإعلام، والتجارب المهنية؛ بمصادر واضحة وتمييز صريح بين مواد الحِداء والمصادر الخارجية.</p></section>
-<section id="weeklyEditorial" hidden><div class="section-head"><div><h2 id="weeklyEditorialTitle">أفضل مقال هذا الأسبوع</h2><p id="weeklyEditorialLabel">اختيار تحريري من إنتاج الحِداء</p></div></div><a id="weeklyEditorialLink" class="panel glass photo weekly-editorial" href="./article.html?id=alhidaa-report-egypt-delegation-mauritania-20261222&amp;lang=ar"><img id="weeklyEditorialImage" alt="" loading="lazy" decoding="async"><div><h3 id="weeklyEditorialHeadline"></h3><p id="weeklyEditorialSummary"></p><p id="weeklyEditorialCredit" class="weekly-editorial-credit"></p><span id="weeklyEditorialRead" class="weekly-editorial-read">قراءة التقرير</span></div></a></section>
+<section id="weeklyEditorial" hidden><div class="section-head"><div><h2 id="weeklyEditorialTitle">أفضل مقال هذا الأسبوع</h2><p id="weeklyEditorialLabel">اختيار تحريري من إنتاج الحِداء</p></div></div><a id="weeklyEditorialLink" class="panel glass photo weekly-editorial" href="./article.html?id=alhidaa-report-egypt-delegation-mauritania-20261222&amp;lang=ar"><img id="weeklyEditorialImage" alt="" loading="lazy" decoding="async"><span class="editorial-signature" aria-hidden="true"><svg viewBox="112 28 235 324" focusable="false" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><path fill-rule="evenodd" d="M319 52 C277 46 205 38 161 40 C132 40 116 61 126 83 C134 101 164 122 185 139 Q192 151 196 148 L198 132 C225 109 274 91 310 77 Z M136 69 C166 65 230 66 268 73 C242 85 214 100 190 116 C172 101 153 82 136 69 Z"/><path d="M189 122 C163 141 146 168 136 197 C113 265 126 320 176 337 C242 358 317 315 334 251 C349 196 316 168 281 164 L155 158 C149 157 143 154 140 157 C158 180 192 188 230 190 L280 193 C311 195 331 214 329 237 C324 276 280 303 241 310 C201 318 165 309 146 285 C125 258 142 208 152 183 C161 161 178 142 197 128 Z"/><path class="signature-kasra" d="M202 281 L246 260 L244 272 L199 293 Z"/></svg></span><div><h3 id="weeklyEditorialHeadline"></h3><p id="weeklyEditorialSummary"></p><p id="weeklyEditorialCredit" class="weekly-editorial-credit"></p><span id="weeklyEditorialRead" class="weekly-editorial-read">قراءة التقرير</span></div></a></section>
 <div class="section-head"><div><h2 id="pulseTitle">نبض الحِداء</h2><p id="pulseDesc">مؤشرات داخلية مسجلة خلال الأيام السبعة الأخيرة</p></div><span class="status" id="updated" role="status" aria-live="polite">جارٍ الاتصال…</span></div>
 <section class="grid" id="metrics"><div class="panel glass metric"><h3>القراءة والتفاعل</h3><div class="value">—</div><div class="sub">لا تعرض أرقام قبل توافر بيانات موثوقة</div></div><div class="panel glass metric"><h3>المواد المعتمدة خارجياً</h3><div class="value">—</div><div class="sub">لا تُعرض المواد المرشحة قبل اعتمادها</div></div></section>
 <section data-alhidaa-history hidden aria-labelledby="historyHeading"><h3 class="history-heading" id="historyHeading">حدث في مثل هذا اليوم</h3><article class="history-card"><div class="history-main"><time class="history-date"><span class="history-day"></span><span class="history-month"></span></time><div class="history-copy"><span class="history-year"></span><strong class="history-title"></strong></div><img class="history-image" alt="" loading="lazy" decoding="async" hidden></div><details><summary class="history-more">عن الحدث</summary><p class="history-text"></p><span class="history-source-row"><span class="history-source-label"></span><a class="history-source" target="_blank" rel="noopener noreferrer"></a></span><a class="history-credit" target="_blank" rel="noopener noreferrer" hidden></a></details></article></section><div class="section-head"><div><h2 id="photoTitle">الصورة اليومية</h2><p id="photoDesc">اختيار تحريري معتمد لمدة محددة</p></div></div>
