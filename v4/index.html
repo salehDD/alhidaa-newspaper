@@ -1126,136 +1126,56 @@ body:not(.day) .weekly-card{background:linear-gradient(145deg,rgba(255,255,255,.
  .card{width:min(248px,70vw);height:352px}
 }
 </style>
-<style id="alhidaa-glass-wordmark-gather">
-/* Longer, taller glass wordmark; written connected shapes gather into the joined Arabic name. */
+<style id="alhidaa-static-editorial-masthead">
+/* The approved, static Alhidaa signature; original Arabic lettering, independent of web fonts. */
 body header.masthead{
- padding-block:26px 22px;
+ display:grid;grid-template-columns:minmax(0,1fr);align-content:start;align-items:center;
+ gap:12px;margin-block:3px 12px;padding:20px 24px 18px;min-height:0;overflow:hidden;
 }
-body header.masthead.is-gathering,
-body header.masthead.is-settling{overflow:visible}
-body header.masthead .name,
-body header.masthead .name-word{
- font-family:"Rakkas","Aref Ruqaa","Noto Naskh Arabic",serif;
- font-weight:400;
- letter-spacing:.012em;
+body .top{min-height:34px;height:auto;padding-block:6px;gap:8px;letter-spacing:normal}
+body header.masthead .identity{display:grid;gap:9px;min-width:0;width:100%;text-align:center}
+body header.masthead .brand-top{display:grid;grid-template-columns:clamp(76px,10vw,142px) minmax(0,1fr);align-items:center;gap:clamp(9px,2vw,24px);direction:rtl;width:100%;max-width:860px;margin-inline:auto;min-width:0}
+body header.masthead .mark{width:100%;height:auto;aspect-ratio:1;flex:none;border-radius:25%;font-size:clamp(61px,8vw,112px)}
+body header.masthead .mark .mark-letter{line-height:1;transform:translateY(-.10em)}
+body header.masthead .name,body.day header.masthead .name{
+ display:block;position:relative;width:100%;max-width:100%;min-width:0;margin:0;padding:0;
+ font-size:1rem;line-height:1;transform:none;letter-spacing:normal;white-space:normal;
+ color:inherit;background:none;-webkit-text-fill-color:currentColor;
+ -webkit-text-stroke:0;filter:none;text-shadow:none;opacity:1;animation:none!important;transition:none!important;
 }
-body header.masthead .name{
- position:relative;
- display:block;
- width:max-content;
- max-width:100%;
- white-space:nowrap;
- font-size:clamp(138px,13.4vw,198px);
- line-height:1.16;
- margin:0 0 .04em;
- padding-block:.12em .22em;
- transform:none;
- color:#f4ecff;
- background:linear-gradient(180deg,#ffffff 0%,#f3e9ff 14%,#c9a4ff 32%,#ffffff 46%,#8f5fe0 58%,#d4b8ff 78%,#f8f3ff 100%);
- -webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;
- -webkit-text-stroke:.55px rgba(255,255,255,.5);
- text-shadow:none;
- filter:drop-shadow(0 1px 0 rgba(255,255,255,.62)) drop-shadow(0 10px 18px rgba(122,78,214,.36)) drop-shadow(0 0 24px rgba(176,140,255,.3));
-}
-body header.masthead .name-word{
- display:inline-block;
- color:#f4ecff;
- background:linear-gradient(180deg,#ffffff 0%,#f3e9ff 14%,#c9a4ff 32%,#ffffff 46%,#8f5fe0 58%,#d4b8ff 78%,#f8f3ff 100%);
- -webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;
- -webkit-text-stroke:.55px rgba(255,255,255,.5);
- filter:drop-shadow(0 1px 0 rgba(255,255,255,.62)) drop-shadow(0 10px 18px rgba(122,78,214,.36)) drop-shadow(0 0 24px rgba(176,140,255,.3));
-}
-body.day header.masthead .name-word{
- color:#3d216f;
- background:linear-gradient(180deg,#5a3498 0%,#7a4fc0 18%,#b388ea 36%,#3a1d68 48%,#6d43b4 66%,#2c1654 100%);
- -webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;
- -webkit-text-stroke:.45px rgba(255,255,255,.38);
- filter:drop-shadow(0 1px 0 rgba(255,255,255,.7)) drop-shadow(0 8px 14px rgba(92,58,168,.22)) drop-shadow(0 0 16px rgba(154,118,230,.18));
-}
-body.day header.masthead .name{
- color:#3d216f;
- background:linear-gradient(180deg,#5a3498 0%,#7a4fc0 18%,#b388ea 36%,#3a1d68 48%,#6d43b4 66%,#2c1654 100%);
- -webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;
- -webkit-text-stroke:.45px rgba(255,255,255,.38);
- filter:none;
-}
-body.day header.masthead .name{
- filter:drop-shadow(0 1px 0 rgba(255,255,255,.7)) drop-shadow(0 8px 14px rgba(92,58,168,.22)) drop-shadow(0 0 16px rgba(154,118,230,.18));
-}
-body.high-contrast header.masthead .name,
-body.day.high-contrast header.masthead .name,
-body.high-contrast header.masthead .name-word,
-body.day.high-contrast header.masthead .name-word{
- color:currentColor;background:none;-webkit-text-fill-color:currentColor;-webkit-text-stroke:0;filter:none;
-}
-@media(forced-colors:active){
- body header.masthead .name,body.day header.masthead .name,
- body header.masthead .name-word,body.day header.masthead .name-word{
-  color:CanvasText;background:none;-webkit-text-fill-color:CanvasText;-webkit-text-stroke:0;filter:none;
- }
-}
-html.wordmark-await header.masthead .name{opacity:0}
-html.wordmark-await header.masthead .name.is-gathering,
-html.wordmark-await header.masthead .name.is-settling{opacity:1}
-body header.masthead .name.is-gathering,
-body header.masthead .name.is-settling{
- background:none;-webkit-text-fill-color:transparent;-webkit-text-stroke:0;filter:none;
-}
-body header.masthead .name.is-gathering .name-word{
- opacity:0;
-}
-body header.masthead .name.is-settling .name-word{
- opacity:1;
-}
-body header.masthead .name-word{
- transform-origin:center center;
-}
-body header.masthead .mark{position:relative;z-index:6}
-body header.masthead.is-gathering .mark,
-body header.masthead.is-settling .mark{overflow:visible}
-body header.masthead .name-flight{
- position:absolute;inset:0;z-index:1;pointer-events:none;overflow:visible;
- filter:drop-shadow(0 1px 0 rgba(255,255,255,.62)) drop-shadow(0 8px 14px rgba(122,78,214,.32));
-}
-body.day header.masthead .name-flight{
- filter:drop-shadow(0 1px 0 rgba(255,255,255,.7)) drop-shadow(0 8px 14px rgba(92,58,168,.22)) drop-shadow(0 0 16px rgba(154,118,230,.18));
-}
-body header.masthead .name-unit{
- position:absolute;display:block;margin:0;padding:0;max-width:none;
- pointer-events:none;opacity:0;
- will-change:transform,opacity;
-}
+body header.masthead .brand-wordmark{display:block;width:100%;height:auto;overflow:visible;--ink-top:#f9f5ff;--ink-mid:#c5a8ff;--ink-bottom:#9b69ff;--kasra:#c3a3ff}
+body.day header.masthead .brand-wordmark{--ink-top:#100b19;--ink-mid:#1a0c2a;--ink-bottom:#7f16e8;--kasra:#6816d8}
+body header.masthead .brand-wordmark .ink-top{stop-color:var(--ink-top)}
+body header.masthead .brand-wordmark .ink-mid{stop-color:var(--ink-mid)}
+body header.masthead .brand-wordmark .ink-bottom{stop-color:var(--ink-bottom)}
+body header.masthead .brand-wordmark .wordmark-kasra{fill:var(--kasra)}
+body.high-contrast header.masthead .brand-wordmark .wordmark-ink,body.high-contrast header.masthead .brand-wordmark .wordmark-kasra{fill:currentColor}
+@media(forced-colors:active){body header.masthead .brand-wordmark .wordmark-ink,body header.masthead .brand-wordmark .wordmark-kasra{fill:CanvasText}}
+body header.masthead .wordmark-label{position:absolute;inline-size:1px;block-size:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+body header.masthead .brand-copy{display:grid;gap:4px;text-align:center;min-width:0}
+body header.masthead .tag{display:block;font-weight:650;font-size:clamp(14px,2.1vw,20px);margin:0;line-height:1.5;color:inherit}
+body header.masthead .brand-motto{display:block;max-width:100%;margin:0;font-size:clamp(12px,1.65vw,16px);line-height:1.65}
+body header.masthead .actions{display:flex;flex-wrap:wrap;gap:7px;justify-self:left;align-items:center}
+body header.masthead .actions .btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:8px 13px;font-size:12px}
+body header.masthead .actions .settings-trigger{width:44px;height:44px;padding:0}
+body header.masthead .settings-trigger svg{width:21px;height:21px;display:block;fill:currentColor}
+body header.masthead .settings-trigger[aria-expanded="true"]{border-color:#bca9ff;box-shadow:inset 0 1px 0 #fff,0 0 15px #9274ff66}
+main>.hub-panel[data-active-panel="settings"]:not([hidden]){margin:0 0 12px;scroll-margin-top:8px}
 @media(max-width:680px){
- body header.masthead{padding:18px 14px 16px}
- body header.masthead .name{
-  font-size:clamp(72px,20.5vw,108px);
-  padding-block:.1em .18em;
- }
+ body header.masthead{padding:13px 12px 12px;margin-block:2px 10px;gap:10px}
+ body header.masthead .brand-top{grid-template-columns:clamp(63px,17vw,91px) minmax(0,1fr);gap:9px}
+ body header.masthead .mark{width:100%;height:auto;font-size:clamp(48px,14.5vw,72px);flex-basis:auto}
+ body header.masthead .identity{gap:7px}
+ body header.masthead .tag{font-size:clamp(13px,3.8vw,17px)}
+ body header.masthead .brand-motto{font-size:clamp(11px,3vw,13px)}
+ body header.masthead .actions{gap:7px}
+ body header.masthead .actions .btn{min-height:42px;padding:8px 12px}
+ body header.masthead .actions .settings-trigger{width:42px;height:42px;padding:0}
 }
-@media(max-width:360px){
- body header.masthead .name{
-  font-size:clamp(60px,18.8vw,84px);
- }
-}
-@media(prefers-reduced-motion:reduce){
- html.wordmark-await header.masthead .name{opacity:1}
- body header.masthead .name-flight{display:none!important}
- body header.masthead .name.is-gathering .name-word,
- body header.masthead .name.is-settling .name-word{
-  opacity:1;filter:none;transition:none;
- }
- body header.masthead .name-unit{display:none!important}
- body header.masthead.is-settling{overflow:hidden}
-}
-</style>
-<style id="alhidaa-wordmark-flight-v2">
-body header.masthead .brand-assembly{position:absolute;display:block;pointer-events:none;z-index:4;overflow:visible}
-body header.masthead .brand-assembly-piece{position:absolute;inset:0;display:block;pointer-events:none;transform-origin:50% 50%;will-change:transform,opacity}
-body header.masthead .brand-assembly-piece .brand-assembly-ink{position:absolute;inset:0;display:block;box-sizing:border-box;margin:0;max-width:none;opacity:1!important;transform:none;pointer-events:none}
-@media(prefers-reduced-motion:reduce){body header.masthead .brand-assembly{display:none!important}}
+@media(max-width:360px){body header.masthead{padding-inline:10px}body header.masthead .brand-top{gap:6px}body .top{font-size:10px}}
 </style>
 </head>
-<body class="day"><script>try{if(!window.matchMedia("(prefers-reduced-motion: reduce)").matches){document.documentElement.classList.add("wordmark-await");setTimeout(()=>document.documentElement.classList.remove("wordmark-await"),3500)}}catch(e){}</script><script src="./theme.js?v=20261222-1"></script>
+<body class="day"><script src="./theme.js?v=20261222-1"></script>
 <dialog id="alhidaaLanguageGate" aria-labelledby="alhidaaGateTitle" dir="rtl">
  <div class="gate-frame">
   <div class="gate-orb one" aria-hidden="true"></div><div class="gate-orb two" aria-hidden="true"></div>
@@ -1307,7 +1227,7 @@ body header.masthead .brand-assembly-piece .brand-assembly-ink{position:absolute
 </script>
 <main class="wrap">
 <div class="top"><span id="date" data-ar="صحافة واضحة · معرفة أعمق" data-fr="Une information claire · Une lecture approfondie">صحافة واضحة · معرفة أعمق</span><span>ALHIDAA / DIGITAL</span></div>
-<header class="head glass masthead"><a class="identity" href="./"><span class="mark" aria-label="حِ"><span class="mark-letter" aria-hidden="true">حِ</span></span><span><h1 class="name">الحِداء</h1><span class="tag" data-ar="صحافة واضحة. معرفة أعمق." data-fr="Une information claire. Une lecture approfondie.">صحافة واضحة. معرفة أعمق.</span><span class="brand-motto" data-ar="الحِداء… صوتٌ يُسمع، لا لأنه الأعلى، بل لأنه الأجدر بالإنصات." data-fr="Al-Hidaa… une voix que l’on écoute, non parce qu’elle est la plus forte, mais parce qu’elle mérite d’être entendue.">الحِداء… صوتٌ يُسمع، لا لأنه الأعلى، بل لأنه الأجدر بالإنصات.</span></span></a><div class="actions"><button class="btn" id="language">FR</button><button class="btn" id="theme">◐ ليلي</button></div></header>
+<header class="head glass masthead"><a class="identity" href="./"><div class="brand-top"><span class="mark" aria-label="حِ"><span class="mark-letter" aria-hidden="true">حِ</span></span><h1 class="name"><span class="wordmark-label">الحِداء</span><svg class="brand-wordmark" viewBox="64 257 858 303" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="alhidaa-signature-ink" gradientUnits="userSpaceOnUse" x1="0" y1="266" x2="0" y2="525"><stop class="ink-top" offset="0"/><stop class="ink-mid" offset=".59"/><stop class="ink-bottom" offset="1"/></linearGradient></defs><g class="wordmark-ink" fill="url(#alhidaa-signature-ink)"><path d="M858 309 L910 266 L910 444 C909 474 889 505 856 525 L856 319 Q856 312 858 309 Z"/><path d="M787 309 L841 266 L841 444 C839 494 817 521 783 523 C750 525 725 510 711 480 C675 515 624 523 568 523 L451 523 C431 523 415 513 406 495 C396 515 373 524 346 523 C310 523 294 509 298 480 L312 421 Q314 414 323 417 C319 439 334 448 361 446 L395 441 L364 376 L398 326 L445 429 Q454 445 475 445 L558 445 C607 445 654 444 696 436 C670 424 640 411 618 414 C598 416 583 427 568 435 C589 385 612 349 653 356 C688 363 732 391 776 404 L753 438 C766 446 780 447 791 438 L787 319 Z"/><path d="M238 310 L291 266 L291 445 C288 480 270 508 244 525 L244 420 L238 318 Q237 313 238 310 Z"/><path d="M74 541 C84 510 95 480 115 467 C99 453 98 436 108 413 C119 386 143 359 176 358 C193 358 207 365 217 381 L194 426 C181 418 170 412 155 414 C144 415 132 420 134 425 C140 438 186 444 230 429 L214 476 L177 491 C142 505 108 522 74 541 Z"/></g><path class="wordmark-kasra" d="M583 543 L640 532 L636 544 L579 557 Z"/></svg></h1></div><div class="brand-copy"><span class="tag" data-ar="صحافة واضحة. معرفة أعمق." data-fr="Une information claire. Une lecture approfondie.">صحافة واضحة. معرفة أعمق.</span><span class="brand-motto" data-ar="الحِداء… صوتٌ يُسمع، لا لأنه الأعلى، بل لأنه الأجدر بالإنصات." data-fr="Al-Hidaa… une voix que l’on écoute, non parce qu’elle est la plus forte, mais parce qu’elle mérite d’être entendue.">الحِداء… صوتٌ يُسمع، لا لأنه الأعلى، بل لأنه الأجدر بالإنصات.</span></div></a><div class="actions"><button class="btn" id="language" type="button">FR</button><button class="btn" id="theme" type="button">◐ ليلي</button><button class="btn settings-trigger" id="headerSettings" type="button" data-panel="settings" aria-controls="hubPanel" aria-expanded="false" aria-label="الضبط والإعدادات" data-ar-label="الضبط والإعدادات" data-fr-label="Réglages"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill-rule="evenodd" d="M10 2h4l.6 3a7.5 7.5 0 0 1 1.7.9l2.8-1 2 3.5-2.2 2a8 8 0 0 1 0 2l2.2 2-2 3.5-2.8-1a7.5 7.5 0 0 1-1.7.9l-.6 3h-4l-.6-3a7.5 7.5 0 0 1-1.7-.9l-2.8 1-2-3.5 2.2-2a8 8 0 0 1 0-2l-2.2-2 2-3.5 2.8 1a7.5 7.5 0 0 1 1.7-.9L10 2Zm2 6a4 4 0 1 0 0 8 4 4 0 0 0 0-8Z"/></svg></button></div></header>
 <nav class="nav glass" id="categoryNav"><button class="active" type="button" data-filter="all" aria-label="الرئيسية" data-ar-label="الرئيسية" data-fr-label="Accueil"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m3 10 9-7 9 7M5.5 9v10a1 1 0 0 0 1 1H10v-6h4v6h3.5a1 1 0 0 0 1-1V9"/></svg></button></nav>
 <div class="kicker glass" id="introLine"><i class="dot"></i><span data-ar="اختر قصتك واكتشف تفاصيلها" data-fr="Choisissez votre sujet et découvrez ses détails">اختر قصتك واكتشف تفاصيلها</span></div>
 <section class="lead-story glass" id="leadStory" aria-label="الخبر الرئيسي" data-ar-label="الخبر الرئيسي" data-fr-label="À la une">
@@ -1328,7 +1248,7 @@ body header.masthead .brand-assembly-piece .brand-assembly-ink{position:absolute
 <audio data-bulletin-audio preload="none" hidden></audio>
 </section>
 <section class="story glass" id="news"><div class="detail-stack"><small id="detailCategory" data-ar="تفاصيل الخبر" data-fr="Détails de l’actualité">تفاصيل الخبر</small><h3 id="detailTitle" class="headline-marker"></h3><time class="detail-date" id="detailDate"></time><p id="detailText"></p><p id="detailMore" class="detail-full"></p><div class="story-rating" id="storyRating"><span data-ar="قيّم هذا الخبر" data-fr="Évaluez cet article">قيّم هذا الخبر</span><div class="rating-stars" role="group" aria-label="تقييم من نجمة إلى خمس نجوم" data-ar-label="تقييم من نجمة إلى خمس نجوم" data-fr-label="Évaluation de une à cinq étoiles"><button type="button" data-star="1" aria-label="نجمة واحدة" data-ar-label="نجمة واحدة" data-fr-label="Une étoile">★</button><button type="button" data-star="2" aria-label="نجمتان" data-ar-label="نجمتان" data-fr-label="Deux étoiles">★</button><button type="button" data-star="3" aria-label="ثلاث نجوم" data-ar-label="ثلاث نجوم" data-fr-label="Trois étoiles">★</button><button type="button" data-star="4" aria-label="أربع نجوم" data-ar-label="أربع نجوم" data-fr-label="Quatre étoiles">★</button><button type="button" data-star="5" aria-label="خمس نجوم" data-ar-label="خمس نجوم" data-fr-label="Cinq étoiles">★</button></div><small id="ratingNote" data-ar="صوّت من نجمة إلى خمس نجوم" data-fr="Choisissez une note de 1 à 5 étoiles">صوّت من نجمة إلى خمس نجوم</small></div><button class="read" id="openFullArticle" type="button"><span data-ar="قراءة التفاصيل كاملة" data-fr="Lire l’article complet">قراءة التفاصيل كاملة</span></button></div></section>
-<section class="hub glass" id="hub"><div class="hub-head"><span data-ar="مساحة الحِداء" data-fr="Espace Alhidaa">مساحة الحِداء</span><small data-ar="كل أدوات الصحيفة في مكان واحد" data-fr="Tous les outils du journal, au même endroit">كل أدوات الصحيفة في مكان واحد</small></div><div class="weekly-block"><div class="weekly-title"><span data-ar="اختيارات اليوم" data-fr="Sélection du jour">اختيارات اليوم</span><small data-ar="اختيارات تحريرية تتجدد مع الأخبار" data-fr="Sélection éditoriale actualisée avec l’actualité">اختيارات تحريرية تتجدد مع الأخبار</small></div><div class="weekly-grid"><button class="weekly-card" id="weeklyPhoto" hidden><span class="weekly-label" data-ar="الصورة الصحفية اليومية" data-fr="Photo de presse du jour">الصورة الصحفية اليومية</span><img id="weeklyPhotoImg" alt="الصورة الصحفية اليومية" loading="lazy" decoding="async"><strong id="weeklyPhotoTitle"></strong><span class="photo-why-title" data-ar="لماذا؟" data-fr="Pourquoi ?">لماذا؟</span><p class="photo-why" id="weeklyPhotoWhy"></p><small id="weeklyPhotoCredit" class="photo-credit"></small></button><button class="weekly-card" id="weeklyArticle" hidden><span class="weekly-label" data-ar="أفضل مقال هذا الأسبوع" data-fr="Meilleur article de la semaine">أفضل مقال هذا الأسبوع</span><img id="weeklyArticleImg" alt="أفضل مقال هذا الأسبوع"><strong id="weeklyArticleTitle"></strong></button><button class="weekly-card" id="weeklyMost"><span class="weekly-label" data-ar="في الذاكرة الفنية" data-fr="Mémoire artistique">في الذاكرة الفنية</span><img id="weeklyMostImg" alt="" hidden><strong id="weeklyMostTitle"></strong><small id="weeklyMostCount" data-ar="محمد منير · 1954–2026" data-fr="Mohamed Mounir · 1954–2026">محمد منير · 1954–2026</small></button></div><p class="weekly-note" data-ar="تُحدَّد الصورة اليومية بقرار تحريري وفق أهمية الحدث وقيمته البصرية وتأثيره وانتشاره وموثوقية الصورة. ويتغير باقي المحتوى تبعًا للأخبار المنشورة." data-fr="La photo du jour est choisie par la rédaction selon l’importance de l’événement, sa portée visuelle, son impact, sa diffusion et la fiabilité de l’image. Les autres contenus évoluent avec l’actualité publiée.">تُحدَّد الصورة اليومية بقرار تحريري وفق أهمية الحدث وقيمته البصرية وتأثيره وانتشاره وموثوقية الصورة. ويتغير باقي المحتوى تبعًا للأخبار المنشورة.</p></div><div class="hub-grid hub-bubbles"><button class="hub-tile" data-panel="research"><b class="hub-icon science-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m12 2 4 4-2 2-4-4zM11 5 6 10l4 4 5-5M6 10l-2 2 4 4 2-2M14 10a6 6 0 0 1 5 6v2H9M4 21h17M7 18v3M11 16h6"/></svg></b><strong data-ar="البحث العلمي الموريتاني" data-fr="Recherche scientifique mauritanienne">البحث العلمي الموريتاني</strong><small data-ar="دراسات وأبحاث أكاديمية" data-fr="Études et travaux académiques">دراسات وأبحاث أكاديمية</small></button><button class="hub-tile" data-panel="articles"><b class="hub-icon reports-icon" aria-hidden="true"><svg viewBox="0 0 48 48"><rect x="9" y="9" width="30" height="31" rx="5"/><path d="M16 16h16M16 23h7M16 30h7M27 32v-6M31 32V21M35 32v-9"/></svg></b><strong data-ar="التقارير" data-fr="Reportages">التقارير</strong><small data-ar="أرشيف تقارير الحِداء ومقالاتها" data-fr="Archives des reportages et articles">أرشيف تقارير الحِداء ومقالاتها</small></button><button class="hub-tile" data-panel="podcast"><b class="hub-icon podcast-icon" aria-hidden="true"><svg viewBox="0 0 48 48"><rect x="18" y="6" width="12" height="24" rx="6"/><path d="M11 23v2a13 13 0 0 0 26 0v-2M24 38v5M17 43h14"/></svg></b><strong data-ar="البودكاست" data-fr="Podcasts">البودكاست</strong><small data-ar="استمع إلى الحِداء" data-fr="Écoutez Alhidaa">استمع إلى الحِداء</small></button><button class="hub-tile" data-panel="settings"><b class="hub-icon settings-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/><circle cx="8" cy="6" r="2.5"/><circle cx="15" cy="12" r="2.5"/><circle cx="10" cy="18" r="2.5"/></svg></b><strong data-ar="الضبط والإعدادات" data-fr="Réglages">الضبط والإعدادات</strong><small data-ar="اللغة والمظهر والتفضيلات" data-fr="Langue, apparence et préférences">اللغة والمظهر والتفضيلات</small></button></div><a class="hub-space-link" id="spaceNavLink" href="./space.html" data-ar="المساحة" data-fr="Espace">المساحة</a></div><div class="hub-panel" id="hubPanel" hidden></div><div class="version-line"><span>ALHIDAA DIGITAL</span><span>VERSION 1.2.0 · 18.12.2026</span></div></section><footer class="foot"><span>© 2026 ALHIDAA · جميع الحقوق محفوظة لصحيفة الحِداء، مع حفظ حقوق أصحاب الصور والمواد المنسوبة إليهم</span><span data-ar="صحيفة رقمية مستقلة · نموذج أولي قابل للتطوير" data-fr="Média indépendant · Prototype évolutif">صحيفة رقمية مستقلة · نموذج أولي قابل للتطوير</span></footer>
+<section class="hub glass" id="hub"><div class="hub-head"><span data-ar="مساحة الحِداء" data-fr="Espace Alhidaa">مساحة الحِداء</span><small data-ar="كل أدوات الصحيفة في مكان واحد" data-fr="Tous les outils du journal, au même endroit">كل أدوات الصحيفة في مكان واحد</small></div><div class="weekly-block"><div class="weekly-title"><span data-ar="اختيارات اليوم" data-fr="Sélection du jour">اختيارات اليوم</span><small data-ar="اختيارات تحريرية تتجدد مع الأخبار" data-fr="Sélection éditoriale actualisée avec l’actualité">اختيارات تحريرية تتجدد مع الأخبار</small></div><div class="weekly-grid"><button class="weekly-card" id="weeklyPhoto" hidden><span class="weekly-label" data-ar="الصورة الصحفية اليومية" data-fr="Photo de presse du jour">الصورة الصحفية اليومية</span><img id="weeklyPhotoImg" alt="الصورة الصحفية اليومية" loading="lazy" decoding="async"><strong id="weeklyPhotoTitle"></strong><span class="photo-why-title" data-ar="لماذا؟" data-fr="Pourquoi ?">لماذا؟</span><p class="photo-why" id="weeklyPhotoWhy"></p><small id="weeklyPhotoCredit" class="photo-credit"></small></button><button class="weekly-card" id="weeklyArticle" hidden><span class="weekly-label" data-ar="أفضل مقال هذا الأسبوع" data-fr="Meilleur article de la semaine">أفضل مقال هذا الأسبوع</span><img id="weeklyArticleImg" alt="أفضل مقال هذا الأسبوع"><strong id="weeklyArticleTitle"></strong></button><button class="weekly-card" id="weeklyMost"><span class="weekly-label" data-ar="في الذاكرة الفنية" data-fr="Mémoire artistique">في الذاكرة الفنية</span><img id="weeklyMostImg" alt="" hidden><strong id="weeklyMostTitle"></strong><small id="weeklyMostCount" data-ar="محمد منير · 1954–2026" data-fr="Mohamed Mounir · 1954–2026">محمد منير · 1954–2026</small></button></div><p class="weekly-note" data-ar="تُحدَّد الصورة اليومية بقرار تحريري وفق أهمية الحدث وقيمته البصرية وتأثيره وانتشاره وموثوقية الصورة. ويتغير باقي المحتوى تبعًا للأخبار المنشورة." data-fr="La photo du jour est choisie par la rédaction selon l’importance de l’événement, sa portée visuelle, son impact, sa diffusion et la fiabilité de l’image. Les autres contenus évoluent avec l’actualité publiée.">تُحدَّد الصورة اليومية بقرار تحريري وفق أهمية الحدث وقيمته البصرية وتأثيره وانتشاره وموثوقية الصورة. ويتغير باقي المحتوى تبعًا للأخبار المنشورة.</p></div><div class="hub-grid hub-bubbles"><button class="hub-tile" data-panel="research"><b class="hub-icon science-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m12 2 4 4-2 2-4-4zM11 5 6 10l4 4 5-5M6 10l-2 2 4 4 2-2M14 10a6 6 0 0 1 5 6v2H9M4 21h17M7 18v3M11 16h6"/></svg></b><strong data-ar="البحث العلمي الموريتاني" data-fr="Recherche scientifique mauritanienne">البحث العلمي الموريتاني</strong><small data-ar="دراسات وأبحاث أكاديمية" data-fr="Études et travaux académiques">دراسات وأبحاث أكاديمية</small></button><button class="hub-tile" data-panel="articles"><b class="hub-icon reports-icon" aria-hidden="true"><svg viewBox="0 0 48 48"><rect x="9" y="9" width="30" height="31" rx="5"/><path d="M16 16h16M16 23h7M16 30h7M27 32v-6M31 32V21M35 32v-9"/></svg></b><strong data-ar="التقارير" data-fr="Reportages">التقارير</strong><small data-ar="أرشيف تقارير الحِداء ومقالاتها" data-fr="Archives des reportages et articles">أرشيف تقارير الحِداء ومقالاتها</small></button><button class="hub-tile" data-panel="podcast"><b class="hub-icon podcast-icon" aria-hidden="true"><svg viewBox="0 0 48 48"><rect x="18" y="6" width="12" height="24" rx="6"/><path d="M11 23v2a13 13 0 0 0 26 0v-2M24 38v5M17 43h14"/></svg></b><strong data-ar="البودكاست" data-fr="Podcasts">البودكاست</strong><small data-ar="استمع إلى الحِداء" data-fr="Écoutez Alhidaa">استمع إلى الحِداء</small></button></div><a class="hub-space-link" id="spaceNavLink" href="./space.html" data-ar="المساحة" data-fr="Espace">المساحة</a></div><div class="hub-panel" id="hubPanel" hidden></div><div class="version-line"><span>ALHIDAA DIGITAL</span><span>VERSION 1.2.0 · 18.12.2026</span></div></section><footer class="foot"><span>© 2026 ALHIDAA · جميع الحقوق محفوظة لصحيفة الحِداء، مع حفظ حقوق أصحاب الصور والمواد المنسوبة إليهم</span><span data-ar="صحيفة رقمية مستقلة · نموذج أولي قابل للتطوير" data-fr="Média indépendant · Prototype évolutif">صحيفة رقمية مستقلة · نموذج أولي قابل للتطوير</span></footer>
 </main>
 <script src="./news-2026-12-21.js?v=20261227-photo-review-2"></script><script src="./news-2026-12-24-afternoon.js?v=20261224-dhar-report"></script>
 <script src="./stories-catalog.js?v=20261224-mounir-route"></script>
@@ -1698,7 +1618,7 @@ function renderSettings(){
   return '<div class="pref-row"><span>'+esc(label)+'</span><button type="button" class="pref-action" data-action="'+key+'">'+(key==="clearHistory"?"تنفيذ":key==="exportData"?"تنزيل":"إدارة")+'</button></div>';
  };
  hubPanel.innerHTML='<div class="settings-head"><strong>'+esc("لوحة الضبط")+'</strong><button type="button" id="closeSettings" aria-label="'+esc("إغلاق")+'">×</button></div><p class="settings-intro">'+esc("اضبط تجربة القراءة والمحتوى والخصوصية.")+'</p><div class="settings-groups">'+groups.map((g,i)=>'<details class="settings-group" '+(i===0?'open':'')+'><summary>'+esc(g.title)+'<span>⌄</span></summary><div class="settings-options">'+g.items.map(control).join("")+'</div></details>').join("")+'</div>';
- hubPanel.querySelector("#closeSettings").onclick=()=>{hubPanel.hidden=true};
+ hubPanel.querySelector("#closeSettings").onclick=()=>{hubPanel.hidden=true;delete hubPanel.dataset.activePanel;const trigger=document.getElementById("headerSettings");trigger.setAttribute("aria-expanded","false");trigger.focus({preventScroll:true})};
  hubPanel.querySelectorAll("[data-pref]").forEach(el=>{
   const key=el.dataset.pref;
   const update=()=>{
@@ -1722,7 +1642,7 @@ function renderSettings(){
  });
  applyReaderPreferences(p);
 }
-document.querySelectorAll(".hub-tile").forEach(btn=>btn.addEventListener("click",()=>{const p=btn.dataset.panel;if(!hubPanel.hidden&&hubPanel.dataset.activePanel===p){hubPanel.hidden=true;delete hubPanel.dataset.activePanel;return;}hubPanel.dataset.activePanel=p;hubPanel.hidden=false;if(p==="research"){hubPanel.innerHTML=lang==="ar"?"<div class=\"research-hub-head\"><strong>البحث العلمي الموريتاني</strong><p>نافذة معرفية تجمع دراسات أكاديمية موريتانية وتفتح لكل دراسة صفحة مستقلة.</p></div><a class=\"research-entry\" href=\"./research.html?id=demography\"><span>السكان والتعليم · 2026</span><strong>التحولات الديموغرافية في موريتانيا وانعكاساتها على الخدمات التعليمية خلال الفترة 2000–2023</strong><small>أبو المعالي الحسن ديدي ←</small></a><a class=\"research-entry\" href=\"./research.html?id=iron\"><span>الاقتصاد والتنمية · 2025</span><strong>الآثار الاقتصادية والاجتماعية لاستغلال مناجم الحديد في موريتانيا</strong><small>شيخنا محمد الأمين ←</small></a>":"<div class=\"research-hub-head\"><strong>Recherche scientifique mauritanienne</strong><p>Une sélection d’études académiques, chacune avec sa page dédiée.</p></div><a class=\"research-entry\" href=\"./research.html?id=demography\"><span>Population et éducation · 2026</span><strong>Transformations démographiques en Mauritanie et leurs effets sur les services éducatifs (2000–2023)</strong><small>Abou El Maali El Hassan Didi ←</small></a><a class=\"research-entry\" href=\"./research.html?id=iron\"><span>Économie et développement · 2025</span><strong>Les effets économiques et sociaux de l’exploitation des mines de fer en Mauritanie</strong><small>Cheikhna Mohamed El Amine ←</small></a>";hubPanel.hidden=false;hubPanel.scrollIntoView({behavior:"smooth",block:"nearest"})}else if(p==="settings"){renderSettings()}else if(p==="articles"){renderReportsPanel();hubPanel.scrollIntoView({behavior:"smooth",block:"nearest"})}else if(p==="podcast"){hubPanel.innerHTML=lang==="ar"?"<strong>البودكاست</strong><p>مساحة البودكاست جاهزة للتطوير. لم تُنشر حلقات بعد.</p>":"<strong>Podcasts</strong><p>Espace prêt à accueillir les épisodes. Aucun épisode publié pour le moment.</p>"}else{
+document.querySelectorAll(".hub-tile, #headerSettings").forEach(btn=>btn.addEventListener("click",()=>{const p=btn.dataset.panel,trigger=document.getElementById("headerSettings");if(!hubPanel.hidden&&hubPanel.dataset.activePanel===p){hubPanel.hidden=true;delete hubPanel.dataset.activePanel;trigger.setAttribute("aria-expanded","false");return;}if(p==="settings"){document.querySelector("header.masthead").after(hubPanel)}else{const hub=document.getElementById("hub");hub.insertBefore(hubPanel,hub.querySelector(".version-line"))}trigger.setAttribute("aria-expanded",String(p==="settings"));hubPanel.dataset.activePanel=p;hubPanel.hidden=false;if(p==="research"){hubPanel.innerHTML=lang==="ar"?"<div class=\"research-hub-head\"><strong>البحث العلمي الموريتاني</strong><p>نافذة معرفية تجمع دراسات أكاديمية موريتانية وتفتح لكل دراسة صفحة مستقلة.</p></div><a class=\"research-entry\" href=\"./research.html?id=demography\"><span>السكان والتعليم · 2026</span><strong>التحولات الديموغرافية في موريتانيا وانعكاساتها على الخدمات التعليمية خلال الفترة 2000–2023</strong><small>أبو المعالي الحسن ديدي ←</small></a><a class=\"research-entry\" href=\"./research.html?id=iron\"><span>الاقتصاد والتنمية · 2025</span><strong>الآثار الاقتصادية والاجتماعية لاستغلال مناجم الحديد في موريتانيا</strong><small>شيخنا محمد الأمين ←</small></a>":"<div class=\"research-hub-head\"><strong>Recherche scientifique mauritanienne</strong><p>Une sélection d’études académiques, chacune avec sa page dédiée.</p></div><a class=\"research-entry\" href=\"./research.html?id=demography\"><span>Population et éducation · 2026</span><strong>Transformations démographiques en Mauritanie et leurs effets sur les services éducatifs (2000–2023)</strong><small>Abou El Maali El Hassan Didi ←</small></a><a class=\"research-entry\" href=\"./research.html?id=iron\"><span>Économie et développement · 2025</span><strong>Les effets économiques et sociaux de l’exploitation des mines de fer en Mauritanie</strong><small>Cheikhna Mohamed El Amine ←</small></a>";hubPanel.hidden=false;hubPanel.scrollIntoView({behavior:"smooth",block:"nearest"})}else if(p==="settings"){renderSettings()}else if(p==="articles"){renderReportsPanel();hubPanel.scrollIntoView({behavior:"smooth",block:"nearest"})}else if(p==="podcast"){hubPanel.innerHTML=lang==="ar"?"<strong>البودكاست</strong><p>مساحة البودكاست جاهزة للتطوير. لم تُنشر حلقات بعد.</p>":"<strong>Podcasts</strong><p>Espace prêt à accueillir les épisodes. Aucun épisode publié pour le moment.</p>"}else{
 hubPanel.innerHTML=lang==="ar"
 ?"<strong>استوديو الحِداء الصوتي</strong><p>اختر صوتًا نسائيًا متاحًا على جهازك، واستمع إلى الخبر المختار أو موجز الأخبار المنشورة.</p><div class='voice-controls'><label for='voiceChoice'>الصوت</label><select id='voiceChoice'></select><label for='voiceSpeed'>سرعة القراءة</label><select id='voiceSpeed'><option value='1.12'>هادئة · 1.12×</option><option value='1.22' selected>متوازنة · 1.22×</option><option value='1.32'>سريعة · 1.32×</option></select></div><div class='voice-actions'><button id='speakNews' class='play-glass'><span class='play-symbol'>▶</span> استمع إلى الخبر المختار</button><button id='speakDigest' class='play-glass'><span class='play-symbol'>▶</span> موجز أهم الأخبار</button><button id='previewVoice' class='stop-glass'>جرّب الصوت</button><button id='stopNews' class='stop-glass'>إيقاف</button></div><p class='voice-status' id='voiceStatus'>تُستخدم الأصوات المثبتة على جهازك، وقد تختلف جودتها وتوفرها.</p>"
 :"<strong>Studio audio Alhidaa</strong><p>Choisissez une voix féminine disponible sur votre appareil. Écoutez l’article sélectionné ou le résumé des actualités.</p><div class='voice-controls'><label for='voiceChoice'>Voix</label><select id='voiceChoice'></select><label for='voiceSpeed'>Vitesse</label><select id='voiceSpeed'><option value='1.12'>Posée · 1,12×</option><option value='1.22' selected>Équilibrée · 1,22×</option><option value='1.32'>Rapide · 1,32×</option></select></div><div class='voice-actions'><button id='speakNews' class='play-glass'><span class='play-symbol'>▶</span> Écouter l’article choisi</button><button id='speakDigest' class='play-glass'><span class='play-symbol'>▶</span> Résumé des actualités</button><button id='previewVoice' class='stop-glass'>Tester la voix</button><button id='stopNews' class='stop-glass'>Arrêter</button></div><p class='voice-status' id='voiceStatus'>Les voix installées sur votre appareil sont utilisées. Leur disponibilité dépend d’iOS et du navigateur.</p>";
@@ -1814,85 +1734,6 @@ if(stage)stage.addEventListener("pointermove",e=>{if(e.pointerType!=="mouse"||dr
  schedule();
 })();
 </script>
-<script>
-(function(){
- "use strict";
- const name=document.querySelector("header.masthead .name"), masthead=name?.closest("header.masthead");
- const root=document.documentElement;
- if(!name||!masthead){root.classList.remove("wordmark-await");return}
- const reduced=()=>document.body.classList.contains("reduce-motion")||matchMedia("(prefers-reduced-motion: reduce)").matches;
- let flight=null, parent=null, oldPosition="", active=[];
- function restore(){
-  active.forEach(a=>a.cancel());active=[];
-  flight?.remove();flight=null;
-  if(parent)parent.style.position=oldPosition;
-  name.style.opacity="";
-  masthead.classList.remove("is-gathering");
-  root.classList.remove("wordmark-await");
- }
- function waitForGate(){
-  const gate=document.getElementById("alhidaaLanguageGate");
-  return gate?.open?new Promise(resolve=>gate.addEventListener("close",resolve,{once:true})):Promise.resolve();
- }
- async function start(){
-  if(reduced()){restore();return}
-  await waitForGate();
-  await Promise.race([document.fonts?.load('400 120px "Rakkas"',"الحِداء").catch(()=>{}),new Promise(r=>setTimeout(r,700))]);
-  if(reduced()||typeof name.animate!=="function"){restore();return}
-  await new Promise(r=>requestAnimationFrame(r));
-  const rect=name.getBoundingClientRect(), hdr=masthead.getBoundingClientRect();
-  if(!rect.width||!rect.height){restore();return}
-  parent=name.parentElement;oldPosition=parent.style.position;
-  if(getComputedStyle(parent).position==="static")parent.style.position="relative";
-  const origin=parent.getBoundingClientRect();
-  const compact=innerWidth<680, distance=Math.min(compact?41:104,rect.width*.23);
-  const rise=Math.min(compact?30:72,rect.height*.36);
-  // Each fragment is clipped from a complete, shaped word, never an isolated Arabic letter.
-  const paths=[
-   "polygon(0% 0%,19% 0%,27% 100%,0% 100%)",
-   "polygon(19% 0%,39% 0%,45% 100%,27% 100%)",
-   "polygon(39% 0%,61% 0%,58% 100%,45% 100%)",
-   "polygon(61% 0%,81% 0%,75% 100%,58% 100%)",
-   "polygon(81% 0%,100% 0%,100% 100%,75% 100%)"
-  ];
-  const offsets=[[-1.10,-.70,-12],[.12,.96,11],[-.32,-1.25,-8],[.32,.65,9],[1.10,-.72,12]];
-  flight=document.createElement("span");
-  flight.className="brand-assembly";flight.setAttribute("aria-hidden","true");
-  Object.assign(flight.style,{left:(rect.left-origin.left)+"px",top:(rect.top-origin.top)+"px",width:rect.width+"px",height:rect.height+"px"});
-  parent.appendChild(flight);
-  masthead.classList.add("is-gathering");
-  name.style.opacity="0";
-  root.classList.remove("wordmark-await");
-  const parts=paths.map((path,i)=>{
-   const piece=document.createElement("span");piece.className="brand-assembly-piece";piece.style.clipPath=path;
-   const ink=document.createElement("span");ink.className="name brand-assembly-ink";ink.textContent=name.textContent;
-   Object.assign(ink.style,{width:rect.width+"px",height:rect.height+"px"});
-   piece.appendChild(ink);flight.appendChild(piece);
-   const [dx,dy,rotation]=offsets[i];
-   const low=Math.max(-distance,10-rect.left-rect.width*(i/5));
-   const high=Math.min(distance,innerWidth-10-rect.left-rect.width*((i+1)/5));
-   const x=Math.max(low,Math.min(high,dx*distance));
-   const y=Math.max(10-rect.top,Math.min(hdr.bottom-rect.bottom+rise*.45,dy*rise));
-   const transform=(a,b,r,z)=>"translate3d("+a+"px,"+b+"px,0) rotate("+r+"deg) scale("+z+")";
-   const animation=piece.animate([
-    {transform:transform(x,y,rotation,.91),opacity:.72,offset:0},
-    {transform:transform(x*.55,y*.83-rise*.14,rotation*.48,.98),opacity:1,offset:.38},
-    {transform:transform(x*.09,y*.12,rotation*.06,1),opacity:1,offset:.78},
-    {transform:transform(0,0,0,1),opacity:1,offset:1}
-   ],{duration:compact?1030:1180,delay:i*38,easing:"cubic-bezier(.22,.72,.20,1)",fill:"both"});
-   active.push(animation);return animation.finished.catch(()=>{});
-  });
-  await Promise.all(parts);
-  if(reduced()){restore();return}
-  name.style.opacity="1";
-  const dissolve=flight.animate([{opacity:1},{opacity:0}],{duration:160,easing:"ease-out",fill:"forwards"});
-  active.push(dissolve);await dissolve.finished.catch(()=>{});restore();
- }
- const media=matchMedia("(prefers-reduced-motion: reduce)");
- media.addEventListener?.("change",()=>{if(reduced())restore()});
- window.addEventListener("resize",()=>{if(flight)restore()},{passive:true});
- start().catch(restore);
-})();
-</script>
+
 <script src="./space-nav.js?v=20261221-2" defer></script><script src="./alhidaa-analytics.js?v=20261224-1" defer></script></body></html>
 <!-- V4 Pages path-filter verification -->
