@@ -4385,5 +4385,124 @@ const alhidaaDec21Cards = [
     "publishedAt": "2026-12-27T01:59:06.562Z",
     "dateISO": "2026-12-27",
     "date": "27 ديسمبر 2026"
+  },
+  {
+    "id": "news-mauritania-fisheries-eu-trade-preferences-20261227",
+    "section": "mauritania",
+    "cat": "موريتانيا · اقتصاد",
+    "catFr": "Mauritanie · Économie",
+    "title": "الصادرات السمكية أمام تحديات جديدة",
+    "titleFr": "Les exportations halieutiques face à de nouveaux défis",
+    "desc": "النظام الأوروبي للأفضليات التجارية يربط استمرار الإعفاءات بالتعاون في إعادة قبول المواطنين، مع مهلة إضافية للدول الأقل نموًا.",
+    "descFr": "Le nouveau régime européen lie les préférences tarifaires à la coopération en matière de réadmission, avec un délai supplémentaire pour les pays les moins avancés.",
+    "full": "تترقب موريتانيا انعكاسات النظام الأوروبي الجديد للأفضليات التجارية المعممة، الذي يبدأ تطبيقه في الأول من يناير 2027، ويتيح للمفوضية الأوروبية سحب بعض الامتيازات الجمركية من البلدان المستفيدة، ضمن إجراءات محددة، إذا اعتبرت تعاونها في إعادة قبول مواطنيها المقيمين بصورة غير نظامية في الاتحاد غير كافٍ.\n\nوتستفيد موريتانيا من مبادرة «كل شيء ما عدا السلاح»، التي تتيح للدول الأقل نموًا دخول معظم منتجاتها السوق الأوروبية دون رسوم أو حصص جمركية، وفق قواعد المنشأ المعمول بها. وتوضح المفوضية أن الشرط الجديد المتعلق بإعادة القبول لن يطبق على هذه الفئة من البلدان قبل مطلع 2029. كما ينصب على مواطني البلد المعني، لا على مواطني الدول الأخرى الذين يعبرون أراضيه.\n\nولا يعني دخول النظام الجديد حيز التطبيق فرض رسوم على المنتجات الموريتانية. فسحب الأفضليات ليس تلقائيًا، بل يأتي بعد استنفاد آليات التعاون المنصوص عليها في قانون التأشيرات الأوروبي، وحوار معزز لمدة سنة على الأقل.\n\nوتبرز أهمية التطور لقطاع الصيد في ظل اعتماده على التصدير. ووفق نشرة وزارة المالية الموريتانية، بلغت قيمة الصادرات التي سوّقتها الشركة الموريتانية لتسويق الأسماك خلال الأشهر الثمانية الأولى من 2026 نحو 527.2 مليون دولار، منها 301.3 مليون دولار للأخطبوط وحده، أي 57.1% من الإجمالي. وهذه الأرقام تخص صادرات الشركة إلى جميع الأسواق، لا الاتحاد الأوروبي وحده.\n\nوتضع القواعد الجديدة أمام نواكشوط تحديًا إضافيًا في إدارة علاقتها التجارية مع أوروبا وتوسيع منافذ التسويق. ولم يثبت صدور قرار بسحب الأفضليات من موريتانيا حتى الآن.",
+    "fullFr": "La Mauritanie se prépare aux implications du nouveau système européen de préférences généralisées (SPG), applicable à partir du 1er janvier 2027. Le dispositif permet à la Commission européenne, selon une procédure encadrée, de retirer des avantages tarifaires à un pays bénéficiaire dont la coopération pour la réadmission de ses propres ressortissants en situation irrégulière dans l’Union serait jugée insuffisante.\n\nLa Mauritanie bénéficie du régime « Tout sauf les armes », qui permet aux pays les moins avancés d’accéder au marché européen sans droits ni quotas pour la plupart de leurs produits, sous réserve des règles d’origine. La Commission précise que la condition relative à la réadmission ne s’appliquera à ces pays qu’à partir de 2029. Elle concerne leurs propres ressortissants, et non les migrants d’autres pays en transit sur leur territoire.\n\nL’entrée en application du nouveau régime ne signifie pas l’instauration immédiate de droits sur les produits mauritaniens. Le retrait n’est pas automatique : il intervient après épuisement des mécanismes de coopération du code européen des visas et un dialogue renforcé d’au moins un an.\n\nL’enjeu est important pour la pêche. Selon une note du ministère mauritanien des Finances, les exportations commercialisées par la SMCP au cours des huit premiers mois de 2026 ont atteint 527,2 millions de dollars, dont 301,3 millions pour le poulpe, soit 57,1 % du total. Ces chiffres concernent tous les marchés de destination de la société, et pas uniquement l’Union européenne.\n\nLes nouvelles règles ajoutent un enjeu à la gestion des relations commerciales avec l’Europe et à la diversification des débouchés mauritaniens. Aucune décision retirant les préférences à la Mauritanie n’a été établie à ce stade.",
+    "source": "المفوضية الأوروبية",
+    "sourceFr": "Commission européenne",
+    "sourceUrl": "https://policy.trade.ec.europa.eu/development-and-sustainability/generalised-scheme-preferences/questions-answers-new-eu-generalised-scheme-preferences_en",
+    "detailSources": [
+      {
+        "label": "المفوضية — موعد تطبيق النظام الجديد",
+        "labelFr": "Commission — calendrier du nouveau SPG",
+        "url": "https://taxation-customs.ec.europa.eu/customs/preferential-arrangements/generalised-system-preferences-gsp_en"
+      },
+      {
+        "label": "وزارة المالية — نشرة قطاع الصيد",
+        "labelFr": "Ministère des Finances — données du secteur halieutique",
+        "url": "https://finances.gov.mr/sites/default/files/2026-11/RN%2015%20FR%20.pdf"
+      },
+      {
+        "label": "مدار — التغطية المحلية في 27 ديسمبر",
+        "labelFr": "Madar — couverture locale du 27 décembre",
+        "url": "https://www.tawari.info/article/21994"
+      }
+    ],
+    "detailMethod": "تمت مقارنة التغطية المحلية بشرح المفوضية والنشرة الحكومية، والفصل بين الأثر المحتمل والقرار الفعلي.",
+    "detailMethodFr": "La couverture locale a été recoupée avec les explications de la Commission et les données publiques ; le risque potentiel est distingué d’une décision effective.",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f2/Back_from_octopus_fishing_-_Mauritania.jpg/1280px-Back_from_octopus_fishing_-_Mauritania.jpg",
+    "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Back_from_octopus_fishing_-_Mauritania.jpg",
+    "credit": "عودة صيادين من رحلة صيد الأخطبوط بموريتانيا، أرشيف 2012 · Uzabiaga / CC BY-SA 4.0",
+    "creditFr": "Retour de pêche au poulpe en Mauritanie, archives 2012 · Uzabiaga / CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "publishedAt": "2026-12-27T11:03:42Z",
+    "dateISO": "2026-12-27",
+    "date": "27 ديسمبر 2026"
+  },
+  {
+    "id": "news-mauritania-dar-naim-drug-prevention-20261227",
+    "section": "mauritania",
+    "cat": "موريتانيا · مجتمع",
+    "catFr": "Mauritanie · Société",
+    "title": "دار النعيم تواجه المخدرات",
+    "titleFr": "Dar Naïm se mobilise contre les drogues",
+    "desc": "برنامج تجريبي لحماية الشباب يجمع التوعية والرياضة والتكوين المهني، ويشرك 300 متجر في إجراءات الوقاية.",
+    "descFr": "Un programme pilote associe prévention, sport et formation professionnelle et mobilise 300 commerces.",
+    "full": "أطلقت وزارة تمكين الشباب والتشغيل والرياضة والخدمة المدنية مساء السبت 26 ديسمبر برنامجًا تجريبيًا في مقاطعة دار النعيم بولاية نواكشوط الشمالية، يستهدف الحد من تعرض الشباب للمخدرات والمؤثرات العقلية عبر الوقاية والمشاركة المجتمعية.\n\nوأوضح الوزير محمد عبد الله ولد لولي خلال حفل إطلاق المبادرة أن الخطة تشمل العمل مع الأسر والمؤسسات التعليمية والفاعلين المحليين. وتتضمن إشراك 300 متجر في ميثاق لحماية القاصرين من بيع الغراء والمذيبات، فضلًا عن تحسين الوقاية في محيط المدارس.\n\nوبحسب التغطية المحلية، يستهدف البرنامج أنشطة رياضية منتظمة لفائدة 500 شاب وشابة، وتكوينًا مهنيًا لفائدة 200 آخرين. ويعكس هذا التوجه ربط الوقاية بتوفير بدائل للفراغ وتوسيع فرص الاندماج في سوق العمل.\n\nوتراهن الوزارة على نجاح التجربة تمهيدًا لتوسيعها إلى مقاطعات أخرى. ويظل تقييم نتائجها مرتبطًا باستمرارية الأنشطة وتوفر مؤشرات واضحة لقياس الوصول إلى الشباب وأثر الوقاية. ولم تتضمن التغطية المعلنة ميزانية البرنامج أو مدته.",
+    "fullFr": "Le ministère de l’Autonomisation des jeunes, de l’Emploi, des Sports et du Service civique a lancé samedi soir 26 décembre un programme pilote à Dar Naïm, dans la wilaya de Nouakchott Nord, visant à réduire l’exposition des jeunes aux drogues et aux substances psychoactives par la prévention et la mobilisation communautaire.\n\nLors du lancement, le ministre Mohamed Abdallahi Ould Louly a expliqué que le dispositif associe familles, établissements scolaires et acteurs locaux. Il prévoit la participation de 300 commerces à une charte visant à empêcher la vente de colles et de solvants aux mineurs, ainsi que le renforcement de la prévention aux abords des écoles.\n\nD’après la presse locale, le programme vise également des activités sportives régulières pour 500 jeunes et une formation professionnelle pour 200 jeunes. Cette approche entend associer prévention, activités structurées et insertion sur le marché du travail.\n\nLe ministère envisage une extension de l’expérience à d’autres districts si elle réussit. L’évaluation dépendra de la continuité des activités et d’indicateurs permettant de mesurer leur portée et leur impact préventif. Le budget et la durée du programme n’ont pas été précisés dans les informations publiées.",
+    "source": "الوكالة الموريتانية للأنباء",
+    "sourceFr": "Agence mauritanienne d’information",
+    "sourceUrl": "https://ami.mr/category/%D8%A3%D9%86%D8%B4%D8%B7%D8%A9-%D8%AD%D9%83%D9%88%D9%85%D9%8A%D8%A9/article/209805-%D9%88%D8%B2%D9%8A%D8%B1-%D8%AA%D9%85%D9%83%D9%8A%D9%86-%D8%A7%D9%84%D8%B4%D8%A8%D8%A7%D8%A8-%D9%8A%D8%B7%D9%84%D9%82-%D8%A7%D9%84%D9%85%D9%83%D9%88%D9%86%D8%A9-%D8%A7%D9%84%D9%86%D9%85%D9%88%D8%B0%D8%AC%D9%8A%D8%A9-%D8%AF%D8%A7%D8%B1-%D8%A7%D9%84%D9%86%D8%B9%D9%8A%D9%85-%D8%AE%D8%A7%D9%84%D9%8A%D8%A9-%D9%85%D9%86-%D8%A7%D9%84%D9%85%D8%AE%D8%AF%D8%B1%D8%A7%D8%AA",
+    "detailSources": [
+      {
+        "label": "تفاصيل — أهداف البرنامج بالأرقام",
+        "labelFr": "Tefassil — objectifs chiffrés du programme",
+        "url": "https://www.tefassil.mr/ar/node/10201"
+      },
+      {
+        "label": "مدار — إطلاق المبادرة",
+        "labelFr": "Madar — lancement du programme",
+        "url": "https://www.tawari.info/article/21986"
+      }
+    ],
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Nouakchott_olympStadion_20221027_301dpi.jpg/960px-Nouakchott_olympStadion_20221027_301dpi.jpg",
+    "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Nouakchott_olympStadion_20221027_301dpi.jpg",
+    "credit": "الملعب الأولمبي بنواكشوط، صورة أرشيفية 2022 توضح جانب البنية الرياضية، وليست لحفل إطلاق البرنامج · Zenwort / CC BY-SA 4.0",
+    "creditFr": "Stade olympique de Nouakchott, archives 2022, illustration des infrastructures sportives, hors lancement · Zenwort / CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "publishedAt": "2026-12-27T11:03:41Z",
+    "dateISO": "2026-12-27",
+    "date": "27 ديسمبر 2026"
+  },
+  {
+    "id": "news-drc-ebola-death-toll-20261227",
+    "section": "africa",
+    "cat": "إفريقيا · صحة",
+    "catFr": "Afrique · Santé",
+    "title": "تفاقم أزمة إيبولا في الكونغو",
+    "titleFr": "La crise d’Ebola s’aggrave en RDC",
+    "desc": "ارتفعت الحصيلة إلى 7,066 وفاة و14,001 إصابة مؤكدة وفق بيانات حكومية نقلتها رويترز اليوم، وسط صعوبات في الاستجابة الصحية.",
+    "descFr": "Le bilan atteint 7 066 décès et 14 001 cas confirmés selon les données gouvernementales relayées dimanche par Reuters.",
+    "full": "تجاوز عدد الإصابات المؤكدة بإيبولا في جمهورية الكونغو الديمقراطية 14 ألف حالة، فيما بلغت الوفيات 7066، وفق بيانات حكومية نقلتها وكالة رويترز الأحد 27 ديسمبر. وتشمل الحصيلة ثماني مقاطعات، بعد أن سجلت السلطات في اليوم السابق 7021 وفاة.\n\nويأتي ارتفاع الحصيلة بعد إعلان التفشي الحالي في مايو 2026، الناجم عن فيروس بونديبوغيو، أحد الفيروسات المسببة لمرض إيبولا. وتؤكد منظمة الصحة العالمية استمرار صعوبة احتواء المرض في أجزاء من شرق البلاد بفعل انعدام الأمن ونزوح السكان وتعطل الوصول إلى مرافق الرعاية.\n\nوتتفاوت تطورات الوباء جغرافيًا؛ إذ أشارت تقارير منظمة الصحة العالمية إلى تقدم في بعض المناطق، مع استمرار انتقال العدوى في مناطق أخرى. ويظل التفشي مصنفًا طارئة صحية عامة تثير قلقًا دوليًا وفق قرار المنظمة في نوفمبر.\n\nوتعتمد فرص الحد من انتشار المرض على تمكين الفرق الصحية من الوصول إلى المناطق المتضررة، وتعزيز اكتشاف الحالات ومتابعة المخالطين وتوفير الرعاية. وتبقى حصيلة اليوم بيانات مُبلغًا عنها حتى وقت نشرها، وقابلة للتحديث.",
+    "fullFr": "Le nombre de cas confirmés d’Ebola en République démocratique du Congo a dépassé 14 000, tandis que le bilan des décès atteint 7 066, selon les données gouvernementales relayées par Reuters dimanche 27 décembre. Le bilan couvre huit provinces, après 7 021 décès recensés la veille.\n\nL’épidémie actuelle, déclarée en mai 2026, est causée par le virus Bundibugyo, l’un des virus responsables de la maladie à virus Ebola. L’Organisation mondiale de la santé souligne les difficultés persistantes de la riposte dans l’est du pays en raison de l’insécurité, des déplacements de population et des perturbations de l’accès aux soins.\n\nLa situation varie selon les territoires : l’OMS fait état d’améliorations dans certaines zones, alors que la transmission continue ailleurs. L’épidémie reste classée comme urgence de santé publique de portée internationale, selon la décision prise par l’organisation en novembre.\n\nLa maîtrise de la propagation dépend de l’accès des équipes sanitaires aux zones touchées, de la détection des cas, du suivi des contacts et de la disponibilité des soins. Les chiffres annoncés correspondent aux données déclarées à la date de publication et restent susceptibles d’être actualisés.",
+    "source": "رويترز — بيانات الحكومة الكونغولية",
+    "sourceFr": "Reuters — données gouvernementales congolaises",
+    "sourceUrl": "https://www.reuters.com/business/healthcare-pharmaceuticals/congo-ebola-cases-top-14000-government-data-show-2026-12-27/",
+    "detailSources": [
+      {
+        "label": "أسوشيتد برس — حصيلة 26 ديسمبر",
+        "labelFr": "Associated Press — bilan du 26 décembre",
+        "url": "https://apnews.com/article/d5c75fa14b524ec7af9db9d58806757c"
+      },
+      {
+        "label": "منظمة الصحة العالمية — تطورات التفشي",
+        "labelFr": "OMS — évolution de l’épidémie",
+        "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON636"
+      },
+      {
+        "label": "منظمة الصحة العالمية — تقييم استمرار الطارئة الصحية",
+        "labelFr": "OMS — maintien de l’urgence sanitaire",
+        "url": "https://www.who.int/publications/m/item/who-rapid-risk-assessment-ebola-disease-caused-by-bundibugyo-virus--democratic-republic-of-the-congo-v5"
+      }
+    ],
+    "detailMethod": "تم تحديث الحصيلة وفق بيانات الحكومة التي نقلتها رويترز اليوم، واستخدام منظمة الصحة العالمية لتوثيق السياق الصحي.",
+    "detailMethodFr": "Le bilan a été actualisé à partir des données gouvernementales relayées par Reuters aujourd’hui ; l’OMS documente le contexte sanitaire.",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/MONUSCO_facilitates_delivery_of_medical_logistics_in_Ebola_hit_Beni_15.jpg/960px-MONUSCO_facilitates_delivery_of_medical_logistics_in_Ebola_hit_Beni_15.jpg",
+    "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:MONUSCO_facilitates_delivery_of_medical_logistics_in_Ebola_hit_Beni_15.jpg",
+    "credit": "وصول إمدادات مكافحة إيبولا إلى بيني في الكونغو، أرشيف أغسطس 2018، وليس من التفشي الراهن · MONUSCO / Mamadou Alain Coulibaly / CC BY-SA 2.0",
+    "creditFr": "Arrivée de matériel de lutte contre Ebola à Beni, archives août 2018, hors épidémie actuelle · MONUSCO / Mamadou Alain Coulibaly / CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "publishedAt": "2026-12-27T11:03:40Z",
+    "dateISO": "2026-12-27",
+    "date": "27 ديسمبر 2026"
   }
 ];

@@ -1,0 +1,42 @@
+{
+  "id": "news-drc-ebola-death-toll-20261227",
+  "section": "africa",
+  "cat": "إفريقيا · صحة",
+  "catFr": "Afrique · Santé",
+  "title": "تفاقم أزمة إيبولا في الكونغو",
+  "titleFr": "La crise d’Ebola s’aggrave en RDC",
+  "desc": "ارتفعت الحصيلة إلى 7,066 وفاة و14,001 إصابة مؤكدة وفق بيانات حكومية نقلتها رويترز اليوم، وسط صعوبات في الاستجابة الصحية.",
+  "descFr": "Le bilan atteint 7 066 décès et 14 001 cas confirmés selon les données gouvernementales relayées dimanche par Reuters.",
+  "full": "تجاوز عدد الإصابات المؤكدة بإيبولا في جمهورية الكونغو الديمقراطية 14 ألف حالة، فيما بلغت الوفيات 7066، وفق بيانات حكومية نقلتها وكالة رويترز الأحد 27 ديسمبر. وتشمل الحصيلة ثماني مقاطعات، بعد أن سجلت السلطات في اليوم السابق 7021 وفاة.\n\nويأتي ارتفاع الحصيلة بعد إعلان التفشي الحالي في مايو 2026، الناجم عن فيروس بونديبوغيو، أحد الفيروسات المسببة لمرض إيبولا. وتؤكد منظمة الصحة العالمية استمرار صعوبة احتواء المرض في أجزاء من شرق البلاد بفعل انعدام الأمن ونزوح السكان وتعطل الوصول إلى مرافق الرعاية.\n\nوتتفاوت تطورات الوباء جغرافيًا؛ إذ أشارت تقارير منظمة الصحة العالمية إلى تقدم في بعض المناطق، مع استمرار انتقال العدوى في مناطق أخرى. ويظل التفشي مصنفًا طارئة صحية عامة تثير قلقًا دوليًا وفق قرار المنظمة في نوفمبر.\n\nوتعتمد فرص الحد من انتشار المرض على تمكين الفرق الصحية من الوصول إلى المناطق المتضررة، وتعزيز اكتشاف الحالات ومتابعة المخالطين وتوفير الرعاية. وتبقى حصيلة اليوم بيانات مُبلغًا عنها حتى وقت نشرها، وقابلة للتحديث.",
+  "fullFr": "Le nombre de cas confirmés d’Ebola en République démocratique du Congo a dépassé 14 000, tandis que le bilan des décès atteint 7 066, selon les données gouvernementales relayées par Reuters dimanche 27 décembre. Le bilan couvre huit provinces, après 7 021 décès recensés la veille.\n\nL’épidémie actuelle, déclarée en mai 2026, est causée par le virus Bundibugyo, l’un des virus responsables de la maladie à virus Ebola. L’Organisation mondiale de la santé souligne les difficultés persistantes de la riposte dans l’est du pays en raison de l’insécurité, des déplacements de population et des perturbations de l’accès aux soins.\n\nLa situation varie selon les territoires : l’OMS fait état d’améliorations dans certaines zones, alors que la transmission continue ailleurs. L’épidémie reste classée comme urgence de santé publique de portée internationale, selon la décision prise par l’organisation en novembre.\n\nLa maîtrise de la propagation dépend de l’accès des équipes sanitaires aux zones touchées, de la détection des cas, du suivi des contacts et de la disponibilité des soins. Les chiffres annoncés correspondent aux données déclarées à la date de publication et restent susceptibles d’être actualisés.",
+  "source": "رويترز — بيانات الحكومة الكونغولية",
+  "sourceFr": "Reuters — données gouvernementales congolaises",
+  "sourceUrl": "https://www.reuters.com/business/healthcare-pharmaceuticals/congo-ebola-cases-top-14000-government-data-show-2026-12-27/",
+  "detailSources": [
+    {
+      "label": "أسوشيتد برس — حصيلة 26 ديسمبر",
+      "labelFr": "Associated Press — bilan du 26 décembre",
+      "url": "https://apnews.com/article/d5c75fa14b524ec7af9db9d58806757c"
+    },
+    {
+      "label": "منظمة الصحة العالمية — تطورات التفشي",
+      "labelFr": "OMS — évolution de l’épidémie",
+      "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON636"
+    },
+    {
+      "label": "منظمة الصحة العالمية — تقييم استمرار الطارئة الصحية",
+      "labelFr": "OMS — maintien de l’urgence sanitaire",
+      "url": "https://www.who.int/publications/m/item/who-rapid-risk-assessment-ebola-disease-caused-by-bundibugyo-virus--democratic-republic-of-the-congo-v5"
+    }
+  ],
+  "detailMethod": "تم تحديث الحصيلة وفق بيانات الحكومة التي نقلتها رويترز اليوم، واستخدام منظمة الصحة العالمية لتوثيق السياق الصحي.",
+  "detailMethodFr": "Le bilan a été actualisé à partir des données gouvernementales relayées par Reuters aujourd’hui ; l’OMS documente le contexte sanitaire.",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/MONUSCO_facilitates_delivery_of_medical_logistics_in_Ebola_hit_Beni_15.jpg/960px-MONUSCO_facilitates_delivery_of_medical_logistics_in_Ebola_hit_Beni_15.jpg",
+  "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:MONUSCO_facilitates_delivery_of_medical_logistics_in_Ebola_hit_Beni_15.jpg",
+  "credit": "وصول إمدادات مكافحة إيبولا إلى بيني في الكونغو، أرشيف أغسطس 2018، وليس من التفشي الراهن · MONUSCO / Mamadou Alain Coulibaly / CC BY-SA 2.0",
+  "creditFr": "Arrivée de matériel de lutte contre Ebola à Beni, archives août 2018, hors épidémie actuelle · MONUSCO / Mamadou Alain Coulibaly / CC BY-SA 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+  "publishedAt": "2026-12-27T11:03:40Z",
+  "dateISO": "2026-12-27",
+  "date": "27 ديسمبر 2026"
+}
