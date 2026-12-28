@@ -41,6 +41,13 @@ async function load(){
   if(ids.has(a.id)||titles.has(a.title.trim()))fail(name+': duplicate article ID or Arabic title');
   ids.add(a.id);titles.add(a.title.trim());
   if(!a.image.startsWith('https://')){try{if(!(await stat(path.join(root,a.image))).isFile())fail('not a file')}catch{fail(name+': missing local image '+a.image)}}
+  if(a.detailPhotos!==undefined){
+   if(!Array.isArray(a.detailPhotos))fail(name+': invalid detailPhotos');
+   for(const photo of a.detailPhotos){
+    if(!photo||!Number.isInteger(photo.after)||photo.after<0||typeof photo.caption!=='string'||!photo.caption.trim()||typeof photo.captionFr!=='string'||!photo.captionFr.trim()||typeof photo.image!=='string'||!/^images\/[\w.-]+\.(?:jpe?g|png|webp)$/i.test(photo.image))fail(name+': invalid detail photo');
+    if(!(await stat(path.join(root,photo.image))).isFile())fail(name+': missing detail photo '+photo.image);
+   }
+  }
   records.push(a);
  }
  return records;
