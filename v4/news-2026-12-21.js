@@ -4839,5 +4839,279 @@ const alhidaaDec21Cards = [
     "publishedAt": "2026-12-28T10:05:38.220Z",
     "dateISO": "2026-12-28",
     "date": "28 ديسمبر 2026"
+  },
+  {
+    "id": "news-mauritania-octopus-government-response-20261228",
+    "section": "economy",
+    "cat": "موريتانيا · اقتصاد",
+    "catFr": "Mauritanie · Économie",
+    "title": "تحرك حكومي لاحتواء أزمة الأخطبوط في نواذيبو",
+    "titleFr": "Mobilisation des autorités face à la crise du poulpe à Nouadhibou",
+    "desc": "لقاءات مع الصيادين والمصنعين لبحث تراجع الأسعار وإمكانية تشكيل خلية أزمة.",
+    "descFr": "Des discussions avec pêcheurs et industriels visent à enrayer la chute des prix, avec une cellule de crise envisagée.",
+    "full": "بدأت الشركة الموريتانية لتسويق الأسماك مشاورات مع الفاعلين في قطاع الصيد التقليدي بنواذيبو، في محاولة لاحتواء أزمة تراجع أسعار الأخطبوط التي انعكست على مداخيل الصيادين.\n\nوالتقى المدير العام للشركة يرب المان ممثلين عن الصيادين الأحد 27 ديسمبر، على أن تتواصل المشاورات مع أصحاب المصانع الاثنين. وتشمل المقترحات المطروحة تشكيل خلية أزمة تجمع الجهات المعنية بالقطاع، إلى جانب بحث الأسعار في إطار اللجنة المختصة.\n\nويقول صيادون إن سعر الكيلوغرام تراجع من نحو 4900 إلى 2500 أوقية قديمة، مطالبين بتدخل حكومي يخفف خسائرهم. ولم تُعلن بعد نتائج نهائية للمشاورات أو آلية دعم جديدة.",
+    "fullFr": "La Société mauritanienne de commercialisation du poisson (SMCP) a engagé des consultations avec les acteurs de la pêche artisanale à Nouadhibou pour tenter d’enrayer la chute du prix du poulpe, qui pèse sur les revenus des pêcheurs.\n\nSon directeur général, Yerba Ould El Maan, a rencontré des représentants des pêcheurs le dimanche 27 décembre. Les échanges doivent se poursuivre lundi avec les industriels. Parmi les pistes envisagées figurent une cellule de crise réunissant les parties concernées et un examen des prix par la commission compétente.\n\nDes pêcheurs rapportent une baisse du prix au kilo d’environ 4 900 à 2 500 anciennes ouguiyas et demandent une intervention publique pour limiter leurs pertes. Aucun résultat définitif des consultations ni nouveau dispositif de soutien n’a encore été annoncé.",
+    "detailSources": [
+      {
+        "label": "الأخبار — المشاورات ومطالب الصيادين",
+        "labelFr": "Alakhbar — consultations et revendications des pêcheurs",
+        "url": "https://www.alakhbar.info/6b3239b607b13b00017d1180/"
+      },
+      {
+        "label": "الحرية — تصريحات مدير الشركة",
+        "labelFr": "El Hourriya — déclarations du directeur de la SMCP",
+        "url": "https://elhourriya.net/?p=147726"
+      },
+      {
+        "label": "مدار — متابعة المشاورات وتراجع الأسعار",
+        "labelFr": "Madar — suivi des consultations et de la baisse des prix",
+        "url": "https://madar.mr/mauritanie/mauritania-nouadhibou-octopus-crisis-smcp-meetings-fishermen-factories-crisis-cell-price-committee-20261228"
+      }
+    ],
+    "detailMethod": "تحديث مستقل عن خبر تراجع الأسعار السابق. أسعار الكيلوغرام من شهادات صيادين لا من تسعيرة حكومية رسمية؛ خلية الأزمة مقترح لا قرار نافذ. الصورة أرشيفية من نواذيبو.",
+    "detailMethodFr": "Nouvelle étape distincte du précédent article sur la baisse des prix. Les prix rapportés proviennent de témoignages de pêcheurs, non d’un tarif officiel. La cellule de crise reste une proposition. Photo d’archives de Nouadhibou.",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Fishermen_in_Nouadhibou_2007.jpg",
+    "credit": "صيادون في نواذيبو، يناير 2007 (أرشيف) · Radosław Botev / Fundacja Nomos · CC BY 3.0 PL",
+    "creditFr": "Pêcheurs à Nouadhibou, janvier 2007 (archives) · Radosław Botev / Fundacja Nomos · CC BY 3.0 PL",
+    "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Fishermen_in_Nouadhibou_2007.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/pl/",
+    "source": "الأخبار — المشاورات ومطالب الصيادين",
+    "sourceFr": "Alakhbar — consultations et revendications des pêcheurs",
+    "sourceUrl": "https://www.alakhbar.info/6b3239b607b13b00017d1180/",
+    "publishedAt": "2026-12-28T12:07:56.707Z",
+    "dateISO": "2026-12-28",
+    "date": "28 ديسمبر 2026"
+  },
+  {
+    "id": "news-mauritania-biram-2029-20261228",
+    "section": "politics",
+    "cat": "موريتانيا · سياسة",
+    "catFr": "Mauritanie · Politique",
+    "title": "بيرام يتوقع مرحلة جديدة من الحكم في 2029",
+    "titleFr": "Biram prévoit une nouvelle phase de gouvernance en 2029",
+    "desc": "رئيس حركة إيرا يطرح رؤيته لمرحلة ما بعد 2029 ويدعو إلى استقطاب الكفاءات الموريتانية.",
+    "descFr": "Le président du mouvement IRA expose sa vision de l’après-2029 et appelle à mobiliser les compétences mauritaniennes.",
+    "full": "قال رئيس حركة إيرا والنائب السابق بيرام الداه اعبيد إنه يتوقع أن تشهد موريتانيا مع حلول منتصف عام 2029، أو قبل ذلك، بداية مرحلة جديدة من الحكم.\n\nودعا ولد اعبيد، في تصريحات نُقلت الاثنين 28 ديسمبر، إلى استقطاب الكفاءات الموريتانية العاملة في المؤسسات الدولية وإشراكها في إدارة الشأن العام، مشددًا على أهمية الكفاءة والمساءلة والعدالة الاجتماعية ومكافحة الإفلات من العقاب.\n\nوتأتي هذه التصريحات في سياق النقاش السياسي حول مستقبل الحكم في البلاد والاستحقاق الرئاسي المقبل. وهي تعبر عن تقدير المعارض ورؤيته السياسية، ولا تعني إعلان تغيير حكومي أو تحديد نتائج انتخابات 2029.",
+    "fullFr": "Le président du mouvement IRA et ancien député Biram Dah Abeid a dit s’attendre à ce qu’une nouvelle phase de gouvernance commence en Mauritanie vers le milieu de l’année 2029, voire auparavant.\n\nDans des propos rapportés lundi 28 décembre, il a appelé à mobiliser les compétences mauritaniennes exerçant au sein d’institutions internationales et à les associer à la gestion des affaires publiques. Il a insisté sur la compétence, la responsabilité, la justice sociale et la lutte contre l’impunité.\n\nCes déclarations s’inscrivent dans le débat politique sur l’avenir du pouvoir et la prochaine échéance présidentielle. Elles reflètent l’analyse et la vision du responsable politique, et non l’annonce d’un changement de gouvernement ou d’un résultat électoral.",
+    "detailSources": [
+      {
+        "label": "مدار — تصريحات بيرام الداه اعبيد حول 2029",
+        "labelFr": "Madar — déclarations de Biram Dah Abeid sur 2029",
+        "url": "https://madar.mr/ولد-اعبيد-سنة-2029-ستشهد-بداية-مرحلة-جديدة-من-الحكم-في-موريتانيا-2/"
+      }
+    ],
+    "detailMethod": "نُقلت التصريحات عن تغطية إعلامية للتدوينة ولم يتسن الاطلاع المباشر على أصلها؛ أُسندت التوقعات إلى صاحبها ولم تُقدَّم باعتبارها حقيقة مستقبلية. الصورة من مؤتمر صحفي سابق.",
+    "detailMethodFr": "Les déclarations sont rapportées par un média ; la publication originale n’a pas pu être consultée directement. Les projections sont clairement attribuées à leur auteur. Photo d’une ancienne conférence de presse.",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/8/88/%D8%A8%D9%8A%D8%B1%D8%A7%D9%85_%D9%88%D9%84%D8%AF_%D8%A7%D9%84%D8%AF%D8%A7%D9%87_%D9%88%D9%84%D8%AF_%D8%A7%D8%B9%D8%A8%D9%8A%D8%AF%D9%8A_%282021%29.2.jpg",
+    "credit": "بيرام الداه اعبيد في مؤتمر صحفي، 23 أغسطس 2021 (أرشيف) · منصة مدار · CC BY-SA 3.0",
+    "creditFr": "Biram Dah Abeid lors d’une conférence de presse, 23 août 2021 (archives) · Madar · CC BY-SA 3.0",
+    "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:%D8%A8%D9%8A%D8%B1%D8%A7%D9%85_%D9%88%D9%84%D8%AF_%D8%A7%D9%84%D8%AF%D8%A7%D9%87_%D9%88%D9%84%D8%AF_%D8%A7%D8%B9%D8%A8%D9%8A%D8%AF%D9%8A_(2021).2.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "مدار — تصريحات بيرام الداه اعبيد حول 2029",
+    "sourceFr": "Madar — déclarations de Biram Dah Abeid sur 2029",
+    "sourceUrl": "https://madar.mr/ولد-اعبيد-سنة-2029-ستشهد-بداية-مرحلة-جديدة-من-الحكم-في-موريتانيا-2/",
+    "publishedAt": "2026-12-28T12:07:55.707Z",
+    "dateISO": "2026-12-28",
+    "date": "28 ديسمبر 2026"
+  },
+  {
+    "id": "news-mauritania-iran-new-ambassador-20261228",
+    "section": "mauritania",
+    "cat": "موريتانيا · دبلوماسية",
+    "catFr": "Mauritanie · Diplomatie",
+    "title": "إيران تعين سفيرًا جديدًا في نواكشوط",
+    "titleFr": "L’Iran nomme un nouvel ambassadeur à Nouakchott",
+    "desc": "رضا مصطفائي دهنوي يتولى المهمة الدبلوماسية الإيرانية في موريتانيا.",
+    "descFr": "Reza Mostafaei Dehnavi est désigné pour représenter l’Iran en Mauritanie.",
+    "full": "عينت إيران الدبلوماسي رضا مصطفائي دهنوي سفيرًا جديدًا لها في موريتانيا، ضمن دفعة من السفراء الجدد الذين استقبلهم الرئيس الإيراني مسعود بزشكيان في طهران يوم 26 ديسمبر قبيل توجههم إلى بلدان عملهم.\n\nويأتي التعيين بعد نحو ثلاثة أشهر من استدعاء الخارجية الموريتانية السفير الإيراني السابق، في سبتمبر الماضي، على خلفية تحركات اعترضت عليها نواكشوط باعتبارها غير منسجمة مع الأعراف الدبلوماسية.\n\nولم يُعلن بعد موعد وصول السفير الجديد أو تقديم أوراق اعتماده. كما لم يصدر ما يؤكد ارتباط التعيين مباشرة بالخلاف الدبلوماسي السابق.",
+    "fullFr": "L’Iran a désigné le diplomate Reza Mostafaei Dehnavi comme nouvel ambassadeur en Mauritanie. Il fait partie d’un groupe de nouveaux ambassadeurs reçus par le président iranien Massoud Pezeshkian à Téhéran le 26 décembre, avant leur départ vers leurs pays d’affectation.\n\nCette nomination intervient environ trois mois après la convocation de l’ancien ambassadeur iranien par la diplomatie mauritanienne, en septembre, à propos d’activités jugées contraires aux usages diplomatiques par Nouakchott.\n\nLa date d’arrivée du nouvel ambassadeur et celle de la présentation de ses lettres de créance n’ont pas encore été annoncées. Aucun élément ne confirme un lien direct entre cette nomination et le différend diplomatique précédent.",
+    "detailSources": [
+      {
+        "label": "مدار — تعيين السفير الجديد والسياق الدبلوماسي",
+        "labelFr": "Madar — nomination et contexte diplomatique",
+        "url": "https://madar.mr/mauritanie/mauritania-iran-new-ambassador-reza-mostafaei-dehnavi-pezeshkian-farewell-after-september-summons-20261228"
+      },
+      {
+        "label": "الحرية — تعيين السفير",
+        "labelFr": "El Hourriya — nomination de l’ambassadeur",
+        "url": "https://elhourriya.net/?p=147700"
+      }
+    ],
+    "detailMethod": "قورنت تغطيتان محليتان؛ فصلنا بين التعيين والاستدعاء السابق ولم نستنتج علاقة سببية. لا تأكيد لموعد تقديم الاعتماد. الصورة للرئيس الإيراني وليست للسفير أو للمراسم الحالية.",
+    "detailMethodFr": "Deux comptes rendus locaux ont été comparés. Aucun lien causal n’est établi entre la nomination et la convocation précédente. La date de présentation des lettres de créance reste inconnue. Photo d’archives du président iranien, non du nouvel ambassadeur ni de la cérémonie.",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Masoud_Pezeshkian_2025_%28L%29.jpg",
+    "credit": "الرئيس الإيراني مسعود بزشكيان (أرشيف، ديسمبر 2025) · Khamenei.ir · CC BY 4.0",
+    "creditFr": "Le président iranien Massoud Pezeshkian (archives, décembre 2025) · Khamenei.ir · CC BY 4.0",
+    "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Masoud_Pezeshkian_2025_(L).jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "source": "مدار — تعيين السفير الجديد والسياق الدبلوماسي",
+    "sourceFr": "Madar — nomination et contexte diplomatique",
+    "sourceUrl": "https://madar.mr/mauritanie/mauritania-iran-new-ambassador-reza-mostafaei-dehnavi-pezeshkian-farewell-after-september-summons-20261228",
+    "publishedAt": "2026-12-28T12:07:54.707Z",
+    "dateISO": "2026-12-28",
+    "date": "28 ديسمبر 2026"
+  },
+  {
+    "id": "news-mauritania-oic-counterterrorism-conference-20261228",
+    "section": "mauritania",
+    "cat": "موريتانيا · أمن",
+    "catFr": "Mauritanie · Sécurité",
+    "title": "نواكشوط تستعد لمؤتمر دولي لمكافحة الإرهاب",
+    "titleFr": "Nouakchott prépare une conférence internationale contre le terrorisme",
+    "desc": "منظمة التعاون الإسلامي تحضّر لأول مؤتمر وزاري قطاعي في مارس 2027.",
+    "descFr": "L’Organisation de la coopération islamique prépare sa première conférence ministérielle sectorielle en mars 2027.",
+    "full": "تستعد نواكشوط لاستضافة أول مؤتمر وزاري قطاعي لمنظمة التعاون الإسلامي مخصص لمكافحة الإرهاب والتطرف وتمويلهما، والمقرر في مارس 2027.\n\nوبحث الأمين العام للمنظمة إسماعيل ولد الشيخ أحمد مع الأمين العام لوزارة الخارجية الموريتانية الدمان ولد همر، الأحد 27 ديسمبر، التحضيرات لهذا المؤتمر وسبل تعزيز التعاون بين المنظمة وموريتانيا.\n\nويأتي التحضير للاجتماع في ظل استمرار التحديات الأمنية بمنطقة الساحل، ما يبرز أهمية التنسيق الإقليمي والدولي في مجال الوقاية من التطرف ومواجهة تمويل الإرهاب. ولم تُعلن بعد تفاصيل جدول أعمال المؤتمر أو قائمة المشاركين.",
+    "fullFr": "Nouakchott se prépare à accueillir en mars 2027 la première conférence ministérielle sectorielle de l’Organisation de la coopération islamique consacrée à la lutte contre le terrorisme, l’extrémisme et leur financement.\n\nLe 27 décembre, le secrétaire général de l’organisation, Ismaïl Ould Cheikh Ahmed, a discuté des préparatifs avec Demane Ould Hamar, secrétaire général du ministère mauritanien des Affaires étrangères, ainsi que des moyens de renforcer leur coopération.\n\nCette préparation intervient alors que le Sahel demeure confronté à des défis sécuritaires, soulignant l’importance de la coordination régionale et internationale en matière de prévention de l’extrémisme et de lutte contre le financement du terrorisme. Le programme détaillé et la liste des participants n’ont pas encore été annoncés.",
+    "detailSources": [
+      {
+        "label": "منظمة التعاون الإسلامي — بيان رسمي عن الاجتماع والتحضير للمؤتمر",
+        "labelFr": "OCI — communiqué officiel sur la réunion et la préparation de la conférence",
+        "url": "https://oic-oci.org/en/news/9586"
+      },
+      {
+        "label": "الأخبار — التحضيرات الموريتانية",
+        "labelFr": "Alakhbar — préparatifs mauritaniens",
+        "url": "https://www.alakhbar.info/6b3230a707b13b00017d1168/"
+      }
+    ],
+    "detailMethod": "استندنا إلى البيان الأصلي للمنظمة الصادر في 27 ديسمبر 2026. المؤتمر مرتقب في مارس ولم يُعقد بعد. الصورة لمقر المنظمة في جدة.",
+    "detailMethodFr": "Le communiqué original de l’OCI du 27 décembre 2026 établit le calendrier prévisionnel. La conférence n’a pas encore eu lieu. Photo du siège de l’organisation à Djeddah.",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/5/53/Organisation_of_Islamic_Cooperation%2C_Jeddah.jpg",
+    "credit": "مقر منظمة التعاون الإسلامي في جدة، فبراير 2019 (أرشيف) · Tahir mq · CC BY-SA 4.0",
+    "creditFr": "Siège de l’Organisation de la coopération islamique à Djeddah, février 2019 (archives) · Tahir mq · CC BY-SA 4.0",
+    "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Organisation_of_Islamic_Cooperation%2C_Jeddah.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "منظمة التعاون الإسلامي — بيان رسمي عن الاجتماع والتحضير للمؤتمر",
+    "sourceFr": "OCI — communiqué officiel sur la réunion et la préparation de la conférence",
+    "sourceUrl": "https://oic-oci.org/en/news/9586",
+    "publishedAt": "2026-12-28T12:07:53.707Z",
+    "dateISO": "2026-12-28",
+    "date": "28 ديسمبر 2026"
+  },
+  {
+    "id": "news-mauritania-budget-parliament-20261228",
+    "section": "economy",
+    "cat": "موريتانيا · اقتصاد",
+    "catFr": "Mauritanie · Économie",
+    "title": "ميزانية 2027 أمام البرلمان",
+    "titleFr": "Le budget 2027 devant le Parlement",
+    "desc": "مشروع قانون المالية يتجه إلى المناقشة والتصويت، مع إيرادات متوقعة تتجاوز 152 مليار أوقية جديدة.",
+    "descFr": "Le projet de loi de finances est inscrit au débat et au vote, avec des recettes et dons attendus de plus de 152 milliards de MRU.",
+    "full": "تتجه الأنظار اليوم الاثنين 28 ديسمبر إلى الجمعية الوطنية، حيث بُرمجت جلسة عامة لمناقشة مشروع قانون المالية لسنة 2027 والتصويت عليه.\n\nويحدد مشروع الميزانية، وفق الصيغة التي صادق عليها مجلس الوزراء في أكتوبر الماضي، مجموع الإيرادات والمنح عند 152.11 مليار أوقية جديدة، والنفقات والقروض الصافية عند 145.91 مليارًا، بفائض إجمالي متوقع قدره 6.20 مليارات أوقية جديدة.\n\nوتضع الحكومة ضمن أولوياتها الاستثمارية مواصلة برامج تنمية نواكشوط وتعميم الوصول إلى الخدمات الأساسية والتنمية المحلية، إلى جانب مشاريع تنمية ولاية داخلت نواذيبو. وتظل الأرقام المعلنة مرتبطة بصيغة المشروع وبالتعديلات التي قد يعتمدها البرلمان. ولم تتأكد بعد نتيجة التصويت عند نشر هذا الخبر.",
+    "fullFr": "L’attention se porte ce lundi 28 décembre sur l’Assemblée nationale, où une séance plénière est programmée pour examiner le projet de loi de finances 2027 et le soumettre au vote.\n\nLa version approuvée en octobre par le Conseil des ministres prévoit 152,11 milliards de nouvelles ouguiyas de recettes et dons, contre 145,91 milliards de dépenses et prêts nets, soit un excédent global attendu de 6,20 milliards de MRU.\n\nLe gouvernement prévoit notamment de poursuivre le développement de Nouakchott et les programmes d’accès aux services essentiels et de développement local, ainsi que les projets concernant Dakhlet Nouadhibou. Ces chiffres correspondent au projet initial et restent susceptibles d’être modifiés au Parlement. Le résultat du vote n’était pas encore confirmé au moment de la publication.",
+    "detailSources": [
+      {
+        "label": "الوكالة الموريتانية للأنباء — جدول جلسات الجمعية الوطنية",
+        "labelFr": "AMI — calendrier des séances de l’Assemblée nationale",
+        "url": "https://www.ami.mr/archives/272261"
+      },
+      {
+        "label": "الرئاسة — بيان مجلس الوزراء بشأن المشروع في 21 أكتوبر",
+        "labelFr": "Présidence — communiqué du Conseil des ministres du 21 octobre",
+        "url": "https://presidence.mr/ar/node/3855"
+      },
+      {
+        "label": "الأخبار — تعديلات لجنة المالية",
+        "labelFr": "Alakhbar — amendements de la commission des finances",
+        "url": "https://www.alakhbar.info/6b3233d907b13b00017d1173/"
+      }
+    ],
+    "detailMethod": "الجدولة من الوكالة الرسمية، والأرقام من بيان الرئاسة بشأن الصيغة الحكومية الأصلية. لا نتيجة تصويت مؤكدة عند التحرير؛ لم نقدم الأرقام باعتبارها اعتمادًا نهائيًا. الصورة أرشيفية.",
+    "detailMethodFr": "Le calendrier provient de l’agence officielle et les montants du projet initial du communiqué de la présidence. Aucun résultat de vote vérifié lors de la rédaction ; les montants ne sont pas présentés comme définitifs. Photo d’archives.",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Mauritanian_National_Assembly.jpg",
+    "credit": "الجمعية الوطنية الموريتانية، صورة أرشيفية من 2005 لا توثق الاجتماع الحالي · Assemblée Nationale Mauritanienne / Wikimedia Commons · CC BY-SA 4.0",
+    "creditFr": "Assemblée nationale mauritanienne, archives de 2005, hors réunion actuelle · Assemblée Nationale Mauritanienne / Wikimedia Commons · CC BY-SA 4.0",
+    "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Mauritanian_National_Assembly.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "الوكالة الموريتانية للأنباء — جدول جلسات الجمعية الوطنية",
+    "sourceFr": "AMI — calendrier des séances de l’Assemblée nationale",
+    "sourceUrl": "https://www.ami.mr/archives/272261",
+    "publishedAt": "2026-12-28T12:07:52.707Z",
+    "dateISO": "2026-12-28",
+    "date": "28 ديسمبر 2026"
+  },
+  {
+    "id": "news-mauritania-diphtheria-vaccination-alert-20261228",
+    "section": "mauritania",
+    "cat": "موريتانيا · صحة",
+    "catFr": "Mauritanie · Santé",
+    "title": "الصحة تدعو للتلقيح بعد تسجيل إصابات بالدفتيريا",
+    "titleFr": "La Santé appelle à la vaccination après des cas de diphtérie",
+    "desc": "دعوة إلى استكمال جرعات تلقيح الأطفال، دون إعلان حصيلة الإصابات الجديدة.",
+    "descFr": "Les autorités appellent à compléter les doses de vaccination des enfants, sans préciser le nombre de nouveaux cas.",
+    "full": "دعت وزارة الصحة الأسر إلى استكمال تلقيح أطفالها ضد الدفتيريا، المعروفة أيضًا بالخناق، بعد تسجيل إصابات بالمرض في موريتانيا.\n\nوأكد البرنامج الوطني للتهذيب من أجل الصحة، في بلاغ نشر الأحد 27 ديسمبر، أهمية الالتزام بمواعيد الجرعات المدرجة في الجدول الوطني للتلقيح، موضحًا أن اللقاحات متاحة مجانًا في المراكز الصحية. ولم يحدد البلاغ عدد الإصابات الأخيرة أو الولايات التي سُجلت فيها.\n\nوكانت موريتانيا قد شهدت انتشارًا للمرض خلال العامين الماضيين. ووفق بيانات منظمة الصحة العالمية، سُجلت 1439 إصابة مؤكدة و56 وفاة بين يناير 2025 و29 مارس 2026. وهذه حصيلة تاريخية لتلك الفترة وليست إحصاءً للحالات الجديدة.",
+    "fullFr": "Le ministère de la Santé a appelé les familles à compléter la vaccination de leurs enfants contre la diphtérie après l’enregistrement de cas en Mauritanie.\n\nDans un message diffusé le dimanche 27 décembre, le Programme national d’éducation pour la santé a souligné l’importance de respecter le calendrier vaccinal national. Les vaccins sont disponibles gratuitement dans les centres de santé. Le message ne précise ni le nombre de cas récents ni les wilayas concernées.\n\nLa Mauritanie avait déjà connu une propagation de la maladie au cours des deux dernières années. Selon l’Organisation mondiale de la Santé, 1 439 cas confirmés et 56 décès ont été recensés entre janvier 2025 et le 29 mars 2026. Ce bilan historique ne correspond pas aux nouveaux cas signalés.",
+    "detailSources": [
+      {
+        "label": "تكنت — بلاغ البرنامج الوطني للتثقيف الصحي",
+        "labelFr": "Tiguent — message du programme national d’éducation pour la santé",
+        "url": "https://tig.mr/contents/article/65580"
+      },
+      {
+        "label": "الطواري — الدعوة للتلقيح",
+        "labelFr": "Tawari — appel à la vaccination",
+        "url": "https://tawari.info/article/22179"
+      },
+      {
+        "label": "منظمة الصحة العالمية — الحصيلة التاريخية والاستجابة",
+        "labelFr": "OMS — bilan historique et riposte",
+        "url": "https://www.afro.who.int/countries/mauritania/news/strengthening-vigilance-contain-diphtheria-mauritania"
+      }
+    ],
+    "detailMethod": "البلاغ المنقول عن البرنامج الوطني لا يحدد عدد الإصابات الجديدة. لم ننشر رقم سبعة لغياب التوثيق. أرقام المنظمة محصورة في الفترة المحددة؛ الصورة توضيحية وليست من الحملة الموريتانية الحالية.",
+    "detailMethodFr": "Le message du programme national ne précise pas le nombre de nouveaux cas ; le chiffre de sept n’a pas été confirmé. Les données de l’OMS concernent la période indiquée. Photo illustrative, non de la campagne mauritanienne actuelle.",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Vaccination.jpg",
+    "credit": "صورة توضيحية لعملية تلقيح (أرشيف) · وزارة الصحة والخدمات الإنسانية الأمريكية / CDC · ملكية عامة",
+    "creditFr": "Illustration d’une vaccination (archives) · U.S. Department of Health and Human Services / CDC · domaine public",
+    "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Vaccination.jpg",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source": "تكنت — بلاغ البرنامج الوطني للتثقيف الصحي",
+    "sourceFr": "Tiguent — message du programme national d’éducation pour la santé",
+    "sourceUrl": "https://tig.mr/contents/article/65580",
+    "publishedAt": "2026-12-28T12:07:51.707Z",
+    "dateISO": "2026-12-28",
+    "date": "28 ديسمبر 2026"
+  },
+  {
+    "id": "news-world-us-cuba-escalation-20261228",
+    "section": "world",
+    "cat": "دولي · سياسة",
+    "catFr": "Monde · Politique",
+    "title": "تصعيد أمريكي ضد كوبا",
+    "titleFr": "Escalade américaine contre Cuba",
+    "desc": "واشنطن تعلن ضربة عسكرية وهافانا تدينها وتؤكد حقها في الدفاع عن نفسها.",
+    "descFr": "Washington annonce une frappe militaire, condamnée par La Havane qui affirme son droit à la défense.",
+    "full": "أعلن الرئيس الأمريكي دونالد ترامب الاثنين 28 ديسمبر تنفيذ الولايات المتحدة ضربة عسكرية ضد كوبا، في تصعيد جديد للتوترات بين واشنطن وهافانا.\n\nوبرر ترامب التحرك بالقول إن برنامجًا عسكريًا كوبيًا يشكل تهديدًا لبلاده. وأوضح لاحقًا أنه لا يخطط حاليًا لضربات إضافية ما لم ترد كوبا، مع إبداء استعداد للتواصل مع القيادة الكوبية.\n\nوفي المقابل، أدانت الخارجية الكوبية الضربة، واعتبرتها انتهاكًا للقانون الدولي. وأكد وزير الخارجية برونو رودريغيز حق بلاده في الدفاع عن سيادتها واستقلالها.\n\nولم تتأكد بصورة مستقلة نتائج الضربة التي أعلنتها واشنطن عند إعداد هذا الخبر. ويأتي التصعيد في سياق علاقات متوترة بين البلدين منذ عقود، رغم استئناف العلاقات الدبلوماسية في 2015، واستمرار العقوبات الأمريكية على كوبا.",
+    "fullFr": "Le président américain Donald Trump a annoncé lundi 28 décembre une frappe militaire des États-Unis contre Cuba, marquant une nouvelle escalade des tensions entre Washington et La Havane.\n\nIl a justifié cette action en affirmant qu’un programme militaire cubain constituait une menace pour son pays. Il a indiqué par la suite ne pas prévoir de nouvelles frappes pour l’instant, sauf en cas de riposte cubaine, tout en se disant disposé à dialoguer avec les dirigeants cubains.\n\nLa diplomatie cubaine a pour sa part condamné la frappe, la qualifiant de violation du droit international. Le ministre des Affaires étrangères Bruno Rodríguez a affirmé le droit de son pays à défendre sa souveraineté et son indépendance.\n\nLes résultats de la frappe annoncée par Washington n’avaient pas été vérifiés de façon indépendante lors de la rédaction. Cette escalade s’inscrit dans des décennies de relations tendues, malgré leur rétablissement diplomatique en 2015 et le maintien des sanctions américaines contre Cuba.",
+    "detailSources": [
+      {
+        "label": "رويترز — إعلان ترامب",
+        "labelFr": "Reuters — annonce de Trump",
+        "url": "https://www.investing.com/news/world-news/trump-says-us-military-launched-precision-strike-against-cuba-5104274"
+      },
+      {
+        "label": "الأناضول — تصريحات ترامب اللاحقة",
+        "labelFr": "Anadolu — déclarations ultérieures de Trump",
+        "url": "https://mobil.aa.com.tr/ar/دولي/ترامب-لا-نخطط-لهجوم-إضافي-على-كوبا-ما-لم-ترد/4173260"
+      },
+      {
+        "label": "مدار — الموقف الكوبي نقلًا عن وكالة الصحافة الفرنسية",
+        "labelFr": "Madar — réaction cubaine rapportée par l’AFP",
+        "url": "https://madar.mr/news/cuba-condemns-us-strike-violation-international-law-rodriguez-self-defence-un-envoy-russia-mexico-caricom-reactions-20261228/"
+      }
+    ],
+    "detailMethod": "قورنت تصريحات الرئيس الأمريكي المنقولة عن وكالات الأنباء بالموقف الكوبي الذي نقلته وكالة الصحافة الفرنسية. النتائج غير متحقق منها بصورة مستقلة. الصورة أرشيفية لمدينة هافانا.",
+    "detailMethodFr": "Les déclarations américaines rapportées par les agences ont été confrontées à la réaction cubaine rapportée par l’AFP. Les résultats ne sont pas vérifiés indépendamment. Photo d’archives de La Havane.",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Evening_in_Havana1.jpg/960px-Evening_in_Havana1.jpg",
+    "credit": "مدينة هافانا في أبريل 2018 (أرشيف) · kuhnmi · CC BY 2.0 · نسخة مصغرة",
+    "creditFr": "La Havane, avril 2018 (archives) · kuhnmi · CC BY 2.0 · version réduite",
+    "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Evening_in_Havana1.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "source": "رويترز — إعلان ترامب",
+    "sourceFr": "Reuters — annonce de Trump",
+    "sourceUrl": "https://www.investing.com/news/world-news/trump-says-us-military-launched-precision-strike-against-cuba-5104274",
+    "publishedAt": "2026-12-28T12:07:50.707Z",
+    "dateISO": "2026-12-28",
+    "date": "28 ديسمبر 2026"
   }
 ];

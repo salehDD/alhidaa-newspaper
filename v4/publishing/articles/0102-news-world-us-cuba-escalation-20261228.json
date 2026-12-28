@@ -1,0 +1,42 @@
+{
+  "id": "news-world-us-cuba-escalation-20261228",
+  "section": "world",
+  "cat": "دولي · سياسة",
+  "catFr": "Monde · Politique",
+  "title": "تصعيد أمريكي ضد كوبا",
+  "titleFr": "Escalade américaine contre Cuba",
+  "desc": "واشنطن تعلن ضربة عسكرية وهافانا تدينها وتؤكد حقها في الدفاع عن نفسها.",
+  "descFr": "Washington annonce une frappe militaire, condamnée par La Havane qui affirme son droit à la défense.",
+  "full": "أعلن الرئيس الأمريكي دونالد ترامب الاثنين 28 ديسمبر تنفيذ الولايات المتحدة ضربة عسكرية ضد كوبا، في تصعيد جديد للتوترات بين واشنطن وهافانا.\n\nوبرر ترامب التحرك بالقول إن برنامجًا عسكريًا كوبيًا يشكل تهديدًا لبلاده. وأوضح لاحقًا أنه لا يخطط حاليًا لضربات إضافية ما لم ترد كوبا، مع إبداء استعداد للتواصل مع القيادة الكوبية.\n\nوفي المقابل، أدانت الخارجية الكوبية الضربة، واعتبرتها انتهاكًا للقانون الدولي. وأكد وزير الخارجية برونو رودريغيز حق بلاده في الدفاع عن سيادتها واستقلالها.\n\nولم تتأكد بصورة مستقلة نتائج الضربة التي أعلنتها واشنطن عند إعداد هذا الخبر. ويأتي التصعيد في سياق علاقات متوترة بين البلدين منذ عقود، رغم استئناف العلاقات الدبلوماسية في 2015، واستمرار العقوبات الأمريكية على كوبا.",
+  "fullFr": "Le président américain Donald Trump a annoncé lundi 28 décembre une frappe militaire des États-Unis contre Cuba, marquant une nouvelle escalade des tensions entre Washington et La Havane.\n\nIl a justifié cette action en affirmant qu’un programme militaire cubain constituait une menace pour son pays. Il a indiqué par la suite ne pas prévoir de nouvelles frappes pour l’instant, sauf en cas de riposte cubaine, tout en se disant disposé à dialoguer avec les dirigeants cubains.\n\nLa diplomatie cubaine a pour sa part condamné la frappe, la qualifiant de violation du droit international. Le ministre des Affaires étrangères Bruno Rodríguez a affirmé le droit de son pays à défendre sa souveraineté et son indépendance.\n\nLes résultats de la frappe annoncée par Washington n’avaient pas été vérifiés de façon indépendante lors de la rédaction. Cette escalade s’inscrit dans des décennies de relations tendues, malgré leur rétablissement diplomatique en 2015 et le maintien des sanctions américaines contre Cuba.",
+  "detailSources": [
+    {
+      "label": "رويترز — إعلان ترامب",
+      "labelFr": "Reuters — annonce de Trump",
+      "url": "https://www.investing.com/news/world-news/trump-says-us-military-launched-precision-strike-against-cuba-5104274"
+    },
+    {
+      "label": "الأناضول — تصريحات ترامب اللاحقة",
+      "labelFr": "Anadolu — déclarations ultérieures de Trump",
+      "url": "https://mobil.aa.com.tr/ar/دولي/ترامب-لا-نخطط-لهجوم-إضافي-على-كوبا-ما-لم-ترد/4173260"
+    },
+    {
+      "label": "مدار — الموقف الكوبي نقلًا عن وكالة الصحافة الفرنسية",
+      "labelFr": "Madar — réaction cubaine rapportée par l’AFP",
+      "url": "https://madar.mr/news/cuba-condemns-us-strike-violation-international-law-rodriguez-self-defence-un-envoy-russia-mexico-caricom-reactions-20261228/"
+    }
+  ],
+  "detailMethod": "قورنت تصريحات الرئيس الأمريكي المنقولة عن وكالات الأنباء بالموقف الكوبي الذي نقلته وكالة الصحافة الفرنسية. النتائج غير متحقق منها بصورة مستقلة. الصورة أرشيفية لمدينة هافانا.",
+  "detailMethodFr": "Les déclarations américaines rapportées par les agences ont été confrontées à la réaction cubaine rapportée par l’AFP. Les résultats ne sont pas vérifiés indépendamment. Photo d’archives de La Havane.",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Evening_in_Havana1.jpg/960px-Evening_in_Havana1.jpg",
+  "credit": "مدينة هافانا في أبريل 2018 (أرشيف) · kuhnmi · CC BY 2.0 · نسخة مصغرة",
+  "creditFr": "La Havane, avril 2018 (archives) · kuhnmi · CC BY 2.0 · version réduite",
+  "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Evening_in_Havana1.jpg",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "رويترز — إعلان ترامب",
+  "sourceFr": "Reuters — annonce de Trump",
+  "sourceUrl": "https://www.investing.com/news/world-news/trump-says-us-military-launched-precision-strike-against-cuba-5104274",
+  "publishedAt": "2026-12-28T12:07:50.707Z",
+  "dateISO": "2026-12-28",
+  "date": "28 ديسمبر 2026"
+}

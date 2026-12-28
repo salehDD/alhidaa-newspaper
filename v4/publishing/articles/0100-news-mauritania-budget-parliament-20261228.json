@@ -1,0 +1,42 @@
+{
+  "id": "news-mauritania-budget-parliament-20261228",
+  "section": "economy",
+  "cat": "موريتانيا · اقتصاد",
+  "catFr": "Mauritanie · Économie",
+  "title": "ميزانية 2027 أمام البرلمان",
+  "titleFr": "Le budget 2027 devant le Parlement",
+  "desc": "مشروع قانون المالية يتجه إلى المناقشة والتصويت، مع إيرادات متوقعة تتجاوز 152 مليار أوقية جديدة.",
+  "descFr": "Le projet de loi de finances est inscrit au débat et au vote, avec des recettes et dons attendus de plus de 152 milliards de MRU.",
+  "full": "تتجه الأنظار اليوم الاثنين 28 ديسمبر إلى الجمعية الوطنية، حيث بُرمجت جلسة عامة لمناقشة مشروع قانون المالية لسنة 2027 والتصويت عليه.\n\nويحدد مشروع الميزانية، وفق الصيغة التي صادق عليها مجلس الوزراء في أكتوبر الماضي، مجموع الإيرادات والمنح عند 152.11 مليار أوقية جديدة، والنفقات والقروض الصافية عند 145.91 مليارًا، بفائض إجمالي متوقع قدره 6.20 مليارات أوقية جديدة.\n\nوتضع الحكومة ضمن أولوياتها الاستثمارية مواصلة برامج تنمية نواكشوط وتعميم الوصول إلى الخدمات الأساسية والتنمية المحلية، إلى جانب مشاريع تنمية ولاية داخلت نواذيبو. وتظل الأرقام المعلنة مرتبطة بصيغة المشروع وبالتعديلات التي قد يعتمدها البرلمان. ولم تتأكد بعد نتيجة التصويت عند نشر هذا الخبر.",
+  "fullFr": "L’attention se porte ce lundi 28 décembre sur l’Assemblée nationale, où une séance plénière est programmée pour examiner le projet de loi de finances 2027 et le soumettre au vote.\n\nLa version approuvée en octobre par le Conseil des ministres prévoit 152,11 milliards de nouvelles ouguiyas de recettes et dons, contre 145,91 milliards de dépenses et prêts nets, soit un excédent global attendu de 6,20 milliards de MRU.\n\nLe gouvernement prévoit notamment de poursuivre le développement de Nouakchott et les programmes d’accès aux services essentiels et de développement local, ainsi que les projets concernant Dakhlet Nouadhibou. Ces chiffres correspondent au projet initial et restent susceptibles d’être modifiés au Parlement. Le résultat du vote n’était pas encore confirmé au moment de la publication.",
+  "detailSources": [
+    {
+      "label": "الوكالة الموريتانية للأنباء — جدول جلسات الجمعية الوطنية",
+      "labelFr": "AMI — calendrier des séances de l’Assemblée nationale",
+      "url": "https://www.ami.mr/archives/272261"
+    },
+    {
+      "label": "الرئاسة — بيان مجلس الوزراء بشأن المشروع في 21 أكتوبر",
+      "labelFr": "Présidence — communiqué du Conseil des ministres du 21 octobre",
+      "url": "https://presidence.mr/ar/node/3855"
+    },
+    {
+      "label": "الأخبار — تعديلات لجنة المالية",
+      "labelFr": "Alakhbar — amendements de la commission des finances",
+      "url": "https://www.alakhbar.info/6b3233d907b13b00017d1173/"
+    }
+  ],
+  "detailMethod": "الجدولة من الوكالة الرسمية، والأرقام من بيان الرئاسة بشأن الصيغة الحكومية الأصلية. لا نتيجة تصويت مؤكدة عند التحرير؛ لم نقدم الأرقام باعتبارها اعتمادًا نهائيًا. الصورة أرشيفية.",
+  "detailMethodFr": "Le calendrier provient de l’agence officielle et les montants du projet initial du communiqué de la présidence. Aucun résultat de vote vérifié lors de la rédaction ; les montants ne sont pas présentés comme définitifs. Photo d’archives.",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Mauritanian_National_Assembly.jpg",
+  "credit": "الجمعية الوطنية الموريتانية، صورة أرشيفية من 2005 لا توثق الاجتماع الحالي · Assemblée Nationale Mauritanienne / Wikimedia Commons · CC BY-SA 4.0",
+  "creditFr": "Assemblée nationale mauritanienne, archives de 2005, hors réunion actuelle · Assemblée Nationale Mauritanienne / Wikimedia Commons · CC BY-SA 4.0",
+  "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Mauritanian_National_Assembly.jpg",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "source": "الوكالة الموريتانية للأنباء — جدول جلسات الجمعية الوطنية",
+  "sourceFr": "AMI — calendrier des séances de l’Assemblée nationale",
+  "sourceUrl": "https://www.ami.mr/archives/272261",
+  "publishedAt": "2026-12-28T12:07:52.707Z",
+  "dateISO": "2026-12-28",
+  "date": "28 ديسمبر 2026"
+}

@@ -1,0 +1,42 @@
+{
+  "id": "news-mauritania-octopus-government-response-20261228",
+  "section": "economy",
+  "cat": "موريتانيا · اقتصاد",
+  "catFr": "Mauritanie · Économie",
+  "title": "تحرك حكومي لاحتواء أزمة الأخطبوط في نواذيبو",
+  "titleFr": "Mobilisation des autorités face à la crise du poulpe à Nouadhibou",
+  "desc": "لقاءات مع الصيادين والمصنعين لبحث تراجع الأسعار وإمكانية تشكيل خلية أزمة.",
+  "descFr": "Des discussions avec pêcheurs et industriels visent à enrayer la chute des prix, avec une cellule de crise envisagée.",
+  "full": "بدأت الشركة الموريتانية لتسويق الأسماك مشاورات مع الفاعلين في قطاع الصيد التقليدي بنواذيبو، في محاولة لاحتواء أزمة تراجع أسعار الأخطبوط التي انعكست على مداخيل الصيادين.\n\nوالتقى المدير العام للشركة يرب المان ممثلين عن الصيادين الأحد 27 ديسمبر، على أن تتواصل المشاورات مع أصحاب المصانع الاثنين. وتشمل المقترحات المطروحة تشكيل خلية أزمة تجمع الجهات المعنية بالقطاع، إلى جانب بحث الأسعار في إطار اللجنة المختصة.\n\nويقول صيادون إن سعر الكيلوغرام تراجع من نحو 4900 إلى 2500 أوقية قديمة، مطالبين بتدخل حكومي يخفف خسائرهم. ولم تُعلن بعد نتائج نهائية للمشاورات أو آلية دعم جديدة.",
+  "fullFr": "La Société mauritanienne de commercialisation du poisson (SMCP) a engagé des consultations avec les acteurs de la pêche artisanale à Nouadhibou pour tenter d’enrayer la chute du prix du poulpe, qui pèse sur les revenus des pêcheurs.\n\nSon directeur général, Yerba Ould El Maan, a rencontré des représentants des pêcheurs le dimanche 27 décembre. Les échanges doivent se poursuivre lundi avec les industriels. Parmi les pistes envisagées figurent une cellule de crise réunissant les parties concernées et un examen des prix par la commission compétente.\n\nDes pêcheurs rapportent une baisse du prix au kilo d’environ 4 900 à 2 500 anciennes ouguiyas et demandent une intervention publique pour limiter leurs pertes. Aucun résultat définitif des consultations ni nouveau dispositif de soutien n’a encore été annoncé.",
+  "detailSources": [
+    {
+      "label": "الأخبار — المشاورات ومطالب الصيادين",
+      "labelFr": "Alakhbar — consultations et revendications des pêcheurs",
+      "url": "https://www.alakhbar.info/6b3239b607b13b00017d1180/"
+    },
+    {
+      "label": "الحرية — تصريحات مدير الشركة",
+      "labelFr": "El Hourriya — déclarations du directeur de la SMCP",
+      "url": "https://elhourriya.net/?p=147726"
+    },
+    {
+      "label": "مدار — متابعة المشاورات وتراجع الأسعار",
+      "labelFr": "Madar — suivi des consultations et de la baisse des prix",
+      "url": "https://madar.mr/mauritanie/mauritania-nouadhibou-octopus-crisis-smcp-meetings-fishermen-factories-crisis-cell-price-committee-20261228"
+    }
+  ],
+  "detailMethod": "تحديث مستقل عن خبر تراجع الأسعار السابق. أسعار الكيلوغرام من شهادات صيادين لا من تسعيرة حكومية رسمية؛ خلية الأزمة مقترح لا قرار نافذ. الصورة أرشيفية من نواذيبو.",
+  "detailMethodFr": "Nouvelle étape distincte du précédent article sur la baisse des prix. Les prix rapportés proviennent de témoignages de pêcheurs, non d’un tarif officiel. La cellule de crise reste une proposition. Photo d’archives de Nouadhibou.",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Fishermen_in_Nouadhibou_2007.jpg",
+  "credit": "صيادون في نواذيبو، يناير 2007 (أرشيف) · Radosław Botev / Fundacja Nomos · CC BY 3.0 PL",
+  "creditFr": "Pêcheurs à Nouadhibou, janvier 2007 (archives) · Radosław Botev / Fundacja Nomos · CC BY 3.0 PL",
+  "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Fishermen_in_Nouadhibou_2007.jpg",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0/pl/",
+  "source": "الأخبار — المشاورات ومطالب الصيادين",
+  "sourceFr": "Alakhbar — consultations et revendications des pêcheurs",
+  "sourceUrl": "https://www.alakhbar.info/6b3239b607b13b00017d1180/",
+  "publishedAt": "2026-12-28T12:07:56.707Z",
+  "dateISO": "2026-12-28",
+  "date": "28 ديسمبر 2026"
+}

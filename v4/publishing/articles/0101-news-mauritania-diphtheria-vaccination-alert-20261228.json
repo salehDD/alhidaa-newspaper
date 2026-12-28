@@ -1,0 +1,42 @@
+{
+  "id": "news-mauritania-diphtheria-vaccination-alert-20261228",
+  "section": "mauritania",
+  "cat": "موريتانيا · صحة",
+  "catFr": "Mauritanie · Santé",
+  "title": "الصحة تدعو للتلقيح بعد تسجيل إصابات بالدفتيريا",
+  "titleFr": "La Santé appelle à la vaccination après des cas de diphtérie",
+  "desc": "دعوة إلى استكمال جرعات تلقيح الأطفال، دون إعلان حصيلة الإصابات الجديدة.",
+  "descFr": "Les autorités appellent à compléter les doses de vaccination des enfants, sans préciser le nombre de nouveaux cas.",
+  "full": "دعت وزارة الصحة الأسر إلى استكمال تلقيح أطفالها ضد الدفتيريا، المعروفة أيضًا بالخناق، بعد تسجيل إصابات بالمرض في موريتانيا.\n\nوأكد البرنامج الوطني للتهذيب من أجل الصحة، في بلاغ نشر الأحد 27 ديسمبر، أهمية الالتزام بمواعيد الجرعات المدرجة في الجدول الوطني للتلقيح، موضحًا أن اللقاحات متاحة مجانًا في المراكز الصحية. ولم يحدد البلاغ عدد الإصابات الأخيرة أو الولايات التي سُجلت فيها.\n\nوكانت موريتانيا قد شهدت انتشارًا للمرض خلال العامين الماضيين. ووفق بيانات منظمة الصحة العالمية، سُجلت 1439 إصابة مؤكدة و56 وفاة بين يناير 2025 و29 مارس 2026. وهذه حصيلة تاريخية لتلك الفترة وليست إحصاءً للحالات الجديدة.",
+  "fullFr": "Le ministère de la Santé a appelé les familles à compléter la vaccination de leurs enfants contre la diphtérie après l’enregistrement de cas en Mauritanie.\n\nDans un message diffusé le dimanche 27 décembre, le Programme national d’éducation pour la santé a souligné l’importance de respecter le calendrier vaccinal national. Les vaccins sont disponibles gratuitement dans les centres de santé. Le message ne précise ni le nombre de cas récents ni les wilayas concernées.\n\nLa Mauritanie avait déjà connu une propagation de la maladie au cours des deux dernières années. Selon l’Organisation mondiale de la Santé, 1 439 cas confirmés et 56 décès ont été recensés entre janvier 2025 et le 29 mars 2026. Ce bilan historique ne correspond pas aux nouveaux cas signalés.",
+  "detailSources": [
+    {
+      "label": "تكنت — بلاغ البرنامج الوطني للتثقيف الصحي",
+      "labelFr": "Tiguent — message du programme national d’éducation pour la santé",
+      "url": "https://tig.mr/contents/article/65580"
+    },
+    {
+      "label": "الطواري — الدعوة للتلقيح",
+      "labelFr": "Tawari — appel à la vaccination",
+      "url": "https://tawari.info/article/22179"
+    },
+    {
+      "label": "منظمة الصحة العالمية — الحصيلة التاريخية والاستجابة",
+      "labelFr": "OMS — bilan historique et riposte",
+      "url": "https://www.afro.who.int/countries/mauritania/news/strengthening-vigilance-contain-diphtheria-mauritania"
+    }
+  ],
+  "detailMethod": "البلاغ المنقول عن البرنامج الوطني لا يحدد عدد الإصابات الجديدة. لم ننشر رقم سبعة لغياب التوثيق. أرقام المنظمة محصورة في الفترة المحددة؛ الصورة توضيحية وليست من الحملة الموريتانية الحالية.",
+  "detailMethodFr": "Le message du programme national ne précise pas le nombre de nouveaux cas ; le chiffre de sept n’a pas été confirmé. Les données de l’OMS concernent la période indiquée. Photo illustrative, non de la campagne mauritanienne actuelle.",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Vaccination.jpg",
+  "credit": "صورة توضيحية لعملية تلقيح (أرشيف) · وزارة الصحة والخدمات الإنسانية الأمريكية / CDC · ملكية عامة",
+  "creditFr": "Illustration d’une vaccination (archives) · U.S. Department of Health and Human Services / CDC · domaine public",
+  "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Vaccination.jpg",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "تكنت — بلاغ البرنامج الوطني للتثقيف الصحي",
+  "sourceFr": "Tiguent — message du programme national d’éducation pour la santé",
+  "sourceUrl": "https://tig.mr/contents/article/65580",
+  "publishedAt": "2026-12-28T12:07:51.707Z",
+  "dateISO": "2026-12-28",
+  "date": "28 ديسمبر 2026"
+}
