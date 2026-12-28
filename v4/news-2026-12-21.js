@@ -5580,5 +5580,159 @@ const alhidaaDec21Cards = [
     "publishedAt": "2026-12-28T16:45:33.902Z",
     "dateISO": "2026-12-28",
     "date": "28 ديسمبر 2026"
+  },
+  {
+    "id": "news-mauritania-timbedra-livestock-investment-20261228",
+    "section": "economy",
+    "cat": "موريتانيا · اقتصاد",
+    "catFr": "Mauritanie · Économie",
+    "title": "35 مليون دولار للاستثمار في الثروة الحيوانية بتمبدغة",
+    "titleFr": "Timbedra : 35 millions de dollars pour un projet d’élevage",
+    "desc": "مشروع محجر ومزرعة على ألف هكتار، يستهدف توسيع الإنتاج الحيواني وتوفير 250 فرصة عمل.",
+    "descFr": "Un projet de ferme et de quarantaine animale sur 1 000 hectares vise à développer la production et à créer 250 emplois.",
+    "full": "وضعت السلطات الموريتانية، اليوم الاثنين في تمبدغة بولاية الحوض الشرقي، حجر الأساس لمشروع «بوادينا» للاستثمار في الثروة الحيوانية، بكلفة تقدر بنحو 35 مليون دولار، تنفذه شركة الرحمة للإنتاج الزراعي والحيواني.\n\nويجمع المشروع بين مزرعة ومحجر بيطري على مساحة ألف هكتار. وتقدر طاقته الاستيعابية المعلنة بمئة ألف رأس من الأغنام و60 ألفا من الأبقار وعشرة آلاف من الإبل، مع تخصيص جزء من نشاطه لإنتاج الأعلاف للسوق المحلية والمحاجر والتصدير.\n\nوتتوقع الجهات القائمة على المشروع توفير 250 فرصة عمل. ويأتي إطلاقه في سياق جهود لرفع قيمة الإنتاج الحيواني، عبر تحسين السلالات وزراعة الأعلاف وإنشاء مرافق لتجميع الألبان وتطوير أساليب التربية.\n\nوتظل أهمية المشروع الاقتصادية مرتبطة بمدى إنجازه ودخوله الفعلي مرحلة الإنتاج، وقدرته على خلق فرص عمل مستدامة وتعزيز الاستفادة المحلية من الثروة الحيوانية الموريتانية.",
+    "fullFr": "Les autorités mauritaniennes ont posé ce lundi à Timbedra, dans le Hodh Ech Chargui, la première pierre du projet d’élevage « Bawadina », porté par la société Errahma de production agricole et animale, pour un investissement estimé à 35 millions de dollars.\n\nLe projet associe une ferme et un centre de quarantaine vétérinaire sur 1 000 hectares. La capacité annoncée atteint 100 000 ovins, 60 000 bovins et 10 000 camelins. Une partie de l’activité sera consacrée à la production de fourrage pour le marché intérieur, les centres de quarantaine et l’exportation.\n\nLes promoteurs prévoient 250 emplois. Cette initiative s’inscrit dans les efforts de valorisation de la production animale, notamment l’amélioration des races, la culture fourragère, la collecte de lait et la modernisation des pratiques d’élevage.\n\nL’impact économique dépendra toutefois de l’achèvement du projet, de sa mise en production effective et de sa capacité à créer des emplois durables et à renforcer les retombées locales de l’élevage mauritanien.",
+    "source": "الوكالة الموريتانية للأنباء — إعلان المشروع",
+    "sourceFr": "AMI — annonce du projet",
+    "sourceUrl": "https://ami.mr/category/%D8%A3%D9%86%D8%B4%D8%B7%D8%A9-%D8%AD%D9%83%D9%88%D9%85%D9%8A%D8%A9/article/209840-%D9%88%D8%B2%D9%8A%D8%B1-%D8%A7%D9%84%D8%AA%D9%86%D9%85%D9%8A%D8%A9-%D8%A7%D9%84%D8%AD%D9%8A%D9%88%D8%A7%D9%86%D9%8A%D8%A9-%D9%8A%D8%B6%D8%B9-%D8%AD%D8%AC%D8%B1-%D8%A7%D9%84%D8%A3%D8%B3%D8%A7%D8%B3-%D9%84%D9%85%D8%AD%D8%AC%D8%B1-%D9%88%D9%85%D8%B2%D8%B1%D8%B9%D8%A9-%D8%A8%D9%88%D8%A7%D8%AF%D9%8A%D9%86%D8%A7-%D9%81%D9%8A-%D8%AA%D9%85%D8%A8%D8%AF%D8%BA%D8%A9",
+    "image": "https://ami.mr/_img?u=https%3A%2F%2Fami.mr%2Fsecure%2Fapi%2Fpublic%2Fimages%2Fnews%2F18f089bf0121489c86dca0d60297ad15.webp&w=1000",
+    "credit": "وضع حجر أساس مشروع بوادينا في تمبدغة، 28 ديسمبر 2026 · الوكالة الموريتانية للأنباء",
+    "creditFr": "Pose de la première pierre du projet Bawadina à Timbedra, 28 décembre 2026 · AMI",
+    "imageCreditUrl": "https://ami.mr/category/%D8%A3%D9%86%D8%B4%D8%B7%D8%A9-%D8%AD%D9%83%D9%88%D9%85%D9%8A%D8%A9/article/209840-%D9%88%D8%B2%D9%8A%D8%B1-%D8%A7%D9%84%D8%AA%D9%86%D9%85%D9%8A%D8%A9-%D8%A7%D9%84%D8%AD%D9%8A%D9%88%D8%A7%D9%86%D9%8A%D8%A9-%D9%8A%D8%B6%D8%B9-%D8%AD%D8%AC%D8%B1-%D8%A7%D9%84%D8%A3%D8%B3%D8%A7%D8%B3-%D9%84%D9%85%D8%AD%D8%AC%D8%B1-%D9%88%D9%85%D8%B2%D8%B1%D8%B9%D8%A9-%D8%A8%D9%88%D8%A7%D8%AF%D9%8A%D9%86%D8%A7-%D9%81%D9%8A-%D8%AA%D9%85%D8%A8%D8%AF%D8%BA%D8%A9",
+    "detailSources": [
+      {
+        "label": "الوكالة الموريتانية للأنباء — الاستثمار ومكونات المشروع",
+        "labelFr": "AMI — investissement et composantes du projet",
+        "url": "https://ami.mr/category/%D8%A3%D9%86%D8%B4%D8%B7%D8%A9-%D8%AD%D9%83%D9%88%D9%85%D9%8A%D8%A9/article/209840-%D9%88%D8%B2%D9%8A%D8%B1-%D8%A7%D9%84%D8%AA%D9%86%D9%85%D9%8A%D8%A9-%D8%A7%D9%84%D8%AD%D9%8A%D9%88%D8%A7%D9%86%D9%8A%D8%A9-%D9%8A%D8%B6%D8%B9-%D8%AD%D8%AC%D8%B1-%D8%A7%D9%84%D8%A3%D8%B3%D8%A7%D8%B3-%D9%84%D9%85%D8%AD%D8%AC%D8%B1-%D9%88%D9%85%D8%B2%D8%B1%D8%B9%D8%A9-%D8%A8%D9%88%D8%A7%D8%AF%D9%8A%D9%86%D8%A7-%D9%81%D9%8A-%D8%AA%D9%85%D8%A8%D8%AF%D8%BA%D8%A9"
+      }
+    ],
+    "detailMethod": "اعتمد الخبر على إعلان الوكالة الرسمية في 28 ديسمبر. الكلفة والطاقة الاستيعابية والوظائف أرقام معلنة للمشروع، وليست نتائج محققة. الصورة من تغطية وضع حجر الأساس اليوم على موقع الوكالة، وتعرض عبر رابطها الأصلي؛ لم يثبت ترخيص منفصل لإعادة استخدامها.",
+    "detailMethodFr": "Les données proviennent de l’annonce officielle du 28 décembre. Le coût, les capacités et les emplois sont des objectifs annoncés, non des résultats acquis. La photographie du jour provient de la couverture de l’AMI et est liée à sa source ; aucune licence distincte de republication n’a été confirmée.",
+    "publishedAt": "2026-12-28T23:03:20.003Z",
+    "dateISO": "2026-12-28",
+    "date": "28 ديسمبر 2026"
+  },
+  {
+    "id": "news-mauritania-nouakchott-d05-bus-20261228",
+    "section": "mauritania",
+    "cat": "موريتانيا · نقل",
+    "catFr": "Mauritanie · Transports",
+    "title": "خط حافلات يربط الترحيل بالمركب الجامعي بـ20 أوقية",
+    "titleFr": "Nouakchott : un bus relie Tarhil au campus pour 20 MRU",
+    "desc": "مرحلة تجريبية لخط بطول 27 كيلومترًا، تتيح التنقل من جنوب شرقي العاصمة إلى شمالها دون تغيير الحافلة.",
+    "descFr": "Une ligne de 27 km en phase d’essai doit relier le sud-est au nord de la capitale sans correspondance.",
+    "full": "تستعد شركة النقل العمومي في نواكشوط لتشغيل الخط الجديد D05 في مرحلة تجريبية، حُدد انطلاقها اليوم الاثنين، لربط منطقة الترحيل بالمركب الجامعي على مسافة 27 كيلومترًا، بتعرفة موحدة تبلغ 20 أوقية جديدة للرحلة.\n\nوينطلق الخط من ملتقى عبد الله في الترحيل، ويمر عبر حي السعادة في ملح والفلوجة وجسر الصداقة والتلفزة الموريتانية، قبل أن يتجه شمالا عبر طريق الشيخ زايد والمركز الوطني لأمراض القلب وكلية الطب إلى المركب الجامعي.\n\nويحل الخط الجديد محل خطي L73 وL06b. كما يتيح استخدام الاشتراكات الشهرية غير المحدودة التي حددتها الشركة بـ500 أوقية جديدة للطلاب و680 أوقية لبقية الركاب.\n\nومن شأن الربط المباشر أن يخفف عن سكان الأحياء البعيدة، خصوصا الطلاب والعمال، عبء تغيير الحافلات للوصول إلى المرافق التعليمية والصحية. ولم يتسنَّ التحقق ميدانيًا من انتظام رحلات التشغيل التجريبي بعد.",
+    "fullFr": "La Société de transport public (STP) de Nouakchott prépare l’exploitation expérimentale de la nouvelle ligne D05, dont le démarrage est annoncé pour ce lundi. Elle relie Tarhil au complexe universitaire sur 27 kilomètres, au tarif unique de 20 nouvelles ouguiyas par trajet.\n\nPartant du carrefour Abdellahi à Tarhil, elle dessert notamment le quartier de Saada à Mellah, El Velouje, le pont de l’Amitié et la télévision mauritanienne. Elle poursuit ensuite vers le nord, par la route Cheikh Zayed, le Centre national de cardiologie et la faculté de médecine jusqu’au campus.\n\nLa nouvelle liaison remplace les lignes L73 et L06b. Elle est également accessible avec les abonnements mensuels illimités : 500 MRU pour les étudiants et 680 MRU pour les autres voyageurs.\n\nCette liaison directe pourrait alléger les contraintes de déplacement des habitants des quartiers éloignés, notamment des étudiants et des travailleurs qui se rendent aux établissements universitaires ou de santé. La régularité effective des premiers trajets n’a pas encore été vérifiée sur le terrain.",
+    "source": "شركة النقل العمومي — إعلان الخط",
+    "sourceFr": "STP — annonce de la ligne",
+    "sourceUrl": "https://stp.mr/ar/%D8%A7%D9%84%D8%AE%D8%B7-%D8%A7%D9%84%D9%82%D8%B7%D8%B1%D9%8A-05-%D8%A7%D9%84%D8%AA%D8%B1%D8%AD%D9%8A%D9%84-%D8%A7%D9%84%D9%85%D8%B1%D9%83%D8%A8-%D8%A7%D9%84%D8%AC%D8%A7%D9%85%D8%B9%D9%8A/",
+    "image": "https://stp.mr/wp-content/uploads/Ligne_D05AR.jpeg",
+    "credit": "المخطط الرسمي الجديد لمسار D05 وتعرفة الرحلة · شركة النقل العمومي",
+    "creditFr": "Nouveau schéma officiel du trajet D05 et de son tarif · STP",
+    "imageCreditUrl": "https://stp.mr/ar/%D8%A7%D9%84%D8%AE%D8%B7-%D8%A7%D9%84%D9%82%D8%B7%D8%B1%D9%8A-05-%D8%A7%D9%84%D8%AA%D8%B1%D8%AD%D9%8A%D9%84-%D8%A7%D9%84%D9%85%D8%B1%D9%83%D8%A8-%D8%A7%D9%84%D8%AC%D8%A7%D9%85%D8%B9%D9%8A/",
+    "detailSources": [
+      {
+        "label": "شركة النقل العمومي — المسار والتعرفة والاشتراكات",
+        "labelFr": "STP — itinéraire, tarif et abonnements",
+        "url": "https://stp.mr/ar/%D8%A7%D9%84%D8%AE%D8%B7-%D8%A7%D9%84%D9%82%D8%B7%D8%B1%D9%8A-05-%D8%A7%D9%84%D8%AA%D8%B1%D8%AD%D9%8A%D9%84-%D8%A7%D9%84%D9%85%D8%B1%D9%83%D8%A8-%D8%A7%D9%84%D8%AC%D8%A7%D9%85%D8%B9%D9%8A/"
+      },
+      {
+        "label": "الحرية نت — الموعد المعلن للتشغيل التجريبي",
+        "labelFr": "Elhourriya — date annoncée de l’essai",
+        "url": "https://elhourriya.net/?p=147772"
+      },
+      {
+        "label": "مدار — تفاصيل الخط الجديد",
+        "labelFr": "Madar — détails de la nouvelle ligne",
+        "url": "https://eng.madar.mr/maghreb/mauritania/nouakchott-stp-new-bus-line-d05-tarhil-university-complex-27-km-flat-fare-20-ouguiyas-20261228"
+      }
+    ],
+    "detailMethod": "قورنت بيانات إعلان شركة النقل العمومي مع تغطية صحفية في 28 ديسمبر. موعد التشغيل معلن، ولا ندعي التحقق الميداني من الرحلات. الصورة مخطط الخط الأصلي المنشور من الشركة وليس صورة فوتوغرافية لحافلة؛ اختير لتطابقه المباشر مع الخبر. الرابط من الجهة الأصلية، ولم يثبت ترخيص إعادة النشر.",
+    "detailMethodFr": "L’annonce de la STP a été comparée aux informations de presse du 28 décembre. Il s’agit d’une date annoncée, sans confirmation de terrain des trajets. Le visuel est le plan officiel de la ligne, et non une photographie d’autobus ; il est lié à sa source, sans licence de republication distincte confirmée.",
+    "publishedAt": "2026-12-28T23:03:20.002Z",
+    "dateISO": "2026-12-28",
+    "date": "28 ديسمبر 2026"
+  },
+  {
+    "id": "news-niger-agadem-oil-investment-2027-20261228",
+    "section": "africa",
+    "cat": "الساحل · اقتصاد",
+    "catFr": "Sahel · Économie",
+    "title": "النيجر تُقرّ استثمارات نفطية بأكثر من مليار دولار في 2027",
+    "titleFr": "Niger : plus d’un milliard de dollars pour le pétrole en 2027",
+    "desc": "موافقة بتحفظات على ميزانية حقل أغاديم، تشمل حفر 36 بئرًا جديدة وإعادة تأهيل 80 بئرًا.",
+    "descFr": "Le budget d’Agadem est approuvé sous réserves et prévoit 36 nouveaux forages et la remise en état de 80 puits.",
+    "full": "وافقت لجان الشراكة والتسيير بحقل أغاديم النفطي في النيجر، مع تحفظات، على برنامج العمل والميزانية المقترحة لعام 2027، بقيمة تتجاوز مليار دولار، في خطوة تستهدف رفع إنتاج النفط وتعويض التراجع الطبيعي في إنتاج الآبار القائمة.\n\nوتبلغ الميزانية 1.046 مليار دولار، وقدمها ائتلاف شركتي CNPCNP وOPIC Niger خلال اجتماعات عُقدت في نيامي يومي 21 و23 ديسمبر، بحسب تفاصيل أُعلنت اليوم الاثنين. ويتضمن البرنامج استئناف الحفر ضمن المرحلة الثانية من مشروع أغاديم، بإنشاء 36 بئرًا وإعادة تأهيل 80 أخرى.\n\nوتستهدف الخطة رفع الإنتاج إلى أكثر من 110 آلاف برميل يوميا ابتداء من 2028، إلى جانب بلوغ صادرات يومية لا تقل عن 80 ألف برميل. كما طلبت الدولة زيادة حصة التعاقد المحلي من 20% إلى 25% من الميزانية التقديرية للسلع والخدمات، لإتاحة فرص أكبر للشركات النيجرية.\n\nويأتي البرنامج في إطار سعي النيجر لتعزيز عائداتها من النفط. وتظل الأهداف المعلنة رهينة تنفيذ الاستثمارات والوفاء بالاشتراطات المرتبطة بالموافقة على الميزانية.",
+    "fullFr": "Les comités d’association et de gestion du bloc pétrolier d’Agadem, au Niger, ont approuvé sous réserves le programme de travaux et le budget proposés pour 2027, d’un montant supérieur à un milliard de dollars. L’objectif est d’accroître la production et de compenser le déclin naturel des puits existants.\n\nLe budget de 1,046 milliard de dollars a été présenté par le consortium CNPCNP et OPIC Niger lors de réunions à Niamey les 21 et 23 décembre, selon des informations rendues publiques ce lundi. Le programme prévoit de reprendre les forages de la deuxième phase d’Agadem, avec 36 nouveaux puits et la remise en état de 80 autres.\n\nLe plan vise une production supérieure à 110 000 barils par jour dès 2028 et un objectif minimal d’exportation de 80 000 barils par jour. L’État a également demandé de porter la part de sous-traitance locale de 20 % à 25 % du budget prévisionnel des biens et services, afin d’élargir l’accès des entreprises nigériennes aux marchés.\n\nCette initiative s’inscrit dans les efforts du Niger pour valoriser ses ressources pétrolières. Les résultats annoncés restent conditionnés à l’exécution du programme et aux réserves formulées lors de l’approbation du budget.",
+    "source": "الوكالة النيجرية للأنباء — برنامج أغاديم 2027",
+    "sourceFr": "ANP — programme Agadem 2027",
+    "sourceUrl": "https://anp.ne/bloc-agadem-le-programme-de-reprise-des-forages-et-le-budget-2027-presentes-par-le-concortium-cnpcnp-et-opic-niger/",
+    "image": "https://fr.madar.mr/api/karna/media/image?job=f986ed25342a0c06b98aace0ec8989d42252279ef5e62344ee1c8c164e0bcfd6&width=640",
+    "credit": "مسؤولون في قطاع النفط النيجري وممثلون عن الشركة الصينية · صورة الوكالة النيجرية للأنباء، مرافقة لإعلان 28 ديسمبر",
+    "creditFr": "Responsables du secteur pétrolier nigérien et représentants de la compagnie chinoise · ANP, image accompagnant l’annonce du 28 décembre",
+    "imageCreditUrl": "https://fr.madar.mr/actualites/sahel/niger-agadem-oil-block-2027-budget-1-billion-dollars-36-new-wells-110000-barrels-2028-cnpc-local-content-20261228",
+    "detailSources": [
+      {
+        "label": "الوكالة النيجرية للأنباء — إعلان الميزانية والتحفظات",
+        "labelFr": "ANP — budget et réserves",
+        "url": "https://anp.ne/bloc-agadem-le-programme-de-reprise-des-forages-et-le-budget-2027-presentes-par-le-concortium-cnpcnp-et-opic-niger/"
+      },
+      {
+        "label": "مدار — تفاصيل البرنامج والإنتاج والمحتوى المحلي",
+        "labelFr": "Madar — programme, production et contenu local",
+        "url": "https://fr.madar.mr/actualites/sahel/niger-agadem-oil-block-2027-budget-1-billion-dollars-36-new-wells-110000-barrels-2028-cnpc-local-content-20261228"
+      }
+    ],
+    "detailMethod": "اعتمد الخبر على الوكالة النيجرية للأنباء الناقلة عن وزارة النفط، وقورنت الأرقام بتغطية مدار. الميزانية موافق عليها بتحفظات، والإنتاج والتصدير أهداف مستقبلية. الصورة مرافقة لتغطية 28 ديسمبر ومنسوبة إلى الوكالة النيجرية للأنباء؛ لا نجزم بيوم التقاطها، وتعرض برابط الناشر، ولم يثبت ترخيص منفصل.",
+    "detailMethodFr": "Les informations de l’ANP, qui cite le ministère du Pétrole, ont été recoupées avec Madar. Le budget est approuvé sous réserves et les volumes sont des objectifs. L’image accompagnant la couverture du 28 décembre est créditée à l’ANP ; sa date exacte de prise de vue n’est pas établie, et elle est liée au site éditeur, sans licence distincte confirmée.",
+    "publishedAt": "2026-12-28T23:03:20.001Z",
+    "dateISO": "2026-12-28",
+    "date": "28 ديسمبر 2026"
+  },
+  {
+    "id": "news-world-cuba-emergency-un-20261228",
+    "section": "world",
+    "cat": "دولي · سياسة",
+    "catFr": "Monde · Politique",
+    "title": "واشنطن تقصف كوبا وهافانا تطلب اجتماعًا طارئًا لمجلس الأمن",
+    "titleFr": "Frappes américaines à Cuba : La Havane réclame une réunion urgente de l’ONU",
+    "desc": "كوبا تطلب اجتماعًا طارئًا لمجلس الأمن والجمعية العامة، وغوتيريش يدين الهجوم ويدعو إلى خفض التصعيد.",
+    "descFr": "Cuba demande des réunions urgentes du Conseil de sécurité et de l’Assemblée générale ; Guterres condamne l’attaque et appelle à la désescalade.",
+    "full": "طالبت كوبا، اليوم الاثنين، بعقد اجتماع طارئ لمجلس الأمن الدولي وآخر للجمعية العامة للأمم المتحدة، عقب ضربات أمريكية استهدفت منشآت عسكرية في هافانا، في تصعيد جديد للأزمة بين البلدين.\n\nوأكد المندوب الكوبي لدى الأمم المتحدة، إرنستو سوبرون غوزمان، أن بلاده تقدمت بطلب رسمي للتحرك الأممي، رافضا المبررات التي قدمتها واشنطن للهجوم، ومؤكدا تمسك هافانا بحقها في الدفاع عن سيادتها.\n\nوقال الرئيس الأمريكي دونالد ترامب إن الضربات جاءت لمواجهة ما تعتبره إدارته تهديدات أمنية؛ في حين نفت السلطات الكوبية وجود خطط لديها لمهاجمة الأراضي الأمريكية. وأدان الأمين العام للأمم المتحدة أنطونيو غوتيريش الهجوم، واعتبره مخالفًا للقانون الدولي، داعيا الطرفين إلى الحوار وتجنب توسيع المواجهة.\n\nويأتي التصعيد في ظل توتر متزايد بين واشنطن وهافانا. وتتجه الأنظار الآن إلى الأمم المتحدة ومواقف الدول الأعضاء من الطلب الكوبي، بينما لم يتأكد بعد الموعد النهائي لاجتماع مجلس الأمن وقت إعداد الخبر.",
+    "fullFr": "Cuba a demandé ce lundi la convocation urgente du Conseil de sécurité et de l’Assemblée générale des Nations unies, après des frappes américaines visant des installations militaires à La Havane, nouvelle escalade dans la crise entre les deux pays.\n\nLe représentant permanent cubain auprès de l’ONU, Ernesto Soberón Guzmán, a indiqué que son pays avait officiellement sollicité une intervention de l’organisation. Il a rejeté les justifications présentées par Washington et réaffirmé le droit de Cuba à défendre sa souveraineté.\n\nLe président américain Donald Trump a présenté ces frappes comme une réponse à des menaces que son administration estime peser sur la sécurité de son pays. Les autorités cubaines ont démenti avoir envisagé d’attaquer le territoire américain. Le secrétaire général de l’ONU, António Guterres, a condamné l’attaque, estimant qu’elle violait le droit international, et a appelé au dialogue et à la désescalade.\n\nCette évolution intervient dans un contexte de tensions croissantes entre Washington et La Havane. L’attention se tourne désormais vers l’ONU et les positions de ses États membres sur la demande cubaine ; la date définitive de la réunion du Conseil de sécurité n’était pas confirmée au moment de la rédaction.",
+    "source": "رويترز — الطلب الكوبي لاجتماعات طارئة",
+    "sourceFr": "Reuters — demande cubaine de réunions urgentes",
+    "sourceUrl": "https://www.reuters.com/world/americas/cuba-calls-emergency-meeting-un-security-council-after-us-strikes-2026-12-28/",
+    "image": "https://brasil.un.org/sites/default/files/styles/featured_image/public/2026-12/UN71166737__ME20870_.jpg?itok=QhPKyk1R",
+    "credit": "أنطونيو غوتيريش يتحدث للصحافة بشأن كوبا في نيويورك، 28 ديسمبر 2026 · الأمم المتحدة / مانويل إلياس",
+    "creditFr": "António Guterres s’exprime sur Cuba devant la presse à New York, le 28 décembre 2026 · ONU / Manuel Elías",
+    "imageCreditUrl": "https://brasil.un.org/pt-br/328146-guterres-%E2%80%9C-%C3%BAltima-coisa-de-que-nosso-mundo-precisa-%C3%A9-de-outro-confronto-militar%E2%80%9D",
+    "detailSources": [
+      {
+        "label": "رويترز — الطلب الكوبي ومواقف الطرفين",
+        "labelFr": "Reuters — demande cubaine et positions des parties",
+        "url": "https://www.reuters.com/world/americas/cuba-calls-emergency-meeting-un-security-council-after-us-strikes-2026-12-28/"
+      },
+      {
+        "label": "الأمم المتحدة — إحاطة 28 ديسمبر وموقف الأمين العام",
+        "labelFr": "ONU — briefing du 28 décembre et position du Secrétaire général",
+        "url": "https://www.un.org/sg/fr/node/401528"
+      },
+      {
+        "label": "الأمم المتحدة — تصريح غوتيريش وصورته",
+        "labelFr": "ONU — déclaration et photographie de Guterres",
+        "url": "https://brasil.un.org/pt-br/328146-guterres-%E2%80%9C-%C3%BAltima-coisa-de-que-nosso-mundo-precisa-%C3%A9-de-outro-confronto-militar%E2%80%9D"
+      },
+      {
+        "label": "رويترز — إدانة غوتيريش ودعوته للتهدئة",
+        "labelFr": "Reuters — condamnation et appel à la désescalade",
+        "url": "https://www.reuters.com/world/americas/un-chief-guterres-condemns-us-strikes-cuba-calls-de-escalation-2026-12-28/"
+      }
+    ],
+    "detailMethod": "قورنت تغطية رويترز مع إحاطة الأمم المتحدة وتصريح الأمين العام. نُسبت مبررات واشنطن وتفنيد هافانا إلى الطرفين، ولم يُقدَّم موعد للجلسة على أنه مؤكد. الصورة من حديث غوتيريش للصحافة في 28 ديسمبر، وليست صورة للحادث العسكري؛ © الأمم المتحدة/مانويل إلياس، وتعرض برابط المصدر الأصلي دون ادعاء ترخيص منفصل.",
+    "detailMethodFr": "Reuters a été recoupé avec le briefing de l’ONU et la déclaration du Secrétaire général. Les justifications de Washington et le démenti de La Havane sont attribués aux parties ; aucune date de réunion n’est présentée comme confirmée. Image du point de presse de Guterres le 28 décembre, non de l’événement militaire, © ONU/Manuel Elías ; lien vers la source sans prétendre à une licence distincte.",
+    "publishedAt": "2026-12-28T23:03:20.000Z",
+    "dateISO": "2026-12-28",
+    "date": "28 ديسمبر 2026"
   }
 ];

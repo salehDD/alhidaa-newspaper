@@ -1,0 +1,46 @@
+{
+  "id": "news-world-cuba-emergency-un-20261228",
+  "section": "world",
+  "cat": "دولي · سياسة",
+  "catFr": "Monde · Politique",
+  "title": "واشنطن تقصف كوبا وهافانا تطلب اجتماعًا طارئًا لمجلس الأمن",
+  "titleFr": "Frappes américaines à Cuba : La Havane réclame une réunion urgente de l’ONU",
+  "desc": "كوبا تطلب اجتماعًا طارئًا لمجلس الأمن والجمعية العامة، وغوتيريش يدين الهجوم ويدعو إلى خفض التصعيد.",
+  "descFr": "Cuba demande des réunions urgentes du Conseil de sécurité et de l’Assemblée générale ; Guterres condamne l’attaque et appelle à la désescalade.",
+  "full": "طالبت كوبا، اليوم الاثنين، بعقد اجتماع طارئ لمجلس الأمن الدولي وآخر للجمعية العامة للأمم المتحدة، عقب ضربات أمريكية استهدفت منشآت عسكرية في هافانا، في تصعيد جديد للأزمة بين البلدين.\n\nوأكد المندوب الكوبي لدى الأمم المتحدة، إرنستو سوبرون غوزمان، أن بلاده تقدمت بطلب رسمي للتحرك الأممي، رافضا المبررات التي قدمتها واشنطن للهجوم، ومؤكدا تمسك هافانا بحقها في الدفاع عن سيادتها.\n\nوقال الرئيس الأمريكي دونالد ترامب إن الضربات جاءت لمواجهة ما تعتبره إدارته تهديدات أمنية؛ في حين نفت السلطات الكوبية وجود خطط لديها لمهاجمة الأراضي الأمريكية. وأدان الأمين العام للأمم المتحدة أنطونيو غوتيريش الهجوم، واعتبره مخالفًا للقانون الدولي، داعيا الطرفين إلى الحوار وتجنب توسيع المواجهة.\n\nويأتي التصعيد في ظل توتر متزايد بين واشنطن وهافانا. وتتجه الأنظار الآن إلى الأمم المتحدة ومواقف الدول الأعضاء من الطلب الكوبي، بينما لم يتأكد بعد الموعد النهائي لاجتماع مجلس الأمن وقت إعداد الخبر.",
+  "fullFr": "Cuba a demandé ce lundi la convocation urgente du Conseil de sécurité et de l’Assemblée générale des Nations unies, après des frappes américaines visant des installations militaires à La Havane, nouvelle escalade dans la crise entre les deux pays.\n\nLe représentant permanent cubain auprès de l’ONU, Ernesto Soberón Guzmán, a indiqué que son pays avait officiellement sollicité une intervention de l’organisation. Il a rejeté les justifications présentées par Washington et réaffirmé le droit de Cuba à défendre sa souveraineté.\n\nLe président américain Donald Trump a présenté ces frappes comme une réponse à des menaces que son administration estime peser sur la sécurité de son pays. Les autorités cubaines ont démenti avoir envisagé d’attaquer le territoire américain. Le secrétaire général de l’ONU, António Guterres, a condamné l’attaque, estimant qu’elle violait le droit international, et a appelé au dialogue et à la désescalade.\n\nCette évolution intervient dans un contexte de tensions croissantes entre Washington et La Havane. L’attention se tourne désormais vers l’ONU et les positions de ses États membres sur la demande cubaine ; la date définitive de la réunion du Conseil de sécurité n’était pas confirmée au moment de la rédaction.",
+  "source": "رويترز — الطلب الكوبي لاجتماعات طارئة",
+  "sourceFr": "Reuters — demande cubaine de réunions urgentes",
+  "sourceUrl": "https://www.reuters.com/world/americas/cuba-calls-emergency-meeting-un-security-council-after-us-strikes-2026-12-28/",
+  "image": "https://brasil.un.org/sites/default/files/styles/featured_image/public/2026-12/UN71166737__ME20870_.jpg?itok=QhPKyk1R",
+  "credit": "أنطونيو غوتيريش يتحدث للصحافة بشأن كوبا في نيويورك، 28 ديسمبر 2026 · الأمم المتحدة / مانويل إلياس",
+  "creditFr": "António Guterres s’exprime sur Cuba devant la presse à New York, le 28 décembre 2026 · ONU / Manuel Elías",
+  "imageCreditUrl": "https://brasil.un.org/pt-br/328146-guterres-%E2%80%9C-%C3%BAltima-coisa-de-que-nosso-mundo-precisa-%C3%A9-de-outro-confronto-militar%E2%80%9D",
+  "detailSources": [
+    {
+      "label": "رويترز — الطلب الكوبي ومواقف الطرفين",
+      "labelFr": "Reuters — demande cubaine et positions des parties",
+      "url": "https://www.reuters.com/world/americas/cuba-calls-emergency-meeting-un-security-council-after-us-strikes-2026-12-28/"
+    },
+    {
+      "label": "الأمم المتحدة — إحاطة 28 ديسمبر وموقف الأمين العام",
+      "labelFr": "ONU — briefing du 28 décembre et position du Secrétaire général",
+      "url": "https://www.un.org/sg/fr/node/401528"
+    },
+    {
+      "label": "الأمم المتحدة — تصريح غوتيريش وصورته",
+      "labelFr": "ONU — déclaration et photographie de Guterres",
+      "url": "https://brasil.un.org/pt-br/328146-guterres-%E2%80%9C-%C3%BAltima-coisa-de-que-nosso-mundo-precisa-%C3%A9-de-outro-confronto-militar%E2%80%9D"
+    },
+    {
+      "label": "رويترز — إدانة غوتيريش ودعوته للتهدئة",
+      "labelFr": "Reuters — condamnation et appel à la désescalade",
+      "url": "https://www.reuters.com/world/americas/un-chief-guterres-condemns-us-strikes-cuba-calls-de-escalation-2026-12-28/"
+    }
+  ],
+  "detailMethod": "قورنت تغطية رويترز مع إحاطة الأمم المتحدة وتصريح الأمين العام. نُسبت مبررات واشنطن وتفنيد هافانا إلى الطرفين، ولم يُقدَّم موعد للجلسة على أنه مؤكد. الصورة من حديث غوتيريش للصحافة في 28 ديسمبر، وليست صورة للحادث العسكري؛ © الأمم المتحدة/مانويل إلياس، وتعرض برابط المصدر الأصلي دون ادعاء ترخيص منفصل.",
+  "detailMethodFr": "Reuters a été recoupé avec le briefing de l’ONU et la déclaration du Secrétaire général. Les justifications de Washington et le démenti de La Havane sont attribués aux parties ; aucune date de réunion n’est présentée comme confirmée. Image du point de presse de Guterres le 28 décembre, non de l’événement militaire, © ONU/Manuel Elías ; lien vers la source sans prétendre à une licence distincte.",
+  "publishedAt": "2026-12-28T23:03:20.000Z",
+  "dateISO": "2026-12-28",
+  "date": "28 ديسمبر 2026"
+}
