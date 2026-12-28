@@ -1397,6 +1397,11 @@ body #hub .prism-tools .prism-tool[aria-expanded="true"] .prism-edge-mid{stop-co
  body #hub .prism-tools.prism-in-view .prism-tool:nth-child(4)>.prism-body{animation-delay:-4.1s}
  body #hub .prism-tools.prism-in-view .prism-tool:is(:hover,:active,:focus-visible,[aria-expanded="true"])>.prism-body{animation:none}
 }
+
+/* Remove legacy global button glass rectangles so only the prism faces remain. */
+body #hub .prism-tools .prism-tool{background:none!important;border:0!important;box-shadow:none!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important}
+body #hub .prism-tools .prism-tool>.hub-icon svg{filter:none}
+@media(forced-colors:active){body #hub .prism-tools .prism-tool{border:1px solid ButtonText!important}}
 </style></head>
 <body class="day"><script src="./theme.js?v=20261222-1"></script>
 <dialog id="alhidaaLanguageGate" aria-labelledby="alhidaaGateTitle" dir="rtl">
