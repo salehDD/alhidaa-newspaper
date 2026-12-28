@@ -4797,5 +4797,47 @@ const alhidaaDec21Cards = [
     "publishedAt": "2026-12-27T21:04:52Z",
     "dateISO": "2026-12-27",
     "date": "27 ديسمبر 2026"
+  },
+  {
+    "id": "news-mauritania-pm-hospital-development-20261228",
+    "section": "mauritania",
+    "cat": "موريتانيا · صحة",
+    "catFr": "Mauritanie · Santé",
+    "title": "ولد اجاي يدعو لتطوير المستشفيات للحد من العلاج في الخارج",
+    "titleFr": "Ould Diay appelle à moderniser les hôpitaux pour réduire les soins à l’étranger",
+    "desc": "الوزير الأول يعتبر تجهيز المنشآت الصحية ودعم الكوادر الوطنية خطوة نحو توسيع فرص العلاج داخل موريتانيا.",
+    "descFr": "Le Premier ministre estime que l’équipement des structures sanitaires et le soutien aux équipes nationales doivent élargir l’accès aux soins en Mauritanie.",
+    "full": "أكد الوزير الأول المختار ولد اجاي أن تطوير البنية التحتية الصحية وتزويد الكفاءات الطبية الوطنية بالتجهيزات الحديثة يمثلان خطوة أساسية نحو الحد من اضطرار المرضى الموريتانيين إلى السفر للعلاج في الخارج.\n\nوأوضح ولد اجاي، في تدوينة نشرها السبت 26 ديسمبر تعليقًا على دخول المنشأة الجديدة بمركز الاستطباب الوطني حيز الخدمة، أن المشروع أُنجز وجُهز بموارد الدولة الذاتية، معتبرًا أن هذه الخطوة تسهم في تعزيز السيادة الصحية للبلاد.\n\nوتزامنت تصريحاته مع بدء النشاط الجراحي لقطب الامتياز بالمركز وتوقيع اتفاقية شراكة مع مجموعة مستشفيات «ميديكال بوينت» التركية، تهدف إلى تأهيل الطواقم الطبية والتمريضية وتبادل الخبرات والتقنيات الحديثة.\n\nوتضم التوسعة التي دُشنت في 25 نوفمبر الماضي ثماني غرف للعمليات الجراحية و152 سريرًا مخصصة للاستشفاء والإفاقة والإنعاش، على مساحة إجمالية تقارب 14 ألف متر مربع.\n\nويبقى الأثر الفعلي لهذه الاستثمارات مرتبطًا بقدرة المؤسسات الصحية على توفير خدمات متخصصة بصورة مستمرة، وضمان وصول المرضى إليها بتكاليف في متناولهم.",
+    "fullFr": "Le Premier ministre Mokhtar Ould Diay a estimé que la modernisation des infrastructures sanitaires et la mise à disposition d’équipements modernes pour les équipes médicales nationales constituaient une étape essentielle pour réduire les déplacements des patients mauritaniens à l’étranger pour se soigner.\n\nDans une publication du samedi 26 décembre consacrée à la mise en service de la nouvelle structure du Centre hospitalier national, il a déclaré que le projet avait été réalisé et équipé sur les ressources propres de l’État, y voyant un pas vers la souveraineté sanitaire du pays.\n\nSes déclarations coïncident avec le démarrage de l’activité chirurgicale du pôle d’excellence du centre et la signature d’un partenariat avec le groupe hospitalier turc Medical Point, destiné à former les équipes médicales et soignantes ainsi qu’à favoriser les échanges d’expertise et de technologies.\n\nL’extension inaugurée le 25 novembre comprend huit salles d’opération et 152 lits répartis entre hospitalisation, réveil et réanimation, sur une surface totale d’environ 14 000 mètres carrés.\n\nL’impact concret de ces investissements dépendra de la continuité des soins spécialisés et de leur accessibilité financière pour les patients.",
+    "source": "تفاصيل — تصريح الوزير الأول",
+    "sourceFr": "Tefassil — déclaration du Premier ministre",
+    "sourceUrl": "https://www.tefassil.mr/ar/node/10200",
+    "detailSources": [
+      {
+        "label": "تفاصيل — نص التصريح كما نقل عن تدوينة الوزير الأول",
+        "labelFr": "Tefassil — déclaration rapportée du Premier ministre",
+        "url": "https://www.tefassil.mr/ar/node/10200"
+      },
+      {
+        "label": "تكنت — الشراكة التركية وبدء نشاط القطب",
+        "labelFr": "Tiguent — partenariat turc et mise en service du pôle",
+        "url": "https://tig.mr/contents/article/65540"
+      },
+      {
+        "label": "الوكالة الموريتانية للأنباء — تدشين التوسعة ومواصفاتها",
+        "labelFr": "AMI — inauguration et caractéristiques de l’extension",
+        "url": "https://ami.mr/category/أنشطة-رئاسية/article/208287-رئيس-الجمهورية-يشرف-على-تدشين-توسعة-مركز-الاستطباب-الوطني"
+      }
+    ],
+    "detailMethod": "قورنت تغطيتان محليتان لتصريح الوزير الأول المؤرخ 26 ديسمبر مع بيان الوكالة الرسمية عن التوسعة. لم يتسن الوصول مباشرة إلى التدوينة الأصلية. الأرقام المعلنة تخص التوسعة، ولا تمثل نتائج مثبتة بشأن انخفاض الإحالات إلى الخارج. الصورة أرشيفية.",
+    "detailMethodFr": "Deux comptes rendus locaux de la déclaration du 26 décembre ont été comparés au communiqué de l’agence officielle sur l’extension. La publication originale n’a pas pu être consultée directement. Les chiffres concernent les capacités de l’extension, non une baisse mesurée des évacuations sanitaires. Photo d’archives.",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/0/0f/%D8%A7%D9%84%D9%85%D8%AE%D8%AA%D8%A7%D8%B1_%D9%88%D9%84%D8%AF_%D8%A3%D8%AC%D8%A7%D9%8A_2025_%281%29.jpg",
+    "credit": "المختار ولد اجاي خلال زيارة الوزير الأول السنغالي لنواكشوط، 15 يناير 2025 (أرشيف) · مدار / Wikimedia Commons · CC BY 3.0",
+    "creditFr": "Mokhtar Ould Diay lors de la visite du Premier ministre sénégalais en Mauritanie, 15 janvier 2025 (archives) · Madar / Wikimedia Commons · CC BY 3.0",
+    "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:%D8%A7%D9%84%D9%85%D8%AE%D8%AA%D8%A7%D8%B1_%D9%88%D9%84%D8%AF_%D8%A3%D8%AC%D8%A7%D9%8A_2025_(1).jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "publishedAt": "2026-12-28T10:05:38.220Z",
+    "dateISO": "2026-12-28",
+    "date": "28 ديسمبر 2026"
   }
 ];
