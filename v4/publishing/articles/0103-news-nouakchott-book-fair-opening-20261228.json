@@ -41,15 +41,15 @@
       "url": "https://www.tawari.info/article/22137"
     }
   ],
-  "detailMethod": "صورت الحِداء محيط المعرض في 28 ديسمبر 2026. الصور حصرية التقطها محمد صالح ونشرت بإذنه؛ وهي توثق موقع المعرض والأشخاص أمام بوابته، لا حفل افتتاح رسمي أو عدد الزوار. قورنت البيانات المعلنة حول الموعد والمكان والبرنامج مع تغطية الدورة الأولى، ونُسب الاعتراض لصاحبه؛ لم نجد ردا من الوزارة في المصادر التي راجعناها. الفقرات المتعلقة بإتاحة الكتاب وتمكين النشر تحليل تحريري ومقترحات وليست إجراءات حكومية معلنة.",
-  "detailMethodFr": "ALHIDAA a photographié les abords du salon le 28 décembre 2026. Les photographies exclusives ont été prises par Mohamed Saleh et sont publiées avec son autorisation ; elles documentent le lieu et les personnes présentes près de l’entrée, non une cérémonie officielle ni la fréquentation. Le calendrier, le lieu et le programme ont été recoupés avec les informations sur la première édition. La contestation est attribuée à son auteur ; aucune réponse du ministère n’a été trouvée dans les sources consultées. Les propositions sur l’accès au livre et l’édition relèvent de l’analyse éditoriale, non de mesures publiques annoncées.",
+  "detailMethod": "صورت الحِداء محيط المعرض في 28 ديسمبر 2026. الصور حصرية التقطها محمد صالح ونشرت بإذنه؛ وهي توثق موقع المعرض والأشخاص أمام بوابته، لا حفل افتتاح رسمي أو عدد الزوار. قورنت البيانات المعلنة حول الموعد والمكان والبرنامج مع تغطية الدورة الأولى، ونُسب الاعتراض لصاحبه؛ لم نجد ردا من الوزارة في المصادر التي راجعناها. الفقرات المتعلقة بإتاحة الكتاب وتمكين النشر تحليل تحريري ومقترحات وليست إجراءات حكومية معلنة. نُشر الخبر المختصر أول مرة في 13:19 بالتوقيت المحلي، ثم حُوّل إلى هذا التقرير الميداني عند نشر الإصدار الجديد مساءً.",
+  "detailMethodFr": "ALHIDAA a photographié les abords du salon le 28 décembre 2026. Les photographies exclusives ont été prises par Mohamed Saleh et sont publiées avec son autorisation ; elles documentent le lieu et les personnes présentes près de l’entrée, non une cérémonie officielle ni la fréquentation. Le calendrier, le lieu et le programme ont été recoupés avec les informations sur la première édition. La contestation est attribuée à son auteur ; aucune réponse du ministère n’a été trouvée dans les sources consultées. Les propositions sur l’accès au livre et l’édition relèvent de l’analyse éditoriale, non de mesures publiques annoncées. La première brève a été publiée à 13 h 19, heure locale, puis transformée en reportage de terrain lors de la publication de la nouvelle version le soir.",
   "image": "images/alhidaa-book-fair-20261228-01.jpeg",
   "credit": "صور حصرية لصحيفة الحِداء · محمد صالح · 28 ديسمبر 2026",
   "creditFr": "Photographies exclusives ALHIDAA · Mohamed Saleh · 28 décembre 2026",
   "source": "الحِداء — صور ميدانية وتحرير؛ كادر — البرنامج",
   "sourceFr": "ALHIDAA — photographies de terrain et rédaction ; Cadre — programme",
   "sourceUrl": "https://www.cadre.mr/ar/node/14854",
-  "publishedAt": "2026-12-28T13:19:30.000Z",
+  "publishedAt": "2026-12-28T22:46:56.914Z",
   "dateISO": "2026-12-28",
   "date": "28 ديسمبر 2026",
   "detailPhotos": [
@@ -60,5 +60,6 @@
       "captionFr": "Aux abords de l’entrée du Salon international du livre de Nouakchott, le 28 décembre 2026. Photo : Mohamed Saleh / ALHIDAA — exclusivité."
     }
   ],
-  "updatedAt": "2026-12-28T22:43:00.000Z"
+  "updatedAt": "2026-12-28T22:53:00.000Z",
+  "originalPublishedAt": "2026-12-28T13:19:30.000Z"
 }

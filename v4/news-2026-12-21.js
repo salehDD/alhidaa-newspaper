@@ -4993,41 +4993,52 @@ const alhidaaDec21Cards = [
     "section": "economy",
     "cat": "موريتانيا · اقتصاد",
     "catFr": "Mauritanie · Économie",
-    "title": "ميزانية 2027 أمام البرلمان",
-    "titleFr": "Le budget 2027 devant le Parlement",
-    "desc": "مشروع قانون المالية يتجه إلى المناقشة والتصويت، مع إيرادات متوقعة تتجاوز 152 مليار أوقية جديدة.",
-    "descFr": "Le projet de loi de finances est inscrit au débat et au vote, avec des recettes et dons attendus de plus de 152 milliards de MRU.",
-    "full": "تتجه الأنظار اليوم الاثنين 28 ديسمبر إلى الجمعية الوطنية، حيث بُرمجت جلسة عامة لمناقشة مشروع قانون المالية لسنة 2027 والتصويت عليه.\n\nويحدد مشروع الميزانية، وفق الصيغة التي صادق عليها مجلس الوزراء في أكتوبر الماضي، مجموع الإيرادات والمنح عند 152.11 مليار أوقية جديدة، والنفقات والقروض الصافية عند 145.91 مليارًا، بفائض إجمالي متوقع قدره 6.20 مليارات أوقية جديدة.\n\nوتضع الحكومة ضمن أولوياتها الاستثمارية مواصلة برامج تنمية نواكشوط وتعميم الوصول إلى الخدمات الأساسية والتنمية المحلية، إلى جانب مشاريع تنمية ولاية داخلت نواذيبو. وتظل الأرقام المعلنة مرتبطة بصيغة المشروع وبالتعديلات التي قد يعتمدها البرلمان. ولم تتأكد بعد نتيجة التصويت عند نشر هذا الخبر.",
-    "fullFr": "L’attention se porte ce lundi 28 décembre sur l’Assemblée nationale, où une séance plénière est programmée pour examiner le projet de loi de finances 2027 et le soumettre au vote.\n\nLa version approuvée en octobre par le Conseil des ministres prévoit 152,11 milliards de nouvelles ouguiyas de recettes et dons, contre 145,91 milliards de dépenses et prêts nets, soit un excédent global attendu de 6,20 milliards de MRU.\n\nLe gouvernement prévoit notamment de poursuivre le développement de Nouakchott et les programmes d’accès aux services essentiels et de développement local, ainsi que les projets concernant Dakhlet Nouadhibou. Ces chiffres correspondent au projet initial et restent susceptibles d’être modifiés au Parlement. Le résultat du vote n’était pas encore confirmé au moment de la publication.",
+    "title": "ميزانية 2027.. المعارضة تنسحب من جلسة المناقشة",
+    "titleFr": "Budget 2027 : l’opposition quitte la séance des débats",
+    "desc": "انسحب نواب المعارضة احتجاجًا على إدارة النقاش والتعديلات، فيما أعربت الأغلبية عن أسفها ودافعت عن مشروع الميزانية.",
+    "descFr": "Les députés de l’opposition ont quitté les débats pour protester contre la gestion des amendements ; la majorité a regretté ce départ et défendu le projet de budget.",
+    "full": "انسحب نواب المعارضة في الجمعية الوطنية الموريتانية، اليوم الاثنين 28 ديسمبر، من الجلسة العامة المخصصة لمناقشة مشروع قانون المالية لسنة 2027 والتصويت عليه، إثر خلاف مع الأغلبية البرلمانية بشأن إجراءات النقاش والتعديلات على المشروع.\n\nواتهم النائب العيد ولد محمدن الأغلبية بعدم الوفاء بتعهدات سابقة وبتقييد قدرة نواب المعارضة على تقديم تعديلاتهم والدفاع عنها. وفي مؤتمر صحفي عقب الانسحاب، قال النائب يحيى اللود إن الأغلبية أيدت بعض تعديلات المعارضة داخل لجنة المالية ثم رفضتها في الجلسة العامة.\n\nفي المقابل، أعرب رئيس الفريق البرلماني لحزب الإنصاف، زين العابدين ولد المنير ولد الطلبه، عن أسفه لانسحاب المعارضة، مؤكدا أن الأغلبية دعتها إلى مواصلة المناقشة والتصويت، ودافع عن مضامين الميزانية وما اعتبره منافعها للمواطنين.\n\nويأتي الخلاف في خضم مناقشة مشروع تبلغ إيراداته ومنحه، وفق الصيغة الحكومية التي أقرت في أكتوبر، 152.11 مليار أوقية جديدة، مقابل نفقات وقروض صافية تبلغ 145.91 مليار أوقية، بفائض متوقع قدره 6.2 مليارات. وهذه أرقام المشروع الحكومي، وليست حصيلة نهائية للتصويت.\n\nويضع الانسحاب آلية مناقشة الإنفاق العام والرقابة البرلمانية في قلب الجدل حول ميزانية السنة المقبلة، التي تتضمن خيارات مالية تمس الخدمات العامة والقدرة الشرائية. ولم يتسنَّ للحِداء تأكيد النتيجة النهائية للتصويت حتى وقت تحديث الخبر.",
+    "fullFr": "Les députés de l’opposition à l’Assemblée nationale mauritanienne ont quitté, ce lundi 28 décembre, la séance plénière consacrée au débat et au vote sur le projet de loi de finances 2027, à la suite d’un désaccord avec la majorité sur les procédures de discussion et les amendements.\n\nLe député El Id Ould Mohameden a accusé la majorité de ne pas avoir respecté des engagements antérieurs et de restreindre la possibilité pour l’opposition de présenter et de défendre ses amendements. Lors d’une conférence de presse après le retrait, le député Yahya Loud a déclaré que la majorité avait soutenu certaines propositions de l’opposition en commission des finances avant de les rejeter en séance plénière.\n\nLe président du groupe parlementaire du parti au pouvoir El Insaf, Zein El Abidine Ould El Mounir Ould Tolba, a pour sa part regretté le retrait de l’opposition, affirmant que la majorité l’avait invitée à poursuivre les débats et le vote. Il a défendu le contenu du budget et ses avantages attendus pour la population.\n\nLe désaccord intervient lors de l’examen d’un projet prévoyant, dans sa version gouvernementale approuvée en octobre, 152,11 milliards de nouvelles ouguiyas de recettes et dons, contre 145,91 milliards de dépenses et prêts nets, soit un excédent attendu de 6,2 milliards. Il s’agit des montants du projet gouvernemental, et non du résultat définitif du vote.\n\nLe retrait place les modalités du débat sur les dépenses publiques et du contrôle parlementaire au cœur des discussions budgétaires, dont les choix affectent les services publics et le pouvoir d’achat. ALHIDAA n’a pas pu confirmer le résultat final du vote au moment de cette mise à jour.",
     "detailSources": [
       {
-        "label": "الوكالة الموريتانية للأنباء — جدول جلسات الجمعية الوطنية",
-        "labelFr": "AMI — calendrier des séances de l’Assemblée nationale",
+        "label": "الأخبار — موقف الأغلبية وانسحاب المعارضة",
+        "labelFr": "Alakhbar — réaction de la majorité et retrait de l’opposition",
+        "url": "https://www.alakhbar.info/6b326d3607b13b00017d11dc/"
+      },
+      {
+        "label": "الأناضول — انسحاب المعارضة والمؤتمر الصحفي",
+        "labelFr": "Anadolu — retrait et conférence de presse",
+        "url": "https://m.aa.com.tr/ar/%D9%85%D9%88%D8%B1%D9%8A%D8%AA%D8%A7%D9%86%D9%8A%D8%A7/%D9%86%D9%88%D8%A7%D8%A8-%D8%A7%D9%84%D9%85%D8%B9%D8%A7%D8%B1%D8%B6%D8%A9-%D8%A7%D9%84%D9%85%D9%88%D8%B1%D9%8A%D8%AA%D8%A7%D9%86%D9%8A%D8%A9-%D9%8A%D9%86%D8%B3%D8%AD%D8%A8%D9%88%D9%86-%D9%85%D9%86-%D8%AC%D9%84%D8%B3%D8%A9-%D9%85%D9%86%D8%A7%D9%82%D8%B4%D8%A9-%D9%85%D9%8A%D8%B2%D8%A7%D9%86%D9%8A%D8%A9-2027/4173943"
+      },
+      {
+        "label": "تكنت — تفاصيل الجلسة",
+        "labelFr": "Tig — détails de la séance",
+        "url": "https://tig.mr/contents/article/65616"
+      },
+      {
+        "label": "الوكالة الموريتانية للأنباء — جدول أعمال الجمعية الوطنية",
+        "labelFr": "AMI — calendrier des séances",
         "url": "https://www.ami.mr/archives/272261"
       },
       {
-        "label": "الرئاسة — بيان مجلس الوزراء بشأن المشروع في 21 أكتوبر",
-        "labelFr": "Présidence — communiqué du Conseil des ministres du 21 octobre",
+        "label": "الرئاسة — بيان مجلس الوزراء بشأن الصيغة الأصلية",
+        "labelFr": "Présidence — communiqué sur le projet initial",
         "url": "https://presidence.mr/ar/node/3855"
-      },
-      {
-        "label": "الأخبار — تعديلات لجنة المالية",
-        "labelFr": "Alakhbar — amendements de la commission des finances",
-        "url": "https://www.alakhbar.info/6b3233d907b13b00017d1173/"
       }
     ],
-    "detailMethod": "الجدولة من الوكالة الرسمية، والأرقام من بيان الرئاسة بشأن الصيغة الحكومية الأصلية. لا نتيجة تصويت مؤكدة عند التحرير؛ لم نقدم الأرقام باعتبارها اعتمادًا نهائيًا. الصورة من الاجتماع السابق للجنة المالية المخصص لعرض المشروع نفسه في 12 نوفمبر، وليست من جلسة 28 ديسمبر. تُعرض من رابطها الأصلي لدى وزارة المالية؛ لم يظهر ترخيص مستقل لإعادة استخدامها.",
-    "detailMethodFr": "Le calendrier provient de l’agence officielle et les montants du projet initial du communiqué de la présidence. Aucun résultat de vote vérifié lors de la rédaction ; les montants ne sont pas présentés comme définitifs. La photographie est celle de la réunion précédente de la commission consacrée au même projet le 12 novembre, non de la séance du 28 décembre. Elle est affichée depuis son URL originale du ministère des Finances ; aucune licence distincte de réutilisation n’a été trouvée.",
+    "detailMethod": "قورنت تغطية الأخبار والأناضول وتكنت بشأن الانسحاب ومواقف الطرفين، وأُبقيت أرقام الميزانية مرتبطة بالصيغة الحكومية الأصلية؛ لم نتأكد من نتيجة التصويت النهائية. الصورة من اجتماع لجنة المالية المخصص للمشروع في 12 نوفمبر، وليست من جلسة اليوم.",
+    "detailMethodFr": "Les couvertures d’Alakhbar, Anadolu et Tig ont été comparées pour le retrait et les positions des deux camps. Les montants concernent le projet gouvernemental initial ; le résultat définitif du vote n’a pas été confirmé. La photo provient de la réunion de la commission des finances du 12 novembre, et non de la séance du jour.",
     "image": "https://finances.gov.mr/sites/default/files/2026-11/IMG-20261112-WA0022.jpg",
     "credit": "لجنة المالية بالجمعية الوطنية أثناء عرض مشروع قانون المالية 2027، نواكشوط، 12 نوفمبر 2026 (أرشيف) · وزارة المالية الموريتانية، الصورة الرسمية المنشورة ضمن البلاغ",
     "creditFr": "Commission des finances de l’Assemblée nationale lors de la présentation du PLFI 2027, Nouakchott, 12 novembre 2026 (archives) · Ministère des Finances mauritanien, photographie officielle du communiqué",
     "imageCreditUrl": "https://finances.gov.mr/fr/node/886",
-    "source": "الوكالة الموريتانية للأنباء — جدول جلسات الجمعية الوطنية",
-    "sourceFr": "AMI — calendrier des séances de l’Assemblée nationale",
-    "sourceUrl": "https://www.ami.mr/archives/272261",
+    "source": "الأخبار — موقف الأغلبية وانسحاب المعارضة",
+    "sourceFr": "Alakhbar — réaction de la majorité et retrait de l’opposition",
+    "sourceUrl": "https://www.alakhbar.info/6b326d3607b13b00017d11dc/",
     "publishedAt": "2026-12-28T12:07:52.707Z",
     "dateISO": "2026-12-28",
-    "date": "28 ديسمبر 2026"
+    "date": "28 ديسمبر 2026",
+    "updatedAt": "2026-12-28T22:53:00.000Z"
   },
   {
     "id": "news-mauritania-diphtheria-vaccination-alert-20261228",
@@ -5156,15 +5167,15 @@ const alhidaaDec21Cards = [
         "url": "https://www.tawari.info/article/22137"
       }
     ],
-    "detailMethod": "صورت الحِداء محيط المعرض في 28 ديسمبر 2026. الصور حصرية التقطها محمد صالح ونشرت بإذنه؛ وهي توثق موقع المعرض والأشخاص أمام بوابته، لا حفل افتتاح رسمي أو عدد الزوار. قورنت البيانات المعلنة حول الموعد والمكان والبرنامج مع تغطية الدورة الأولى، ونُسب الاعتراض لصاحبه؛ لم نجد ردا من الوزارة في المصادر التي راجعناها. الفقرات المتعلقة بإتاحة الكتاب وتمكين النشر تحليل تحريري ومقترحات وليست إجراءات حكومية معلنة.",
-    "detailMethodFr": "ALHIDAA a photographié les abords du salon le 28 décembre 2026. Les photographies exclusives ont été prises par Mohamed Saleh et sont publiées avec son autorisation ; elles documentent le lieu et les personnes présentes près de l’entrée, non une cérémonie officielle ni la fréquentation. Le calendrier, le lieu et le programme ont été recoupés avec les informations sur la première édition. La contestation est attribuée à son auteur ; aucune réponse du ministère n’a été trouvée dans les sources consultées. Les propositions sur l’accès au livre et l’édition relèvent de l’analyse éditoriale, non de mesures publiques annoncées.",
+    "detailMethod": "صورت الحِداء محيط المعرض في 28 ديسمبر 2026. الصور حصرية التقطها محمد صالح ونشرت بإذنه؛ وهي توثق موقع المعرض والأشخاص أمام بوابته، لا حفل افتتاح رسمي أو عدد الزوار. قورنت البيانات المعلنة حول الموعد والمكان والبرنامج مع تغطية الدورة الأولى، ونُسب الاعتراض لصاحبه؛ لم نجد ردا من الوزارة في المصادر التي راجعناها. الفقرات المتعلقة بإتاحة الكتاب وتمكين النشر تحليل تحريري ومقترحات وليست إجراءات حكومية معلنة. نُشر الخبر المختصر أول مرة في 13:19 بالتوقيت المحلي، ثم حُوّل إلى هذا التقرير الميداني عند نشر الإصدار الجديد مساءً.",
+    "detailMethodFr": "ALHIDAA a photographié les abords du salon le 28 décembre 2026. Les photographies exclusives ont été prises par Mohamed Saleh et sont publiées avec son autorisation ; elles documentent le lieu et les personnes présentes près de l’entrée, non une cérémonie officielle ni la fréquentation. Le calendrier, le lieu et le programme ont été recoupés avec les informations sur la première édition. La contestation est attribuée à son auteur ; aucune réponse du ministère n’a été trouvée dans les sources consultées. Les propositions sur l’accès au livre et l’édition relèvent de l’analyse éditoriale, non de mesures publiques annoncées. La première brève a été publiée à 13 h 19, heure locale, puis transformée en reportage de terrain lors de la publication de la nouvelle version le soir.",
     "image": "images/alhidaa-book-fair-20261228-01.jpeg",
     "credit": "صور حصرية لصحيفة الحِداء · محمد صالح · 28 ديسمبر 2026",
     "creditFr": "Photographies exclusives ALHIDAA · Mohamed Saleh · 28 décembre 2026",
     "source": "الحِداء — صور ميدانية وتحرير؛ كادر — البرنامج",
     "sourceFr": "ALHIDAA — photographies de terrain et rédaction ; Cadre — programme",
     "sourceUrl": "https://www.cadre.mr/ar/node/14854",
-    "publishedAt": "2026-12-28T13:19:30.000Z",
+    "publishedAt": "2026-12-28T22:46:56.914Z",
     "dateISO": "2026-12-28",
     "date": "28 ديسمبر 2026",
     "detailPhotos": [
@@ -5175,7 +5186,8 @@ const alhidaaDec21Cards = [
         "captionFr": "Aux abords de l’entrée du Salon international du livre de Nouakchott, le 28 décembre 2026. Photo : Mohamed Saleh / ALHIDAA — exclusivité."
       }
     ],
-    "updatedAt": "2026-12-28T22:43:00.000Z"
+    "updatedAt": "2026-12-28T22:53:00.000Z",
+    "originalPublishedAt": "2026-12-28T13:19:30.000Z"
   },
   {
     "id": "news-mauritania-ichidou-defence-abdi-20261228",
