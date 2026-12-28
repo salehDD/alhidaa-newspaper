@@ -1,0 +1,37 @@
+{
+  "id": "news-mauritania-tiris-miner-road-accident-20261228",
+  "section": "mauritania",
+  "cat": "موريتانيا · مجتمع",
+  "catFr": "Mauritanie · Société",
+  "title": "وفاة منقب وإصابة خمسة في حادث سير بتيرس الزمور",
+  "titleFr": "Tiris Zemmour : un orpailleur décède et cinq personnes sont blessées",
+  "desc": "الحادث وقع بمنطقة آميرق ونُقل المصابون إلى نقطة صحية في اگليب اندور.",
+  "descFr": "L’accident s’est produit à Amirgh ; les blessés ont été évacués vers Guelb Ndour.",
+  "full": "توفي منقب عن الذهب وأصيب خمسة أشخاص بجروح متفاوتة إثر حادث سير بمنطقة آميرق في ولاية تيرس الزمور، وفق معلومات ميدانية نشرت مساء الأحد.\n\nونُقل المصابون إلى منطقة اگليب اندور، حيث توجد نقطة صحية تابعة لشركة معادن موريتانيا، لتلقي الإسعافات والعلاج.\n\nورجحت مصادر ميدانية أن تكون السرعة والحمولة الزائدة من عوامل الحادث، لكن لم يتسن الاطلاع على نتائج تحقيق رسمي يحدد أسبابه. ويعيد الحادث إلى الواجهة مسألة سلامة نقل الركاب والبضائع في المناطق النائية المخصصة للتنقيب.",
+  "fullFr": "Un orpailleur est décédé et cinq personnes ont été blessées à divers degrés dans un accident de la route survenu dans la zone d’Amirgh, au Tiris Zemmour, selon des informations locales publiées dimanche soir.\n\nLes blessés ont été évacués vers Guelb Ndour, où se trouve un poste de santé de Maaden Mauritanie, afin d’y recevoir des soins.\n\nDes sources locales ont évoqué la vitesse et une surcharge éventuelle, sans que les conclusions d’une enquête officielle aient pu être consultées. L’accident remet en lumière les enjeux de sécurité du transport dans les zones d’orpaillage éloignées.",
+  "detailSources": [
+    {
+      "label": "نوافذ — نقل معلومات الأخبار المستقلة",
+      "labelFr": "Nawafedh — informations d’Alakhbar",
+      "url": "https://www.nawafedh.com/?q=node%2F37073"
+    },
+    {
+      "label": "أطلس أنفو — متابعة الحادث",
+      "labelFr": "Atlas Info — suivi de l’accident",
+      "url": "https://www.atlasinfo.info/newss"
+    }
+  ],
+  "detailMethod": "التغطيات تشير إلى حصيلة واحدة؛ سبب الحادث مجرد ترجيح ميداني. الصورة لطريق صحراوي موريتاني ولا توثق الحادث أو موقعه.",
+  "detailMethodFr": "Les comptes rendus concordent sur le bilan ; la cause n’est pas établie. Image d’illustration d’une piste mauritanienne, sans lien direct avec le lieu de l’accident.",
+  "source": "نوافذ — نقل معلومات الأخبار المستقلة",
+  "sourceFr": "Nawafedh — informations d’Alakhbar",
+  "sourceUrl": "https://www.nawafedh.com/?q=node%2F37073",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Desert_Mauritanie.jpg/1280px-Desert_Mauritanie.jpg",
+  "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Desert_Mauritanie.jpg",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "credit": "طريق صحراوي في موريتانيا (صورة توضيحية، لا توثق الحادث، 2020) · Jah Abdul · CC BY-SA 4.0",
+  "creditFr": "Piste en Mauritanie (illustration, ne documente pas l’accident, 2020) · Jah Abdul · CC BY-SA 4.0",
+  "publishedAt": "2026-12-28T16:45:33.900Z",
+  "dateISO": "2026-12-28",
+  "date": "28 ديسمبر 2026"
+}

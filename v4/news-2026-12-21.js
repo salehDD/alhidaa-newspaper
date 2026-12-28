@@ -5158,5 +5158,397 @@ const alhidaaDec21Cards = [
     "publishedAt": "2026-12-28T13:19:30.000Z",
     "dateISO": "2026-12-28",
     "date": "28 ديسمبر 2026"
+  },
+  {
+    "id": "news-mauritania-ichidou-defence-abdi-20261228",
+    "section": "mauritania",
+    "cat": "موريتانيا · قضاء",
+    "catFr": "Mauritanie · Justice",
+    "title": "ولد إشدو يتطوع للدفاع عن الداعية ولد أحمد عبدي",
+    "titleFr": "Ould Ichidou se porte volontaire pour défendre Ould Ahmed Abdi",
+    "desc": "المحامي يعلن تكفّل مكتبه بالدفاع عن الداعية ويدعو إلى تشكيل هيئة دفاع.",
+    "descFr": "L’avocat annonce que son cabinet assurera la défense du prédicateur et appelle à constituer un collectif.",
+    "full": "أعلن المحامي محمدن ولد إشدو تطوع مكتبه للدفاع عن الداعية محمد المختار ولد أحمد عبدي، المودع في السجن منذ الخميس 24 ديسمبر، بعد قرار غرفة الاتهام بمحكمة الاستئناف في نواكشوط.\n\nوقال ولد إشدو في بيان أصدره الأحد إنه يعتزم إيداع تعهد مكتبه لدى السلطات القضائية الاثنين، ودعا زملاءه إلى تشكيل هيئة دفاع عن الداعية، مؤكدا أن مؤازرة المتهم لا تعني الموافقة على مواقفه أو أقواله.\n\nوكان قاضي التحقيق قد قرر وضع ولد أحمد عبدي تحت الرقابة القضائية قبل أن تلغي غرفة الاتهام القرار وتأمر بإيداعه السجن على إثر استئناف النيابة العامة. وتظل قرينة البراءة قائمة إلى حين صدور حكم قضائي. ولم يتسن تأكيد إيداع تعهد الدفاع حتى وقت إعداد الخبر.",
+    "fullFr": "L’avocat Mohameden Ould Ichidou a annoncé que son cabinet assurerait bénévolement la défense du prédicateur Mohamed El Mokhtar Ould Ahmed Abdi, détenu depuis le jeudi 24 décembre sur décision de la chambre d’accusation de la cour d’appel de Nouakchott.\n\nDans un communiqué publié dimanche, il a annoncé son intention de déposer lundi un engagement auprès des autorités judiciaires et a invité ses confrères à former un collectif de défense. Il a rappelé que défendre un prévenu ne signifie pas adhérer à ses opinions.\n\nLe juge d’instruction avait décidé un placement sous contrôle judiciaire avant que la chambre d’accusation n’infirme cette décision à la suite d’un appel du parquet. La présomption d’innocence demeure applicable. Le dépôt effectif de l’engagement n’a pas pu être confirmé.",
+    "detailSources": [
+      {
+        "label": "الحرية نت — بيان المحامي",
+        "labelFr": "Al Hourriya — déclaration de l’avocat",
+        "url": "https://elhourriya.net/?p=147708"
+      },
+      {
+        "label": "تكنت — سياق القضية",
+        "labelFr": "Tig — contexte judiciaire",
+        "url": "https://tig.mr/contents/article/65582"
+      }
+    ],
+    "detailMethod": "قورنت تغطيتان لبيان المحامي. الإعلان عن إيداع التعهد لا يثبت إيداعه فعليا. الصورة أرشيفية لقصر العدل وليست صورة المحامي.",
+    "detailMethodFr": "Deux comptes rendus de la déclaration ont été comparés. Le dépôt effectif n’est pas confirmé. Photographie d’archives du palais de justice, non de l’avocat.",
+    "source": "الحرية نت — بيان المحامي",
+    "sourceFr": "Al Hourriya — déclaration de l’avocat",
+    "sourceUrl": "https://elhourriya.net/?p=147708",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Portail_d%27entr%C3%A9e_du_palais_de_justice_de_Nouakchott%2C_Mauritanie.jpg",
+    "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Portail_d%27entr%C3%A9e_du_palais_de_justice_de_Nouakchott%2C_Mauritanie.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "credit": "قصر العدل بنواكشوط (أرشيف، 2011) · Magharebia · CC BY 2.0",
+    "creditFr": "Palais de justice de Nouakchott (archives, 2011) · Magharebia · CC BY 2.0",
+    "publishedAt": "2026-12-28T16:45:33.898Z",
+    "dateISO": "2026-12-28",
+    "date": "28 ديسمبر 2026"
+  },
+  {
+    "id": "news-omvs-resilience-prize-notification-20261228",
+    "section": "africa",
+    "cat": "موريتانيا · إقليمي",
+    "catFr": "Mauritanie · Région",
+    "title": "منظمة نهر السنغال تقر بخطأ في إبلاغ نتائج جائزتها",
+    "titleFr": "L’OMVS reconnaît une erreur dans la notification des résultats de son prix",
+    "desc": "المنظمة تؤكد أن الخلل مسّ إبلاغ أحد المرشحين ولم يغيّر نتائج لجنة التقييم.",
+    "descFr": "L’organisation affirme que l’erreur a touché un candidat sans modifier la décision du jury.",
+    "full": "أقرت منظمة استثمار نهر السنغال بحدوث خلل في إبلاغ أحد المرشحين بنتائج جائزة الصمود لعام 2026، بعدما تلقى نتيجة لا تتطابق مع القرار الرسمي للجنة التقييم.\n\nوأفادت المنظمة في بيان صادر الأحد من دكار بأن مراجعة الواقعة خلصت إلى وجود خطأ في نقل خلاصات عملية الاختيار، مؤكدة أن لجنة التقييم لم تتأثر وأن النتائج التي أعلنت في كوناكري ستظل سارية.\n\nوتستهدف الجائزة تشجيع مبادرات الشباب والنساء في إدارة الموارد المائية وتنمية حوض نهر السنغال. ولم تذكر التغطيات المتاحة تفاصيل إضافية عن هوية المرشح أو كيفية تصحيح الإبلاغ.",
+    "fullFr": "L’Organisation pour la mise en valeur du fleuve Sénégal (OMVS) a reconnu une erreur dans la communication des résultats de son prix de la résilience 2026 : un candidat a reçu une information qui ne correspondait pas à la décision officielle du jury.\n\nDans un communiqué publié dimanche à Dakar, l’organisation a indiqué que l’erreur résultait d’une transmission inexacte des conclusions de la sélection. Elle a assuré que le travail du jury restait inchangé et que les résultats annoncés à Conakry demeuraient valables.\n\nLe prix encourage les initiatives des jeunes et des femmes pour la gestion durable de l’eau et le développement du bassin. Les comptes rendus disponibles ne précisent ni l’identité du candidat ni les modalités de correction.",
+    "detailSources": [
+      {
+        "label": "تفاصيل — بيان المنظمة المنقول",
+        "labelFr": "Tefassil — communiqué rapporté",
+        "url": "https://www.tefassil.mr/ar/node/10214"
+      },
+      {
+        "label": "أطلس أنفو — متابعة البيان",
+        "labelFr": "Atlas Info — suivi du communiqué",
+        "url": "https://www.atlasinfo.info/newss"
+      }
+    ],
+    "detailMethod": "المعلومات من تغطية البيان؛ لم نعثر على نصه المباشر على موقع المنظمة. الصورة أرشيفية لمعبر سد دياما لا لحفل الجائزة.",
+    "detailMethodFr": "Informations issues du communiqué rapporté par les médias ; le texte original sur le site de l’OMVS n’a pas été retrouvé. Vue d’archives du barrage de Diama, pas de la cérémonie.",
+    "source": "تفاصيل — بيان المنظمة المنقول",
+    "sourceFr": "Tefassil — communiqué rapporté",
+    "sourceUrl": "https://www.tefassil.mr/ar/node/10214",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/1/1d/BarrageDiama.JPG",
+    "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:BarrageDiama.JPG",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "credit": "سد دياما على نهر السنغال (أرشيف، 2007) · Ji-Elle · ملكية عامة",
+    "creditFr": "Barrage de Diama sur le fleuve Sénégal (archives, 2007) · Ji-Elle · domaine public",
+    "publishedAt": "2026-12-28T16:45:33.899Z",
+    "dateISO": "2026-12-28",
+    "date": "28 ديسمبر 2026"
+  },
+  {
+    "id": "news-mauritania-tiris-miner-road-accident-20261228",
+    "section": "mauritania",
+    "cat": "موريتانيا · مجتمع",
+    "catFr": "Mauritanie · Société",
+    "title": "وفاة منقب وإصابة خمسة في حادث سير بتيرس الزمور",
+    "titleFr": "Tiris Zemmour : un orpailleur décède et cinq personnes sont blessées",
+    "desc": "الحادث وقع بمنطقة آميرق ونُقل المصابون إلى نقطة صحية في اگليب اندور.",
+    "descFr": "L’accident s’est produit à Amirgh ; les blessés ont été évacués vers Guelb Ndour.",
+    "full": "توفي منقب عن الذهب وأصيب خمسة أشخاص بجروح متفاوتة إثر حادث سير بمنطقة آميرق في ولاية تيرس الزمور، وفق معلومات ميدانية نشرت مساء الأحد.\n\nونُقل المصابون إلى منطقة اگليب اندور، حيث توجد نقطة صحية تابعة لشركة معادن موريتانيا، لتلقي الإسعافات والعلاج.\n\nورجحت مصادر ميدانية أن تكون السرعة والحمولة الزائدة من عوامل الحادث، لكن لم يتسن الاطلاع على نتائج تحقيق رسمي يحدد أسبابه. ويعيد الحادث إلى الواجهة مسألة سلامة نقل الركاب والبضائع في المناطق النائية المخصصة للتنقيب.",
+    "fullFr": "Un orpailleur est décédé et cinq personnes ont été blessées à divers degrés dans un accident de la route survenu dans la zone d’Amirgh, au Tiris Zemmour, selon des informations locales publiées dimanche soir.\n\nLes blessés ont été évacués vers Guelb Ndour, où se trouve un poste de santé de Maaden Mauritanie, afin d’y recevoir des soins.\n\nDes sources locales ont évoqué la vitesse et une surcharge éventuelle, sans que les conclusions d’une enquête officielle aient pu être consultées. L’accident remet en lumière les enjeux de sécurité du transport dans les zones d’orpaillage éloignées.",
+    "detailSources": [
+      {
+        "label": "نوافذ — نقل معلومات الأخبار المستقلة",
+        "labelFr": "Nawafedh — informations d’Alakhbar",
+        "url": "https://www.nawafedh.com/?q=node%2F37073"
+      },
+      {
+        "label": "أطلس أنفو — متابعة الحادث",
+        "labelFr": "Atlas Info — suivi de l’accident",
+        "url": "https://www.atlasinfo.info/newss"
+      }
+    ],
+    "detailMethod": "التغطيات تشير إلى حصيلة واحدة؛ سبب الحادث مجرد ترجيح ميداني. الصورة لطريق صحراوي موريتاني ولا توثق الحادث أو موقعه.",
+    "detailMethodFr": "Les comptes rendus concordent sur le bilan ; la cause n’est pas établie. Image d’illustration d’une piste mauritanienne, sans lien direct avec le lieu de l’accident.",
+    "source": "نوافذ — نقل معلومات الأخبار المستقلة",
+    "sourceFr": "Nawafedh — informations d’Alakhbar",
+    "sourceUrl": "https://www.nawafedh.com/?q=node%2F37073",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Desert_Mauritanie.jpg/1280px-Desert_Mauritanie.jpg",
+    "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Desert_Mauritanie.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "credit": "طريق صحراوي في موريتانيا (صورة توضيحية، لا توثق الحادث، 2020) · Jah Abdul · CC BY-SA 4.0",
+    "creditFr": "Piste en Mauritanie (illustration, ne documente pas l’accident, 2020) · Jah Abdul · CC BY-SA 4.0",
+    "publishedAt": "2026-12-28T16:45:33.900Z",
+    "dateISO": "2026-12-28",
+    "date": "28 ديسمبر 2026"
+  },
+  {
+    "id": "news-world-us-congress-cuba-reaction-20261228",
+    "section": "world",
+    "cat": "دولي · سياسة",
+    "catFr": "Monde · Politique",
+    "title": "أعضاء بالكونغرس يعارضون التصعيد العسكري ضد كوبا",
+    "titleFr": "Des élus du Congrès s’opposent à l’escalade militaire contre Cuba",
+    "desc": "نواب ديمقراطيون وجمهوريون يطالبون بتوضيح مبررات الضربة ودور الكونغرس في القرار.",
+    "descFr": "Des élus démocrates et républicains demandent des explications sur la frappe et le rôle du Congrès.",
+    "full": "تصاعدت الأصوات المعارضة داخل الكونغرس الأمريكي للتدخل العسكري في كوبا، بعد إعلان الرئيس دونالد ترامب الاثنين تنفيذ ضربة ضد الجزيرة، في أعقاب تحذيرات أصدرها مشرعون خلال عطلة نهاية الأسبوع.\n\nوطالب السيناتور الجمهوري مايك لي الإدارة بتوضيح أسباب العملية ومدتها المتوقعة، وسبب عدم طلب تفويض من الكونغرس. ودعت النائبة الديمقراطية ماكسين ديكستر إلى دعوة الكونغرس للانعقاد لمواجهة التصعيد، فيما كان زعيم الديمقراطيين في مجلس النواب حكيم جيفريز قد عبر قبل الضربة عن رفضه لأي تدخل عسكري.\n\nويأتي الجدل قبل انتقال السيطرة على الكونغرس إلى الديمقراطيين مطلع يناير. وتقول واشنطن إن التحرك مرتبط بمخاوف أمنية، بينما ترفض هافانا هذه المبررات. ولم يُعلن في المصادر التي راجعناها عن تصويت للكونغرس يجيز العملية أو يوقفها.",
+    "fullFr": "Les oppositions au Congrès américain à une intervention militaire contre Cuba se sont intensifiées après l’annonce, lundi, d’une frappe par le président Donald Trump, dans le prolongement des mises en garde exprimées par des élus pendant le week-end.\n\nLe sénateur républicain Mike Lee a demandé des explications sur la nécessité de l’opération, sa durée et l’absence de demande d’autorisation au Congrès. La députée démocrate Maxine Dexter a appelé à réunir le Congrès pour contrer l’escalade. Avant la frappe, le chef des démocrates à la Chambre, Hakeem Jeffries, avait rejeté une intervention militaire.\n\nLe débat intervient avant la prise de contrôle du Congrès par les démocrates début janvier. Washington invoque des préoccupations de sécurité, que La Havane conteste. Aucun vote autorisant ou arrêtant l’opération n’a été identifié dans les sources consultées.",
+    "detailSources": [
+      {
+        "label": "رويترز — ردود المشرعين بعد الضربة، 28 ديسمبر",
+        "labelFr": "Reuters — réactions après la frappe, 28 décembre",
+        "url": "https://www.reuters.com/world/americas/trumps-cuba-strikes-defy-voters-midterm-rebuke-2026-12-28/"
+      },
+      {
+        "label": "رويترز — التحذيرات السابقة، 27 ديسمبر",
+        "labelFr": "Reuters — mises en garde du 27 décembre",
+        "url": "https://www.reuters.com/world/us/us-democrats-some-republicans-warn-against-trump-attack-cuba-2026-12-27/"
+      }
+    ],
+    "detailMethod": "خبر متابعة يركز على ردود الكونغرس قبل الضربة وبعدها، وليس تكرارا لخبر إعلان الضربة. الآراء القانونية منسوبة إلى أصحابها.",
+    "detailMethodFr": "Suivi des réactions des élus avant et après la frappe, distinct de l’annonce de l’opération. Les appréciations juridiques sont attribuées à leurs auteurs.",
+    "source": "رويترز — ردود المشرعين بعد الضربة، 28 ديسمبر",
+    "sourceFr": "Reuters — réactions après la frappe, 28 décembre",
+    "sourceUrl": "https://www.reuters.com/world/americas/trumps-cuba-strikes-defy-voters-midterm-rebuke-2026-12-28/",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/2/2f/United_States_Capitol_-_west_front_tilt_correct.jpg",
+    "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:United_States_Capitol_-_west_front_tilt_correct.jpg",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "credit": "مبنى الكونغرس الأمريكي في واشنطن (أرشيف) · Architect of the Capitol / Crisco 1492 · ملكية عامة",
+    "creditFr": "Capitole des États-Unis à Washington (archives) · Architect of the Capitol / Crisco 1492 · domaine public",
+    "publishedAt": "2026-12-28T16:45:33.901Z",
+    "dateISO": "2026-12-28",
+    "date": "28 ديسمبر 2026"
+  },
+  {
+    "id": "alhidaa-report-mauritania-inflation-20261228",
+    "section": "economy",
+    "cat": "تقارير صحيفة الحِداء · اقتصاد",
+    "catFr": "Rapports d’ALHIDAA · Économie",
+    "title": "التضخم في موريتانيا.. لماذا يتسع الغلاء وأين تكمن الحلول؟",
+    "titleFr": "Inflation en Mauritanie : pourquoi la vie chère s’aggrave et quelles solutions ?",
+    "desc": "من 3.3% إلى 10.2% في عام: قراءة في أسعار الغذاء والطاقة والسياسة النقدية وميزانية 2027، وما يمكن فعله لاستعادة القدرة الشرائية.",
+    "descFr": "De 3,3 % à 10,2 % en un an : analyse des prix alimentaires, de l’énergie, de la politique monétaire et du budget 2027, et des pistes pour protéger le pouvoir d’achat.",
+    "full": "نواكشوط – يدخل الموريتانيون عام 2027 على وقع ارتفاع حاد في تكاليف المعيشة. فبينما تراهن الحكومة على نمو اقتصادي تدعمه عائدات القطاعات الاستخراجية، تبلغ زيادة أسعار الاستهلاك، مقارنة بالشهر نفسه من العام الماضي، 10.2% في نوفمبر 2026، مقابل 3.3% في نوفمبر 2025. والفرق، 6.9 نقاط مئوية، يعكس تسارعا في الغلاء لا مجرد ارتفاع عابر في سلعة واحدة.\n\nوتظهر البيانات أن المسار لم يكن مستقيما تماما: بلغ التضخم السنوي 4.7% في مارس، ثم 7.6% في أبريل و9.2% في يونيو، قبل أن يتراجع إلى 8.5% في يوليو ويعاود الارتفاع إلى 9.3% في سبتمبر. وفي نوفمبر بلغ متوسط التضخم خلال الاثني عشر شهرا الأخيرة 7.6%، بينما ارتفع المؤشر 0.3% مقارنة بأكتوبر. هذه مؤشرات مختلفة: انخفاض سرعة الارتفاع لا يعني انخفاض مستوى الأسعار، ولا يعيد تلقائيا ما فقدته الأسرة من قدرتها الشرائية.\n\nولفهم أثر هذا الرقم، تكفي سلة افتراضية كانت تكلف 10 آلاف أوقية جديدة في نوفمبر 2025. إذا ارتفعت بالمعدل العام للمؤشر تصبح كلفتها 11,020 أوقية في نوفمبر 2026. ومع بقاء الدخل على حاله، تنخفض كمية السلع والخدمات التي يستطيع ذلك المبلغ شراءها بنحو 9.3%. والمثال حسابي لتقريب المعنى، وليس قياسا لسلة أسرة بعينها، إذ يختلف الإنفاق الفعلي باختلاف الدخل والمكان وعدد أفراد الأسرة.\n\nكان الغذاء مركز الضغط على الأسر. ففي سبتمبر 2026 ارتفعت أسعار الغذاء على أساس سنوي 12.5%، وفي داخل هذه المجموعة ارتفعت الأسماك وثمار البحر 44.8%، واللحوم 23.7% والخضروات 13.2%. وتكتسب هذه الأرقام أهمية خاصة لأن الغذاء يمثل قرابة نصف سلة المؤشر؛ وقد تكون حصته في ميزانية الأسرة الأقل دخلا أكبر من المتوسط. وفي نوفمبر نفسه تراجعت أسعار الأسماك 3.5% مقارنة بأكتوبر، والخضروات 2.1%، رغم ارتفاع اللحوم 1.5% والخبز والحبوب 0.7%. ليست القراءتان متناقضتين؛ فهبوط سلعة خلال شهر واحد يمكن أن يحدث بعد ارتفاع كبير خلال سنة.\n\nلكن لماذا تغلو الأسماك في بلد غني بثروته السمكية، واللحوم في بلد يعتمد فيه جزء كبير من النشاط الريفي على تربية المواشي؟ لا تكفي الأرقام الإجمالية للإجابة. فالتفاوت بين كمية الإنتاج المتاحة للسوق المحلية وما يتجه إلى التصدير، وتكاليف النقل والتبريد والتخزين والأعلاف، وتعدد حلقات الوساطة، كلها فرضيات اقتصادية يجب اختبارها بالأرقام قبل الجزم بأثر أي منها. ولا يصح اختزال كل الغلاء في المضاربة، كما لا يجوز اعتبار وفرة الموارد الطبيعية ضمانا تلقائيا لانخفاض سعرها للمستهلك.\n\nويعزز ذلك أن أسعار المنتجات المحلية ارتفعت في نوفمبر 12.6% على أساس سنوي، مقابل 6.8% للمستوردة، وهو فارق 5.8 نقاط مئوية. وفي الشهر نفسه زادت أسعار الوقود 11.7% والغاز 2.9% مقارنة بأكتوبر، ما يطرح جديا مسألة انتقال كلفة الطاقة إلى النقل والتوزيع والخدمات. كما بلغ التضخم الأساسي، المستبعد للمنتجات الطازجة والطاقة، 9% سنويا؛ ما يشير إلى اتساع الضغوط خارج السلع الأكثر تقلبا. لكن هذه المؤشرات لا تكفي وحدها لإثبات أن سببا بعينه مسؤول عن كامل الارتفاع.\n\nاستجاب البنك المركزي بتشديد السياسة النقدية، إذ رفع سعر الفائدة الرئيسي من 6.75% إلى 7.25% والاحتياطي الإلزامي من 8% إلى 15%. ويمكن لهذه السياسة أن تخفف نمو السيولة والائتمان والطلب، لكنها لا تنتج السمك أو الأعلاف ولا تعالج طريقا مكلفا أو مخزنا غير كاف. وإذا زادت تكلفة التمويل على المنتجين والتجار الصغار، فإن الموازنة بين ضبط الأسعار وتمويل النشاط المنتج تصبح ضرورية. ويقتضي تقييم الأثر متابعة الائتمان والأسعار على مدى أشهر، لا الحكم من قرار واحد.\n\nوعلى الصعيد الاجتماعي، أعلنت الدولة زيادة شهرية قدرها 10 آلاف أوقية قديمة، أي ألف أوقية جديدة، لفئات من الموظفين والمتقاعدين ابتداء من يناير، إلى جانب دعم فواتير الكهرباء للأسر المستفيدة من التعرفة الاجتماعية لمدة ستة أشهر وتدابير دعم أخرى. وتفيد هذه الإجراءات في تخفيف الصدمة عن المشمولين بها، لكنها لا تصل بالضرورة إلى كل العاملين خارج القطاع المنظم أو من لا يتقاضون دخلا ثابتا. ومن هنا تأتي ضرورة التحقق من تغطية الدعم وسرعة وصوله وملاءمته للإنفاق الفعلي للأسر.\n\nفي المقابل، يتوقع الإطار المالي لمشروع ميزانية 2027 تضخما متوسطا في حدود 3.3% بعد 7.5% متوقعة لعام 2026. وهذه توقعات وليست نتائج محققة، ولا يجوز مقارنتها مباشرة بمعدل نوفمبر السنوي على أنهما المقياس نفسه. كما يظهر التقرير الاقتصادي والمالي للمشروع انخفاض بند الدعم والتحويلات من 23.80 مليار أوقية جديدة في قانون المالية المعدل لسنة 2026 إلى 17.84 مليارا في مشروع 2027، أي نحو 25%. ولا يعني تراجع هذا البند العام بالضرورة خفض كل برنامج اجتماعي بالنسبة نفسها. ومع ذلك، يستدعي الإفصاح عن البرامج التي ستتقلص، والبرامج التي ستستمر، والفئات التي ستستفيد.\n\nإذا كان الهدف خفض الغلاء فعليا، فالحل الأول هو قياس السوق بدل الاكتفاء بالتسعيرات. يمكن نشر لوحة أسبوعية لمتوسط أسعار الجملة والتجزئة في نواكشوط ونواذيبو والمدن الداخلية، مع كلفة النقل وهامش التوزيع وتوفر السلع. وإذا ظهر تفاوت غير مبرر، تُوجه الرقابة إلى المخالفات المثبتة، مع حماية المنافسة وتجنب تدخل يسحب السلعة من السوق. وللأسماك، ينبغي قياس الكميات التي تدخل السوق المحلية حسب النوع وموسم الصيد، ودعم سلسلة التبريد والنقل من الموانئ إلى الأحياء والمدن الداخلية، وتقييم توزيع السمك الميسر وفق الكمية المباعة والسعر لا عدد نقاط البيع وحده.\n\nوفي اللحوم، تصبح الأولوية لتقليل تكلفة الأعلاف والمياه والنقل وتحسين الخدمات البيطرية والتسويق، مع ضبط حلقات الوساطة دون الإضرار بصغار المربين. وفي السلع المستوردة يمكن تقليص زمن التخليص ومراقبة المنافسة وتكاليف الشحن وتوفر المخزون. وعلى المدى القصير، تظل التحويلات النقدية الموجهة للأسر الأضعف أكثر مباشرة من دعم شامل غير محدد المستفيدين، بشرط تحديث السجل الاجتماعي ونشر أرقام التغطية والصرف والنتائج.\n\nولا يكفي إعلان نجاح الخطة بمجرد هبوط معدل التضخم؛ المطلوب قياس نسبة دخل الأسرة التي تذهب للغذاء، وتوفر السمك واللحم بأسعار ميسرة في مختلف الولايات، وتراجع الفارق بين سعر المنتج وسعر المستهلك، ومدى وصول الدعم إلى المستحقين. كل ذلك يحتاج إلى نشر دوري للبيانات وتنفيذ موزع بين الجهات المعنية بالتجارة والصيد والتنمية الحيوانية والمالية والبنك المركزي.\n\nوالسؤال الذي يظل مطروحا مع بداية العام الجديد: إذا كانت البلاد تتوقع نموا اقتصاديا بنحو 5% في 2027، فهل تستطيع تحويل هذا النمو من رقم في الموازنة إلى قدرة شرائية يلمسها المواطن في السوق، أم سيظل الاقتصاد ينمو فيما تتقلص سلة الأسرة؟",
+    "fullFr": "Nouakchott – La Mauritanie aborde 2027 avec un coût de la vie en forte hausse. Alors que le gouvernement mise sur une croissance soutenue notamment par les activités extractives, l’inflation en glissement annuel atteint 10,2 % en novembre 2026, contre 3,3 % en novembre 2025. Cet écart de 6,9 points traduit une accélération des prix, au-delà d’un choc isolé.\n\nLa trajectoire a connu des fluctuations : 4,7 % en mars, 7,6 % en avril, 9,2 % en juin, 8,5 % en juillet et 9,3 % en septembre. En novembre, l’inflation moyenne sur douze mois s’établit à 7,6 %, tandis que les prix progressent de 0,3 % par rapport à octobre. Ces mesures ne sont pas interchangeables. Un ralentissement de l’inflation ne signifie pas une baisse du niveau des prix, ni un rétablissement automatique du pouvoir d’achat.\n\nPour illustrer l’enjeu, un panier hypothétique qui coûtait 10 000 MRU en novembre 2025 coûterait 11 020 MRU en novembre 2026 s’il suivait exactement l’indice général. À revenu constant, le volume achetable reculerait d’environ 9,3 %. Il s’agit d’un exemple arithmétique, pas d’une mesure du panier d’un ménage particulier : les dépenses varient avec le revenu, le lieu et la composition de la famille.\n\nL’alimentation concentre les pressions. En septembre 2026, ses prix avaient augmenté de 12,5 % sur un an, avec des hausses de 44,8 % pour le poisson et les fruits de mer, de 23,7 % pour la viande et de 13,2 % pour les légumes. L’alimentation représente près de la moitié du panier statistique, et peut peser davantage chez les ménages modestes. En novembre, le poisson a reculé de 3,5 % par rapport à octobre et les légumes de 2,1 %, malgré des hausses de 1,5 % pour la viande et de 0,7 % pour le pain et les céréales. Un repli mensuel peut suivre une forte progression annuelle.\n\nPourquoi le poisson devient-il cher dans un pays riche en ressources halieutiques, et la viande dans un pays où l’élevage occupe une place importante ? Les données agrégées ne suffisent pas à trancher. La part de la production destinée au marché intérieur, les débouchés à l’exportation, les coûts de transport, de froid, de stockage et d’alimentation animale ainsi que les intermédiaires doivent être examinés quantitativement. Il serait réducteur d’attribuer l’ensemble de la hausse à la spéculation ou de croire que l’abondance des ressources garantit des prix bas.\n\nEn novembre, les produits locaux ont augmenté de 12,6 % sur un an, contre 6,8 % pour les produits importés, soit 5,8 points d’écart. Sur le seul mois, les carburants ont bondi de 11,7 % et le gaz de 2,9 %. La transmission des coûts énergétiques au transport et à la distribution mérite donc d’être étudiée. L’inflation sous-jacente, hors produits frais et énergie, atteint également 9 % sur un an, signe de pressions plus larges. Aucun de ces chiffres ne permet, seul, d’attribuer toute l’inflation à un facteur précis.\n\nLa Banque centrale a resserré sa politique : le taux directeur est passé de 6,75 % à 7,25 %, et les réserves obligatoires de 8 % à 15 %. Ce levier peut contenir la liquidité, le crédit et la demande, mais ne produit ni poisson ni fourrage et ne répare pas les infrastructures logistiques. Si le financement devient plus coûteux pour les petits producteurs et distributeurs, l’équilibre entre stabilisation des prix et financement de l’offre devient crucial. L’évaluation nécessite plusieurs mois de données sur les crédits et les prix.\n\nSur le plan social, l’État a annoncé une augmentation mensuelle de 10 000 anciennes ouguiyas, soit 1 000 MRU, pour certaines catégories de fonctionnaires et de retraités à partir de janvier, ainsi que six mois de prise en charge de l’électricité pour les ménages au tarif social et d’autres mesures. Elles atténuent le choc pour les bénéficiaires, sans couvrir nécessairement les travailleurs informels ou les personnes sans revenu régulier. La couverture, la rapidité et l’adéquation aux dépenses réelles doivent être évaluées.\n\nLe cadrage du projet de budget 2027 prévoit une inflation moyenne proche de 3,3 %, après 7,5 % attendus en 2026. Ce sont des projections, distinctes de l’inflation en glissement annuel de novembre. Le rapport économique et financier prévoit par ailleurs une baisse des subventions et transferts, de 23,80 milliards MRU dans la loi de finances rectificative de 2026 à 17,84 milliards dans le projet 2027, soit environ 25 %. Ce recul agrégé ne signifie pas que chaque aide sera réduite d’autant. Il appelle néanmoins à préciser quels programmes seront réduits, maintenus et destinés à quelles populations.\n\nPour agir concrètement, une première priorité serait de mesurer le marché, au-delà des seuls prix administrés. Un tableau hebdomadaire des prix de gros et de détail à Nouakchott, Nouadhibou et dans les villes de l’intérieur, des coûts de transport, des marges de distribution et des disponibilités permettrait de cibler les infractions établies et de protéger la concurrence sans provoquer de pénuries. Pour le poisson, il faudrait suivre les volumes commercialisés localement par espèce et saison, améliorer la chaîne du froid et le transport des ports aux quartiers et mesurer les ventes à prix accessibles plutôt que le seul nombre de points de distribution.\n\nDans la filière viande, la réduction des coûts du fourrage, de l’eau, du transport, l’amélioration des services vétérinaires et de la commercialisation méritent d’être privilégiées sans pénaliser les petits éleveurs. Pour les importations, réduire les délais de dédouanement et surveiller la concurrence, le fret et les stocks sont des pistes. À court terme, les transferts ciblés aux ménages vulnérables sont une protection plus directe que des subventions indifférenciées, sous réserve d’un registre social actualisé et d’une publication des données de couverture et de versement.\n\nLe seul ralentissement de l’inflation ne doit pas suffire à déclarer un succès. Il faut suivre la part des revenus consacrée à l’alimentation, la disponibilité du poisson et de la viande à prix accessibles selon les régions, les écarts entre prix au producteur et prix au consommateur et l’accès effectif aux aides. Une publication régulière et une coordination des administrations du commerce, des pêches, de l’élevage, des finances et de la Banque centrale sont nécessaires.\n\nLa question à l’aube de 2027 demeure : si le pays prévoit une croissance économique de près de 5 %, saura-t-il transformer ce chiffre budgétaire en pouvoir d’achat perceptible au marché, ou l’économie continuera-t-elle de croître alors que le panier des ménages se rétrécit ?",
+    "detailCharts": [
+      {
+        "after": 1,
+        "type": "columns",
+        "title": "كيف تسارع التضخم؟",
+        "titleFr": "L’accélération de l’inflation",
+        "caption": "التغير السنوي في أشهر مختارة؛ لا تمثل الأعمدة الأشهر غير المعروضة.",
+        "captionFr": "Variation sur un an, mois sélectionnés ; les autres mois ne sont pas représentés.",
+        "unit": "%",
+        "unitFr": "%",
+        "rows": [
+          {
+            "label": "نوف 2025",
+            "labelFr": "Nov. 25",
+            "value": 3.3
+          },
+          {
+            "label": "مارس 2026",
+            "labelFr": "Mars 26",
+            "value": 4.7
+          },
+          {
+            "label": "أبريل",
+            "labelFr": "Avr.",
+            "value": 7.6
+          },
+          {
+            "label": "يونيو",
+            "labelFr": "Juin",
+            "value": 9.2
+          },
+          {
+            "label": "سبتمبر",
+            "labelFr": "Sept.",
+            "value": 9.3
+          },
+          {
+            "label": "نوفمبر",
+            "labelFr": "Nov.",
+            "value": 10.2
+          }
+        ]
+      },
+      {
+        "after": 3,
+        "type": "bars",
+        "title": "أين اشتد الغلاء الغذائي؟",
+        "titleFr": "Les aliments les plus touchés",
+        "caption": "التغير السنوي حتى سبتمبر 2026، لا نوفمبر.",
+        "captionFr": "Variation annuelle en septembre 2026, et non en novembre.",
+        "unit": "%",
+        "unitFr": "%",
+        "rows": [
+          {
+            "label": "الأسماك وثمار البحر",
+            "labelFr": "Poisson et fruits de mer",
+            "value": 44.8
+          },
+          {
+            "label": "اللحوم",
+            "labelFr": "Viande",
+            "value": 23.7
+          },
+          {
+            "label": "الخضروات",
+            "labelFr": "Légumes",
+            "value": 13.2
+          },
+          {
+            "label": "الغذاء إجمالا",
+            "labelFr": "Alimentation (ensemble)",
+            "value": 12.5
+          }
+        ]
+      },
+      {
+        "after": 5,
+        "type": "bars",
+        "title": "المنتجات المحلية والمستوردة",
+        "titleFr": "Produits locaux et importés",
+        "caption": "نوفمبر 2026، التغير السنوي.",
+        "captionFr": "Novembre 2026, variation sur un an.",
+        "unit": "%",
+        "unitFr": "%",
+        "rows": [
+          {
+            "label": "المحلية",
+            "labelFr": "Locaux",
+            "value": 12.6
+          },
+          {
+            "label": "المستوردة",
+            "labelFr": "Importés",
+            "value": 6.8
+          },
+          {
+            "label": "التضخم الأساسي",
+            "labelFr": "Inflation sous-jacente",
+            "value": 9
+          }
+        ]
+      },
+      {
+        "after": 5,
+        "type": "diverging",
+        "title": "بين ارتفاع وتراجع خلال شهر واحد",
+        "titleFr": "Hausses et replis sur un mois",
+        "caption": "نوفمبر مقابل أكتوبر 2026؛ مقياس شهري.",
+        "captionFr": "Novembre par rapport à octobre 2026 ; variation mensuelle.",
+        "unit": "%",
+        "unitFr": "%",
+        "rows": [
+          {
+            "label": "الوقود",
+            "labelFr": "Carburants",
+            "value": 11.7
+          },
+          {
+            "label": "الغاز",
+            "labelFr": "Gaz",
+            "value": 2.9
+          },
+          {
+            "label": "اللحوم",
+            "labelFr": "Viande",
+            "value": 1.5
+          },
+          {
+            "label": "الخبز والحبوب",
+            "labelFr": "Pain et céréales",
+            "value": 0.7
+          },
+          {
+            "label": "الخضروات",
+            "labelFr": "Légumes",
+            "value": -2.1
+          },
+          {
+            "label": "الأسماك",
+            "labelFr": "Poisson",
+            "value": -3.5
+          }
+        ]
+      },
+      {
+        "after": 8,
+        "type": "bars",
+        "title": "الدعم والتحويلات في الميزانية",
+        "titleFr": "Subventions et transferts budgétaires",
+        "caption": "قانون المالية المعدل 2026 مقابل مشروع 2027. اعتمادات مقترحة، لا إنفاق فعلي.",
+        "captionFr": "LFR 2026 et projet 2027. Crédits budgétaires, non dépenses effectives.",
+        "unit": "مليار MRU",
+        "unitFr": "Md MRU",
+        "rows": [
+          {
+            "label": "2026 · معدل",
+            "labelFr": "2026 · LFR",
+            "value": 23.8
+          },
+          {
+            "label": "2027 · مشروع",
+            "labelFr": "2027 · PLF",
+            "value": 17.84
+          }
+        ]
+      }
+    ],
+    "detailSources": [
+      {
+        "label": "الوكالة الوطنية للإحصاء — مؤشر نوفمبر 2026",
+        "labelFr": "ANSADE — INPC novembre 2026",
+        "url": "https://ansade.mr/news/communiques/14356"
+      },
+      {
+        "label": "الوكالة الوطنية للإحصاء — المؤشرات الرئيسية",
+        "labelFr": "ANSADE — indicateurs principaux",
+        "url": "https://ansade.mr/"
+      },
+      {
+        "label": "مدار — تفاصيل نشرة نوفمبر",
+        "labelFr": "Madar — détail du bulletin de novembre",
+        "url": "https://madar.mr/mauritanie/mauritania-november-2026-consumer-prices-inflation-10-2-percent-year-on-year-20261212"
+      },
+      {
+        "label": "مدار — أرقام سبتمبر ومسار التضخم",
+        "labelFr": "Madar — septembre et trajectoire",
+        "url": "https://madar.mr/mauritanie/mauritania-inflation-9-3-percent-what-official-figures-show-fish-up-45-meat-24-food-12-main-20261101"
+      },
+      {
+        "label": "تكنت — مقارنة التضخم السنوي",
+        "labelFr": "Tig — comparaison annuelle",
+        "url": "https://tig.mr/contents/article/65545"
+      },
+      {
+        "label": "وزارة المالية — التقرير الاقتصادي والمالي لمشروع 2027، ص 6 و41",
+        "labelFr": "Ministère des Finances — rapport économique et financier PLF 2027, p. 6 et 41",
+        "url": "https://finances.gov.mr/sites/default/files/2026-11/RAPPORT%20%C3%89CONOMIQUE%20ET%20FINANCIER%20-%20ANNEXE%2019.pdf"
+      },
+      {
+        "label": "وزارة المالية — توقعات 2027",
+        "labelFr": "Ministère des Finances — prévisions 2027",
+        "url": "https://www.finances.gov.mr/ar/node/856"
+      },
+      {
+        "label": "الرئاسة — خطاب الاستقلال وإجراءات القدرة الشرائية",
+        "labelFr": "Présidence — discours de l’indépendance et mesures sociales",
+        "url": "https://www.presidence.mr/ar/node/3954"
+      },
+      {
+        "label": "الوزارة الأولى — مراسيم الرواتب والمعاشات",
+        "labelFr": "Primature — décrets relatifs aux salaires et pensions",
+        "url": "https://www.primature.gov.mr/ar/node/2418"
+      },
+      {
+        "label": "الوكالة الموريتانية للصحافة — قرارات مجلس السياسة النقدية",
+        "labelFr": "AMP — décisions du Conseil de politique monétaire",
+        "url": "https://www.amp.mr/?q=node%2F13602"
+      }
+    ],
+    "source": "الحِداء · الوكالة الوطنية للإحصاء ووزارة المالية",
+    "sourceFr": "ALHIDAA · ANSADE et ministère des Finances",
+    "sourceUrl": "https://ansade.mr/news/communiques/14356",
+    "detailMethod": "تقرير أصلي يميز بين التضخم السنوي والشهري ومتوسط 12 شهرا وبين البيانات المحققة وتوقعات الميزانية. تفاصيل سبتمبر وبعض تفاصيل نوفمبر من نقول إعلامية عن نشرات الوكالة، وتعتمد بقية الأرقام على المؤشرات الرسمية والوثيقة المالية. مثال السلة حساب افتراضي؛ الحلول فرضيات ومقترحات لا نتائج محققة. لم تجر مقابلات خاصة. الرسوم من إعداد الحِداء.",
+    "detailMethodFr": "Analyse originale distinguant glissement annuel, variation mensuelle, moyenne sur douze mois, données observées et projections budgétaires. Les détails de septembre et certains de novembre proviennent de comptes rendus des bulletins ANSADE ; les autres chiffres viennent des indicateurs officiels et du rapport budgétaire. Panier hypothétique ; solutions proposées et non résultats observés. Aucun entretien exclusif. Graphiques ALHIDAA.",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Fish_market_in_Nouakchott_-_Mauritania.jpg/1280px-Fish_market_in_Nouakchott_-_Mauritania.jpg",
+    "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Fish_market_in_Nouakchott_-_Mauritania.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "credit": "بائعات السمك على شاطئ نواكشوط (أرشيف، 2012) · Uzabiaga · CC BY-SA 4.0",
+    "creditFr": "Vendeuses de poisson à Nouakchott (archives, 2012) · Uzabiaga · CC BY-SA 4.0",
+    "publishedAt": "2026-12-28T16:45:33.902Z",
+    "dateISO": "2026-12-28",
+    "date": "28 ديسمبر 2026"
   }
 ];

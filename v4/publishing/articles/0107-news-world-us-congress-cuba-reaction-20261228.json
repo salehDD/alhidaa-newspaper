@@ -1,0 +1,37 @@
+{
+  "id": "news-world-us-congress-cuba-reaction-20261228",
+  "section": "world",
+  "cat": "دولي · سياسة",
+  "catFr": "Monde · Politique",
+  "title": "أعضاء بالكونغرس يعارضون التصعيد العسكري ضد كوبا",
+  "titleFr": "Des élus du Congrès s’opposent à l’escalade militaire contre Cuba",
+  "desc": "نواب ديمقراطيون وجمهوريون يطالبون بتوضيح مبررات الضربة ودور الكونغرس في القرار.",
+  "descFr": "Des élus démocrates et républicains demandent des explications sur la frappe et le rôle du Congrès.",
+  "full": "تصاعدت الأصوات المعارضة داخل الكونغرس الأمريكي للتدخل العسكري في كوبا، بعد إعلان الرئيس دونالد ترامب الاثنين تنفيذ ضربة ضد الجزيرة، في أعقاب تحذيرات أصدرها مشرعون خلال عطلة نهاية الأسبوع.\n\nوطالب السيناتور الجمهوري مايك لي الإدارة بتوضيح أسباب العملية ومدتها المتوقعة، وسبب عدم طلب تفويض من الكونغرس. ودعت النائبة الديمقراطية ماكسين ديكستر إلى دعوة الكونغرس للانعقاد لمواجهة التصعيد، فيما كان زعيم الديمقراطيين في مجلس النواب حكيم جيفريز قد عبر قبل الضربة عن رفضه لأي تدخل عسكري.\n\nويأتي الجدل قبل انتقال السيطرة على الكونغرس إلى الديمقراطيين مطلع يناير. وتقول واشنطن إن التحرك مرتبط بمخاوف أمنية، بينما ترفض هافانا هذه المبررات. ولم يُعلن في المصادر التي راجعناها عن تصويت للكونغرس يجيز العملية أو يوقفها.",
+  "fullFr": "Les oppositions au Congrès américain à une intervention militaire contre Cuba se sont intensifiées après l’annonce, lundi, d’une frappe par le président Donald Trump, dans le prolongement des mises en garde exprimées par des élus pendant le week-end.\n\nLe sénateur républicain Mike Lee a demandé des explications sur la nécessité de l’opération, sa durée et l’absence de demande d’autorisation au Congrès. La députée démocrate Maxine Dexter a appelé à réunir le Congrès pour contrer l’escalade. Avant la frappe, le chef des démocrates à la Chambre, Hakeem Jeffries, avait rejeté une intervention militaire.\n\nLe débat intervient avant la prise de contrôle du Congrès par les démocrates début janvier. Washington invoque des préoccupations de sécurité, que La Havane conteste. Aucun vote autorisant ou arrêtant l’opération n’a été identifié dans les sources consultées.",
+  "detailSources": [
+    {
+      "label": "رويترز — ردود المشرعين بعد الضربة، 28 ديسمبر",
+      "labelFr": "Reuters — réactions après la frappe, 28 décembre",
+      "url": "https://www.reuters.com/world/americas/trumps-cuba-strikes-defy-voters-midterm-rebuke-2026-12-28/"
+    },
+    {
+      "label": "رويترز — التحذيرات السابقة، 27 ديسمبر",
+      "labelFr": "Reuters — mises en garde du 27 décembre",
+      "url": "https://www.reuters.com/world/us/us-democrats-some-republicans-warn-against-trump-attack-cuba-2026-12-27/"
+    }
+  ],
+  "detailMethod": "خبر متابعة يركز على ردود الكونغرس قبل الضربة وبعدها، وليس تكرارا لخبر إعلان الضربة. الآراء القانونية منسوبة إلى أصحابها.",
+  "detailMethodFr": "Suivi des réactions des élus avant et après la frappe, distinct de l’annonce de l’opération. Les appréciations juridiques sont attribuées à leurs auteurs.",
+  "source": "رويترز — ردود المشرعين بعد الضربة، 28 ديسمبر",
+  "sourceFr": "Reuters — réactions après la frappe, 28 décembre",
+  "sourceUrl": "https://www.reuters.com/world/americas/trumps-cuba-strikes-defy-voters-midterm-rebuke-2026-12-28/",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/2/2f/United_States_Capitol_-_west_front_tilt_correct.jpg",
+  "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:United_States_Capitol_-_west_front_tilt_correct.jpg",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "credit": "مبنى الكونغرس الأمريكي في واشنطن (أرشيف) · Architect of the Capitol / Crisco 1492 · ملكية عامة",
+  "creditFr": "Capitole des États-Unis à Washington (archives) · Architect of the Capitol / Crisco 1492 · domaine public",
+  "publishedAt": "2026-12-28T16:45:33.901Z",
+  "dateISO": "2026-12-28",
+  "date": "28 ديسمبر 2026"
+}
