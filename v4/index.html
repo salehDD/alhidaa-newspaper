@@ -1477,6 +1477,38 @@ body #hub .history-prism-trigger:focus-visible{outline:2px solid #9b83ef;outline
 @media(max-width:480px){body #hub .history-card.has-image .history-main{grid-template-columns:100px minmax(0,1fr)}body #hub .history-card.has-image .history-image{grid-column:1/-1;height:clamp(100px,35vw,165px)}}
 @media(prefers-reduced-motion:reduce){body #hub .weekly-grid>.weekly-card,body #hub .history-card,body #hub .history-prism-trigger,body #hub .history-prism{transition:none!important;transform:none!important;animation:none!important}}
 @media(forced-colors:active){body #hub .history-prism-trigger{border:1px solid ButtonText!important;color:ButtonText}body #hub .history-prism{display:none}}
+</style><style id="alhidaa-audio-island">
+/* ALHIDAA AUDIO ISLAND — only the particle sphere is a touch target. */
+body #bulletinPlayer.bulletin-island-player{
+ display:flex;align-items:center;justify-content:center;flex-direction:column;gap:2px;
+ position:relative;isolation:isolate;width:min(100%,160px);height:auto;aspect-ratio:auto;
+ padding:0;margin:2px auto 6px;min-height:0;overflow:visible;border:0!important;border-radius:0;
+ background:none!important;box-shadow:none!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important
+}
+body #bulletinPlayer.bulletin-island-player::before{display:none}
+body #bulletinPlayer .bulletin-island{
+ display:grid;place-items:center;position:relative;isolation:isolate;flex:none;cursor:pointer;
+ width:112px;height:112px;min-width:44px;min-height:44px;max-width:none;max-height:none;aspect-ratio:1;
+ padding:0;margin:0;border:0!important;border-radius:50%;background:none!important;box-shadow:none!important;
+ backdrop-filter:none!important;-webkit-backdrop-filter:none!important;touch-action:manipulation;-webkit-tap-highlight-color:transparent;
+ transition:transform .24s ease,filter .24s ease!important;color:inherit
+}
+body #bulletinPlayer .bulletin-island canvas{width:100%;height:100%;max-width:none;max-height:none;display:block;pointer-events:none;filter:drop-shadow(0 0 4px rgba(134,116,247,.15))}
+body #bulletinPlayer .bulletin-island:focus-visible{outline:2px solid #aa98f6;outline-offset:0}
+body #bulletinPlayer .bulletin-island:active{transform:scale(.92)}
+body #bulletinPlayer[data-state="playing"] .bulletin-island canvas{filter:drop-shadow(0 0 7px rgba(148,128,255,.36))}
+body #bulletinPlayer[data-state="loading"] .bulletin-island canvas{opacity:.65}
+body #bulletinPlayer[data-state="paused"] .bulletin-island canvas{opacity:.8}
+body #bulletinPlayer .bulletin-island:disabled{opacity:.45;cursor:default}
+body #bulletinPlayer .bulletin-island-status{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap;pointer-events:none}
+body #bulletinPlayer:is([data-state="error"],[data-state="empty"],[data-state="unavailable"]) .bulletin-island-status{
+ position:static;width:auto;height:auto;overflow:visible;clip-path:none;white-space:normal;text-align:center;font-size:10px;line-height:1.35;color:var(--bulletin-sub);padding:0 4px
+}
+@media(hover:hover) and (pointer:fine){body #bulletinPlayer .bulletin-island:not(:disabled):hover{transform:scale(1.045);filter:drop-shadow(0 2px 6px rgba(132,114,243,.32))}}
+@media(max-width:680px){body #bulletinPlayer.bulletin-island-player{margin:0 auto 4px}body #bulletinPlayer .bulletin-island{width:108px;height:108px}}
+@media(prefers-reduced-motion:reduce){body #bulletinPlayer .bulletin-island{transition:none!important;transform:none!important}}
+body.reduce-motion #bulletinPlayer .bulletin-island{transition:none!important;transform:none!important}
+@media(forced-colors:active){body #bulletinPlayer .bulletin-island{border:1px solid ButtonText!important}}
 </style></head>
 <body class="day"><script src="./theme.js?v=20261222-1"></script>
 <dialog id="alhidaaLanguageGate" aria-labelledby="alhidaaGateTitle" dir="rtl">
@@ -1539,15 +1571,9 @@ body #hub .history-prism-trigger:focus-visible{outline:2px solid #9b83ef;outline
 </section>
 <section class="stage" id="stage" aria-label="بطاقات الأخبار" data-ar-label="بطاقات الأخبار" data-fr-label="Cartes d’actualité"></section><div class="controls carousel-controls" role="group" aria-label="التنقل بين البطاقات" data-ar-label="التنقل بين البطاقات" data-fr-label="Navigation des cartes"><button type="button" class="arrow" id="prev" aria-label="السابق" data-ar-label="السابق" data-fr-label="Précédent"><span class="carousel-chevron" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M14.8 5.8 8.6 12l6.2 6.2"/></svg></span></button><div class="carousel-position" dir="ltr"><span class="count" id="count" dir="ltr" aria-live="polite" aria-atomic="true">01 / 03</span><span class="carousel-progress" aria-hidden="true"><span id="carouselProgress"></span></span></div><button type="button" class="arrow" id="next" aria-label="التالي" data-ar-label="التالي" data-fr-label="Suivant"><span class="carousel-chevron" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M9.2 5.8 15.4 12l-6.2 6.2"/></svg></span></button></div><p class="hint" data-ar="اسحب يمينًا أو يسارًا · اضغط على بطاقة جانبية لفتحها" data-fr="Glissez à gauche ou à droite · Touchez une carte latérale">اسحب يمينًا أو يسارًا · اضغط على بطاقة جانبية لفتحها</p>
 <div class="ah-feed-tools" aria-label="مشاركة البطاقة المحددة" data-ar-label="مشاركة البطاقة المحددة" data-fr-label="Partager la carte sélectionnée"><button type="button" id="cardShare"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 16V3m-5 5 5-5 5 5M5 13H3v8h18v-8h-2"/></svg><span data-ar="مشاركة الخبر" data-fr="Partager">مشاركة الخبر</span></button><button type="button" id="cardStory"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="m10 11 2-2 2 2m-2-2v6M10 19h4"/></svg><span data-ar="ستوري" data-fr="Story">ستوري</span></button></div>
-<section class="bulletin-player" id="bulletinPlayer" data-state="idle" aria-labelledby="bulletinTitle">
-<div class="bulletin-copy"><strong id="bulletinTitle" data-ar="موجز الحِداء" data-fr="Le résumé d’Alhidaa">موجز الحِداء</strong><span data-bulletin-status role="status" aria-live="polite">ملخص صوتي · قراءة آلية</span></div>
-<div class="bulletin-orb" aria-hidden="true"><canvas data-bulletin-orb width="288" height="288"></canvas></div>
-<div class="bulletin-progress" data-bulletin-progress role="progressbar" aria-labelledby="bulletinTitle" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><span data-bulletin-fill></span></div>
-<div class="bulletin-controls">
-<select class="bulletin-voice" data-bulletin-voice aria-label="اختيار الصوت"></select>
-<button type="button" class="bulletin-toggle" data-bulletin-toggle aria-label="تشغيل موجز الحِداء"><span class="bulletin-play-icon" aria-hidden="true"></span></button>
-<button type="button" class="bulletin-stop" data-bulletin-stop aria-label="إيقاف الموجز" disabled><span class="bulletin-stop-icon" aria-hidden="true"></span></button>
-</div>
+<section class="bulletin-player bulletin-island-player" id="bulletinPlayer" data-state="idle" aria-label="موجز الحِداء" data-ar-label="موجز الحِداء" data-fr-label="Le résumé d’Alhidaa">
+<button type="button" class="bulletin-toggle bulletin-orb bulletin-island" data-bulletin-toggle aria-label="تشغيل موجز الحِداء" aria-describedby="bulletinStatus"><canvas data-bulletin-orb width="320" height="320" aria-hidden="true"></canvas></button>
+<span id="bulletinStatus" class="bulletin-island-status" data-bulletin-status role="status" aria-live="polite">ملخص صوتي · قراءة آلية</span>
 <audio data-bulletin-audio preload="none" hidden></audio>
 </section>
 <section class="story glass" id="news"><div class="detail-stack"><small id="detailCategory" data-ar="تفاصيل الخبر" data-fr="Détails de l’actualité">تفاصيل الخبر</small><h3 id="detailTitle" class="headline-marker"></h3><time class="detail-date" id="detailDate"></time><p id="detailText"></p><p id="detailMore" class="detail-full"></p><div class="story-rating" id="storyRating"><span data-ar="قيّم هذا الخبر" data-fr="Évaluez cet article">قيّم هذا الخبر</span><div class="rating-stars" role="group" aria-label="تقييم من نجمة إلى خمس نجوم" data-ar-label="تقييم من نجمة إلى خمس نجوم" data-fr-label="Évaluation de une à cinq étoiles"><button type="button" data-star="1" aria-label="نجمة واحدة" data-ar-label="نجمة واحدة" data-fr-label="Une étoile">★</button><button type="button" data-star="2" aria-label="نجمتان" data-ar-label="نجمتان" data-fr-label="Deux étoiles">★</button><button type="button" data-star="3" aria-label="ثلاث نجوم" data-ar-label="ثلاث نجوم" data-fr-label="Trois étoiles">★</button><button type="button" data-star="4" aria-label="أربع نجوم" data-ar-label="أربع نجوم" data-fr-label="Quatre étoiles">★</button><button type="button" data-star="5" aria-label="خمس نجوم" data-ar-label="خمس نجوم" data-fr-label="Cinq étoiles">★</button></div><small id="ratingNote" data-ar="صوّت من نجمة إلى خمس نجوم" data-fr="Choisissez une note de 1 à 5 étoiles">صوّت من نجمة إلى خمس نجوم</small></div><button class="read" id="openFullArticle" type="button"><span data-ar="قراءة التفاصيل كاملة" data-fr="Lire l’article complet">قراءة التفاصيل كاملة</span></button></div></section>
@@ -1560,7 +1586,7 @@ body #hub .history-prism-trigger:focus-visible{outline:2px solid #9b83ef;outline
 <script src="./news-2026-12-21.js?v=20261228-evening-four"></script><script src="./news-2026-12-24-afternoon.js?v=20261224-dhar-report"></script>
 <script src="./stories-catalog.js?v=20261224-mounir-route"></script>
 <script src="./bulletin-recordings.js?v=20261222-1"></script>
-<script src="./bulletin-player.js?v=20261222-4"></script><script src="./alhidaa-qr.js?v=20261222-1"></script><script src="./content-share.js?v=20261222-1"></script>
+<script src="./bulletin-player.js?v=20261228-island-1"></script><script src="./alhidaa-qr.js?v=20261222-1"></script><script src="./content-share.js?v=20261222-1"></script>
 <script>
 
 /* Theme is initialized before content by the shared appearance controller. */

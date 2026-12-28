@@ -33,19 +33,21 @@ function createBulletinOrb(root){
  if(!ctx)return {sync(){},beat(){},prepareRecording(){}};
  const points=Array.from({length:112},(_,i)=>{
   const y=1-2*(i+.5)/112,r=Math.sqrt(1-y*y),a=i*Math.PI*(3-Math.sqrt(5));
-  return {x:Math.cos(a)*r,y,z:Math.sin(a)*r,size:.65+((i*37)%11)/13,hue:223+(i*17)%54};
+  return {x:Math.cos(a)*r,y,z:Math.sin(a)*r,size:.65+((i*37)%11)/13,hue:223+(i*17)%54,scatter:.32+((i*43)%101)/145,phase:i*2.39996};
  });
  const reduced=window.matchMedia?.("(prefers-reduced-motion: reduce)");
  let frame=0,rotation=.67,energy=0,peak=0,lastTime=0,lastBeat=0,active=false,mode="",context=null,source=null,analyser=null,samples=null;
  function draw(level){
   const w=canvas.width,h=canvas.height,scale=Math.min(w,h)/44;
   ctx.clearRect(0,0,w,h);const c=Math.cos(rotation),s=Math.sin(rotation),tilt=.32,ct=Math.cos(tilt),st=Math.sin(tilt);
-  const radius=14.4+level*3.1;
+  const radius=14.4+level*2.0;
   const projected=points.map(p=>{const x=p.x*c+p.z*s,z=-p.x*s+p.z*c;return {...p,x,y:p.y*ct-z*st,z:p.y*st+z*ct}}).sort((a,b)=>a.z-b.z);
   for(const p of projected){
    const depth=(p.z+1)/2,zoom=.88+.19*depth;
-   const x=w/2+p.x*radius*zoom*scale,y=h/2+p.y*radius*zoom*scale;
-   ctx.beginPath();ctx.arc(x,y,(p.size*(.62+.65*depth)+level*.13)*scale,0,Math.PI*2);
+   const spread=level*p.scatter*(2.1+2.9*Math.pow(.5+.5*Math.sin(p.phase+rotation*8),2));
+   const reach=Math.min(20.0,radius+spread),drift=level*1.0*Math.sin(p.phase+rotation*5);
+   const x=w/2+(p.x*reach*zoom+drift*p.y)*scale,y=h/2+(p.y*reach*zoom-drift*p.x)*scale;
+   ctx.beginPath();ctx.arc(x,y,(p.size*(.62+.65*depth)+level*.25)*scale,0,Math.PI*2);
    ctx.fillStyle="hsla("+p.hue+", 73%, "+(57+12*depth)+"%, "+(.28+.67*depth)+")";ctx.fill();
   }
  }
@@ -129,7 +131,8 @@ function initBulletinPlayer(root,options){
   const deviceOptions=voices.map(v=>({value:"device:"+v.name,label:localLabel(v),voice:v}));
   if(engine&&Utterance)deviceOptions.push({value:"device:auto",label:w.device});
   // Prefer the live digest if a compatible installed voice exists; otherwise offer the clearly dated earlier edition first.
-  choices=[...recOptions,...(voices.length?[...deviceOptions,...pastOptions]:[...pastOptions,...deviceOptions])];
+  // With a single unlabeled visual control, never silently choose an older recording.
+  choices=selector?[...recOptions,...(voices.length?[...deviceOptions,...pastOptions]:[...pastOptions,...deviceOptions])]:[...recOptions,...deviceOptions];
   const desired=preferences[language];
   choice=choices.some(x=>x.value===desired)?desired:(choices[0]?.value||"");
   if(selector){
@@ -150,13 +153,13 @@ function initBulletinPlayer(root,options){
   const w=words();root.dataset.state=state;root.dataset.audioMode=mode||"idle";orb.sync(state==="playing",mode);
   const action=state==="playing"?w.pause:state==="paused"?w.resume:state==="loading"?w.cancel:w.play;
   toggle.setAttribute("aria-label",action);toggle.title=action;toggle.disabled=state==="unavailable";
-  stopButton.setAttribute("aria-label",w.stop);stopButton.title=w.stop;stopButton.disabled=!isActive();
+  if(stopButton){stopButton.setAttribute("aria-label",w.stop);stopButton.title=w.stop;stopButton.disabled=!isActive();}
   const record=track||selectedTrack();
   const initial=record?editionLabel(record):w.idle;
   const counter=(state==="playing"||state==="paused")?(mode==="recorded"&&record?" · "+editionLabel(record):queue.length?" · "+w.story+" "+(part+1)+"/"+queue.length:""):"";
   const message=(state==="idle"?initial:w[state]||initial)+counter;if(status.textContent!==message)status.textContent=message;
   const ratio=state==="done"?1:mode==="recorded"?fraction:queue.length?Math.max(0,Math.min(1,(part+fraction)/queue.length)):0;
-  progress.setAttribute("aria-valuenow",String(Math.round(Math.max(0,Math.min(1,ratio))*100)));fill.style.setProperty("--bulletin-progress",String(ratio));
+  if(progress)progress.setAttribute("aria-valuenow",String(Math.round(Math.max(0,Math.min(1,ratio))*100)));if(fill)fill.style.setProperty("--bulletin-progress",String(ratio));
  }
  function clearWatch(){if(watchdog!==null){clearTimeout(watchdog);watchdog=null}}
  function invalidate(){
@@ -211,7 +214,7 @@ function initBulletinPlayer(root,options){
   if(state==="paused"){try{if(mode==="recorded"){state="loading";paint();const token=generation;orb.prepareRecording(audio);const p=audio.play();if(p&&typeof p.catch==="function")p.catch(()=>{if(token===generation)fail()})}else{engine.resume();state="playing";paint()}}catch{fail()}return}
   start();
  });
- stopButton.addEventListener("click",()=>reset());
+ if(stopButton)stopButton.addEventListener("click",()=>reset());
  if(selector)selector.addEventListener("change",()=>{const selected=selector.value;if(!choices.some(x=>x.value===selected))return;preferences[language]=selected;choice=selected;if(isActive()||state==="done")reset();else{state="idle";paint()}});
  if(engine&&typeof engine.addEventListener==="function")engine.addEventListener("voiceschanged",()=>{if(!isActive()){refreshChoices();paint()}});
  root.addEventListener("pointermove",e=>{if(e.pointerType==="touch")return;const rect=root.getBoundingClientRect();if(rect.width)root.style.setProperty("--bulletin-light-x",Math.round((e.clientX-rect.left)/rect.width*100)+"%")},{passive:true});
