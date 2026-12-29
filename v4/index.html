@@ -1532,6 +1532,9 @@ body.reduce-motion #bulletinPlayer .bulletin-island{transition:none!important;tr
 @media(prefers-reduced-motion:reduce){#stage>.card{transition:none!important}}
 /* Keep the original vertical page scroll while explicitly reserving horizontal card gestures. */
 #stage,#stage>.card,#stage>.card *{touch-action:pan-y!important;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
+/* During free-spinning, prioritize the card transforms rather than unrelated motion. */
+body.is-gallery-coasting::before,body.is-gallery-coasting::after{animation-play-state:paused}
+body.is-gallery-coasting #carouselProgress{transition:none!important}
 /* Tactile glass response without a sound or simulated motor. */
 #stage>.card{-webkit-tap-highlight-color:transparent;transition:scale 135ms cubic-bezier(.2,.8,.2,1)!important}
 #stage.is-touching>.card.is-active{scale:.985}
@@ -1599,7 +1602,7 @@ body.reduce-motion #stage>.card,body.reduce-motion #stage.is-touching>.card.is-a
 <div class="lead-media"><img id="leadImage" alt="" fetchpriority="high" decoding="async"><div class="lead-shade"></div><span class="editorial-signature" aria-hidden="true"><svg viewBox="112 28 235 324" focusable="false" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><path fill-rule="evenodd" d="M319 52 C277 46 205 38 161 40 C132 40 116 61 126 83 C134 101 164 122 185 139 Q192 151 196 148 L198 132 C225 109 274 91 310 77 Z M136 69 C166 65 230 66 268 73 C242 85 214 100 190 116 C172 101 153 82 136 69 Z"/><path d="M189 122 C163 141 146 168 136 197 C113 265 126 320 176 337 C242 358 317 315 334 251 C349 196 316 168 281 164 L155 158 C149 157 143 154 140 157 C158 180 192 188 230 190 L280 193 C311 195 331 214 329 237 C324 276 280 303 241 310 C201 318 165 309 146 285 C125 258 142 208 152 183 C161 161 178 142 197 128 Z"/><path class="signature-kasra" d="M202 281 L246 260 L244 272 L199 293 Z"/></svg></span><span class="lead-tag" data-ar="الخبر الرئيسي" data-fr="À la une">الخبر الرئيسي</span><div class="lead-copy"><h1 id="leadTitle"></h1><p id="leadDescription"></p></div></div>
 <div class="lead-footer"><div class="ah-lead-tools"><button type="button" id="leadShare" class="ah-share-icon" aria-label="مشاركة الخبر الرئيسي" data-ar-label="مشاركة الخبر الرئيسي" data-fr-label="Partager la une"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 16V3m-5 5 5-5 5 5M5 13H3v8h18v-8h-2"/></svg></button><a href="./" id="leadRead" class="lead-read" aria-label="اقرأ التفاصيل" data-ar-label="اقرأ التفاصيل" data-fr-label="Lire les détails" title="اقرأ التفاصيل"><span class="lead-read-arrow" aria-hidden="true"></span></a></div><time id="leadDate"></time></div>
 </section>
-<section class="stage" id="stage" aria-label="بطاقات الأخبار" data-ar-label="بطاقات الأخبار" data-fr-label="Cartes d’actualité"></section><div class="controls carousel-controls" role="group" aria-label="التنقل بين البطاقات" data-ar-label="التنقل بين البطاقات" data-fr-label="Navigation des cartes"><button type="button" class="arrow" id="prev" aria-label="السابق" data-ar-label="السابق" data-fr-label="Précédent"><span class="carousel-chevron" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M14.8 5.8 8.6 12l6.2 6.2"/></svg></span></button><div class="carousel-position" dir="ltr"><span class="count" id="count" dir="ltr" aria-live="polite" aria-atomic="true">01 / 03</span><span class="carousel-progress" aria-hidden="true"><span id="carouselProgress"></span></span></div><button type="button" class="arrow" id="next" aria-label="التالي" data-ar-label="التالي" data-fr-label="Suivant"><span class="carousel-chevron" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M9.2 5.8 15.4 12l-6.2 6.2"/></svg></span></button></div><p class="hint" data-ar="اسحب للتقليب · المس بطاقة لاختيارها · المس البطاقة المركزية لقراءتها" data-fr="Glissez pour défiler · Touchez une carte pour la sélectionner · Touchez la carte centrale pour lire">اسحب للتقليب · المس بطاقة لاختيارها · المس البطاقة المركزية لقراءتها</p>
+<section class="stage" id="stage" aria-label="بطاقات الأخبار" data-ar-label="بطاقات الأخبار" data-fr-label="Cartes d’actualité"></section><div class="controls carousel-controls" role="group" aria-label="التنقل بين البطاقات" data-ar-label="التنقل بين البطاقات" data-fr-label="Navigation des cartes"><button type="button" class="arrow" id="prev" aria-label="السابق" data-ar-label="السابق" data-fr-label="Précédent"><span class="carousel-chevron" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M14.8 5.8 8.6 12l6.2 6.2"/></svg></span></button><div class="carousel-position" dir="ltr"><span class="count" id="count" dir="ltr" aria-live="polite" aria-atomic="true">01 / 03</span><span class="carousel-progress" aria-hidden="true"><span id="carouselProgress"></span></span></div><button type="button" class="arrow" id="next" aria-label="التالي" data-ar-label="التالي" data-fr-label="Suivant"><span class="carousel-chevron" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M9.2 5.8 15.4 12l-6.2 6.2"/></svg></span></button></div><p class="hint" data-ar="اسحب بسرعة للانزلاق الحر · المس البطاقة لإيقافها" data-fr="Glissez vite pour un défilement libre · Touchez une carte pour l’arrêter">اسحب بسرعة للانزلاق الحر · المس البطاقة لإيقافها</p>
 <div class="ah-feed-tools" aria-label="مشاركة البطاقة المحددة" data-ar-label="مشاركة البطاقة المحددة" data-fr-label="Partager la carte sélectionnée"><button type="button" id="cardShare"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 16V3m-5 5 5-5 5 5M5 13H3v8h18v-8h-2"/></svg><span data-ar="مشاركة الخبر" data-fr="Partager">مشاركة الخبر</span></button><button type="button" id="cardStory"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="m10 11 2-2 2 2m-2-2v6M10 19h4"/></svg><span data-ar="ستوري" data-fr="Story">ستوري</span></button></div>
 <section class="bulletin-player bulletin-island-player" id="bulletinPlayer" data-state="idle" aria-label="موجز الحِداء" data-ar-label="موجز الحِداء" data-fr-label="Le résumé d’Alhidaa">
 <button type="button" class="bulletin-toggle bulletin-orb bulletin-island" data-bulletin-toggle aria-label="تشغيل موجز الحِداء" aria-describedby="bulletinStatus"><canvas data-bulletin-orb width="320" height="320" aria-hidden="true"></canvas></button>
@@ -1840,7 +1843,7 @@ function paintCardPosition(card,d,shift,compact,w,n){
  card.style.setProperty("--gallery-labels",String(Math.max(.25,1-a*.22)));
  card.style.zIndex=String(100-Math.round(a*18));
 }
-let galleryPosition=0,galleryTarget=null,galleryFrame=0,galleryVelocity=0,galleryLastTime=0,galleryVisualIndex=-1;
+let galleryPosition=0,galleryTarget=null,galleryFrame=0,galleryVelocity=0,galleryLastTime=0,galleryVisualIndex=-1,galleryCoasting=false,galleryCoastStarted=0;
 function paintGallery(position,force=false){
  const cards=stage.children,n=cards.length;if(!n||!cards[0].classList.contains("card"))return;
  const w=stage.clientWidth||window.innerWidth,shift=cardShift(w),compact=w<700,range=compact?3.5:4.7,nearest=wrapGalleryIndex(Math.round(position),n);
@@ -1857,7 +1860,7 @@ function paintGallery(position,force=false){
   if(img){img.loading="eager";img.fetchPriority=i===nearest?"high":"low";img.src=img.dataset.src;delete img.dataset.src}
  }
 }
-function stopGalleryGlide(){if(galleryFrame)cancelAnimationFrame(galleryFrame);galleryFrame=0;galleryTarget=null;galleryVelocity=0;galleryLastTime=0}
+function stopGalleryGlide(){if(galleryFrame)cancelAnimationFrame(galleryFrame);galleryFrame=0;galleryTarget=null;galleryVelocity=0;galleryLastTime=0;galleryCoasting=false;galleryCoastStarted=0;stage.classList.remove('is-coasting');document.body.classList.remove('is-gallery-coasting')}
 function settleGallery(target,changed=true){const n=filteredStories().length;stopGalleryGlide();if(!n)return;active=wrapGalleryIndex(Math.round(target),n);galleryPosition=active;update(changed)}
 function startGalleryGlide(target,velocity=0){
  const n=filteredStories().length;if(!n)return;
@@ -1876,8 +1879,22 @@ function startGalleryGlide(target,velocity=0){
  }
  galleryFrame=requestAnimationFrame(tick);
 }
+function startGalleryCoast(velocity){
+ const n=filteredStories().length;if(n<3||reducedMotion()){startGalleryGlide(Math.round(galleryPosition+velocity*.14),velocity);return}
+ stopGalleryGlide();galleryCoasting=true;galleryVelocity=Math.sign(velocity)*Math.min(15,Math.max(2.2,Math.abs(velocity)*1.18));galleryCoastStarted=galleryLastTime=performance.now();
+ stage.classList.add('is-coasting');document.body.classList.add('is-gallery-coasting');
+ function coastTick(now){
+  galleryFrame=0;if(!galleryCoasting)return;
+  const dt=Math.min(.055,Math.max(.001,(now-galleryLastTime)/1000)),friction=.23,decay=Math.exp(-friction*dt);galleryLastTime=now;
+  galleryPosition+=galleryVelocity*(1-decay)/friction;galleryVelocity*=decay;
+  paintGallery(galleryPosition);
+  if(reducedMotion()||Math.abs(galleryVelocity)<.46||now-galleryCoastStarted>15000){const v=galleryVelocity;startGalleryGlide(Math.round(galleryPosition+v*.065),v);return}
+  galleryFrame=requestAnimationFrame(coastTick);
+ }
+ galleryFrame=requestAnimationFrame(coastTick);
+}
 function update(haptic){let shown=filteredStories(),n=shown.length;if(!n){updateCarouselControls(0);return}galleryPosition=active;paintGallery(galleryPosition,true);let s=shown[active];cardRenderSelection=s.id||s.title;document.getElementById("detailCategory").textContent=lang==="ar"?s.cat:s.catFr;document.getElementById("detailTitle").textContent=lang==="ar"?s.title:s.titleFr;const pubDate=document.getElementById("detailDate");if(pubDate)pubDate.textContent=(lang==="ar"?"نُشر في الحِداء: ":"Publié par Alhidaa : ")+(formatAlhidaaPublication(s)|| (lang==="ar"?"غير محدد":"Non précisée"));document.getElementById("detailText").textContent=lang==="ar"?s.desc:s.descFr;const detail=document.getElementById("detailMore");if(detail){detail.textContent=lang==="ar"?s.full:s.fullFr;detail.style.whiteSpace="pre-line"}paintRating(s);if(haptic||lastRegisteredSelection!==cardRenderSelection){registerVisit(s);lastRegisteredSelection=cardRenderSelection}}
-function move(d){let n=filteredStories().length;if(n<2)return;const target=(galleryTarget===null?Math.round(galleryPosition):galleryTarget)+d;startGalleryGlide(target,galleryVelocity)}
+function move(d){let n=filteredStories().length;if(n<2)return;const target=(galleryTarget===null?Math.round(galleryPosition):galleryTarget)+d;startGalleryGlide(target,galleryCoasting?0:galleryVelocity)}
 document.querySelectorAll("#categoryNav [data-filter]").forEach(b=>b.addEventListener("click",()=>{activeFilter=b.dataset.filter;active=0;cardRenderSelection="";cardRenderSignature="";document.querySelectorAll("#categoryNav button").forEach(x=>x.classList.toggle("active",x===b));render();if(b.dataset.filter==="all"){window.scrollTo({top:0,behavior:reducedMotion()?"instant":"smooth"});document.querySelector(".masthead .brand-home-link")?.focus({preventScroll:true})}else document.getElementById("stage").scrollIntoView({behavior:"smooth",block:"start"})}));
 document.getElementById("next").onclick=()=>move(1);document.getElementById("prev").onclick=()=>move(-1);
 let sx=0,sy=0,tapIndex=-1,drag=false,suppressCardClick=false,dragAxis="",dragPointer=null,dragFrame=0,dragStartPosition=0,dragLastX=0,dragLastTime=0,dragVelocity=0,dragStride=1,touchBounds=null,touchSample=null,dragCoast=false,dragSource="",dragStartedAt=0;
@@ -1894,7 +1911,7 @@ function cancelCardDrag(){
 const galleryNativeTouch=("ontouchstart" in window)||typeof window.TouchEvent==="function";
 function beginGalleryGesture(id,x,y,target,type,source){
  if(drag)cancelCardDrag();
- dragCoast=galleryTarget!==null;stopGalleryGlide();dragStartPosition=galleryPosition;dragStride=cardShift();
+ dragCoast=galleryCoasting||galleryTarget!==null;stopGalleryGlide();dragStartPosition=galleryPosition;dragStride=cardShift();
  sx=x;sy=y;dragLastX=x;dragStartedAt=dragLastTime=performance.now();dragVelocity=0;
  drag=true;dragAxis="";dragPointer=id;dragSource=source;suppressCardClick=false;
  const card=target?.closest?.(".card");tapIndex=card?Array.from(stage.children).indexOf(card):-1;
@@ -1943,12 +1960,15 @@ function endGalleryGesture(id,x,y,target,event,source){
   const projected=galleryPosition+Math.max(-1.65,Math.min(1.65,v*.145));
   let destination=Math.round(projected);
   if(deliberate&&destination===initial)destination=initial+(dx<0?1:-1);
-  clearCardPointer();paintGallery(galleryPosition);startGalleryGlide(destination,v);return;
+  clearCardPointer();paintGallery(galleryPosition);
+  if(n>=3&&!reducedMotion()&&Math.abs(v)>2.0&&Math.abs(dx)>=17)startGalleryCoast(v);else startGalleryGlide(destination,v);return;
  }
  const wasCoasting=dragCoast,position=galleryPosition;
  cancelCardDrag();
  if(axis){suppressCardClick=true;return}
- if(wasCoasting){if(event.cancelable)event.preventDefault();suppressCardClick=true;return}
+ if(wasCoasting){if(event.cancelable)event.preventDefault();suppressCardClick=true;
+  if(selected&&Math.abs(dx)<8&&Math.abs(dy)<8){const offset=relativeCardIndex(selectedIndex,position,n);startGalleryGlide(Math.round(position+offset),0)}return
+ }
  if(selected&&Math.abs(dx)<8&&Math.abs(dy)<8&&target?.closest?.(".card")===stage.children[selectedIndex]){
   if(event.cancelable)event.preventDefault();suppressCardClick=true;
   const offset=relativeCardIndex(selectedIndex,position,n);
@@ -1978,6 +1998,7 @@ stage.addEventListener("touchend",e=>{
 },{passive:false,capture:true});
 stage.addEventListener("touchcancel",e=>{if(dragSource==="touch"&&galleryTouchById(e.changedTouches,dragPointer)){suppressCardClick=true;cancelCardDrag();tapIndex=-1}},{passive:true,capture:true});
 window.addEventListener("resize",()=>{if(filteredStories().length)paintGallery(galleryPosition,true)},{passive:true});
+document.addEventListener("visibilitychange",()=>{if(document.hidden&&galleryCoasting)settleGallery(Math.round(galleryPosition),false)});
 document.addEventListener("keydown",e=>{if(e.key==="ArrowRight")move(-1);if(e.key==="ArrowLeft")move(1)});
 function applyPageLanguage(next,renderNow=true,persist=true){
  if(next!=="ar"&&next!=="fr")return;
