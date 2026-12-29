@@ -1509,7 +1509,29 @@ body #bulletinPlayer:is([data-state="error"],[data-state="empty"],[data-state="u
 @media(prefers-reduced-motion:reduce){body #bulletinPlayer .bulletin-island{transition:none!important;transform:none!important}}
 body.reduce-motion #bulletinPlayer .bulletin-island{transition:none!important;transform:none!important}
 @media(forced-colors:active){body #bulletinPlayer .bulletin-island{border:1px solid ButtonText!important}}
-</style></head>
+</style><style id="alhidaa-glass-gallery">
+/* Editorial gallery: a continuous 3D ribbon, using Alhidaa's own glass cards. */
+#stage{perspective:1100px;perspective-origin:50% 46%;height:562px;isolation:isolate}
+#stage::before{bottom:12px;left:7%;right:7%;height:112px;background:radial-gradient(ellipse at 50% 52%,#9a7fff35 0%,#7183e91a 40%,transparent 76%);filter:blur(24px)}
+#stage>.card{width:min(470px,40vw);height:414px;border-radius:28px;transform-origin:center center;transition:none!important;box-shadow:0 16px 34px #18112d40,inset 0 1px 0 #ffffff8c;backdrop-filter:none!important;-webkit-backdrop-filter:none!important}
+#stage>.card.is-active{box-shadow:0 22px 48px #18112d55,0 0 24px #9b8cff20,inset 0 1px 0 #ffffffaa}
+#stage>.card .copy,#stage>.card:not(.is-active) .copy{opacity:var(--gallery-focus,1);transition:none!important}
+#stage>.card .editorial-card-labels{opacity:var(--gallery-labels,1)}
+#stage>.card:not(.is-near){visibility:hidden}
+#stage>.card.is-near{visibility:visible}
+@supports(-webkit-box-reflect:below 0){
+ #stage>.card.is-near{-webkit-box-reflect:below 5px linear-gradient(transparent 90%,rgba(255,255,255,.11))}
+}
+@media(max-width:680px){
+ #stage{height:446px;perspective:800px;perspective-origin:50% 48%}
+ #stage>.card{width:min(260px,65vw);height:364px;border-radius:24px}
+ #stage>.card .copy{padding-inline:12px}
+ #stage::before{height:74px;bottom:14px}
+}
+@media(max-width:360px){#stage{height:425px}#stage>.card{width:min(234px,66vw);height:346px}}
+@media(prefers-reduced-motion:reduce){#stage>.card{transition:none!important}}
+</style>
+</head>
 <body class="day"><script src="./theme.js?v=20261222-1"></script>
 <dialog id="alhidaaLanguageGate" aria-labelledby="alhidaaGateTitle" dir="rtl">
  <div class="gate-frame">
@@ -1788,83 +1810,112 @@ function render(){const shown=filteredStories(),seenImages=new Set();
  active=Math.max(0,Math.min(active,shown.length-1));
  resetCardDrag();
  const fragment=document.createDocumentFragment();["cardShare","cardStory"].forEach(id=>{document.getElementById(id).disabled=!shown.length});shown.forEach((s,i)=>{let card=document.createElement("a");card.className="card glass";card.draggable=false;card.href=articleHref(s);card.style.color="inherit";card.style.textDecoration="none";card.setAttribute("aria-label",s.title);const imageUrl=s.image||"";if(imageUrl)seenImages.add(imageUrl);const media=!imageUrl?'<div class="card-image-fallback" role="img" aria-label="'+(lang==="ar"?"صورة غير متاحة لهذا الخبر":"Image indisponible pour cet article")+'"><span>'+(lang==="ar"?"الحِداء":"ALHIDAA")+'</span><small>'+(lang==="ar"?"صورة غير متاحة":"Image indisponible")+'</small></div>':'';card.innerHTML=media+'<div class="copy"><time class="card-date" datetime="'+(s.publishedAt||s.dateISO||"") +'">'+(formatAlhidaaPublication(s)|| (lang==="ar"?"التاريخ غير محدد":"Date non précisée"))+" · "+formatRelativePublication(s)+'</time><h3 class="headline-marker">'+(lang==="ar"?s.title:s.titleFr)+'</h3></div>';if(imageUrl){const img=document.createElement("img");img.draggable=false;img.dataset.src=imageUrl;img.alt=lang==="ar"?s.title:(s.titleFr||s.title);img.decoding="async";img.loading="lazy";img.addEventListener("error",()=>{const fallback=document.createElement("div");fallback.className="card-image-fallback";fallback.textContent=lang==="ar"?"صورة غير متاحة":"Image indisponible";img.replaceWith(fallback)},{once:true});card.prepend(img)}const reportCard=isEditorialReportCard(s);if(reportCard)card.dataset.report="alhidaa";card.appendChild(createEditorialCardLabels(s,lang));card.appendChild(createEditorialSignature());card.setAttribute("aria-label",[(reportCard?(lang==="ar"?"تقرير":"Reportage"):""),cardCategoryText(s,lang),(lang==="ar"?s.title:(s.titleFr||s.title))].filter(Boolean).join(" · "));card.onclick=e=>{if(suppressCardClick)e.preventDefault()};card.onkeydown=e=>{if(e.key===" "){e.preventDefault();openArticle(s)}};fragment.appendChild(card)});stage.replaceChildren(fragment);if(!shown.length){updateCarouselControls(0);cardRenderSignature=signature;cardRenderFilter=activeFilter;stage.innerHTML='<p class="empty glass">'+(lang==="ar"?"لا توجد أخبار منشورة في هذا القسم حاليًا.":"Aucune actualité publiée dans cette rubrique pour le moment.")+'</p>';return}active=Math.min(active,shown.length-1);update(false);cardRenderSignature=signature;cardRenderFilter=activeFilter}
-function cardShift(){const w=stage.clientWidth||window.innerWidth;if(w<700)return Math.round(Math.min(128,Math.max(96,w*.27)));return Math.round(Math.min(292,Math.max(196,w*.205)))}
+function cardShift(){const w=stage.clientWidth||window.innerWidth;return w<700?Math.max(88,w*.30):Math.min(255,Math.max(160,w*.205))}
 function updateCarouselControls(n,index=0){const count=document.getElementById("count"),progress=document.getElementById("carouselProgress");const current=n?Math.max(0,Math.min(n-1,index))+1:0;const label=String(current).padStart(2,"0")+" / "+String(n).padStart(2,"0");if(count.textContent!==label)count.textContent=label;progress.style.width=(n?current/n*100:0)+"%";document.getElementById("prev").disabled=n<2;document.getElementById("next").disabled=n<2}
-function relativeCardIndex(i,index,n){let d=i-index;if(d>n/2)d-=n;if(d< -n/2)d+=n;return d}
-function paintCardPosition(card,d,shift,compact){
- const a=Math.abs(d),depth=compact?48:78,tilt=compact?12:16,sideScale=compact?.92:.9,sideOpacity=compact?.88:.8;
- const blend=Math.min(1,a),opacity=a<=1?1-(1-sideOpacity)*a:Math.max(0,sideOpacity*(2-a));
- const scale=1-(1-sideScale)*blend;
- card.style.transform='translateX('+(d*shift)+'px) translateZ('+(-Math.min(a,3)*depth)+'px) rotateY('+(-Math.max(-2,Math.min(2,d))*tilt)+'deg) scale('+scale+')';
+function wrapGalleryIndex(i,n){return ((i%n)+n)%n}
+function relativeCardIndex(i,position,n){return wrapGalleryIndex(i-position+n/2,n)-n/2}
+function paintCardPosition(card,d,shift,compact,w,n){
+ const a=Math.abs(d),sign=Math.sign(d),turn=Math.min(1,a),far=Math.max(0,a-1);
+ const fan=compact?Math.max(36,w*.13):Math.min(106,w*.087);
+ const x=sign*(shift*turn+fan*far);
+ const depth=(compact?58:82)*turn+(compact?25:34)*far;
+ const angle=sign*(compact?46:54)*turn;
+ const scale=1-.07*turn-.018*Math.min(3,far);
+ const visibleLimit=Math.min(compact?3.4:4.6,n/2);
+ const opacity=Math.max(0,Math.min(1,(visibleLimit-a)*1.7))*(1-.12*turn-.065*Math.min(3,far));
+ card.style.transform='translate3d('+x+'px, '+(4*turn+far*2)+'px, '+(-depth)+'px) rotateY('+angle+'deg) scale('+scale+')';
  card.style.opacity=String(opacity);
- card.style.filter=a>2?'none':'brightness('+(1-.22*blend)+') saturate('+(1-.14*blend)+')';
- card.style.zIndex=String(100-Math.round(a*30));
+ card.style.setProperty("--gallery-focus",String(Math.max(0,1-a*1.9)));
+ card.style.setProperty("--gallery-labels",String(Math.max(.25,1-a*.22)));
+ card.style.zIndex=String(100-Math.round(a*18));
 }
-function update(haptic){let shown=filteredStories(),n=shown.length;updateCarouselControls(n,active);if(!n)return;let shift=cardShift(),compact=stage.clientWidth<700;[...stage.children].forEach((c,i)=>{let d=relativeCardIndex(i,active,n),a=Math.abs(d);paintCardPosition(c,d,shift,compact);c.style.pointerEvents=a>1?'none':'auto';c.classList.toggle('is-active',i===active);c.classList.toggle('is-near',a<=2);c.tabIndex=a>1?-1:0;c.setAttribute("aria-hidden",a>1?"true":"false");
- const img=c.querySelector("img[data-src]");if(img&&a<=2){img.loading="eager";img.fetchPriority=a===0?"high":"low";img.src=img.dataset.src;delete img.dataset.src}
- });let s=shown[active];cardRenderSelection=s.id||s.title;document.getElementById("detailCategory").textContent=lang==="ar"?s.cat:s.catFr;document.getElementById("detailTitle").textContent=lang==="ar"?s.title:s.titleFr;const pubDate=document.getElementById("detailDate");if(pubDate)pubDate.textContent=(lang==="ar"?"نُشر في الحِداء: ":"Publié par Alhidaa : ")+(formatAlhidaaPublication(s)|| (lang==="ar"?"غير محدد":"Non précisée"));document.getElementById("detailText").textContent=lang==="ar"?s.desc:s.descFr;const detail=document.getElementById("detailMore");if(detail){detail.textContent=lang==="ar"?s.full:s.fullFr;detail.style.whiteSpace="pre-line"}paintRating(s);if(haptic||lastRegisteredSelection!==cardRenderSelection){registerVisit(s);lastRegisteredSelection=cardRenderSelection}}
-function move(d){let n=filteredStories().length;if(n<2)return;active=(active+d+n)%n;update(true)}
-document.querySelectorAll("#categoryNav [data-filter]").forEach(b=>b.addEventListener("click",()=>{activeFilter=b.dataset.filter;active=0;cardRenderSelection="";cardRenderSignature="";document.querySelectorAll("#categoryNav button").forEach(x=>x.classList.toggle("active",x===b));render();if(b.dataset.filter==="all"){window.scrollTo({top:0,behavior:reducedMotion()?"instant":"smooth"});document.querySelector(".masthead .brand-home-link")?.focus({preventScroll:true})}else document.getElementById("stage").scrollIntoView({behavior:"smooth",block:"start"})}));
-document.getElementById("next").onclick=()=>move(1);document.getElementById("prev").onclick=()=>move(-1);
-let sx=0,sy=0,tapIndex=-1,drag=false,suppressCardClick=false,dragAxis="",dragPointer=null,dragFrame=0,dragAmount=0,dragLastX=0,dragLastTime=0,dragVelocity=0;
-function reducedMotion(){return document.body.classList.contains("reduce-motion")||window.matchMedia("(prefers-reduced-motion: reduce)").matches}
-function resetCardDrag(){if(dragFrame)cancelAnimationFrame(dragFrame);dragFrame=0;dragAmount=0;dragVelocity=0;drag=false;dragAxis="";dragPointer=null;stage.classList.remove("is-dragging");document.body.classList.remove("is-card-dragging")}
-function cardDragDistance(dx){const shift=cardShift(),a=Math.abs(dx);return Math.sign(dx)*(a<=shift?a:shift+(1-Math.exp(-(a-shift)/shift))*.22*shift)}
-function drawCardDrag(){
- dragFrame=0;
- const n=stage.children.length;if(n<2||!drag)return;
- const shift=cardShift(),offset=dragAmount/shift,compact=stage.clientWidth<700;
+let galleryPosition=0,galleryTarget=null,galleryFrame=0,galleryVelocity=0,galleryLastTime=0,galleryVisualIndex=-1;
+function paintGallery(position,force=false){
+ const cards=stage.children,n=cards.length;if(!n||!cards[0].classList.contains("card"))return;
+ const w=stage.clientWidth||window.innerWidth,shift=cardShift(),compact=w<700,range=compact?3.5:4.7,nearest=wrapGalleryIndex(Math.round(position),n);
+ if(force||nearest!==galleryVisualIndex){galleryVisualIndex=nearest;updateCarouselControls(n,nearest)}
  for(let i=0;i<n;i++){
-  let d=relativeCardIndex(i,active,n);
-  // Both neighbours approach the centre continuously as the finger moves.
-  if(Math.abs(d)<=2)paintCardPosition(stage.children[i],d+offset,shift,compact);
+  const c=cards[i],d=relativeCardIndex(i,position,n),a=Math.abs(d),near=a<=range;
+  if(!near&&!force&&!c.classList.contains("is-near"))continue;
+  c.classList.toggle("is-near",near);c.classList.toggle("is-active",i===nearest);
+  if(!near){c.style.opacity="0";c.style.pointerEvents="none";c.tabIndex=-1;c.setAttribute("aria-hidden","true");continue}
+  paintCardPosition(c,d,shift,compact,w,n);
+  const accessible=a<1.45;
+  c.style.pointerEvents=accessible?"auto":"none";c.tabIndex=accessible?0:-1;c.setAttribute("aria-hidden",String(!accessible));
+  const img=c.querySelector("img[data-src]");
+  if(img){img.loading="eager";img.fetchPriority=i===nearest?"high":"low";img.src=img.dataset.src;delete img.dataset.src}
  }
 }
-function finishCardDrag(step=0){
- const wasHorizontal=dragAxis==="x";
- // Commit the last dragged pose before enabling the release transition.
- if(wasHorizontal&&!reducedMotion()){if(dragFrame)cancelAnimationFrame(dragFrame);drawCardDrag();void stage.offsetWidth}
- resetCardDrag();
- if(step)move(step);else if(wasHorizontal&&filteredStories().length)update(false);
+function stopGalleryGlide(){if(galleryFrame)cancelAnimationFrame(galleryFrame);galleryFrame=0;galleryTarget=null;galleryVelocity=0;galleryLastTime=0}
+function settleGallery(target,changed=true){const n=filteredStories().length;stopGalleryGlide();if(!n)return;active=wrapGalleryIndex(Math.round(target),n);galleryPosition=active;update(changed)}
+function startGalleryGlide(target,velocity=0){
+ const n=filteredStories().length;if(!n)return;
+ if(reducedMotion()){settleGallery(target);return}
+ stopGalleryGlide();galleryTarget=target;galleryVelocity=Math.max(-13,Math.min(13,velocity));galleryLastTime=performance.now();
+ function tick(now){
+  galleryFrame=0;if(galleryTarget===null)return;
+  let remaining=Math.min(.05,Math.max(.001,(now-galleryLastTime)/1000));galleryLastTime=now;
+  while(remaining>0){const dt=Math.min(.008,remaining);galleryVelocity+=((galleryTarget-galleryPosition)*175-galleryVelocity*25)*dt;galleryPosition+=galleryVelocity*dt;remaining-=dt}
+  paintGallery(galleryPosition);
+  if(reducedMotion()||(Math.abs(galleryTarget-galleryPosition)<.003&&Math.abs(galleryVelocity)<.035)){const target=galleryTarget;settleGallery(target,wrapGalleryIndex(Math.round(target),n)!==active);return}
+  galleryFrame=requestAnimationFrame(tick);
+ }
+ galleryFrame=requestAnimationFrame(tick);
+}
+function update(haptic){let shown=filteredStories(),n=shown.length;if(!n){updateCarouselControls(0);return}galleryPosition=active;paintGallery(galleryPosition,true);let s=shown[active];cardRenderSelection=s.id||s.title;document.getElementById("detailCategory").textContent=lang==="ar"?s.cat:s.catFr;document.getElementById("detailTitle").textContent=lang==="ar"?s.title:s.titleFr;const pubDate=document.getElementById("detailDate");if(pubDate)pubDate.textContent=(lang==="ar"?"نُشر في الحِداء: ":"Publié par Alhidaa : ")+(formatAlhidaaPublication(s)|| (lang==="ar"?"غير محدد":"Non précisée"));document.getElementById("detailText").textContent=lang==="ar"?s.desc:s.descFr;const detail=document.getElementById("detailMore");if(detail){detail.textContent=lang==="ar"?s.full:s.fullFr;detail.style.whiteSpace="pre-line"}paintRating(s);if(haptic||lastRegisteredSelection!==cardRenderSelection){registerVisit(s);lastRegisteredSelection=cardRenderSelection}}
+function move(d){let n=filteredStories().length;if(n<2)return;const target=(galleryTarget===null?Math.round(galleryPosition):galleryTarget)+d;startGalleryGlide(target,galleryVelocity)}
+document.querySelectorAll("#categoryNav [data-filter]").forEach(b=>b.addEventListener("click",()=>{activeFilter=b.dataset.filter;active=0;cardRenderSelection="";cardRenderSignature="";document.querySelectorAll("#categoryNav button").forEach(x=>x.classList.toggle("active",x===b));render();if(b.dataset.filter==="all"){window.scrollTo({top:0,behavior:reducedMotion()?"instant":"smooth"});document.querySelector(".masthead .brand-home-link")?.focus({preventScroll:true})}else document.getElementById("stage").scrollIntoView({behavior:"smooth",block:"start"})}));
+document.getElementById("next").onclick=()=>move(1);document.getElementById("prev").onclick=()=>move(-1);
+let sx=0,sy=0,tapIndex=-1,drag=false,suppressCardClick=false,dragAxis="",dragPointer=null,dragFrame=0,dragStartPosition=0,dragLastX=0,dragLastTime=0,dragVelocity=0;
+function reducedMotion(){return document.body.classList.contains("reduce-motion")||window.matchMedia("(prefers-reduced-motion: reduce)").matches}
+function clearCardPointer(){if(dragFrame)cancelAnimationFrame(dragFrame);dragFrame=0;drag=false;dragAxis="";dragPointer=null;dragVelocity=0;stage.classList.remove("is-dragging");document.body.classList.remove("is-card-dragging")}
+function resetCardDrag(){clearCardPointer();stopGalleryGlide();galleryPosition=active;galleryVisualIndex=-1}
+function drawCardDrag(){dragFrame=0;if(drag&&dragAxis==="x")paintGallery(galleryPosition)}
+function cancelCardDrag(){
+ const n=filteredStories().length;const needsSettle=dragAxis==="x"||Math.abs(galleryPosition-Math.round(galleryPosition))>.001||(n&&wrapGalleryIndex(Math.round(galleryPosition),n)!==active);
+ clearCardPointer();if(needsSettle)startGalleryGlide(Math.round(galleryPosition));
 }
 stage.addEventListener("dragstart",e=>e.preventDefault());
 stage.addEventListener("pointerdown",e=>{
  if(!e.isPrimary||e.button!==0)return;
- sx=e.clientX;sy=e.clientY;dragLastX=sx;dragLastTime=performance.now();dragVelocity=0;dragAmount=0;
+ stopGalleryGlide();dragStartPosition=galleryPosition;
+ sx=e.clientX;sy=e.clientY;dragLastX=sx;dragLastTime=performance.now();dragVelocity=0;
  drag=true;dragAxis="";dragPointer=e.pointerId;suppressCardClick=false;
  const target=e.target.closest(".card");tapIndex=target?Array.from(stage.children).indexOf(target):-1;
 });
 stage.addEventListener("pointermove",e=>{
  if(!drag||e.pointerId!==dragPointer||!e.isPrimary)return;
  const dx=e.clientX-sx,dy=e.clientY-sy,now=performance.now(),dt=now-dragLastTime;
- if(dt>0){const v=(e.clientX-dragLastX)/dt;dragVelocity=dt>100?v:dragVelocity*.45+v*.55;dragLastX=e.clientX;dragLastTime=now}
+ if(dt>0){const v=(e.clientX-dragLastX)/dt;dragVelocity=dt>100?v:dragVelocity*.32+v*.68;dragLastX=e.clientX;dragLastTime=now}
  if(!dragAxis&&Math.max(Math.abs(dx),Math.abs(dy))>6){
   if(Math.abs(dx)>Math.abs(dy)*1.15)dragAxis="x";
   else if(Math.abs(dy)>Math.abs(dx)*1.15||Math.max(Math.abs(dx),Math.abs(dy))>16)dragAxis="y";
   if(dragAxis==="x"&&filteredStories().length>1){try{stage.setPointerCapture(e.pointerId)}catch(_){}if(!reducedMotion()){stage.classList.add("is-dragging");document.body.classList.add("is-card-dragging")}}
  }
- if(dragAxis==="x"&&!reducedMotion()&&filteredStories().length>1){dragAmount=cardDragDistance(dx);if(!dragFrame)dragFrame=requestAnimationFrame(drawCardDrag)}
+ if(dragAxis==="x"&&!reducedMotion()&&filteredStories().length>1){galleryPosition=dragStartPosition-dx/cardShift();if(!dragFrame)dragFrame=requestAnimationFrame(drawCardDrag)}
 });
 stage.addEventListener("pointerup",e=>{
  if(!drag||e.pointerId!==dragPointer||!e.isPrimary)return;
- const dx=e.clientX-sx,dy=e.clientY-sy,axis=dragAxis,shift=cardShift(),target=e.target.closest(".card");
+ const dx=e.clientX-sx,dy=e.clientY-sy,axis=dragAxis,shift=cardShift(),target=e.target.closest(".card"),n=filteredStories().length;
  const selected=tapIndex>=0&&target===stage.children[tapIndex]?filteredStories()[tapIndex]:null;
- if(axis==="x"){
+ if(axis==="x"&&n>1){
   suppressCardClick=true;
-  const v=performance.now()-dragLastTime>100?0:Math.max(-1.7,Math.min(1.7,dragVelocity));
-  const projected=dx+v*95;
-  const step=Math.abs(dx)>shift*.36||(Math.abs(dx)>12&&Math.abs(projected)>shift*.5&&Math.sign(projected)===Math.sign(dx))?(dx<0?1:-1):0;
-  if(!reducedMotion())dragAmount=cardDragDistance(dx);
-  finishCardDrag(step);return;
+  if(reducedMotion()){const step=Math.abs(dx)>shift*.3?(dx<0?1:-1):0;clearCardPointer();settleGallery(active+step,!!step);return}
+  galleryPosition=dragStartPosition-dx/shift;
+  const v=performance.now()-dragLastTime>100?0:Math.max(-13,Math.min(13,-dragVelocity*1000/shift));
+  // Momentum may carry the ribbon across several cards; a slow pull remains precise.
+  const projected=galleryPosition+Math.max(-2.2,Math.min(2.2,v*.17));
+  const destination=Math.round(projected);
+  clearCardPointer();paintGallery(galleryPosition);startGalleryGlide(destination,v);return;
  }
- resetCardDrag();
- if(axis==="y"){suppressCardClick=true;return}
+ cancelCardDrag();
+ if(axis){suppressCardClick=true;return}
  if(selected&&Math.abs(dx)<8&&Math.abs(dy)<8){suppressCardClick=true;openArticle(selected)}
 });
-stage.addEventListener("pointercancel",()=>{if(drag){suppressCardClick=true;finishCardDrag()}tapIndex=-1});
-stage.addEventListener("lostpointercapture",()=>{if(drag){suppressCardClick=true;finishCardDrag()}});
-stage.addEventListener("pointerleave",e=>{if(drag&&e.pointerType==="mouse"&&!stage.hasPointerCapture(e.pointerId))finishCardDrag()});
-window.addEventListener("resize",()=>{if(!drag&&filteredStories().length)update(false)},{passive:true});
+stage.addEventListener("pointercancel",()=>{if(drag){suppressCardClick=true;cancelCardDrag()}tapIndex=-1});
+stage.addEventListener("lostpointercapture",()=>{if(drag){suppressCardClick=true;cancelCardDrag()}});
+stage.addEventListener("pointerleave",e=>{if(drag&&e.pointerType==="mouse"&&!stage.hasPointerCapture(e.pointerId))cancelCardDrag()});
+window.addEventListener("resize",()=>{if(filteredStories().length)paintGallery(galleryPosition,true)},{passive:true});
 document.addEventListener("keydown",e=>{if(e.key==="ArrowRight")move(-1);if(e.key==="ArrowLeft")move(1)});
 function applyPageLanguage(next,renderNow=true,persist=true){
  if(next!=="ar"&&next!=="fr")return;
