@@ -4956,37 +4956,38 @@ const alhidaaDec21Cards = [
     "section": "mauritania",
     "cat": "موريتانيا · أمن",
     "catFr": "Mauritanie · Sécurité",
-    "title": "نواكشوط تستعد لمؤتمر دولي لمكافحة الإرهاب",
-    "titleFr": "Nouakchott prépare une conférence internationale contre le terrorisme",
-    "desc": "منظمة التعاون الإسلامي تحضّر لأول مؤتمر وزاري قطاعي في مارس 2027.",
-    "descFr": "L’Organisation de la coopération islamique prépare sa première conférence ministérielle sectorielle en mars 2027.",
-    "full": "تستعد نواكشوط لاستضافة أول مؤتمر وزاري قطاعي لمنظمة التعاون الإسلامي مخصص لمكافحة الإرهاب والتطرف وتمويلهما، والمقرر في مارس 2027.\n\nوبحث الأمين العام للمنظمة إسماعيل ولد الشيخ أحمد مع الأمين العام لوزارة الخارجية الموريتانية الدمان ولد همر، الأحد 27 ديسمبر، التحضيرات لهذا المؤتمر وسبل تعزيز التعاون بين المنظمة وموريتانيا.\n\nويأتي التحضير للاجتماع في ظل استمرار التحديات الأمنية بمنطقة الساحل، ما يبرز أهمية التنسيق الإقليمي والدولي في مجال الوقاية من التطرف ومواجهة تمويل الإرهاب. ولم تُعلن بعد تفاصيل جدول أعمال المؤتمر أو قائمة المشاركين.",
-    "fullFr": "Nouakchott se prépare à accueillir en mars 2027 la première conférence ministérielle sectorielle de l’Organisation de la coopération islamique consacrée à la lutte contre le terrorisme, l’extrémisme et leur financement.\n\nLe 27 décembre, le secrétaire général de l’organisation, Ismaïl Ould Cheikh Ahmed, a discuté des préparatifs avec Demane Ould Hamar, secrétaire général du ministère mauritanien des Affaires étrangères, ainsi que des moyens de renforcer leur coopération.\n\nCette préparation intervient alors que le Sahel demeure confronté à des défis sécuritaires, soulignant l’importance de la coordination régionale et internationale en matière de prévention de l’extrémisme et de lutte contre le financement du terrorisme. Le programme détaillé et la liste des participants n’ont pas encore été annoncés.",
+    "publishedAt": "2026-12-29T13:22:13.677Z",
+    "dateISO": "2026-12-29",
+    "date": "29 ديسمبر 2026",
+    "source": "الوكالة الموريتانية للأنباء",
+    "sourceFr": "Agence mauritanienne d’information",
+    "sourceUrl": "https://ami.mr/category/%D8%A3%D9%86%D8%B4%D8%B7%D8%A9-%D8%AD%D9%83%D9%88%D9%85%D9%8A%D8%A9/article/209831-%D8%A7%D9%84%D8%A3%D9%85%D9%8A%D9%86-%D8%A7%D9%84%D8%B9%D8%A7%D9%85-%D9%84%D9%88%D8%B2%D8%A7%D8%B1%D8%A9-%D8%A7%D9%84%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A9-%D9%8A%D9%88%D9%82%D8%B9-%D8%AF%D9%81%D8%AA%D8%B1-%D8%AA%D8%B1%D8%AA%D9%8A%D8%A8%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D8%A4%D8%AA%D9%85%D8%B1-%D8%A7%D9%84%D9%88%D8%B2%D8%A7%D8%B1%D9%8A-%D8%AD%D9%88%D9%84-%D8%A7%D9%84%D8%A5%D8%B1%D9%87%D8%A7%D8%A8-%D9%88%D8%A7%D9%84%D8%AA%D8%B7",
+    "image": "https://ami.mr/_img?w=800&u=https%3A%2F%2Fami.mr%2Fsecure%2Fapi%2Fpublic%2Fimages%2Fnews%2Fa20ff197af2747d6bd390e28c76a2c20.webp",
+    "credit": "توقيع ترتيبات المؤتمر، جدة، 28 ديسمبر 2026 · الوكالة الموريتانية للأنباء",
+    "creditFr": "Signature des arrangements de la conférence, Djeddah, 28 décembre 2026 · AMI",
+    "title": "نواكشوط تستعد لمؤتمر وزاري لمكافحة الإرهاب في مارس",
+    "titleFr": "Nouakchott prépare une conférence ministérielle contre le terrorisme en mars",
+    "desc": "توقيع ترتيبات مؤتمر منظمة التعاون الإسلامي المرتقب واجتماع صندوق دعم الشباب في الساحل وحوض بحيرة تشاد.",
+    "descFr": "Signature des arrangements de la conférence de l’OCI et de la réunion du fonds de soutien à la jeunesse du Sahel et du bassin du lac Tchad.",
+    "full": "تستعد نواكشوط لاستضافة مؤتمر وزاري لمنظمة التعاون الإسلامي حول مكافحة الإرهاب والتطرف وتمويلهما، خلال الفترة من 24 إلى 26 مارس 2027.\n\nووقّع الأمين العام لوزارة الخارجية الموريتانية، دمان همر، الاثنين 28 ديسمبر بمدينة جدة، مع الأمين العام المساعد للشؤون السياسية بالمنظمة يوسف الضبيعي، الوثائق الخاصة بالترتيبات التنظيمية للمؤتمر.\n\nوشمل التوقيع ترتيبات أول اجتماع للجمعية العامة لصندوق منظمة التعاون الإسلامي لدعم الشباب في منطقة الساحل وحوض بحيرة تشاد، والمقرر تنظيمه في نواكشوط بالتزامن مع المؤتمر.\n\nوتأتي الاستعدادات في ظل استمرار التحديات الأمنية في الساحل، وسط اهتمام بالربط بين التعاون الأمني ودعم الشباب والوقاية من التطرف. ولم تُعلن بعد القائمة النهائية للوفود المشاركة أو جدول الأعمال التفصيلي.",
+    "fullFr": "Nouakchott se prépare à accueillir, du 24 au 26 mars 2027, une conférence ministérielle de l’Organisation de la coopération islamique (OCI) consacrée à la lutte contre le terrorisme, l’extrémisme et leur financement.\n\nLundi 28 décembre à Djeddah, Demane Hamar, secrétaire général du ministère mauritanien des Affaires étrangères, et Youssef Al-Dobeay, secrétaire général adjoint de l’OCI chargé des affaires politiques, ont signé les documents relatifs à l’organisation de la conférence.\n\nLa signature concerne aussi les arrangements de la première assemblée générale du fonds de l’OCI pour le soutien à la jeunesse du Sahel et du bassin du lac Tchad, prévue à Nouakchott en parallèle de la conférence.\n\nCes préparatifs interviennent dans un contexte de défis sécuritaires persistants au Sahel et d’efforts de coopération, de soutien à la jeunesse et de prévention de l’extrémisme. La liste définitive des délégations et le programme détaillé n’ont pas encore été annoncés.",
+    "imageCreditUrl": "https://ami.mr/category/%D8%A3%D9%86%D8%B4%D8%B7%D8%A9-%D8%AD%D9%83%D9%88%D9%85%D9%8A%D8%A9/article/209831-%D8%A7%D9%84%D8%A3%D9%85%D9%8A%D9%86-%D8%A7%D9%84%D8%B9%D8%A7%D9%85-%D9%84%D9%88%D8%B2%D8%A7%D8%B1%D8%A9-%D8%A7%D9%84%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A9-%D9%8A%D9%88%D9%82%D8%B9-%D8%AF%D9%81%D8%AA%D8%B1-%D8%AA%D8%B1%D8%AA%D9%8A%D8%A8%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D8%A4%D8%AA%D9%85%D8%B1-%D8%A7%D9%84%D9%88%D8%B2%D8%A7%D8%B1%D9%8A-%D8%AD%D9%88%D9%84-%D8%A7%D9%84%D8%A5%D8%B1%D9%87%D8%A7%D8%A8-%D9%88%D8%A7%D9%84%D8%AA%D8%B7",
+    "originalPublishedAt": "2026-12-28T12:07:53.707Z",
+    "updatedAt": "2026-12-29T13:22:13.677Z",
     "detailSources": [
       {
-        "label": "منظمة التعاون الإسلامي — بيان رسمي عن الاجتماع والتحضير للمؤتمر",
-        "labelFr": "OCI — communiqué officiel sur la réunion et la préparation de la conférence",
-        "url": "https://oic-oci.org/en/news/9586"
+        "label": "الوكالة الموريتانية للأنباء — التوقيع والموعد",
+        "labelFr": "AMI — signature et calendrier",
+        "url": "https://ami.mr/category/%D8%A3%D9%86%D8%B4%D8%B7%D8%A9-%D8%AD%D9%83%D9%88%D9%85%D9%8A%D8%A9/article/209831-%D8%A7%D9%84%D8%A3%D9%85%D9%8A%D9%86-%D8%A7%D9%84%D8%B9%D8%A7%D9%85-%D9%84%D9%88%D8%B2%D8%A7%D8%B1%D8%A9-%D8%A7%D9%84%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A9-%D9%8A%D9%88%D9%82%D8%B9-%D8%AF%D9%81%D8%AA%D8%B1-%D8%AA%D8%B1%D8%AA%D9%8A%D8%A8%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D8%A4%D8%AA%D9%85%D8%B1-%D8%A7%D9%84%D9%88%D8%B2%D8%A7%D8%B1%D9%8A-%D8%AD%D9%88%D9%84-%D8%A7%D9%84%D8%A5%D8%B1%D9%87%D8%A7%D8%A8-%D9%88%D8%A7%D9%84%D8%AA%D8%B7"
       },
       {
-        "label": "الأخبار — التحضيرات الموريتانية",
-        "labelFr": "Alakhbar — préparatifs mauritaniens",
-        "url": "https://www.alakhbar.info/6b3230a707b13b00017d1168/"
+        "label": "منظمة التعاون الإسلامي — التحضير للمؤتمر",
+        "labelFr": "OCI — préparatifs de la conférence",
+        "url": "https://oic-oci.org/en/news/9586"
       }
     ],
-    "detailMethod": "استندنا إلى البيان الأصلي للمنظمة الصادر في 27 ديسمبر 2026. المؤتمر مرتقب في مارس ولم يُعقد بعد. الصورة الأرشيفية للأمين العام للمنظمة خلال زيارة أذربيجان في أكتوبر 2026، وليست من الاجتماع الحالي.",
-    "detailMethodFr": "Le communiqué original de l’OCI du 27 décembre 2026 établit le calendrier prévisionnel. La conférence n’a pas encore eu lieu. La photo d’archives représente le secrétaire général de l’OCI en Azerbaïdjan en octobre 2026, non la réunion actuelle.",
-    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Ismail_Ould_Cheikh_Ahmed_in_October_2026.jpg/960px-Ismail_Ould_Cheikh_Ahmed_in_October_2026.jpg",
-    "credit": "إسماعيل ولد الشيخ أحمد، الأمين العام لمنظمة التعاون الإسلامي، خلال زيارة أذربيجان في 26 أكتوبر 2026 (أرشيف) · رئاسة أذربيجان / President.az · CC BY 4.0 · نسخة مصغرة",
-    "creditFr": "Ismaïl Ould Cheikh Ahmed, secrétaire général de l’OCI, lors d’une visite en Azerbaïdjan le 26 octobre 2026 (archives) · Présidence de l’Azerbaïdjan / President.az · CC BY 4.0 · version réduite",
-    "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Ismail_Ould_Cheikh_Ahmed_in_October_2026.jpg",
-    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
-    "source": "منظمة التعاون الإسلامي — بيان رسمي عن الاجتماع والتحضير للمؤتمر",
-    "sourceFr": "OCI — communiqué officiel sur la réunion et la préparation de la conférence",
-    "sourceUrl": "https://oic-oci.org/en/news/9586",
-    "publishedAt": "2026-12-28T12:07:53.707Z",
-    "dateISO": "2026-12-28",
-    "date": "28 ديسمبر 2026"
+    "detailMethod": "تحديث للخبر السابق بعد إعلان التوقيع وتحديد الموعد. الصورة الرسمية مرافقة لخبر التوقيع ولا توثق انعقاد المؤتمر المرتقب.",
+    "detailMethodFr": "Mise à jour après l’annonce de la signature et du calendrier. La photo officielle accompagne l’annonce de la signature, et non la conférence à venir."
   },
   {
     "id": "news-mauritania-budget-parliament-20261228",
@@ -5734,5 +5735,91 @@ const alhidaaDec21Cards = [
     "publishedAt": "2026-12-28T23:03:20.000Z",
     "dateISO": "2026-12-28",
     "date": "28 ديسمبر 2026"
+  },
+  {
+    "id": "news-mauritania-budget-adopted-2027-20261229",
+    "section": "economy",
+    "cat": "موريتانيا · اقتصاد",
+    "catFr": "Mauritanie · Économie",
+    "publishedAt": "2026-12-29T13:22:15.677Z",
+    "dateISO": "2026-12-29",
+    "date": "29 ديسمبر 2026",
+    "source": "الوكالة الموريتانية للأنباء",
+    "sourceFr": "Agence mauritanienne d’information",
+    "sourceUrl": "https://ami.mr/category/%D8%A3%D9%86%D8%B4%D8%B7%D8%A9-%D8%A8%D8%B1%D9%84%D9%85%D8%A7%D9%86%D9%8A%D8%A9/article/209846-%D8%A7%D9%84%D8%AC%D9%85%D8%B9%D9%8A%D8%A9-%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A%D8%A9-%D8%AA%D8%B5%D8%A7%D8%AF%D9%82-%D8%B9%D9%84%D9%89-%D9%85%D8%B4%D8%B1%D9%88%D8%B9-%D9%82%D8%A7%D9%86%D9%88%D9%86-%D8%A7%D9%84%D9%85%D8%A7%D9%84%D9%8A%D8%A9-%D8%A7%D9%84%D8%A3%D8%B5%D9%84%D9%8A-%D9%84%D8%B3%D9%86%D8%A9-2027",
+    "image": "https://ami.mr/_img?w=800&u=https%3A%2F%2Fami.mr%2Fsecure%2Fapi%2Fpublic%2Fimages%2Fnews%2F9f30b975989e420985e2135c2ef8e41e.webp",
+    "credit": "جلسة المصادقة على قانون المالية، نواكشوط، 28 ديسمبر 2026 · الوكالة الموريتانية للأنباء",
+    "creditFr": "Séance d’adoption de la loi de finances, Nouakchott, 28 décembre 2026 · AMI",
+    "title": "البرلمان يقر ميزانية 2027 بأكثر من 1.5 تريليون أوقية قديمة",
+    "titleFr": "Le Parlement adopte le budget 2027 de 152,1 milliards de MRU",
+    "desc": "موارد تبلغ 152.1 مليار أوقية جديدة وفائض متوقع بـ6.2 مليارات، مع ارتفاع الاستثمار ونمو اقتصادي مقدر بـ4.96%.",
+    "descFr": "152,1 milliards de MRU de ressources, un excédent prévu de 6,2 milliards, des investissements en hausse et une croissance attendue de 4,96 %.",
+    "full": "أقر البرلمان الموريتاني، مساء الاثنين 28 ديسمبر، قانون المالية الأصلي لسنة 2027، بموارد إجمالية تبلغ 152.107 مليار أوقية جديدة، أي نحو تريليون و521 مليار أوقية قديمة، خلال جلسة علنية ترأسها رئيس الجمعية الوطنية محمد بمب مكت.\n\nوتبلغ النفقات المقررة 145.91 مليار أوقية جديدة، بزيادة تقارب 4% عن ميزانية 2026 المعدلة، فيما يتوقع القانون فائضًا إجماليًا بنحو 6.2 مليارات أوقية جديدة، مقابل عجز قدره 820 مليون أوقية في تقديرات السنة السابقة.\n\nوتراهن الميزانية على نمو الإيرادات بنحو 9%، إذ يُنتظر أن تبلغ الإيرادات الضريبية 104.17 مليارات أوقية جديدة، بما يمثل 68.5% من إجمالي الموارد. وتبلغ الميزانية المجمعة للاستثمار 69.41 مليار أوقية جديدة، مع توجيه اعتمادات إلى البنى التحتية والتنمية الصناعية والموارد البشرية.\n\nوتتوقع السلطات نمو الاقتصاد بنسبة 4.96% خلال 2027، مقارنة بـ5.52% في 2026، مدعومًا بإنتاج الغاز من مشروع آحميم والنشاط المعدني، وانخفاض التضخم إلى 3.3%. وتبقى هذه التوقعات مرتبطة بتطور الأسعار والإيرادات الفعلية.\n\nوجاءت المصادقة في غياب نواب المعارضة الذين انسحبوا في وقت سابق احتجاجًا على إجراءات المداولات، فيما أعربت الأغلبية البرلمانية عن أسفها للانسحاب ودافعت عن الميزانية. ويظل تنفيذ الاعتمادات وانعكاسها على الخدمات العامة والقدرة الشرائية الاختبار الفعلي لهذه الخيارات المالية.",
+    "fullFr": "Le Parlement mauritanien a adopté lundi soir, 28 décembre, la loi de finances initiale pour 2027 lors d’une séance présidée par Mohamed Bamba Meguett. Les ressources totales s’élèvent à 152,107 milliards de nouvelles ouguiyas (MRU), soit environ 1 521 milliards d’anciennes ouguiyas.\n\nLes dépenses prévues atteignent 145,91 milliards de MRU, en hausse d’environ 4 % par rapport au budget rectificatif de 2026. Un excédent global de 6,2 milliards de MRU est attendu, contre un déficit estimé à 820 millions pour l’exercice précédent.\n\nLe budget table sur une hausse des recettes d’environ 9 %. Les recettes fiscales devraient atteindre 104,17 milliards de MRU, soit 68,5 % des ressources totales. Le budget consolidé d’investissement s’élève à 69,41 milliards de MRU, avec des crédits destinés aux infrastructures, au développement industriel et aux ressources humaines.\n\nLes autorités prévoient une croissance de 4,96 % en 2027, contre 5,52 % en 2026, soutenue par le gaz du projet Grand Tortue Ahmeyim et l’activité minière, ainsi qu’un recul de l’inflation à 3,3 %. Ces projections restent tributaires de l’évolution des prix et des recettes effectivement encaissées.\n\nLe vote s’est tenu en l’absence des députés de l’opposition, qui avaient quitté la séance pour protester contre les modalités des débats. La majorité a regretté leur retrait et défendu le budget. L’exécution des crédits et leurs effets sur les services publics et le pouvoir d’achat seront le véritable test de ces choix financiers.",
+    "imageCreditUrl": "https://ami.mr/category/%D8%A3%D9%86%D8%B4%D8%B7%D8%A9-%D8%A8%D8%B1%D9%84%D9%85%D8%A7%D9%86%D9%8A%D8%A9/article/209846-%D8%A7%D9%84%D8%AC%D9%85%D8%B9%D9%8A%D8%A9-%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A%D8%A9-%D8%AA%D8%B5%D8%A7%D8%AF%D9%82-%D8%B9%D9%84%D9%89-%D9%85%D8%B4%D8%B1%D9%88%D8%B9-%D9%82%D8%A7%D9%86%D9%88%D9%86-%D8%A7%D9%84%D9%85%D8%A7%D9%84%D9%8A%D8%A9-%D8%A7%D9%84%D8%A3%D8%B5%D9%84%D9%8A-%D9%84%D8%B3%D9%86%D8%A9-2027",
+    "detailSources": [
+      {
+        "label": "الوكالة الموريتانية للأنباء — المصادقة وتقرير لجنة المالية",
+        "labelFr": "AMI — adoption et rapport de la commission",
+        "url": "https://ami.mr/category/%D8%A3%D9%86%D8%B4%D8%B7%D8%A9-%D8%A8%D8%B1%D9%84%D9%85%D8%A7%D9%86%D9%8A%D8%A9/article/209846-%D8%A7%D9%84%D8%AC%D9%85%D8%B9%D9%8A%D8%A9-%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A%D8%A9-%D8%AA%D8%B5%D8%A7%D8%AF%D9%82-%D8%B9%D9%84%D9%89-%D9%85%D8%B4%D8%B1%D9%88%D8%B9-%D9%82%D8%A7%D9%86%D9%88%D9%86-%D8%A7%D9%84%D9%85%D8%A7%D9%84%D9%8A%D8%A9-%D8%A7%D9%84%D8%A3%D8%B5%D9%84%D9%8A-%D9%84%D8%B3%D9%86%D8%A9-2027"
+      },
+      {
+        "label": "تكنت — المصادقة في غياب المعارضة",
+        "labelFr": "Tig — vote en l’absence de l’opposition",
+        "url": "https://tig.mr/contents/article/65629"
+      },
+      {
+        "label": "وزارة المالية — الإطار الاقتصادي",
+        "labelFr": "Ministère des Finances — cadrage économique",
+        "url": "https://www.finances.gov.mr/ar/node/856"
+      },
+      {
+        "label": "الأخبار — موقف الأغلبية",
+        "labelFr": "Alakhbar — position de la majorité",
+        "url": "https://www.alakhbar.info/6b326d3607b13b00017d11dc/"
+      }
+    ],
+    "detailMethod": "قورنت الأرقام والمواقف مع الإعلان الرسمي والتغطيات المحلية. الأرقام بالأوقية الجديدة إلا حيث ذُكر خلاف ذلك؛ التوقعات ليست نتائج محققة. الصورة الرسمية مرافقة لخبر المصادقة.",
+    "detailMethodFr": "Les chiffres et positions ont été recoupés avec le communiqué officiel et la presse locale. Les montants sont en MRU sauf indication contraire ; les prévisions ne sont pas des résultats réalisés. La photo officielle accompagne l’annonce du vote."
+  },
+  {
+    "id": "news-nouakchott-book-fair-participation-20261229",
+    "section": "culture",
+    "cat": "موريتانيا · ثقافة",
+    "catFr": "Mauritanie · Culture",
+    "publishedAt": "2026-12-29T13:22:14.677Z",
+    "dateISO": "2026-12-29",
+    "date": "29 ديسمبر 2026",
+    "source": "الوكالة الموريتانية للأنباء",
+    "sourceFr": "Agence mauritanienne d’information",
+    "sourceUrl": "https://ami.mr/category/%D8%A3%D9%86%D8%B4%D8%B7%D8%A9-%D8%AD%D9%83%D9%88%D9%85%D9%8A%D8%A9/article/209843-%D8%A7%D9%81%D8%AA%D8%AA%D8%A7%D8%AD-%D8%A7%D9%84%D9%86%D8%B3%D8%AE%D8%A9-%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A%D8%A9-%D9%85%D9%86-%D9%85%D8%B9%D8%B1%D8%B6-%D9%86%D9%88%D8%A7%D9%83%D8%B4%D9%88%D8%B7-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D9%8A-%D9%84%D9%84%D9%83%D8%AA%D8%A7%D8%A8",
+    "image": "images/alhidaa-book-fair-20261228-02.jpeg",
+    "credit": "معرض نواكشوط الدولي للكتاب، 28 ديسمبر 2026 · تصوير محمد صالح / الحِداء",
+    "creditFr": "Salon du livre de Nouakchott, 28 décembre 2026 · Mohamed Saleh / ALHIDAA",
+    "title": "ارتفاع المشاركة في معرض نواكشوط للكتاب إلى 112 دار نشر",
+    "titleFr": "Le Salon du livre de Nouakchott passe à 112 maisons d’édition",
+    "desc": "زيادة بنحو 37% مقارنة بالدورة الأولى، مع مشاركة ناشرين من دول عربية وإفريقية وأوروبية.",
+    "descFr": "Une hausse d’environ 37 % par rapport à la première édition, avec des éditeurs de pays arabes, africains et européens.",
+    "full": "ارتفع عدد دور النشر المشاركة في الدورة الثانية من معرض نواكشوط الدولي للكتاب إلى 112 دارًا، مقابل 82 في الدورة الأولى عام 2025، بزيادة تقارب 37%.\n\nوافتُتح المعرض مساء الاثنين 28 ديسمبر تحت شعار «رفوف الصحراء»، بمشاركة ناشرين من دول عربية وإفريقية وأوروبية، إلى جانب اتحاد الكتاب والأدباء العرب في أوروبا. وأشرف على افتتاحه وزيرا الثقافة والتعليم العالي، محمد ولد ببانه ويعقوب ولد أمين.\n\nوتتواصل فعاليات المعرض في ساحة العروض المقابلة للملعب الأولمبي حتى السادس من يناير 2027، ويتضمن برنامجه لقاءات ثقافية وفضاءً لتوقيع الإصدارات الجديدة.\n\nويتيح اتساع المشاركة فرصة أكبر للناشرين والكتاب الموريتانيين للتواصل مع أسواق النشر الخارجية، فيما يبقى إقبال القراء والمبيعات من المؤشرات المهمة لتقييم أثر المعرض.",
+    "fullFr": "Le nombre de maisons d’édition participant à la deuxième édition du Salon international du livre de Nouakchott atteint 112, contre 82 lors de la première édition en 2025, soit une progression d’environ 37 %.\n\nLe salon a ouvert lundi soir, 28 décembre, sous le thème « Les rayons du désert », avec des éditeurs de pays arabes, africains et européens et l’Union des écrivains et auteurs arabes en Europe. Les ministres de la Culture et de l’Enseignement supérieur, Mohamed Ould Bebana et Yacoub Ould Amine, ont présidé l’ouverture.\n\nLes activités se poursuivent jusqu’au 6 janvier 2027 sur l’esplanade des expositions, face au stade olympique, avec des rendez-vous culturels et un espace de dédicaces.\n\nCette participation élargie offre aux éditeurs et aux auteurs mauritaniens davantage d’occasions de nouer des liens avec des marchés étrangers. La fréquentation et les ventes demeurent des indicateurs importants pour évaluer les retombées du salon.",
+    "detailSources": [
+      {
+        "label": "الوكالة الموريتانية للأنباء — الافتتاح وعدد المشاركين",
+        "labelFr": "AMI — ouverture et participation",
+        "url": "https://ami.mr/category/%D8%A3%D9%86%D8%B4%D8%B7%D8%A9-%D8%AD%D9%83%D9%88%D9%85%D9%8A%D8%A9/article/209843-%D8%A7%D9%81%D8%AA%D8%AA%D8%A7%D8%AD-%D8%A7%D9%84%D9%86%D8%B3%D8%AE%D8%A9-%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A%D8%A9-%D9%85%D9%86-%D9%85%D8%B9%D8%B1%D8%B6-%D9%86%D9%88%D8%A7%D9%83%D8%B4%D9%88%D8%B7-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D9%8A-%D9%84%D9%84%D9%83%D8%AA%D8%A7%D8%A8"
+      },
+      {
+        "label": "الحرية نت — المقارنة مع الدورة الأولى",
+        "labelFr": "Elhourriya — comparaison avec la première édition",
+        "url": "https://elhourriya.net/?p=147793"
+      },
+      {
+        "label": "وكالة الأنباء السعودية — مدة الفعاليات",
+        "labelFr": "SPA — durée du salon",
+        "url": "https://spa.gov.sa/N2767083"
+      }
+    ],
+    "detailMethod": "قورنت الحصيلة الرسمية (112) بعدد دور النشر في الدورة الأولى (82) الوارد في الحرية نت. الزيادة المحسوبة 36.6%. الصورة حصرية من تغطية الحِداء لموقع المعرض.",
+    "detailMethodFr": "Le chiffre officiel de 112 éditeurs a été comparé aux 82 de la première édition rapportés par Elhourriya ; la hausse calculée est de 36,6 %. Photographie exclusive du site du salon prise par ALHIDAA."
   }
 ];
