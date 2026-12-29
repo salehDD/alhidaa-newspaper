@@ -676,7 +676,7 @@ body.day .hub-bubbles .hub-tile .settings-icon circle{fill:#f5f4ff}
 
 /* V4 — responsive optical glass motion: fast compositor transitions, limited layers. */
 :root{--ah-motion-ease:cubic-bezier(.22,.82,.26,1);--ah-motion-fast:180ms;--ah-motion-card:460ms}
-.stage .card{will-change:auto!important;transition:transform var(--ah-motion-card) var(--ah-motion-ease),opacity 300ms ease!important}
+.stage .card{will-change:auto!important;transition:transform 500ms cubic-bezier(.2,.86,.28,1.06),opacity 300ms ease!important}
 .stage .card.is-near{will-change:transform,opacity!important}
 .stage .card:not(.is-near){pointer-events:none;backdrop-filter:none!important;-webkit-backdrop-filter:none!important}
 .stage.is-dragging .card{transition:none!important;cursor:grabbing}
@@ -1793,7 +1793,34 @@ function updateCarouselControls(n,index=0){const count=document.getElementById("
 function update(haptic){let shown=filteredStories(),n=shown.length;updateCarouselControls(n,active);if(!n)return;let shift=cardShift(),compact=stage.clientWidth<700,tilt=compact?12:16,sideScale=compact?.92:.9;[...stage.children].forEach((c,i)=>{let d=i-active;if(d>n/2)d-=n;if(d< -n/2)d+=n;let a=Math.abs(d);c.style.transform='translateX(calc('+(d*shift)+'px + var(--drag-x, 0px))) translateZ('+(-a*(compact?48:78))+'px) rotateY('+(-d*tilt)+'deg) scale('+(a?Math.max(sideScale,1-a*(compact?.08:.12)):1)+')';c.style.opacity=a>1?0:a?(compact?.88:.8):1;c.style.filter=a&&a<=2?'brightness(.78) saturate(.86)':'none';c.style.zIndex=10-a;c.style.pointerEvents=a>1?'none':'auto';c.classList.toggle('is-active',i===active);c.classList.toggle('is-near',a<=2);c.tabIndex=a>1?-1:0;c.setAttribute("aria-hidden",a>1?"true":"false");
  const img=c.querySelector("img[data-src]");if(img&&a<=2){img.loading="eager";img.fetchPriority=a===0?"high":"low";img.src=img.dataset.src;delete img.dataset.src}
  });let s=shown[active];cardRenderSelection=s.id||s.title;document.getElementById("detailCategory").textContent=lang==="ar"?s.cat:s.catFr;document.getElementById("detailTitle").textContent=lang==="ar"?s.title:s.titleFr;const pubDate=document.getElementById("detailDate");if(pubDate)pubDate.textContent=(lang==="ar"?"نُشر في الحِداء: ":"Publié par Alhidaa : ")+(formatAlhidaaPublication(s)|| (lang==="ar"?"غير محدد":"Non précisée"));document.getElementById("detailText").textContent=lang==="ar"?s.desc:s.descFr;const detail=document.getElementById("detailMore");if(detail){detail.textContent=lang==="ar"?s.full:s.fullFr;detail.style.whiteSpace="pre-line"}paintRating(s);if(haptic||lastRegisteredSelection!==cardRenderSelection){registerVisit(s);lastRegisteredSelection=cardRenderSelection}if(haptic&&navigator.vibrate){try{navigator.vibrate(12)}catch(e){}}}
-function move(d){let n=filteredStories().length;if(n<2)return;active=(active+d+n)%n;update(true)}
+// Original, short non-musical feedback for intentional card changes only.
+let cardFeedbackContext=null,cardFeedbackBuffer=null,cardFeedbackLast=0;
+function playCardFeedback(){
+ if(readPreferences().cardFeedback===false||document.hidden)return;
+ const now=performance.now();
+ if(cardFeedbackLast&&now-cardFeedbackLast<75)return;
+ cardFeedbackLast=now;
+ try{
+  const Audio=window.AudioContext||window.webkitAudioContext;
+  if(!Audio)return;
+  const ctx=cardFeedbackContext||(cardFeedbackContext=new Audio());
+  const play=()=>{
+   if(ctx.state!=="running"||document.hidden||performance.now()-now>250||readPreferences().cardFeedback===false)return;
+   if(!cardFeedbackBuffer){
+    const length=Math.ceil(ctx.sampleRate*.042);
+    cardFeedbackBuffer=ctx.createBuffer(1,length,ctx.sampleRate);
+    const samples=cardFeedbackBuffer.getChannelData(0);
+    for(let i=0;i<length;i++){const t=i/ctx.sampleRate;samples[i]=(Math.random()*2-1)*Math.min(1,t/.0015)*Math.exp(-t/.007);}
+   }
+   const source=ctx.createBufferSource(),filter=ctx.createBiquadFilter(),gain=ctx.createGain();
+   source.buffer=cardFeedbackBuffer;filter.type="bandpass";filter.frequency.value=1750;filter.Q.value=.85;gain.gain.value=.24;
+   source.connect(filter);filter.connect(gain);gain.connect(ctx.destination);
+   source.onended=()=>{source.disconnect();filter.disconnect();gain.disconnect()};source.start();
+  };
+  if(ctx.state==="running")play();else ctx.resume().then(play).catch(()=>{});
+ }catch(_){}
+}
+function move(d){let n=filteredStories().length;if(n<2)return;active=(active+d+n)%n;update(true);playCardFeedback()}
 document.querySelectorAll("#categoryNav [data-filter]").forEach(b=>b.addEventListener("click",()=>{activeFilter=b.dataset.filter;active=0;cardRenderSelection="";cardRenderSignature="";document.querySelectorAll("#categoryNav button").forEach(x=>x.classList.toggle("active",x===b));render();if(b.dataset.filter==="all"){window.scrollTo({top:0,behavior:reducedMotion()?"instant":"smooth"});document.querySelector(".masthead .brand-home-link")?.focus({preventScroll:true})}else document.getElementById("stage").scrollIntoView({behavior:"smooth",block:"start"})}));
 document.getElementById("next").onclick=()=>move(1);document.getElementById("prev").onclick=()=>move(-1);
 let sx=0,sy=0,tapIndex=-1,drag=false,suppressCardClick=false,dragAxis="",dragPointer=null,dragFrame=0,dragAmount=0,dragStartedAt=0;
@@ -1939,6 +1966,7 @@ function renderSettings(){
    ["dataSaver","توفير البيانات وتقليل تحميل الصور","toggle",false],
    ["autoVideo","التشغيل التلقائي للفيديو","toggle",false],
    ["autoAudio","التشغيل التلقائي للصوت","toggle",false],
+   ["cardFeedback","صوت تقليب بطاقات الأخبار","toggle",true],
    ["reduceMotion","تقليل الحركة والانتقالات","toggle",false],
    ["highContrast","تباين عالٍ","toggle",false],
    ["screenReader","تحسين دعم قارئ الشاشة","toggle",true],
@@ -1959,7 +1987,7 @@ function renderSettings(){
 "تقارير الفيديو العمودية":"Reportages vidéo verticaux","استمع إلى الصحيفة":"Écouter le journal","بودكاست يومي أو أسبوعي":"Podcast quotidien ou hebdomadaire","النشرة البريدية أو عبر واتساب":"Newsletter par e-mail ou WhatsApp","الملفات والتحقيقات الخاصة":"Dossiers et enquêtes",
 "المظهر":"Apparence","تلقائي":"Automatique","فاتح":"Clair","داكن":"Sombre","شدة شفافية الزجاج":"Transparence du verre","شدة التمويه":"Intensité du flou","حجم الخط":"Taille du texte","صغير":"Petit","متوسط":"Moyen","كبير":"Grand","كبير جداً":"Très grand","الخط العربي":"Police arabe","تباعد الأسطر":"Interligne","مضغوط":"Compact","متوازن":"Équilibré","واسع":"Large","عرض عمود القراءة":"Largeur de lecture","ضيّق":"Étroit","لغة الواجهة":"Langue de l’interface","العربية":"Arabe",
 "تنبيهات الأخبار العاجلة":"Alertes d’actualité urgente","الملخص اليومي":"Résumé quotidien","تنبيهات الموضوعات التي أتابعها":"Alertes sur les sujets suivis","ساعات الهدوء":"Heures silencieuses","متابعة قضية أو وسم":"Suivre un sujet ou un mot-clé",
-"الحفظ والقراءة لاحقاً":"Enregistrer pour lire plus tard","القراءة دون اتصال":"Lecture hors ligne","توفير البيانات وتقليل تحميل الصور":"Économiser les données et limiter le chargement des images","التشغيل التلقائي للفيديو":"Lecture automatique des vidéos","التشغيل التلقائي للصوت":"Lecture automatique de l’audio","تقليل الحركة والانتقالات":"Réduire les animations et transitions","تباين عالٍ":"Contraste élevé","تحسين دعم قارئ الشاشة":"Améliorer la compatibilité avec les lecteurs d’écran","التحكم في ملفات تعريف الارتباط والتتبع":"Contrôler les cookies et le suivi","مسح سجل القراءة وإعادة ضبط التوصيات":"Effacer l’historique et réinitialiser les recommandations","تحميل بيانات الحساب":"Télécharger les données du compte","حذف الحساب":"Supprimer le compte","القراءة دون حساب":"Lire sans compte","تنفيذ":"Exécuter","تنزيل":"Télécharger","إدارة":"Gérer"
+"الحفظ والقراءة لاحقاً":"Enregistrer pour lire plus tard","القراءة دون اتصال":"Lecture hors ligne","توفير البيانات وتقليل تحميل الصور":"Économiser les données et limiter le chargement des images","التشغيل التلقائي للفيديو":"Lecture automatique des vidéos","التشغيل التلقائي للصوت":"Lecture automatique de l’audio","صوت تقليب بطاقات الأخبار":"Son de défilement des cartes d’actualité","تقليل الحركة والانتقالات":"Réduire les animations et transitions","تباين عالٍ":"Contraste élevé","تحسين دعم قارئ الشاشة":"Améliorer la compatibilité avec les lecteurs d’écran","التحكم في ملفات تعريف الارتباط والتتبع":"Contrôler les cookies et le suivi","مسح سجل القراءة وإعادة ضبط التوصيات":"Effacer l’historique et réinitialiser les recommandations","تحميل بيانات الحساب":"Télécharger les données du compte","حذف الحساب":"Supprimer le compte","القراءة دون حساب":"Lire sans compte","تنفيذ":"Exécuter","تنزيل":"Télécharger","إدارة":"Gérer"
 };
  const esc=s=>{const value=String(s);const translated=lang==="fr"?(frSettings[value]||value):value;return translated.replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))};
  const control=(item)=>{
