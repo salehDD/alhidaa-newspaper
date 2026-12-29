@@ -1481,22 +1481,22 @@ body #hub .history-prism-trigger:focus-visible{outline:2px solid #9b83ef;outline
 /* ALHIDAA AUDIO ISLAND — only the particle sphere is a touch target. */
 body #bulletinPlayer.bulletin-island-player{
  display:flex;align-items:center;justify-content:center;flex-direction:column;gap:2px;
- position:relative;isolation:isolate;width:min(100%,160px);height:auto;aspect-ratio:auto;
+ position:relative;isolation:isolate;width:min(100%,228px);height:auto;aspect-ratio:auto;
  padding:0;margin:2px auto 6px;min-height:0;overflow:visible;border:0!important;border-radius:0;
  background:none!important;box-shadow:none!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important
 }
 body #bulletinPlayer.bulletin-island-player::before{display:none}
 body #bulletinPlayer .bulletin-island{
  display:grid;place-items:center;position:relative;isolation:isolate;flex:none;cursor:pointer;
- width:112px;height:112px;min-width:44px;min-height:44px;max-width:none;max-height:none;aspect-ratio:1;
+ width:190px;height:190px;min-width:44px;min-height:44px;max-width:none;max-height:none;aspect-ratio:1;
  padding:0;margin:0;border:0!important;border-radius:50%;background:none!important;box-shadow:none!important;
  backdrop-filter:none!important;-webkit-backdrop-filter:none!important;touch-action:manipulation;-webkit-tap-highlight-color:transparent;
  transition:transform .24s ease,filter .24s ease!important;color:inherit
 }
-body #bulletinPlayer .bulletin-island canvas{width:100%;height:100%;max-width:none;max-height:none;display:block;pointer-events:none;filter:drop-shadow(0 0 4px rgba(134,116,247,.15))}
+body #bulletinPlayer .bulletin-island canvas{width:100%;height:100%;max-width:none;max-height:none;display:block;pointer-events:none;filter:drop-shadow(0 0 5px rgba(134,116,247,.20))}
 body #bulletinPlayer .bulletin-island:focus-visible{outline:2px solid #aa98f6;outline-offset:0}
-body #bulletinPlayer .bulletin-island:active{transform:scale(.92)}
-body #bulletinPlayer[data-state="playing"] .bulletin-island canvas{filter:drop-shadow(0 0 7px rgba(148,128,255,.36))}
+body #bulletinPlayer .bulletin-island:active{transform:scale(.96)}
+body #bulletinPlayer[data-state="playing"] .bulletin-island canvas{filter:drop-shadow(0 0 9px rgba(148,128,255,.32))}
 body #bulletinPlayer[data-state="loading"] .bulletin-island canvas{opacity:.65}
 body #bulletinPlayer[data-state="paused"] .bulletin-island canvas{opacity:.8}
 body #bulletinPlayer .bulletin-island:disabled{opacity:.45;cursor:default}
@@ -1505,7 +1505,7 @@ body #bulletinPlayer:is([data-state="error"],[data-state="empty"],[data-state="u
  position:static;width:auto;height:auto;overflow:visible;clip-path:none;white-space:normal;text-align:center;font-size:10px;line-height:1.35;color:var(--bulletin-sub);padding:0 4px
 }
 @media(hover:hover) and (pointer:fine){body #bulletinPlayer .bulletin-island:not(:disabled):hover{transform:scale(1.045);filter:drop-shadow(0 2px 6px rgba(132,114,243,.32))}}
-@media(max-width:680px){body #bulletinPlayer.bulletin-island-player{margin:0 auto 4px}body #bulletinPlayer .bulletin-island{width:108px;height:108px}}
+@media(max-width:680px){body #bulletinPlayer.bulletin-island-player{margin:0 auto 4px}body #bulletinPlayer .bulletin-island{width:min(176px,100%);height:auto;aspect-ratio:1}}
 @media(prefers-reduced-motion:reduce){body #bulletinPlayer .bulletin-island{transition:none!important;transform:none!important}}
 body.reduce-motion #bulletinPlayer .bulletin-island{transition:none!important;transform:none!important}
 @media(forced-colors:active){body #bulletinPlayer .bulletin-island{border:1px solid ButtonText!important}}
@@ -1609,7 +1609,7 @@ body.reduce-motion #stage>.card,body.reduce-motion #stage.is-touching>.card.is-a
 <section class="stage" id="stage" aria-label="بطاقات الأخبار" data-ar-label="بطاقات الأخبار" data-fr-label="Cartes d’actualité"></section><div class="controls carousel-controls" role="group" aria-label="التنقل بين البطاقات" data-ar-label="التنقل بين البطاقات" data-fr-label="Navigation des cartes"><button type="button" class="arrow" id="prev" aria-label="السابق" data-ar-label="السابق" data-fr-label="Précédent"><span class="carousel-chevron" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M14.8 5.8 8.6 12l6.2 6.2"/></svg></span></button><div class="carousel-position" dir="ltr"><span class="count" id="count" dir="ltr" aria-live="polite" aria-atomic="true">01 / 03</span><span class="carousel-progress" aria-hidden="true"><span id="carouselProgress"></span></span></div><button type="button" class="arrow" id="next" aria-label="التالي" data-ar-label="التالي" data-fr-label="Suivant"><span class="carousel-chevron" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M9.2 5.8 15.4 12l-6.2 6.2"/></svg></span></button></div><p class="hint" data-ar="اسحب يمينًا أو يسارًا للانزلاق الحر · المس البطاقة لإيقافها" data-fr="Glissez à gauche ou à droite · Touchez une carte pour arrêter le défilement">اسحب يمينًا أو يسارًا للانزلاق الحر · المس البطاقة لإيقافها</p>
 <div class="ah-feed-tools" aria-label="مشاركة البطاقة المحددة" data-ar-label="مشاركة البطاقة المحددة" data-fr-label="Partager la carte sélectionnée"><button type="button" id="cardShare"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 16V3m-5 5 5-5 5 5M5 13H3v8h18v-8h-2"/></svg><span data-ar="مشاركة الخبر" data-fr="Partager">مشاركة الخبر</span></button><button type="button" id="cardStory"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="m10 11 2-2 2 2m-2-2v6M10 19h4"/></svg><span data-ar="ستوري" data-fr="Story">ستوري</span></button></div>
 <section class="bulletin-player bulletin-island-player" id="bulletinPlayer" data-state="idle" aria-label="موجز الحِداء" data-ar-label="موجز الحِداء" data-fr-label="Le résumé d’Alhidaa">
-<button type="button" class="bulletin-toggle bulletin-orb bulletin-island" data-bulletin-toggle aria-label="تشغيل موجز الحِداء" aria-describedby="bulletinStatus"><canvas data-bulletin-orb width="320" height="320" aria-hidden="true"></canvas></button>
+<button type="button" class="bulletin-toggle bulletin-orb bulletin-island" data-bulletin-toggle aria-label="تشغيل موجز الحِداء" aria-describedby="bulletinStatus"><canvas data-bulletin-orb width="512" height="512" aria-hidden="true"></canvas></button>
 <span id="bulletinStatus" class="bulletin-island-status" data-bulletin-status role="status" aria-live="polite">ملخص صوتي · قراءة آلية</span>
 <audio data-bulletin-audio preload="none" hidden></audio>
 </section>
@@ -1623,7 +1623,7 @@ body.reduce-motion #stage>.card,body.reduce-motion #stage.is-touching>.card.is-a
 <script src="./news-2026-12-21.js?v=20261228-evening-four"></script><script src="./news-2026-12-24-afternoon.js?v=20261224-dhar-report"></script>
 <script src="./stories-catalog.js?v=20261224-mounir-route"></script>
 <script src="./bulletin-recordings.js?v=20261222-1"></script>
-<script src="./bulletin-player.js?v=20261228-island-1"></script><script src="./alhidaa-qr.js?v=20261222-1"></script><script src="./content-share.js?v=20261222-1"></script>
+<script src="./bulletin-player.js?v=20261229-liquid-split-1"></script><script src="./alhidaa-qr.js?v=20261222-1"></script><script src="./content-share.js?v=20261222-1"></script>
 <script>
 
 /* Theme is initialized before content by the shared appearance controller. */

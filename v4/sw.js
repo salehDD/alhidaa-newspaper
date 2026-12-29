@@ -1,6 +1,6 @@
-const CACHE="alhidaa-v4-glass-38";
+const CACHE="alhidaa-v4-glass-39";
 const scope=new URL(self.registration.scope);
-const assets=["./","./index.html","./article.html","./about.html","./theme.js?v=20261222-1","./research.html","./manifest.webmanifest","./alhidaa-glass-32.png","./alhidaa-glass-180.png","./alhidaa-glass-192.png","./alhidaa-glass-512.png","./news-2026-12-21.js?v=20261227-photo-review-2","./news-2026-12-24-afternoon.js?v=20261224-dhar-report","./stories-catalog.js?v=20261224-mounir-route","./bulletin-recordings.js?v=20261222-1","./bulletin-player.js?v=20261228-island-1","./space.html","./alhidaa-history.css","./alhidaa-history.js","./space-nav.js?v=20261227-space","./essay-1956.html","./content-share.css?v=20261222-1","./alhidaa-qr.js?v=20261222-1","./content-share.js?v=20261222-1"];
+const assets=["./","./index.html","./article.html","./about.html","./theme.js?v=20261222-1","./research.html","./manifest.webmanifest","./alhidaa-glass-32.png","./alhidaa-glass-180.png","./alhidaa-glass-192.png","./alhidaa-glass-512.png","./news-2026-12-21.js?v=20261227-photo-review-2","./news-2026-12-24-afternoon.js?v=20261224-dhar-report","./stories-catalog.js?v=20261224-mounir-route","./bulletin-recordings.js?v=20261222-1","./bulletin-player.js?v=20261229-liquid-split-1","./space.html","./alhidaa-history.css","./alhidaa-history.js","./space-nav.js?v=20261227-space","./essay-1956.html","./content-share.css?v=20261222-1","./alhidaa-qr.js?v=20261222-1","./content-share.js?v=20261222-1"];
 
 // Refresh each asset without trusting the browser's old HTTP cache. An optional
 // asset failure must not prevent the updated worker from replacing its predecessor.

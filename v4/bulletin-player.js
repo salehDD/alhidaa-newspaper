@@ -25,52 +25,79 @@ function earlierBulletinRecordings(editions,language,items,now){
  const current=new Set(availableBulletinRecordings(editions,language,items,now).map(track=>track.id));
  return editions.filter(track=>validBulletinRecording(track,language,now)&&!current.has(track.id)).map(track=>({...track,archived:true}));
 }
-/* An original, lightweight particle sphere; only animates while speech is playing. */
+/* ALHIDAA: a liquid particle island, with coherent clusters that split and reunite. */
 function createBulletinOrb(root){
  const canvas=root.querySelector("[data-bulletin-orb]");
- if(!canvas||!canvas.getContext)return {sync(){},beat(){},prepareRecording(){}};
+ const noOrb={sync(){},beat(){},touch(){},prepareRecording(){}};
+ if(!canvas||!canvas.getContext)return noOrb;
  let ctx;try{ctx=canvas.getContext("2d")}catch{}
- if(!ctx)return {sync(){},beat(){},prepareRecording(){}};
- const points=Array.from({length:112},(_,i)=>{
-  const y=1-2*(i+.5)/112,r=Math.sqrt(1-y*y),a=i*Math.PI*(3-Math.sqrt(5));
-  return {x:Math.cos(a)*r,y,z:Math.sin(a)*r,size:.65+((i*37)%11)/13,hue:223+(i*17)%54,scatter:.32+((i*43)%101)/145,phase:i*2.39996};
+ if(!ctx)return noOrb;
+ const count=216,TAU=Math.PI*2;
+ const points=Array.from({length:count},(_,i)=>{
+  const y=1-2*(i+.5)/count,r=Math.sqrt(1-y*y),a=i*Math.PI*(3-Math.sqrt(5));
+  return {x:Math.cos(a)*r,y,z:Math.sin(a)*r,size:.42+((i*37)%17)/21,hue:220+(i*17)%65,scatter:.16+((i*43)%101)/112,phase:i*2.39996,satellite:i%7===0};
  });
  const reduced=window.matchMedia?.("(prefers-reduced-motion: reduce)");
- let frame=0,rotation=.67,energy=0,peak=0,lastTime=0,lastBeat=0,active=false,mode="",context=null,source=null,analyser=null,samples=null;
- function draw(level){
-  const w=canvas.width,h=canvas.height,scale=Math.min(w,h)/44;
-  ctx.clearRect(0,0,w,h);const c=Math.cos(rotation),s=Math.sin(rotation),tilt=.32,ct=Math.cos(tilt),st=Math.sin(tilt);
-  const radius=14.4+level*2.0;
+ let frame=0,rotation=.67,energy=0,peak=0,fracture=0,impulse=0,lastTime=0,lastBeat=0,active=false,mode="",context=null,source=null,analyser=null,samples=null;
+ const clamp=(value,lo,hi)=>Math.min(hi,Math.max(lo,value));
+ function draw(level,split){
+  const w=canvas.width,h=canvas.height,scale=Math.min(w,h)/52;
+  ctx.clearRect(0,0,w,h);
+  const c=Math.cos(rotation),s=Math.sin(rotation),tilt=.32,ct=Math.cos(tilt),st=Math.sin(tilt);
+  const radius=17+level*1.4;
+  const day=document.body?.classList.contains("day");
   const projected=points.map(p=>{const x=p.x*c+p.z*s,z=-p.x*s+p.z*c;return {...p,x,y:p.y*ct-z*st,z:p.y*st+z*ct}}).sort((a,b)=>a.z-b.z);
   for(const p of projected){
-   const depth=(p.z+1)/2,zoom=.88+.19*depth;
-   const spread=level*p.scatter*(2.1+2.9*Math.pow(.5+.5*Math.sin(p.phase+rotation*8),2));
-   const reach=Math.min(20.0,radius+spread),drift=level*1.0*Math.sin(p.phase+rotation*5);
-   const x=w/2+(p.x*reach*zoom+drift*p.y)*scale,y=h/2+(p.y*reach*zoom-drift*p.x)*scale;
-   ctx.beginPath();ctx.arc(x,y,(p.size*(.62+.65*depth)+level*.25)*scale,0,Math.PI*2);
-   ctx.fillStyle="hsla("+p.hue+", 73%, "+(57+12*depth)+"%, "+(.28+.67*depth)+")";ctx.fill();
+   const depth=(p.z+1)/2,zoom=.86+.22*depth;
+   // Three directional fragments part company as a single liquid-like gesture.
+   const direction=Math.atan2(p.y,p.x),offset=rotation*.42;
+   const cluster=Math.round((direction-offset)/(TAU/3))*(TAU/3)+offset;
+   const splitDistance=split*(4.4+depth*.9);
+   const flare=split*p.scatter*(p.satellite?8.2:2.7)*(.64+.36*Math.sin(p.phase+rotation*7));
+   const ripple=level*1.25*Math.sin(p.phase+rotation*9);
+   let px=(p.x*(radius+flare)*zoom+ripple*p.y)*(1-.12*split)+Math.cos(cluster)*splitDistance;
+   let py=(p.y*(radius+flare)*zoom-ripple*p.x)*(1-.12*split)+Math.sin(cluster)*splitDistance;
+   const distance=Math.hypot(px,py);
+   if(distance>24){px*=24/distance;py*=24/distance}
+   const size=(p.size*(.62+.67*depth)+level*.13+(p.satellite?split*.12:0))*scale;
+   ctx.beginPath();ctx.arc(w/2+px*scale,h/2+py*scale,size,0,TAU);
+   ctx.fillStyle="hsla("+p.hue+", "+(day?76:80)+"%, "+(day?39+16*depth:59+17*depth)+"%, "+clamp(.29+.65*depth+split*.07,0,1)+")";ctx.fill();
   }
  }
- function shouldMove(){return active&&!document.hidden&&!reduced?.matches&&!document.body?.classList.contains("reduce-motion")&&typeof window.requestAnimationFrame==="function"}
+ function motionAllowed(){return !document.hidden&&!reduced?.matches&&!document.body?.classList.contains("reduce-motion")&&typeof window.requestAnimationFrame==="function"}
+ function shouldMove(){return motionAllowed()&&(active||impulse>.015||energy>.02||fracture>.02)}
  function recordedLevel(){
   if(!analyser||context?.state!=="running"||!samples)return null;
-  try{analyser.getByteTimeDomainData(samples);let sum=0;for(const x of samples){const v=(x-128)/128;sum+=v*v}return Math.min(1,Math.sqrt(sum/samples.length)*5.5)}catch{return null}
+  try{analyser.getByteTimeDomainData(samples);let sum=0;for(const x of samples){const v=(x-128)/128;sum+=v*v}return Math.min(1,Math.sqrt(sum/samples.length)*6.2)}catch{return null}
  }
  function tick(t){
-  frame=0;if(!shouldMove()){energy=0;draw(0);return}
+  frame=0;if(!shouldMove()){energy=peak=fracture=impulse=0;draw(0,0);return}
   const dt=lastTime?Math.min(50,Math.max(0,t-lastTime)):16;lastTime=t;
-  peak*=Math.exp(-dt/155);
-  const measured=mode==="recorded"?recordedLevel():null;
-  // SpeechSynthesis does not expose PCM: use word boundaries or a gentle fallback cadence.
-  const fallback=.11+.33*Math.pow(.5+.5*Math.sin(t*.012),3);
-  const target=measured===null?Math.max(peak,(mode==="device"&&lastBeat&&t-lastBeat<1100) ? .09 : fallback):measured;
-  energy+=(target-energy)*Math.min(1,dt/65);rotation+=dt*(.00038+energy*.00021);
-  draw(energy);frame=window.requestAnimationFrame(tick);
+  peak*=Math.exp(-dt/180);impulse*=Math.exp(-dt/220);
+  const measured=active&&mode==="recorded"?recordedLevel():null;
+  // Native speech exposes word boundaries rather than PCM; use a soft rhythmic
+  // fallback only on platforms which do not report those boundaries.
+  const fallback=.18+.53*Math.pow(.5+.5*Math.sin(t*.009),3);
+  const spoken=!active?0:measured===null?Math.max(peak,(mode==="device"&&lastBeat&&t-lastBeat<1050)?.13:fallback):measured;
+  const target=Math.max(spoken,impulse*.94);
+  energy+=(target-energy)*(1-Math.exp(-dt/(target>energy?56:170)));
+  const wave=.35+.65*Math.pow(.5+.5*Math.sin(t*.0063),1.45);
+  const splitTarget=clamp(Math.max(impulse,energy*1.5*wave),0,1);
+  fracture+=(splitTarget-fracture)*(1-Math.exp(-dt/(splitTarget>fracture?83:220)));
+  rotation+=dt*(active?.00055+energy*.00039:.00014*energy);
+  draw(energy,fracture);frame=window.requestAnimationFrame(tick);
+ }
+ function schedule(){
+  if(shouldMove()){if(!frame){lastTime=0;frame=window.requestAnimationFrame(tick)}}
+  else{if(frame)window.cancelAnimationFrame(frame);frame=0;lastTime=0;energy=peak=fracture=impulse=0;draw(0,0)}
  }
  function sync(playing,nextMode){
-  active=playing;mode=nextMode;
-  if(shouldMove()){if(!frame){lastTime=0;frame=window.requestAnimationFrame(tick)}}
-  else{if(frame)window.cancelAnimationFrame(frame);frame=0;lastTime=0;lastBeat=0;energy=peak=0;draw(0)}
+  if(active&&!playing){lastBeat=0;peak=0}
+  active=playing;mode=nextMode;schedule();
+ }
+ function touch(){
+  if(!motionAllowed())return;
+  impulse=1;draw(Math.max(energy,.35),Math.max(fracture,.25));schedule();
  }
  function prepareRecording(audio){
   // The audio element remains audible through the destination; analyser only observes.
@@ -85,8 +112,8 @@ function createBulletinOrb(root){
  document.addEventListener("visibilitychange",refresh);
  reduced?.addEventListener?.("change",refresh);
  if(typeof MutationObserver==="function"&&document.body)new MutationObserver(refresh).observe(document.body,{attributes:true,attributeFilter:["class"]});
- draw(0);
- return {sync,beat(){peak=1;lastBeat=window.performance?.now?.()||0},prepareRecording};
+ draw(0,0);
+ return {sync,touch,beat(){peak=1;lastBeat=window.performance?.now?.()||0},prepareRecording};
 }
 function initBulletinPlayer(root,options){
  if(!root)return null;
@@ -209,6 +236,7 @@ function initBulletinPlayer(root,options){
   mode="device";voice=selected?.voice||null;try{engine.cancel();speakPart(generation)}catch{fail()}
  }
  toggle.addEventListener("click",()=>{
+  orb.touch();
   if(state==="loading"){reset();return}
   if(state==="playing"){try{mode==="recorded"?audio.pause():engine.pause();state="paused";clearWatch();paint()}catch{fail()}return}
   if(state==="paused"){try{if(mode==="recorded"){state="loading";paint();const token=generation;orb.prepareRecording(audio);const p=audio.play();if(p&&typeof p.catch==="function")p.catch(()=>{if(token===generation)fail()})}else{engine.resume();state="playing";paint()}}catch{fail()}return}
