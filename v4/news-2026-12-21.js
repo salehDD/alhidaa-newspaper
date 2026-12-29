@@ -5861,5 +5861,232 @@ const alhidaaDec21Cards = [
     ],
     "detailMethod": "استند الخبر إلى بلاغ اتحاد الطلبة ونداء الأسرة في 28 ديسمبر. لم نعثر على إعلان لاحق يؤكد العثور عليه. الصورة المختارة من المستخدم معالجة بالذكاء الاصطناعي ولا تمثل مرجعًا للتعرف على المفقود.",
     "detailMethodFr": "L’article s’appuie sur le communiqué de l’Union des étudiants et l’appel de la famille du 28 décembre. Aucune annonce ultérieure confirmant sa découverte n’a été trouvée. L’illustration fournie par l’utilisateur a été retouchée par IA et ne constitue pas une référence d’identification."
+  },
+  {
+    "id": "news-mauritania-senegal-faye-peace-forum-20261229",
+    "section": "mauritania",
+    "cat": "موريتانيا · دبلوماسية",
+    "catFr": "Mauritanie · Diplomatie",
+    "title": "الرئيس السنغالي ضيف شرف مؤتمر السلم في نواكشوط",
+    "titleFr": "Bassirou Diomaye Faye attendu à Nouakchott pour la conférence sur la paix",
+    "desc": "زيارة مرتقبة في 12 يناير للمشاركة في النسخة السابعة من المؤتمر الإفريقي لتعزيز السلم.",
+    "descFr": "Une visite prévue le 12 janvier pour la septième Conférence africaine pour la promotion de la paix.",
+    "full": "من المرتقب أن يصل الرئيس السنغالي باسيرو ديوماي فاي إلى نواكشوط في 12 يناير 2027، للمشاركة بصفته ضيف شرف في المؤتمر الإفريقي لتعزيز السلم، بحسب ما أوردته وسائل إعلام موريتانية وسنغالية.\n\nوتستضيف العاصمة أعمال النسخة السابعة من المؤتمر بين 12 و14 يناير، برعاية الرئيس محمد ولد الشيخ الغزواني وبرئاسة عبد الله بن بيه، رئيس منتدى أبوظبي للسلم. ويجمع اللقاء شخصيات دينية وفكرية ومسؤولين من القارة لمناقشة سبل تعزيز التعايش والحد من التطرف.\n\nوتأتي الزيارة في سياق اتصالات متواصلة بين نواكشوط وداكار، عقب لقاءات جمعت الرئيسين في أبوظبي وكوناكري، واجتماع اللجنة العليا المشتركة للتعاون في داكار منتصف ديسمبر، الذي شهد توقيع 15 اتفاقية ومذكرة تفاهم وإقرار برنامج للتعاون خلال 2027.\n\nوتحمل الزيارة بعدًا دبلوماسيًا يتجاوز أعمال المؤتمر، في ظل اهتمام البلدين بتنسيق جهودهما في القضايا الإقليمية المشتركة. ولا يعني الإعلان عن موعد الزيارة أنها تمت بالفعل.",
+    "fullFr": "Le président sénégalais Bassirou Diomaye Faye est attendu à Nouakchott le 12 janvier 2027 comme invité d’honneur de la Conférence africaine pour la promotion de la paix, selon plusieurs médias mauritaniens et sénégalais.\n\nLa septième édition se déroulera du 12 au 14 janvier sous le patronage du président Mohamed Ould Cheikh El Ghazouani et la présidence d’Abdallah Ben Bayyah, président du Forum d’Abou Dhabi pour la paix. Des responsables et des personnalités religieuses et intellectuelles africaines y aborderont la coexistence et la prévention de l’extrémisme.\n\nCe déplacement s’inscrit dans une série d’échanges entre Nouakchott et Dakar, après les rencontres des deux présidents à Abou Dhabi et à Conakry. À la mi-décembre, la Grande commission mixte réunie à Dakar avait débouché sur quinze accords et mémorandums ainsi qu’un programme de coopération pour 2027.\n\nAu-delà du forum, la visite revêt donc une dimension diplomatique dans un contexte de coordination régionale. Elle demeure à venir.",
+    "source": "صحراء ميديا",
+    "sourceFr": "Sahara Médias",
+    "sourceUrl": "https://saharamedias.net/272357/",
+    "image": "https://b3002856.assetcdn.net/2.0/3002856/wp-content/uploads/2026/12/933524932_4490096907880049_6173221070598442756_n-1024x683.jpeg?lossy=2&strip=1&webp=1",
+    "credit": "صورة أرشيفية تجمع فاي وولد الغزواني وعبد الله بن بيه · صحراء ميديا",
+    "creditFr": "Photo d’archives de Faye, Ghazouani et Abdallah Ben Bayyah · Sahara Médias",
+    "imageCreditUrl": "https://saharamedias.net/272357/",
+    "detailSources": [
+      {
+        "label": "صحراء ميديا — موعد الزيارة والمؤتمر",
+        "labelFr": "Sahara Médias — visite et conférence",
+        "url": "https://saharamedias.net/272357/"
+      },
+      {
+        "label": "مدار — تفاصيل الزيارة",
+        "labelFr": "Madar — détails de la visite",
+        "url": "https://fr.madar.mr/actualites/mauritanie/senegal-president-faye-guest-of-honour-african-conference-peace-nouakchott-12-january-abu-dhabi-forum-editor-20261229"
+      },
+      {
+        "label": "Africa Intelligence — مشاركة فاي المرتقبة",
+        "labelFr": "Africa Intelligence — participation attendue",
+        "url": "https://www.africaintelligence.fr/afrique-ouest/2026/12/23/bassirou-diomaye-faye-attendu-a-nouakchott%2C111002641-bre"
+      }
+    ],
+    "detailMethod": "تحققنا من توافق التغطيات بشأن الموعد والمشاركة. الصورة من لقاء سابق، لا من زيارة يناير المرتقبة.",
+    "detailMethodFr": "Les informations concordent sur la date et la participation attendue. L’image représente une rencontre antérieure, et non la visite de janvier.",
+    "publishedAt": "2026-12-29T21:42:36.748Z",
+    "dateISO": "2026-12-29",
+    "date": "29 ديسمبر 2026"
+  },
+  {
+    "id": "news-mauritania-tax-revenue-budget-2027-20261229",
+    "section": "economy",
+    "cat": "موريتانيا · اقتصاد",
+    "catFr": "Mauritanie · Économie",
+    "title": "104 مليارات أوقية إيرادات ضريبية متوقعة في 2027",
+    "titleFr": "Budget 2027 : 104 milliards de MRU de recettes fiscales attendues",
+    "desc": "تمثل الجباية 68.5% من موارد الدولة المقررة، بزيادة تقارب 11.2% عن تقديرات 2026.",
+    "descFr": "La fiscalité représenterait 68,5 % des ressources prévues, en hausse d’environ 11,2 % sur 2026.",
+    "full": "تراهن موريتانيا في ميزانية السنة المالية 2027 التي أقرها البرلمان مساء الاثنين على إيرادات ضريبية بقيمة 104.17 مليارات أوقية جديدة، أي 68.5% من إجمالي الموارد المتوقعة للميزانية.\n\nوتزيد هذه التقديرات بنحو 10.45 مليارات أوقية جديدة عن ميزانية 2026 المعدلة. وتستأثر الضرائب على السلع والخدمات بـ44.82 مليار أوقية، ثم ضرائب المداخيل والأرباح بـ36.97 مليارًا، وضرائب التجارة الدولية بـ18.30 مليارًا، بينما تُقدّر بقية الإيرادات الضريبية بـ4.08 مليارات.\n\nوتشير وثائق وزارة المالية إلى أن التحصيل الضريبي المتوقع سيواكب جهود تحديث الجباية والجمارك، ومراجعة الإعفاءات، وتوسيع الوعاء الضريبي. ومن المتوقع أن ترتفع نسبة الإيرادات الضريبية إلى الناتج المحلي الإجمالي الاسمي إلى نحو 17.3%.\n\nوتبقى الأرقام تقديرات للعام المقبل وليست حصيلة فعلية. ويعتمد تحققها على وتيرة النشاط الاقتصادي وقدرة الإدارة على التحصيل، من دون الإضرار بأهداف دعم الاستثمار وتحسين القدرة الشرائية.",
+    "fullFr": "La loi de finances 2027, adoptée lundi soir par le Parlement mauritanien, prévoit 104,17 milliards de nouvelles ouguiyas (MRU) de recettes fiscales, soit 68,5 % des ressources budgétaires attendues.\n\nCette projection dépasse de 10,45 milliards de MRU celle de la loi de finances rectificative de 2026. Les taxes sur les biens et services représenteraient 44,82 milliards, les impôts sur les revenus et bénéfices 36,97 milliards, les taxes sur le commerce international 18,30 milliards et les autres recettes fiscales 4,08 milliards.\n\nLes documents du ministère des Finances associent cette évolution à la modernisation de l’administration fiscale et douanière, à la rationalisation des exonérations et à l’élargissement de l’assiette. Le poids de la fiscalité rapporté au PIB nominal devrait atteindre environ 17,3 %.\n\nCes montants sont des prévisions, non des recettes encaissées. Leur réalisation dépendra de l’activité économique et du recouvrement, ainsi que de l’équilibre entre les objectifs budgétaires, l’investissement et le pouvoir d’achat.",
+    "source": "وزارة المالية / صحراء ميديا",
+    "sourceFr": "Ministère des Finances / Sahara Médias",
+    "sourceUrl": "https://finances.gov.mr/sites/default/files/2026-10/PLFI%202027%20FR.pdf#page=11",
+    "image": "https://b3002856.assetcdn.net/2.0/3002856/wp-content/uploads/2026/12/IMG_2102-1024x682.jpeg?lossy=2&strip=1&webp=1",
+    "credit": "جلسة برلمانية مرتبطة بمناقشة الميزانية · صحراء ميديا",
+    "creditFr": "Séance parlementaire liée au budget · Sahara Médias",
+    "imageCreditUrl": "https://saharamedias.net/272350/",
+    "detailSources": [
+      {
+        "label": "وزارة المالية — مشروع قانون المالية 2027، الصفحة 11",
+        "labelFr": "Ministère des Finances — PLFI 2027, p. 11",
+        "url": "https://finances.gov.mr/sites/default/files/2026-10/PLFI%202027%20FR.pdf#page=11"
+      },
+      {
+        "label": "صحراء ميديا — الإيرادات الضريبية",
+        "labelFr": "Sahara Médias — recettes fiscales",
+        "url": "https://saharamedias.net/272350/"
+      },
+      {
+        "label": "الوكالة الموريتانية للأنباء — تفاصيل المصادقة",
+        "labelFr": "AMI — adoption du budget",
+        "url": "https://ami.mr/category/Activit%C3%A9s-parlementaires/article/209847-L%E2%80%99Assembl%C3%A9e-nationale-adopte-le-projet-de-loi-de-finances-initiale-pour-l%E2%80%99ann%C3%A9e"
+      }
+    ],
+    "detailMethod": "قورنت الأرقام مع وثائق وزارة المالية والتغطية البرلمانية. جميع المبالغ بالأوقية الجديدة (MRU)، وهي تقديرات وليست إيرادات محصلة.",
+    "detailMethodFr": "Les chiffres ont été recoupés avec les documents budgétaires et la couverture parlementaire. Tous les montants sont exprimés en MRU et constituent des prévisions.",
+    "publishedAt": "2026-12-29T21:42:36.738Z",
+    "dateISO": "2026-12-29",
+    "date": "29 ديسمبر 2026"
+  },
+  {
+    "id": "news-mauritania-african-financial-institutions-20261229",
+    "section": "economy",
+    "cat": "موريتانيا · اقتصاد",
+    "catFr": "Mauritanie · Économie",
+    "title": "موريتانيا تدرس الانضمام إلى مؤسستين ماليتين إفريقيتين",
+    "titleFr": "La Mauritanie étudie son adhésion à deux institutions financières africaines",
+    "desc": "مشروعا قانون أمام لجنة العلاقات الخارجية للانضمام إلى مجموعة TDB ووكالة التأمين التجاري ATIDI.",
+    "descFr": "Deux projets de loi sont étudiés par la commission des relations extérieures pour rejoindre le groupe TDB et ATIDI.",
+    "full": "بحثت لجنة العلاقات الخارجية بالجمعية الوطنية، الثلاثاء 29 ديسمبر، مشروعي قانون يتعلقان بانضمام موريتانيا إلى مجموعة بنك التجارة والتنمية لشرق وجنوب إفريقيا (TDB)، والاتفاقية المنشئة للوكالة الإفريقية للتأمين التجاري (ATIDI).\n\nوناقشت اللجنة، برئاسة النائب حمادي خطاري حمادي وبحضور وزير الشؤون الاقتصادية والتنمية محمدو أحمدو امحيميد، مضمون المشروعين رقم 26-046 ورقم 26-047 وأهدافهما، إلى جانب النتائج المنتظرة من العضوية.\n\nويتيح الانخراط في مؤسسات إقليمية متخصصة في تمويل التجارة والتنمية والتأمين التجاري فرصًا لتعزيز الروابط مع الأسواق الإفريقية. وقد يسهم في تنويع قنوات التمويل وتغطية المخاطر التجارية والاستثمارية، بحسب ما تسمح به ترتيبات العضوية.\n\nولا تزال الخطوة في مرحلة الدراسة البرلمانية؛ إذ لا تعني مناقشة المشروعين إتمام الانضمام أو حصول البلاد على تمويل محدد.",
+    "fullFr": "La commission des relations extérieures de l’Assemblée nationale a examiné mardi 29 décembre deux projets de loi concernant l’adhésion de la Mauritanie au groupe Banque de commerce et de développement de l’Afrique orientale et australe (TDB) et à l’accord instituant l’Agence africaine d’assurance du commerce et de l’investissement (ATIDI).\n\nPrésidée par le député Hamadi Khattari Hamadi, la réunion s’est tenue en présence du ministre des Affaires économiques et du Développement, Mohamedou Ahmedou Mhaimid. Les membres ont étudié les dispositions et objectifs des projets 26-046 et 26-047, ainsi que les effets attendus de l’adhésion.\n\nL’intégration à ces institutions spécialisées pourrait contribuer à diversifier les sources de financement du commerce et à faciliter la couverture de certains risques commerciaux et d’investissement, selon les modalités d’adhésion.\n\nLe dossier reste au stade parlementaire : cet examen ne vaut ni adhésion effective ni obtention d’un financement précis.",
+    "source": "الجمعية الوطنية",
+    "sourceFr": "Assemblée nationale",
+    "sourceUrl": "https://assemblee-nationale.mr/news/3592/%D9%84%D8%AC%D9%86%D8%A9-%D8%A7%D9%84%D8%B9%D9%84%D8%A7%D9%82%D8%A7%D8%AA-%D8%A7%D9%84%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A9-%D8%AA%D8%AF%D8%B1%D8%B3-%D9%85%D8%B4%D8%B1%D9%88%D8%B9%D9%8A-%D9%82%D8%A7%D9%86%D9%88%D9%86-%D9%8A%D8%AA%D8%B9%D9%84%D9%82%D8%A7%D9%86-%D8%A8%D8%A7%D9%86%D8%B6%D9%85%D8%A7%D9%85-%D9%85%D9%88%D8%B1%D9%8A%D8%AA%D8%A7%D9%86%D9%8A%D8%A7-%D8%A5%D9%84%D9%89-%D9%85%D8%A4%D8%B3%D8%B3%D8%AA%D9%8A%D9%86-%D9%85%D8%A7%D9%84%D9%8A%D8%AA%D9%8A%D9%86-%D8%A5%D9%81%D8%B1%D9%8A%D9%82%D9%8A%D8%AA%D9%8A%D9%86",
+    "image": "https://assemblee-nationale.mr/wp-content/uploads/2026/12/epl.jpg",
+    "credit": "اجتماع لجنة العلاقات الخارجية، 29 ديسمبر 2026 · الجمعية الوطنية",
+    "creditFr": "Réunion de la commission des relations extérieures, 29 décembre 2026 · Assemblée nationale",
+    "imageCreditUrl": "https://assemblee-nationale.mr/news/3592/%D9%84%D8%AC%D9%86%D8%A9-%D8%A7%D9%84%D8%B9%D9%84%D8%A7%D9%82%D8%A7%D8%AA-%D8%A7%D9%84%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A9-%D8%AA%D8%AF%D8%B1%D8%B3-%D9%85%D8%B4%D8%B1%D9%88%D8%B9%D9%8A-%D9%82%D8%A7%D9%86%D9%88%D9%86-%D9%8A%D8%AA%D8%B9%D9%84%D9%82%D8%A7%D9%86-%D8%A8%D8%A7%D9%86%D8%B6%D9%85%D8%A7%D9%85-%D9%85%D9%88%D8%B1%D9%8A%D8%AA%D8%A7%D9%86%D9%8A%D8%A7-%D8%A5%D9%84%D9%89-%D9%85%D8%A4%D8%B3%D8%B3%D8%AA%D9%8A%D9%86-%D9%85%D8%A7%D9%84%D9%8A%D8%AA%D9%8A%D9%86-%D8%A5%D9%81%D8%B1%D9%8A%D9%82%D9%8A%D8%AA%D9%8A%D9%86",
+    "detailSources": [
+      {
+        "label": "الجمعية الوطنية — بيان الاجتماع",
+        "labelFr": "Assemblée nationale — compte rendu",
+        "url": "https://assemblee-nationale.mr/news/3592/%D9%84%D8%AC%D9%86%D8%A9-%D8%A7%D9%84%D8%B9%D9%84%D8%A7%D9%82%D8%A7%D8%AA-%D8%A7%D9%84%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A9-%D8%AA%D8%AF%D8%B1%D8%B3-%D9%85%D8%B4%D8%B1%D9%88%D8%B9%D9%8A-%D9%82%D8%A7%D9%86%D9%88%D9%86-%D9%8A%D8%AA%D8%B9%D9%84%D9%82%D8%A7%D9%86-%D8%A8%D8%A7%D9%86%D8%B6%D9%85%D8%A7%D9%85-%D9%85%D9%88%D8%B1%D9%8A%D8%AA%D8%A7%D9%86%D9%8A%D8%A7-%D8%A5%D9%84%D9%89-%D9%85%D8%A4%D8%B3%D8%B3%D8%AA%D9%8A%D9%86-%D9%85%D8%A7%D9%84%D9%8A%D8%AA%D9%8A%D9%86-%D8%A5%D9%81%D8%B1%D9%8A%D9%82%D9%8A%D8%AA%D9%8A%D9%86"
+      },
+      {
+        "label": "الوكالة الموريتانية للأنباء — تفاصيل المشروعين",
+        "labelFr": "AMI — détails des deux projets",
+        "url": "https://ami.mr/category/%D8%A3%D9%86%D8%B4%D8%B7%D8%A9-%D8%A8%D8%B1%D9%84%D9%85%D8%A7%D9%86%D9%8A%D8%A9/article/209855-%D9%84%D8%AC%D9%86%D8%A9-%D8%A7%D9%84%D8%B9%D9%84%D8%A7%D9%82%D8%A7%D8%AA-%D8%A7%D9%84%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A9-%D8%AA%D9%86%D8%A7%D9%82%D8%B4-%D9%85%D8%B4%D8%B1%D9%88%D8%B9%D9%8A-%D9%82%D8%A7%D9%86%D9%88%D9%86%D9%8A%D9%86-%D9%8A%D8%AA%D8%B6%D9%85%D9%86%D8%A7%D9%86-%D8%A7%D9%86%D8%B6%D9%85%D8%A7%D9%85-%D9%85%D9%88%D8%B1%D9%8A%D8%AA%D8%A7%D9%86%D9%8A%D8%A7-%D8%A5%D9%84%D9%89-%D9%85%D8%A4%D8%B3%D8%B3%D8%AA%D9%8A%D9%86"
+      }
+    ],
+    "detailMethod": "اعتمدنا على بيان البرلمان وتغطية الوكالة الرسمية، وفرّقنا بين دراسة مشاريع القوانين والانضمام الفعلي.",
+    "detailMethodFr": "L’article s’appuie sur le compte rendu parlementaire et l’AMI, en distinguant l’examen des projets de l’adhésion effective.",
+    "publishedAt": "2026-12-29T21:42:36.728Z",
+    "dateISO": "2026-12-29",
+    "date": "29 ديسمبر 2026"
+  },
+  {
+    "id": "news-mauritania-free-candidates-national-exams-2027-20261229",
+    "section": "mauritania",
+    "cat": "موريتانيا · تعليم",
+    "catFr": "Mauritanie · Éducation",
+    "title": "فتح الترشح الحر للباكالوريا وشهادة الإعدادية",
+    "titleFr": "Ouverture des inscriptions libres au baccalauréat et au BEPC 2027",
+    "desc": "التسجيل الإلكتروني متاح حتى ظهر 12 فبراير 2027، للمرشحين الأحرار للامتحانين الوطنيين.",
+    "descFr": "Les inscriptions en ligne des candidats libres sont ouvertes jusqu’au 12 février 2027 à midi.",
+    "full": "أعلنت وزارة التربية وإصلاح النظام التعليمي فتح التسجيل أمام المترشحين الأحرار لامتحاني الباكالوريا الوطنية وشهادة ختم الدروس الإعدادية لدورة 2027.\n\nوبدأت فترة تقديم الطلبات في 28 ديسمبر 2026، وتستمر حتى الساعة الثانية عشرة ظهر الجمعة 12 فبراير 2027. وتتم العملية حصريًا عبر المنصة الرقمية التابعة للوزارة على العنوان dec.education.gov.mr.\n\nويُطلب من المترشح إنشاء حساب خاص باستخدام الرقم الوطني للتعريف ورقم هاتفه، ثم اختيار الشعبة ومركز الامتحان. كما يتيح الحساب الحصول على الاستدعاء وكشف الدرجات إلكترونيًا.\n\nويُستحسن استكمال إجراءات الترشح في وقت مبكر، والرجوع إلى تعليمات الوزارة بشأن الشروط والوثائق المطلوبة قبل انتهاء المهلة.",
+    "fullFr": "Le ministère de l’Éducation et de la Réforme du système éducatif a ouvert les inscriptions des candidats libres au baccalauréat national et au brevet d’études du premier cycle (BEPC) pour la session 2027.\n\nLes demandes sont recevables depuis le 28 décembre 2026 et jusqu’au vendredi 12 février 2027 à midi, exclusivement via la plateforme numérique du ministère, dec.education.gov.mr.\n\nChaque candidat doit créer un compte personnel à l’aide de son numéro national d’identification et de son numéro de téléphone, puis choisir la filière et le centre d’examen. Le compte permettra également de télécharger la convocation et le relevé de notes.\n\nIl est recommandé de vérifier les conditions et pièces exigées par le ministère et de terminer l’inscription avant la date limite.",
+    "source": "صحراء ميديا",
+    "sourceFr": "Sahara Médias",
+    "sourceUrl": "https://saharamedias.net/272353/",
+    "image": "https://b3002856.assetcdn.net/2.0/3002856/wp-content/uploads/2026/06/Screenshot_4-1024x612.jpg?lossy=2&strip=1&webp=1",
+    "credit": "صورة أرشيفية لمترشحين في قاعة امتحان بموريتانيا · صحراء ميديا",
+    "creditFr": "Photo d’archives de candidats dans une salle d’examen en Mauritanie · Sahara Médias",
+    "imageCreditUrl": "https://saharamedias.net/272353/",
+    "detailSources": [
+      {
+        "label": "صحراء ميديا — إعلان فتح التسجيل",
+        "labelFr": "Sahara Médias — annonce des inscriptions",
+        "url": "https://saharamedias.net/272353/"
+      },
+      {
+        "label": "تفاصيل — الموعد ورابط المنصة",
+        "labelFr": "Tefassil — calendrier et plateforme",
+        "url": "https://tefassil.mr/ar/news/%D8%A7%D9%84%D8%AA%D8%B1%D8%A8%D9%8A%D8%A9-%D9%81%D8%AA%D8%AD-%D8%A8%D8%A7%D8%A8-%D8%A7%D9%84%D8%AA%D8%B1%D8%B4%D8%AD-%D9%84%D9%84%D8%A3%D8%AD%D8%B1%D8%A7%D8%B1-%D9%84%D8%A7%D9%85%D8%AA%D8%AD%D8%A7%D9%86%D9%8A-%D8%A7%D9%84%D8%A8%D8%A7%D9%83%D8%A7%D9%84%D9%88%D8%B1%D9%8A%D8%A7-%D9%88%D8%AE%D8%AA%D9%85-%D8%A7%D9%84%D8%AF%D8%B1%D9%88%D8%B3-%D8%A7%D9%84%D8%A7%D8%B9%D8%AF%D8%A7%D8%AF%D9%8A%D8%A9"
+      },
+      {
+        "label": "منصة الامتحانات الوطنية",
+        "labelFr": "Plateforme des examens nationaux",
+        "url": "https://dec.education.gov.mr/"
+      }
+    ],
+    "detailMethod": "تطابقت المواعيد والشروط الأساسية في التغطيات المحلية. الصورة أرشيفية من امتحانات سابقة وليست من دورة 2027.",
+    "detailMethodFr": "Les médias locaux concordent sur les dates et modalités. La photo d’archives ne représente pas la session 2027.",
+    "publishedAt": "2026-12-29T21:42:36.718Z",
+    "dateISO": "2026-12-29",
+    "date": "29 ديسمبر 2026"
+  },
+  {
+    "id": "news-mauritania-education-high-council-assembly-20261229",
+    "section": "mauritania",
+    "cat": "موريتانيا · تعليم",
+    "catFr": "Mauritanie · Éducation",
+    "title": "المجلس الأعلى للتهذيب يعقد جمعيته العامة الثانية",
+    "titleFr": "Le Haut Conseil de l’éducation tient sa deuxième assemblée générale",
+    "desc": "الدورة الثانية للجمعية العامة تناقش نتائج الزيارات الميدانية والتقرير السنوي وأولويات إصلاح التعليم.",
+    "descFr": "La deuxième session de l’assemblée générale examine les visites de terrain, le rapport annuel et les priorités de réforme.",
+    "full": "عقد المجلس الأعلى للتهذيب، الثلاثاء في نواكشوط، دورته العادية الثانية للجمعية العامة لسنة 2026، برئاسة إبراهيم فال محمد الأمين، لمراجعة نشاط المجلس خلال العام وتحديد أولويات المرحلة المقبلة.\n\nوتناول الاجتماع تقدم إعداد التقرير السنوي، وما خلصت إليه الزيارات الميدانية التي شملت المؤسسات التعليمية بمناسبة بدء العام الدراسي والأكاديمي 2026-2027.\n\nواستعرض رئيس المجلس عمل الهيئة في مجال التنسيق مع القطاعات التعليمية وتقديم المشورة بشأن المناهج والتعليم ما قبل المدرسي والتعليم الأصلي، إلى جانب الشراكات الوطنية والدولية. وأشار إلى استضافة نواكشوط لقاءً للهيئات العربية المختصة بالتربية، أفضى إلى إطلاق شبكة إقليمية تولت موريتانيا رئاستها التأسيسية.\n\nويعتزم المجلس التركيز في المرحلة المقبلة على تقييم السياسات التربوية والدراسات الاستراتيجية ومتابعة أثر الإصلاحات. ويظل تحويل التوصيات إلى إجراءات ملموسة وقياس أثرها على جودة التعليم من القضايا الأساسية للمنظومة التربوية.",
+    "fullFr": "Le Haut Conseil de l’éducation a tenu mardi à Nouakchott sa deuxième session ordinaire de l’assemblée générale pour 2026, sous la présidence d’Ibrahim Fall Mohamed El Amine, afin de dresser le bilan de l’année et de définir ses priorités.\n\nLes participants ont examiné l’état d’avancement du rapport annuel ainsi que les enseignements des visites de terrain menées dans les établissements à l’ouverture de l’année scolaire et universitaire 2026-2027.\n\nLe président du Conseil a présenté les travaux de coordination avec les secteurs éducatifs et les avis sur les programmes, le préscolaire et l’enseignement traditionnel, ainsi que les partenariats. Il a aussi rappelé la rencontre des instances arabes de l’éducation à Nouakchott, qui a débouché sur un réseau régional dont la Mauritanie assure la présidence fondatrice.\n\nLe Conseil entend renforcer l’évaluation des politiques éducatives, les études stratégiques et le suivi des réformes. Leur traduction en actions concrètes et la mesure de leur impact sur la qualité de l’enseignement restent des enjeux centraux.",
+    "source": "الوكالة الموريتانية للأنباء",
+    "sourceFr": "Agence mauritanienne d’information",
+    "sourceUrl": "https://ami.mr/category/%D8%A3%D9%86%D8%B4%D8%B7%D8%A9-%D8%AD%D9%83%D9%88%D9%85%D9%8A%D8%A9/article/209865-%D8%A7%D9%84%D9%85%D8%AC%D9%84%D8%B3-%D8%A7%D9%84%D8%A3%D8%B9%D9%84%D9%89-%D9%84%D9%84%D8%AA%D9%87%D8%B0%D9%8A%D8%A8-%D9%8A%D8%B9%D9%82%D8%AF-%D8%AC%D9%85%D8%B9%D9%8A%D8%AA%D9%87-%D8%A7%D9%84%D8%B9%D8%A7%D9%85%D8%A9-%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A%D8%A9-%D9%84%D8%B3%D9%86%D8%A9-2026",
+    "image": "https://ami.mr/_img?u=https%3A%2F%2Fami.mr%2Fsecure%2Fapi%2Fpublic%2Fimages%2Fnews%2F668f29b64d894ce3b0eb32b627ddbc06.webp&w=1000",
+    "credit": "الدورة الثانية للجمعية العامة، نواكشوط، 29 ديسمبر 2026 · الوكالة الموريتانية للأنباء",
+    "creditFr": "Deuxième session de l’assemblée générale, Nouakchott, 29 décembre 2026 · AMI",
+    "imageCreditUrl": "https://ami.mr/category/%D8%A3%D9%86%D8%B4%D8%B7%D8%A9-%D8%AD%D9%83%D9%88%D9%85%D9%8A%D8%A9/article/209865-%D8%A7%D9%84%D9%85%D8%AC%D9%84%D8%B3-%D8%A7%D9%84%D8%A3%D8%B9%D9%84%D9%89-%D9%84%D9%84%D8%AA%D9%87%D8%B0%D9%8A%D8%A8-%D9%8A%D8%B9%D9%82%D8%AF-%D8%AC%D9%85%D8%B9%D9%8A%D8%AA%D9%87-%D8%A7%D9%84%D8%B9%D8%A7%D9%85%D8%A9-%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A%D8%A9-%D9%84%D8%B3%D9%86%D8%A9-2026",
+    "detailSources": [
+      {
+        "label": "الوكالة الموريتانية للأنباء — بيان الدورة وأولويات المجلس",
+        "labelFr": "AMI — session et priorités du Conseil",
+        "url": "https://ami.mr/category/%D8%A3%D9%86%D8%B4%D8%B7%D8%A9-%D8%AD%D9%83%D9%88%D9%85%D9%8A%D8%A9/article/209865-%D8%A7%D9%84%D9%85%D8%AC%D9%84%D8%B3-%D8%A7%D9%84%D8%A3%D8%B9%D9%84%D9%89-%D9%84%D9%84%D8%AA%D9%87%D8%B0%D9%8A%D8%A8-%D9%8A%D8%B9%D9%82%D8%AF-%D8%AC%D9%85%D8%B9%D9%8A%D8%AA%D9%87-%D8%A7%D9%84%D8%B9%D8%A7%D9%85%D8%A9-%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A%D8%A9-%D9%84%D8%B3%D9%86%D8%A9-2026"
+      }
+    ],
+    "detailMethod": "حرر الخبر استنادًا إلى الإعلان الرسمي عن الاجتماع. لم نضف نتائج تقييم أو قرارات تنفيذية لم يعلن عنها المجلس.",
+    "detailMethodFr": "L’article se fonde sur le compte rendu officiel, sans attribuer au Conseil des résultats d’évaluation ni des décisions non annoncées.",
+    "publishedAt": "2026-12-29T21:42:36.708Z",
+    "dateISO": "2026-12-29",
+    "date": "29 ديسمبر 2026"
+  },
+  {
+    "id": "news-sudan-un-security-council-open-session-20261229",
+    "section": "africa",
+    "cat": "إفريقيا · سياسة",
+    "catFr": "Afrique · Politique",
+    "title": "السودان يطالب بجلسة علنية عاجلة لمجلس الأمن",
+    "titleFr": "Le Soudan demande une réunion publique urgente du Conseil de sécurité",
+    "desc": "الخرطوم تسعى لعرض أدلتها بشأن اتهاماتها لإثيوبيا بعد اجتماع مغلق لمجلس الأمن.",
+    "descFr": "Khartoum veut présenter ses éléments concernant ses accusations contre l’Éthiopie après une réunion à huis clos.",
+    "full": "طالب رئيس الوزراء السوداني كامل إدريس، الثلاثاء 29 ديسمبر، مجلس الأمن الدولي بعقد جلسة علنية وعاجلة لبحث التوترات بين السودان وإثيوبيا، على خلفية جلسة مغلقة تناولت التطورات الحدودية.\n\nوقال إدريس إن حكومته تريد عرض ما تقول إنها أدلة على اعتداءات انطلقت من الأراضي الإثيوبية، داعيًا المجلس إلى مراجعة صيغة الاجتماع المغلق. كما طالب مندوب السودان لدى الأمم المتحدة بإدانة ما وصفه بالاعتداء على سيادة بلاده والتحقيق في الاتهامات المتعلقة بالدعم الخارجي لقوات الدعم السريع.\n\nفي المقابل، قالت إثيوبيا إنها ملتزمة بمنع استخدام أراضيها من أي من طرفي النزاع السوداني لشن هجمات، ودعت إلى وقف القتال والتوصل إلى تسوية عبر الحوار، وفق التغطيات المتاحة.\n\nويأتي هذا التصعيد الدبلوماسي وسط مخاوف من اتساع تداعيات الحرب السودانية إلى دول الجوار. وتظل الاتهامات محل خلاف، ولم يتسن للحِداء التحقق المستقل من الأدلة التي تقول الخرطوم إنها تمتلكها.",
+    "fullFr": "Le Premier ministre soudanais Kamil Idris a demandé mardi 29 décembre au Conseil de sécurité de l’ONU de tenir une réunion publique et urgente sur les tensions entre le Soudan et l’Éthiopie, après des consultations à huis clos consacrées aux développements à la frontière.\n\nIl a indiqué que son gouvernement souhaitait présenter ce qu’il affirme être des preuves d’attaques lancées depuis le territoire éthiopien. Le représentant soudanais auprès de l’ONU a également demandé de condamner les atteintes présumées à la souveraineté du pays et d’enquêter sur les allégations de soutien extérieur aux Forces de soutien rapide.\n\nDe son côté, l’Éthiopie a affirmé s’engager à empêcher que son territoire soit utilisé par l’une ou l’autre partie au conflit pour lancer des attaques et a appelé à un cessez-le-feu et à une solution négociée, selon les informations disponibles.\n\nCette escalade diplomatique intervient sur fond de craintes de régionalisation du conflit soudanais. Les accusations restent contestées et les éléments invoqués par Khartoum n’ont pas pu être vérifiés de manière indépendante par Alhidaa.",
+    "source": "وكالة السودان للأنباء / الشروق",
+    "sourceFr": "SUNA / Al-Shorouk",
+    "sourceUrl": "https://www.shorouknews.com/news/view.aspx?cdate=29122026&id=3334fc79-5a65-4a0d-bb24-6336ca826fa9",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/2/2f/UN_Security_Council_Nov_16_2023.jpg",
+    "credit": "قاعة مجلس الأمن في نيويورك، صورة أرشيفية 16 نوفمبر 2023 · Wikiweeki / Wikimedia Commons · CC BY 4.0، دون تعديل",
+    "creditFr": "Salle du Conseil de sécurité, New York, photo d’archives du 16 novembre 2023 · Wikiweeki / Wikimedia Commons · CC BY 4.0, non modifiée",
+    "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:UN_Security_Council_Nov_16_2023.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "detailSources": [
+      {
+        "label": "الشروق — طلب رئيس الوزراء والموقف الإثيوبي",
+        "labelFr": "Al-Shorouk — demande du Premier ministre et position éthiopienne",
+        "url": "https://www.shorouknews.com/news/view.aspx?cdate=29122026&id=3334fc79-5a65-4a0d-bb24-6336ca826fa9"
+      },
+      {
+        "label": "وكالة السودان للأنباء — بيان المندوب السوداني",
+        "labelFr": "SUNA — déclaration du représentant soudanais",
+        "url": "https://suna.sd/posts/alsodan-ydaao-mgls-alamn-ladan-alaadoan-almntlk-mn-athyobya"
+      }
+    ],
+    "detailMethod": "ميزنا بين الطلب الدبلوماسي المؤكد وبين الاتهامات التي لم نتحقق منها استقلاليًا، وأوردنا موقف إثيوبيا. صورة القاعة أرشيفية وليست من الجلسة المغلقة.",
+    "detailMethodFr": "Nous distinguons la demande diplomatique confirmée des accusations non vérifiées de manière indépendante et présentons la position éthiopienne. La photo est une image d’archives de la salle.",
+    "publishedAt": "2026-12-29T21:42:36.698Z",
+    "dateISO": "2026-12-29",
+    "date": "29 ديسمبر 2026"
   }
 ];
