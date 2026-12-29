@@ -676,10 +676,10 @@ body.day .hub-bubbles .hub-tile .settings-icon circle{fill:#f5f4ff}
 
 /* V4 — responsive optical glass motion: fast compositor transitions, limited layers. */
 :root{--ah-motion-ease:cubic-bezier(.22,.82,.26,1);--ah-motion-fast:180ms;--ah-motion-card:460ms}
-.stage .card{will-change:auto!important;transition:transform 500ms cubic-bezier(.2,.86,.28,1.06),opacity 300ms ease!important}
+.stage .card{will-change:auto!important;transition:transform 440ms cubic-bezier(.18,.76,.24,1),opacity 330ms ease,filter 330ms ease!important}
 .stage .card.is-near{will-change:transform,opacity!important}
 .stage .card:not(.is-near){pointer-events:none;backdrop-filter:none!important;-webkit-backdrop-filter:none!important}
-.stage.is-dragging .card{transition:none!important;cursor:grabbing}
+.stage.is-dragging .card{transition:none!important;cursor:grabbing}.stage.is-dragging .card.is-near{will-change:transform,opacity!important}
 body.is-card-dragging::before,body.is-card-dragging::after,body.is-motion-scrolling::before,body.is-motion-scrolling::after{animation-play-state:paused}
 #categoryNav button,#categoryNav a,.hub-bubbles .hub-tile,.controls button,.lead-read,.card-share-actions button,.hub-panel .research-entry{transition:scale var(--ah-motion-fast) var(--ah-motion-ease),transform var(--ah-motion-fast) var(--ah-motion-ease),opacity var(--ah-motion-fast) ease!important;touch-action:manipulation}
 #categoryNav button:active,#categoryNav a:active,.hub-bubbles .hub-tile:active,.controls button:active,.lead-read:active,.card-share-actions button:active,.hub-panel .research-entry:active{scale:.965}
@@ -1790,54 +1790,80 @@ function render(){const shown=filteredStories(),seenImages=new Set();
  const fragment=document.createDocumentFragment();["cardShare","cardStory"].forEach(id=>{document.getElementById(id).disabled=!shown.length});shown.forEach((s,i)=>{let card=document.createElement("a");card.className="card glass";card.draggable=false;card.href=articleHref(s);card.style.color="inherit";card.style.textDecoration="none";card.setAttribute("aria-label",s.title);const imageUrl=s.image||"";if(imageUrl)seenImages.add(imageUrl);const media=!imageUrl?'<div class="card-image-fallback" role="img" aria-label="'+(lang==="ar"?"صورة غير متاحة لهذا الخبر":"Image indisponible pour cet article")+'"><span>'+(lang==="ar"?"الحِداء":"ALHIDAA")+'</span><small>'+(lang==="ar"?"صورة غير متاحة":"Image indisponible")+'</small></div>':'';card.innerHTML=media+'<div class="copy"><time class="card-date" datetime="'+(s.publishedAt||s.dateISO||"") +'">'+(formatAlhidaaPublication(s)|| (lang==="ar"?"التاريخ غير محدد":"Date non précisée"))+" · "+formatRelativePublication(s)+'</time><h3 class="headline-marker">'+(lang==="ar"?s.title:s.titleFr)+'</h3></div>';if(imageUrl){const img=document.createElement("img");img.draggable=false;img.dataset.src=imageUrl;img.alt=lang==="ar"?s.title:(s.titleFr||s.title);img.decoding="async";img.loading="lazy";img.addEventListener("error",()=>{const fallback=document.createElement("div");fallback.className="card-image-fallback";fallback.textContent=lang==="ar"?"صورة غير متاحة":"Image indisponible";img.replaceWith(fallback)},{once:true});card.prepend(img)}const reportCard=isEditorialReportCard(s);if(reportCard)card.dataset.report="alhidaa";card.appendChild(createEditorialCardLabels(s,lang));card.appendChild(createEditorialSignature());card.setAttribute("aria-label",[(reportCard?(lang==="ar"?"تقرير":"Reportage"):""),cardCategoryText(s,lang),(lang==="ar"?s.title:(s.titleFr||s.title))].filter(Boolean).join(" · "));card.onclick=e=>{if(suppressCardClick)e.preventDefault()};card.onkeydown=e=>{if(e.key===" "){e.preventDefault();openArticle(s)}};fragment.appendChild(card)});stage.replaceChildren(fragment);if(!shown.length){updateCarouselControls(0);cardRenderSignature=signature;cardRenderFilter=activeFilter;stage.innerHTML='<p class="empty glass">'+(lang==="ar"?"لا توجد أخبار منشورة في هذا القسم حاليًا.":"Aucune actualité publiée dans cette rubrique pour le moment.")+'</p>';return}active=Math.min(active,shown.length-1);update(false);cardRenderSignature=signature;cardRenderFilter=activeFilter}
 function cardShift(){const w=stage.clientWidth||window.innerWidth;if(w<700)return Math.round(Math.min(128,Math.max(96,w*.27)));return Math.round(Math.min(292,Math.max(196,w*.205)))}
 function updateCarouselControls(n,index=0){const count=document.getElementById("count"),progress=document.getElementById("carouselProgress");const current=n?Math.max(0,Math.min(n-1,index))+1:0;const label=String(current).padStart(2,"0")+" / "+String(n).padStart(2,"0");if(count.textContent!==label)count.textContent=label;progress.style.width=(n?current/n*100:0)+"%";document.getElementById("prev").disabled=n<2;document.getElementById("next").disabled=n<2}
-function update(haptic){let shown=filteredStories(),n=shown.length;updateCarouselControls(n,active);if(!n)return;let shift=cardShift(),compact=stage.clientWidth<700,tilt=compact?12:16,sideScale=compact?.92:.9;[...stage.children].forEach((c,i)=>{let d=i-active;if(d>n/2)d-=n;if(d< -n/2)d+=n;let a=Math.abs(d);c.style.transform='translateX(calc('+(d*shift)+'px + var(--drag-x, 0px))) translateZ('+(-a*(compact?48:78))+'px) rotateY('+(-d*tilt)+'deg) scale('+(a?Math.max(sideScale,1-a*(compact?.08:.12)):1)+')';c.style.opacity=a>1?0:a?(compact?.88:.8):1;c.style.filter=a&&a<=2?'brightness(.78) saturate(.86)':'none';c.style.zIndex=10-a;c.style.pointerEvents=a>1?'none':'auto';c.classList.toggle('is-active',i===active);c.classList.toggle('is-near',a<=2);c.tabIndex=a>1?-1:0;c.setAttribute("aria-hidden",a>1?"true":"false");
- const img=c.querySelector("img[data-src]");if(img&&a<=2){img.loading="eager";img.fetchPriority=a===0?"high":"low";img.src=img.dataset.src;delete img.dataset.src}
- });let s=shown[active];cardRenderSelection=s.id||s.title;document.getElementById("detailCategory").textContent=lang==="ar"?s.cat:s.catFr;document.getElementById("detailTitle").textContent=lang==="ar"?s.title:s.titleFr;const pubDate=document.getElementById("detailDate");if(pubDate)pubDate.textContent=(lang==="ar"?"نُشر في الحِداء: ":"Publié par Alhidaa : ")+(formatAlhidaaPublication(s)|| (lang==="ar"?"غير محدد":"Non précisée"));document.getElementById("detailText").textContent=lang==="ar"?s.desc:s.descFr;const detail=document.getElementById("detailMore");if(detail){detail.textContent=lang==="ar"?s.full:s.fullFr;detail.style.whiteSpace="pre-line"}paintRating(s);if(haptic||lastRegisteredSelection!==cardRenderSelection){registerVisit(s);lastRegisteredSelection=cardRenderSelection}if(haptic&&navigator.vibrate){try{navigator.vibrate(12)}catch(e){}}}
-// Original, short non-musical feedback for intentional card changes only.
-let cardFeedbackContext=null,cardFeedbackBuffer=null,cardFeedbackLast=0;
-function playCardFeedback(){
- if(readPreferences().cardFeedback===false||document.hidden)return;
- const now=performance.now();
- if(cardFeedbackLast&&now-cardFeedbackLast<75)return;
- cardFeedbackLast=now;
- try{
-  const Audio=window.AudioContext||window.webkitAudioContext;
-  if(!Audio)return;
-  const ctx=cardFeedbackContext||(cardFeedbackContext=new Audio());
-  const play=()=>{
-   if(ctx.state!=="running"||document.hidden||performance.now()-now>250||readPreferences().cardFeedback===false)return;
-   if(!cardFeedbackBuffer){
-    const length=Math.ceil(ctx.sampleRate*.042);
-    cardFeedbackBuffer=ctx.createBuffer(1,length,ctx.sampleRate);
-    const samples=cardFeedbackBuffer.getChannelData(0);
-    for(let i=0;i<length;i++){const t=i/ctx.sampleRate;samples[i]=(Math.random()*2-1)*Math.min(1,t/.0015)*Math.exp(-t/.007);}
-   }
-   const source=ctx.createBufferSource(),filter=ctx.createBiquadFilter(),gain=ctx.createGain();
-   source.buffer=cardFeedbackBuffer;filter.type="bandpass";filter.frequency.value=1750;filter.Q.value=.85;gain.gain.value=.24;
-   source.connect(filter);filter.connect(gain);gain.connect(ctx.destination);
-   source.onended=()=>{source.disconnect();filter.disconnect();gain.disconnect()};source.start();
-  };
-  if(ctx.state==="running")play();else ctx.resume().then(play).catch(()=>{});
- }catch(_){}
+function relativeCardIndex(i,index,n){let d=i-index;if(d>n/2)d-=n;if(d< -n/2)d+=n;return d}
+function paintCardPosition(card,d,shift,compact){
+ const a=Math.abs(d),depth=compact?48:78,tilt=compact?12:16,sideScale=compact?.92:.9,sideOpacity=compact?.88:.8;
+ const blend=Math.min(1,a),opacity=a<=1?1-(1-sideOpacity)*a:Math.max(0,sideOpacity*(2-a));
+ const scale=1-(1-sideScale)*blend;
+ card.style.transform='translateX('+(d*shift)+'px) translateZ('+(-Math.min(a,3)*depth)+'px) rotateY('+(-Math.max(-2,Math.min(2,d))*tilt)+'deg) scale('+scale+')';
+ card.style.opacity=String(opacity);
+ card.style.filter=a>2?'none':'brightness('+(1-.22*blend)+') saturate('+(1-.14*blend)+')';
+ card.style.zIndex=String(100-Math.round(a*30));
 }
-function move(d){let n=filteredStories().length;if(n<2)return;active=(active+d+n)%n;update(true);playCardFeedback()}
+function update(haptic){let shown=filteredStories(),n=shown.length;updateCarouselControls(n,active);if(!n)return;let shift=cardShift(),compact=stage.clientWidth<700;[...stage.children].forEach((c,i)=>{let d=relativeCardIndex(i,active,n),a=Math.abs(d);paintCardPosition(c,d,shift,compact);c.style.pointerEvents=a>1?'none':'auto';c.classList.toggle('is-active',i===active);c.classList.toggle('is-near',a<=2);c.tabIndex=a>1?-1:0;c.setAttribute("aria-hidden",a>1?"true":"false");
+ const img=c.querySelector("img[data-src]");if(img&&a<=2){img.loading="eager";img.fetchPriority=a===0?"high":"low";img.src=img.dataset.src;delete img.dataset.src}
+ });let s=shown[active];cardRenderSelection=s.id||s.title;document.getElementById("detailCategory").textContent=lang==="ar"?s.cat:s.catFr;document.getElementById("detailTitle").textContent=lang==="ar"?s.title:s.titleFr;const pubDate=document.getElementById("detailDate");if(pubDate)pubDate.textContent=(lang==="ar"?"نُشر في الحِداء: ":"Publié par Alhidaa : ")+(formatAlhidaaPublication(s)|| (lang==="ar"?"غير محدد":"Non précisée"));document.getElementById("detailText").textContent=lang==="ar"?s.desc:s.descFr;const detail=document.getElementById("detailMore");if(detail){detail.textContent=lang==="ar"?s.full:s.fullFr;detail.style.whiteSpace="pre-line"}paintRating(s);if(haptic||lastRegisteredSelection!==cardRenderSelection){registerVisit(s);lastRegisteredSelection=cardRenderSelection}}
+function move(d){let n=filteredStories().length;if(n<2)return;active=(active+d+n)%n;update(true)}
 document.querySelectorAll("#categoryNav [data-filter]").forEach(b=>b.addEventListener("click",()=>{activeFilter=b.dataset.filter;active=0;cardRenderSelection="";cardRenderSignature="";document.querySelectorAll("#categoryNav button").forEach(x=>x.classList.toggle("active",x===b));render();if(b.dataset.filter==="all"){window.scrollTo({top:0,behavior:reducedMotion()?"instant":"smooth"});document.querySelector(".masthead .brand-home-link")?.focus({preventScroll:true})}else document.getElementById("stage").scrollIntoView({behavior:"smooth",block:"start"})}));
 document.getElementById("next").onclick=()=>move(1);document.getElementById("prev").onclick=()=>move(-1);
-let sx=0,sy=0,tapIndex=-1,drag=false,suppressCardClick=false,dragAxis="",dragPointer=null,dragFrame=0,dragAmount=0,dragStartedAt=0;
+let sx=0,sy=0,tapIndex=-1,drag=false,suppressCardClick=false,dragAxis="",dragPointer=null,dragFrame=0,dragAmount=0,dragLastX=0,dragLastTime=0,dragVelocity=0;
 function reducedMotion(){return document.body.classList.contains("reduce-motion")||window.matchMedia("(prefers-reduced-motion: reduce)").matches}
-function resetCardDrag(){if(dragFrame)cancelAnimationFrame(dragFrame);dragFrame=0;dragAmount=0;drag=false;dragAxis="";dragPointer=null;stage.classList.remove("is-dragging");stage.style.setProperty("--drag-x","0px");document.body.classList.remove("is-card-dragging")}
-function drawCardDrag(){dragFrame=0;stage.style.setProperty("--drag-x",dragAmount+"px")}
+function resetCardDrag(){if(dragFrame)cancelAnimationFrame(dragFrame);dragFrame=0;dragAmount=0;dragVelocity=0;drag=false;dragAxis="";dragPointer=null;stage.classList.remove("is-dragging");document.body.classList.remove("is-card-dragging")}
+function cardDragDistance(dx){const shift=cardShift(),a=Math.abs(dx);return Math.sign(dx)*(a<=shift?a:shift+(1-Math.exp(-(a-shift)/shift))*.22*shift)}
+function drawCardDrag(){
+ dragFrame=0;
+ const n=stage.children.length;if(n<2||!drag)return;
+ const shift=cardShift(),offset=dragAmount/shift,compact=stage.clientWidth<700;
+ for(let i=0;i<n;i++){
+  let d=relativeCardIndex(i,active,n);
+  // Both neighbours approach the centre continuously as the finger moves.
+  if(Math.abs(d)<=2)paintCardPosition(stage.children[i],d+offset,shift,compact);
+ }
+}
+function finishCardDrag(step=0){
+ const wasHorizontal=dragAxis==="x";
+ // Commit the last dragged pose before enabling the release transition.
+ if(wasHorizontal&&!reducedMotion()){if(dragFrame)cancelAnimationFrame(dragFrame);drawCardDrag();void stage.offsetWidth}
+ resetCardDrag();
+ if(step)move(step);else if(wasHorizontal&&filteredStories().length)update(false);
+}
 stage.addEventListener("dragstart",e=>e.preventDefault());
-stage.addEventListener("pointerdown",e=>{if(!e.isPrimary||e.button!==0)return;sx=e.clientX;sy=e.clientY;drag=true;dragAxis="";dragPointer=e.pointerId;dragStartedAt=performance.now();suppressCardClick=false;const target=e.target.closest(".card");tapIndex=target?Array.from(stage.children).indexOf(target):-1;});
-stage.addEventListener("pointermove",e=>{if(!drag||e.pointerId!==dragPointer||!e.isPrimary)return;const dx=e.clientX-sx,dy=e.clientY-sy;if(!dragAxis&&Math.max(Math.abs(dx),Math.abs(dy))>9){dragAxis=Math.abs(dx)>Math.abs(dy)*1.2?"x":"y";if(dragAxis==="x"&&filteredStories().length>1){try{stage.setPointerCapture(e.pointerId)}catch(_){}if(!reducedMotion()){stage.classList.add("is-dragging");document.body.classList.add("is-card-dragging")}}}if(dragAxis==="x"&&!reducedMotion()&&filteredStories().length>1){dragAmount=Math.max(-cardShift()*.85,Math.min(cardShift()*.85,dx*.83));if(!dragFrame)dragFrame=requestAnimationFrame(drawCardDrag)}});
-stage.addEventListener("pointerup",e=>{if(!drag||e.pointerId!==dragPointer||!e.isPrimary)return;const dx=e.clientX-sx,dy=e.clientY-sy,axis=dragAxis,elapsed=Math.max(1,performance.now()-dragStartedAt);const target=e.target.closest(".card");const selected=tapIndex>=0&&target===stage.children[tapIndex]?filteredStories()[tapIndex]:null;resetCardDrag();
- if(axis==="x"&&Math.abs(dx)>Math.abs(dy)){suppressCardClick=true;if(Math.abs(dx)>Math.min(65,cardShift()*.22)||(Math.abs(dx)>24&&Math.abs(dx)/elapsed>.35))move(dx<0?1:-1);return}
+stage.addEventListener("pointerdown",e=>{
+ if(!e.isPrimary||e.button!==0)return;
+ sx=e.clientX;sy=e.clientY;dragLastX=sx;dragLastTime=performance.now();dragVelocity=0;dragAmount=0;
+ drag=true;dragAxis="";dragPointer=e.pointerId;suppressCardClick=false;
+ const target=e.target.closest(".card");tapIndex=target?Array.from(stage.children).indexOf(target):-1;
+});
+stage.addEventListener("pointermove",e=>{
+ if(!drag||e.pointerId!==dragPointer||!e.isPrimary)return;
+ const dx=e.clientX-sx,dy=e.clientY-sy,now=performance.now(),dt=now-dragLastTime;
+ if(dt>0){const v=(e.clientX-dragLastX)/dt;dragVelocity=dt>100?v:dragVelocity*.45+v*.55;dragLastX=e.clientX;dragLastTime=now}
+ if(!dragAxis&&Math.max(Math.abs(dx),Math.abs(dy))>6){
+  if(Math.abs(dx)>Math.abs(dy)*1.15)dragAxis="x";
+  else if(Math.abs(dy)>Math.abs(dx)*1.15||Math.max(Math.abs(dx),Math.abs(dy))>16)dragAxis="y";
+  if(dragAxis==="x"&&filteredStories().length>1){try{stage.setPointerCapture(e.pointerId)}catch(_){}if(!reducedMotion()){stage.classList.add("is-dragging");document.body.classList.add("is-card-dragging")}}
+ }
+ if(dragAxis==="x"&&!reducedMotion()&&filteredStories().length>1){dragAmount=cardDragDistance(dx);if(!dragFrame)dragFrame=requestAnimationFrame(drawCardDrag)}
+});
+stage.addEventListener("pointerup",e=>{
+ if(!drag||e.pointerId!==dragPointer||!e.isPrimary)return;
+ const dx=e.clientX-sx,dy=e.clientY-sy,axis=dragAxis,shift=cardShift(),target=e.target.closest(".card");
+ const selected=tapIndex>=0&&target===stage.children[tapIndex]?filteredStories()[tapIndex]:null;
+ if(axis==="x"){
+  suppressCardClick=true;
+  const v=performance.now()-dragLastTime>100?0:Math.max(-1.7,Math.min(1.7,dragVelocity));
+  const projected=dx+v*95;
+  const step=Math.abs(dx)>shift*.36||(Math.abs(dx)>12&&Math.abs(projected)>shift*.5&&Math.sign(projected)===Math.sign(dx))?(dx<0?1:-1):0;
+  if(!reducedMotion())dragAmount=cardDragDistance(dx);
+  finishCardDrag(step);return;
+ }
+ resetCardDrag();
  if(axis==="y"){suppressCardClick=true;return}
  if(selected&&Math.abs(dx)<8&&Math.abs(dy)<8){suppressCardClick=true;openArticle(selected)}
 });
-stage.addEventListener("pointercancel",()=>{suppressCardClick=true;resetCardDrag();tapIndex=-1});
-stage.addEventListener("lostpointercapture",()=>{if(drag){suppressCardClick=true;resetCardDrag()}});
-stage.addEventListener("pointerleave",e=>{if(e.pointerType==="mouse"&&!stage.hasPointerCapture(e.pointerId))resetCardDrag()});
+stage.addEventListener("pointercancel",()=>{if(drag){suppressCardClick=true;finishCardDrag()}tapIndex=-1});
+stage.addEventListener("lostpointercapture",()=>{if(drag){suppressCardClick=true;finishCardDrag()}});
+stage.addEventListener("pointerleave",e=>{if(drag&&e.pointerType==="mouse"&&!stage.hasPointerCapture(e.pointerId))finishCardDrag()});
 window.addEventListener("resize",()=>{if(!drag&&filteredStories().length)update(false)},{passive:true});
 document.addEventListener("keydown",e=>{if(e.key==="ArrowRight")move(-1);if(e.key==="ArrowLeft")move(1)});
 function applyPageLanguage(next,renderNow=true,persist=true){
@@ -1966,7 +1992,6 @@ function renderSettings(){
    ["dataSaver","توفير البيانات وتقليل تحميل الصور","toggle",false],
    ["autoVideo","التشغيل التلقائي للفيديو","toggle",false],
    ["autoAudio","التشغيل التلقائي للصوت","toggle",false],
-   ["cardFeedback","صوت تقليب بطاقات الأخبار","toggle",true],
    ["reduceMotion","تقليل الحركة والانتقالات","toggle",false],
    ["highContrast","تباين عالٍ","toggle",false],
    ["screenReader","تحسين دعم قارئ الشاشة","toggle",true],
@@ -1987,7 +2012,7 @@ function renderSettings(){
 "تقارير الفيديو العمودية":"Reportages vidéo verticaux","استمع إلى الصحيفة":"Écouter le journal","بودكاست يومي أو أسبوعي":"Podcast quotidien ou hebdomadaire","النشرة البريدية أو عبر واتساب":"Newsletter par e-mail ou WhatsApp","الملفات والتحقيقات الخاصة":"Dossiers et enquêtes",
 "المظهر":"Apparence","تلقائي":"Automatique","فاتح":"Clair","داكن":"Sombre","شدة شفافية الزجاج":"Transparence du verre","شدة التمويه":"Intensité du flou","حجم الخط":"Taille du texte","صغير":"Petit","متوسط":"Moyen","كبير":"Grand","كبير جداً":"Très grand","الخط العربي":"Police arabe","تباعد الأسطر":"Interligne","مضغوط":"Compact","متوازن":"Équilibré","واسع":"Large","عرض عمود القراءة":"Largeur de lecture","ضيّق":"Étroit","لغة الواجهة":"Langue de l’interface","العربية":"Arabe",
 "تنبيهات الأخبار العاجلة":"Alertes d’actualité urgente","الملخص اليومي":"Résumé quotidien","تنبيهات الموضوعات التي أتابعها":"Alertes sur les sujets suivis","ساعات الهدوء":"Heures silencieuses","متابعة قضية أو وسم":"Suivre un sujet ou un mot-clé",
-"الحفظ والقراءة لاحقاً":"Enregistrer pour lire plus tard","القراءة دون اتصال":"Lecture hors ligne","توفير البيانات وتقليل تحميل الصور":"Économiser les données et limiter le chargement des images","التشغيل التلقائي للفيديو":"Lecture automatique des vidéos","التشغيل التلقائي للصوت":"Lecture automatique de l’audio","صوت تقليب بطاقات الأخبار":"Son de défilement des cartes d’actualité","تقليل الحركة والانتقالات":"Réduire les animations et transitions","تباين عالٍ":"Contraste élevé","تحسين دعم قارئ الشاشة":"Améliorer la compatibilité avec les lecteurs d’écran","التحكم في ملفات تعريف الارتباط والتتبع":"Contrôler les cookies et le suivi","مسح سجل القراءة وإعادة ضبط التوصيات":"Effacer l’historique et réinitialiser les recommandations","تحميل بيانات الحساب":"Télécharger les données du compte","حذف الحساب":"Supprimer le compte","القراءة دون حساب":"Lire sans compte","تنفيذ":"Exécuter","تنزيل":"Télécharger","إدارة":"Gérer"
+"الحفظ والقراءة لاحقاً":"Enregistrer pour lire plus tard","القراءة دون اتصال":"Lecture hors ligne","توفير البيانات وتقليل تحميل الصور":"Économiser les données et limiter le chargement des images","التشغيل التلقائي للفيديو":"Lecture automatique des vidéos","التشغيل التلقائي للصوت":"Lecture automatique de l’audio","تقليل الحركة والانتقالات":"Réduire les animations et transitions","تباين عالٍ":"Contraste élevé","تحسين دعم قارئ الشاشة":"Améliorer la compatibilité avec les lecteurs d’écran","التحكم في ملفات تعريف الارتباط والتتبع":"Contrôler les cookies et le suivi","مسح سجل القراءة وإعادة ضبط التوصيات":"Effacer l’historique et réinitialiser les recommandations","تحميل بيانات الحساب":"Télécharger les données du compte","حذف الحساب":"Supprimer le compte","القراءة دون حساب":"Lire sans compte","تنفيذ":"Exécuter","تنزيل":"Télécharger","إدارة":"Gérer"
 };
  const esc=s=>{const value=String(s);const translated=lang==="fr"?(frSettings[value]||value):value;return translated.replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))};
  const control=(item)=>{
