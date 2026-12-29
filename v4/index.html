@@ -1530,6 +1530,12 @@ body.reduce-motion #bulletinPlayer .bulletin-island{transition:none!important;tr
 }
 @media(max-width:360px){#stage{height:425px}#stage>.card{width:min(234px,66vw);height:346px}}
 @media(prefers-reduced-motion:reduce){#stage>.card{transition:none!important}}
+/* Tactile glass response without a sound or simulated motor. */
+#stage>.card{-webkit-tap-highlight-color:transparent;transition:scale 135ms cubic-bezier(.2,.8,.2,1)!important}
+#stage.is-touching>.card.is-active{scale:.985}
+#stage.is-touching>.card.is-active::before{background:radial-gradient(ellipse at var(--touch-x,50%) var(--touch-y,50%),rgba(236,225,255,.24),transparent 45%),linear-gradient(145deg,rgba(255,255,255,.12),transparent 54%);box-shadow:inset 0 1px 1px #ffffffb8,inset 0 0 28px #c9b9ff22}
+@media(prefers-reduced-motion:reduce){#stage>.card,#stage.is-touching>.card.is-active{scale:1!important;transition:none!important}}
+body.reduce-motion #stage>.card,body.reduce-motion #stage.is-touching>.card.is-active{scale:1!important;transition:none!important}
 </style>
 </head>
 <body class="day"><script src="./theme.js?v=20261222-1"></script>
@@ -1591,7 +1597,7 @@ body.reduce-motion #bulletinPlayer .bulletin-island{transition:none!important;tr
 <div class="lead-media"><img id="leadImage" alt="" fetchpriority="high" decoding="async"><div class="lead-shade"></div><span class="editorial-signature" aria-hidden="true"><svg viewBox="112 28 235 324" focusable="false" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><path fill-rule="evenodd" d="M319 52 C277 46 205 38 161 40 C132 40 116 61 126 83 C134 101 164 122 185 139 Q192 151 196 148 L198 132 C225 109 274 91 310 77 Z M136 69 C166 65 230 66 268 73 C242 85 214 100 190 116 C172 101 153 82 136 69 Z"/><path d="M189 122 C163 141 146 168 136 197 C113 265 126 320 176 337 C242 358 317 315 334 251 C349 196 316 168 281 164 L155 158 C149 157 143 154 140 157 C158 180 192 188 230 190 L280 193 C311 195 331 214 329 237 C324 276 280 303 241 310 C201 318 165 309 146 285 C125 258 142 208 152 183 C161 161 178 142 197 128 Z"/><path class="signature-kasra" d="M202 281 L246 260 L244 272 L199 293 Z"/></svg></span><span class="lead-tag" data-ar="الخبر الرئيسي" data-fr="À la une">الخبر الرئيسي</span><div class="lead-copy"><h1 id="leadTitle"></h1><p id="leadDescription"></p></div></div>
 <div class="lead-footer"><div class="ah-lead-tools"><button type="button" id="leadShare" class="ah-share-icon" aria-label="مشاركة الخبر الرئيسي" data-ar-label="مشاركة الخبر الرئيسي" data-fr-label="Partager la une"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 16V3m-5 5 5-5 5 5M5 13H3v8h18v-8h-2"/></svg></button><a href="./" id="leadRead" class="lead-read" aria-label="اقرأ التفاصيل" data-ar-label="اقرأ التفاصيل" data-fr-label="Lire les détails" title="اقرأ التفاصيل"><span class="lead-read-arrow" aria-hidden="true"></span></a></div><time id="leadDate"></time></div>
 </section>
-<section class="stage" id="stage" aria-label="بطاقات الأخبار" data-ar-label="بطاقات الأخبار" data-fr-label="Cartes d’actualité"></section><div class="controls carousel-controls" role="group" aria-label="التنقل بين البطاقات" data-ar-label="التنقل بين البطاقات" data-fr-label="Navigation des cartes"><button type="button" class="arrow" id="prev" aria-label="السابق" data-ar-label="السابق" data-fr-label="Précédent"><span class="carousel-chevron" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M14.8 5.8 8.6 12l6.2 6.2"/></svg></span></button><div class="carousel-position" dir="ltr"><span class="count" id="count" dir="ltr" aria-live="polite" aria-atomic="true">01 / 03</span><span class="carousel-progress" aria-hidden="true"><span id="carouselProgress"></span></span></div><button type="button" class="arrow" id="next" aria-label="التالي" data-ar-label="التالي" data-fr-label="Suivant"><span class="carousel-chevron" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M9.2 5.8 15.4 12l-6.2 6.2"/></svg></span></button></div><p class="hint" data-ar="اسحب يمينًا أو يسارًا · اضغط على بطاقة جانبية لفتحها" data-fr="Glissez à gauche ou à droite · Touchez une carte latérale">اسحب يمينًا أو يسارًا · اضغط على بطاقة جانبية لفتحها</p>
+<section class="stage" id="stage" aria-label="بطاقات الأخبار" data-ar-label="بطاقات الأخبار" data-fr-label="Cartes d’actualité"></section><div class="controls carousel-controls" role="group" aria-label="التنقل بين البطاقات" data-ar-label="التنقل بين البطاقات" data-fr-label="Navigation des cartes"><button type="button" class="arrow" id="prev" aria-label="السابق" data-ar-label="السابق" data-fr-label="Précédent"><span class="carousel-chevron" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M14.8 5.8 8.6 12l6.2 6.2"/></svg></span></button><div class="carousel-position" dir="ltr"><span class="count" id="count" dir="ltr" aria-live="polite" aria-atomic="true">01 / 03</span><span class="carousel-progress" aria-hidden="true"><span id="carouselProgress"></span></span></div><button type="button" class="arrow" id="next" aria-label="التالي" data-ar-label="التالي" data-fr-label="Suivant"><span class="carousel-chevron" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M9.2 5.8 15.4 12l-6.2 6.2"/></svg></span></button></div><p class="hint" data-ar="اسحب للتقليب · المس بطاقة لاختيارها · المس البطاقة المركزية لقراءتها" data-fr="Glissez pour défiler · Touchez une carte pour la sélectionner · Touchez la carte centrale pour lire">اسحب للتقليب · المس بطاقة لاختيارها · المس البطاقة المركزية لقراءتها</p>
 <div class="ah-feed-tools" aria-label="مشاركة البطاقة المحددة" data-ar-label="مشاركة البطاقة المحددة" data-fr-label="Partager la carte sélectionnée"><button type="button" id="cardShare"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 16V3m-5 5 5-5 5 5M5 13H3v8h18v-8h-2"/></svg><span data-ar="مشاركة الخبر" data-fr="Partager">مشاركة الخبر</span></button><button type="button" id="cardStory"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="m10 11 2-2 2 2m-2-2v6M10 19h4"/></svg><span data-ar="ستوري" data-fr="Story">ستوري</span></button></div>
 <section class="bulletin-player bulletin-island-player" id="bulletinPlayer" data-state="idle" aria-label="موجز الحِداء" data-ar-label="موجز الحِداء" data-fr-label="Le résumé d’Alhidaa">
 <button type="button" class="bulletin-toggle bulletin-orb bulletin-island" data-bulletin-toggle aria-label="تشغيل موجز الحِداء" aria-describedby="bulletinStatus"><canvas data-bulletin-orb width="320" height="320" aria-hidden="true"></canvas></button>
@@ -1810,38 +1816,41 @@ function render(){const shown=filteredStories(),seenImages=new Set();
  active=Math.max(0,Math.min(active,shown.length-1));
  resetCardDrag();
  const fragment=document.createDocumentFragment();["cardShare","cardStory"].forEach(id=>{document.getElementById(id).disabled=!shown.length});shown.forEach((s,i)=>{let card=document.createElement("a");card.className="card glass";card.draggable=false;card.href=articleHref(s);card.style.color="inherit";card.style.textDecoration="none";card.setAttribute("aria-label",s.title);const imageUrl=s.image||"";if(imageUrl)seenImages.add(imageUrl);const media=!imageUrl?'<div class="card-image-fallback" role="img" aria-label="'+(lang==="ar"?"صورة غير متاحة لهذا الخبر":"Image indisponible pour cet article")+'"><span>'+(lang==="ar"?"الحِداء":"ALHIDAA")+'</span><small>'+(lang==="ar"?"صورة غير متاحة":"Image indisponible")+'</small></div>':'';card.innerHTML=media+'<div class="copy"><time class="card-date" datetime="'+(s.publishedAt||s.dateISO||"") +'">'+(formatAlhidaaPublication(s)|| (lang==="ar"?"التاريخ غير محدد":"Date non précisée"))+" · "+formatRelativePublication(s)+'</time><h3 class="headline-marker">'+(lang==="ar"?s.title:s.titleFr)+'</h3></div>';if(imageUrl){const img=document.createElement("img");img.draggable=false;img.dataset.src=imageUrl;img.alt=lang==="ar"?s.title:(s.titleFr||s.title);img.decoding="async";img.loading="lazy";img.addEventListener("error",()=>{const fallback=document.createElement("div");fallback.className="card-image-fallback";fallback.textContent=lang==="ar"?"صورة غير متاحة":"Image indisponible";img.replaceWith(fallback)},{once:true});card.prepend(img)}const reportCard=isEditorialReportCard(s);if(reportCard)card.dataset.report="alhidaa";card.appendChild(createEditorialCardLabels(s,lang));card.appendChild(createEditorialSignature());card.setAttribute("aria-label",[(reportCard?(lang==="ar"?"تقرير":"Reportage"):""),cardCategoryText(s,lang),(lang==="ar"?s.title:(s.titleFr||s.title))].filter(Boolean).join(" · "));card.onclick=e=>{if(suppressCardClick)e.preventDefault()};card.onkeydown=e=>{if(e.key===" "){e.preventDefault();openArticle(s)}};fragment.appendChild(card)});stage.replaceChildren(fragment);if(!shown.length){updateCarouselControls(0);cardRenderSignature=signature;cardRenderFilter=activeFilter;stage.innerHTML='<p class="empty glass">'+(lang==="ar"?"لا توجد أخبار منشورة في هذا القسم حاليًا.":"Aucune actualité publiée dans cette rubrique pour le moment.")+'</p>';return}active=Math.min(active,shown.length-1);update(false);cardRenderSignature=signature;cardRenderFilter=activeFilter}
-function cardShift(){const w=stage.clientWidth||window.innerWidth;return w<700?Math.max(88,w*.30):Math.min(255,Math.max(160,w*.205))}
+function cardShift(w=stage.clientWidth||window.innerWidth){return w<700?Math.max(94,w*.32):Math.min(255,Math.max(160,w*.205))}
+function smoothGallery(t){t=Math.max(0,Math.min(1,t));return t*t*(3-2*t)}
+function magneticGalleryPosition(start,dx,shift){const raw=start-dx/shift,amplitude=.018;return raw-amplitude*(Math.sin(raw*2*Math.PI)-Math.sin(start*2*Math.PI))}
 function updateCarouselControls(n,index=0){const count=document.getElementById("count"),progress=document.getElementById("carouselProgress");const current=n?Math.max(0,Math.min(n-1,index))+1:0;const label=String(current).padStart(2,"0")+" / "+String(n).padStart(2,"0");if(count.textContent!==label)count.textContent=label;progress.style.width=(n?current/n*100:0)+"%";document.getElementById("prev").disabled=n<2;document.getElementById("next").disabled=n<2}
 function wrapGalleryIndex(i,n){return ((i%n)+n)%n}
 function relativeCardIndex(i,position,n){return wrapGalleryIndex(i-position+n/2,n)-n/2}
 function paintCardPosition(card,d,shift,compact,w,n){
- const a=Math.abs(d),sign=Math.sign(d),turn=Math.min(1,a),far=Math.max(0,a-1);
+ const a=Math.abs(d),sign=Math.sign(d),turn=smoothGallery(a),far=Math.max(0,a-1);
  const fan=compact?Math.max(36,w*.13):Math.min(106,w*.087);
- const x=sign*(shift*turn+fan*far);
+ // Continuous first derivative: no sudden change of speed at the edge of a card.
+ const x=sign*(a<1?shift*a+(shift-fan)*a*a*(1-a):shift+fan*far);
  const depth=(compact?58:82)*turn+(compact?25:34)*far;
  const angle=sign*(compact?46:54)*turn;
  const scale=1-.07*turn-.018*Math.min(3,far);
  const visibleLimit=Math.min(compact?3.4:4.6,n/2);
- const opacity=Math.max(0,Math.min(1,(visibleLimit-a)*1.7))*(1-.12*turn-.065*Math.min(3,far));
+ const opacity=smoothGallery((visibleLimit-a)*1.7)*(1-.12*turn-.065*Math.min(3,far));
  card.style.transform='translate3d('+x+'px, '+(4*turn+far*2)+'px, '+(-depth)+'px) rotateY('+angle+'deg) scale('+scale+')';
  card.style.opacity=String(opacity);
- card.style.setProperty("--gallery-focus",String(Math.max(0,1-a*1.9)));
+ card.style.setProperty("--gallery-focus",String(1-smoothGallery(a/.68)));
  card.style.setProperty("--gallery-labels",String(Math.max(.25,1-a*.22)));
  card.style.zIndex=String(100-Math.round(a*18));
 }
 let galleryPosition=0,galleryTarget=null,galleryFrame=0,galleryVelocity=0,galleryLastTime=0,galleryVisualIndex=-1;
 function paintGallery(position,force=false){
  const cards=stage.children,n=cards.length;if(!n||!cards[0].classList.contains("card"))return;
- const w=stage.clientWidth||window.innerWidth,shift=cardShift(),compact=w<700,range=compact?3.5:4.7,nearest=wrapGalleryIndex(Math.round(position),n);
+ const w=stage.clientWidth||window.innerWidth,shift=cardShift(w),compact=w<700,range=compact?3.5:4.7,nearest=wrapGalleryIndex(Math.round(position),n);
  if(force||nearest!==galleryVisualIndex){galleryVisualIndex=nearest;updateCarouselControls(n,nearest)}
  for(let i=0;i<n;i++){
   const c=cards[i],d=relativeCardIndex(i,position,n),a=Math.abs(d),near=a<=range;
   if(!near&&!force&&!c.classList.contains("is-near"))continue;
-  c.classList.toggle("is-near",near);c.classList.toggle("is-active",i===nearest);
+  if(force||c.classList.contains("is-near")!==near)c.classList.toggle("is-near",near);if(force||c.classList.contains("is-active")!==(i===nearest))c.classList.toggle("is-active",i===nearest);
   if(!near){c.style.opacity="0";c.style.pointerEvents="none";c.tabIndex=-1;c.setAttribute("aria-hidden","true");continue}
   paintCardPosition(c,d,shift,compact,w,n);
   const accessible=a<1.45;
-  c.style.pointerEvents=accessible?"auto":"none";c.tabIndex=accessible?0:-1;c.setAttribute("aria-hidden",String(!accessible));
+  const hidden=String(!accessible);if(force||c.getAttribute("aria-hidden")!==hidden){c.style.pointerEvents=accessible?"auto":"none";c.tabIndex=accessible?0:-1;c.setAttribute("aria-hidden",hidden)}
   const img=c.querySelector("img[data-src]");
   if(img){img.loading="eager";img.fetchPriority=i===nearest?"high":"low";img.src=img.dataset.src;delete img.dataset.src}
  }
@@ -1854,8 +1863,11 @@ function startGalleryGlide(target,velocity=0){
  stopGalleryGlide();galleryTarget=target;galleryVelocity=Math.max(-13,Math.min(13,velocity));galleryLastTime=performance.now();
  function tick(now){
   galleryFrame=0;if(galleryTarget===null)return;
-  let remaining=Math.min(.05,Math.max(.001,(now-galleryLastTime)/1000));galleryLastTime=now;
-  while(remaining>0){const dt=Math.min(.008,remaining);galleryVelocity+=((galleryTarget-galleryPosition)*175-galleryVelocity*25)*dt;galleryPosition+=galleryVelocity*dt;remaining-=dt}
+  const dt=Math.min(.05,Math.max(.001,(now-galleryLastTime)/1000));galleryLastTime=now;
+  // Analytic critically damped spring: the same curve at 60Hz or 120Hz.
+  const omega=17,displacement=galleryPosition-galleryTarget,j=galleryVelocity+omega*displacement,decay=Math.exp(-omega*dt);
+  galleryPosition=galleryTarget+(displacement+j*dt)*decay;
+  galleryVelocity=(galleryVelocity-omega*j*dt)*decay;
   paintGallery(galleryPosition);
   if(reducedMotion()||(Math.abs(galleryTarget-galleryPosition)<.003&&Math.abs(galleryVelocity)<.035)){const target=galleryTarget;settleGallery(target,wrapGalleryIndex(Math.round(target),n)!==active);return}
   galleryFrame=requestAnimationFrame(tick);
@@ -1866,11 +1878,12 @@ function update(haptic){let shown=filteredStories(),n=shown.length;if(!n){update
 function move(d){let n=filteredStories().length;if(n<2)return;const target=(galleryTarget===null?Math.round(galleryPosition):galleryTarget)+d;startGalleryGlide(target,galleryVelocity)}
 document.querySelectorAll("#categoryNav [data-filter]").forEach(b=>b.addEventListener("click",()=>{activeFilter=b.dataset.filter;active=0;cardRenderSelection="";cardRenderSignature="";document.querySelectorAll("#categoryNav button").forEach(x=>x.classList.toggle("active",x===b));render();if(b.dataset.filter==="all"){window.scrollTo({top:0,behavior:reducedMotion()?"instant":"smooth"});document.querySelector(".masthead .brand-home-link")?.focus({preventScroll:true})}else document.getElementById("stage").scrollIntoView({behavior:"smooth",block:"start"})}));
 document.getElementById("next").onclick=()=>move(1);document.getElementById("prev").onclick=()=>move(-1);
-let sx=0,sy=0,tapIndex=-1,drag=false,suppressCardClick=false,dragAxis="",dragPointer=null,dragFrame=0,dragStartPosition=0,dragLastX=0,dragLastTime=0,dragVelocity=0;
+let sx=0,sy=0,tapIndex=-1,drag=false,suppressCardClick=false,dragAxis="",dragPointer=null,dragFrame=0,dragStartPosition=0,dragLastX=0,dragLastTime=0,dragVelocity=0,dragStride=1,touchBounds=null,touchSample=null,dragCoast=false;
+function paintTouchPoint(){if(!touchBounds||!touchSample)return;const b=touchBounds,p=touchSample;stage.style.setProperty("--touch-x",Math.max(4,Math.min(96,(p.x-b.left)/b.width*100))+"%");stage.style.setProperty("--touch-y",Math.max(4,Math.min(96,(p.y-b.top)/b.height*100))+"%")}
 function reducedMotion(){return document.body.classList.contains("reduce-motion")||window.matchMedia("(prefers-reduced-motion: reduce)").matches}
-function clearCardPointer(){if(dragFrame)cancelAnimationFrame(dragFrame);dragFrame=0;drag=false;dragAxis="";dragPointer=null;dragVelocity=0;stage.classList.remove("is-dragging");document.body.classList.remove("is-card-dragging")}
+function clearCardPointer(){if(dragFrame)cancelAnimationFrame(dragFrame);dragFrame=0;drag=false;dragAxis="";dragPointer=null;dragVelocity=0;stage.classList.remove("is-dragging","is-touching");document.body.classList.remove("is-card-dragging");touchBounds=null;touchSample=null;dragCoast=false}
 function resetCardDrag(){clearCardPointer();stopGalleryGlide();galleryPosition=active;galleryVisualIndex=-1}
-function drawCardDrag(){dragFrame=0;if(drag&&dragAxis==="x")paintGallery(galleryPosition)}
+function drawCardDrag(){dragFrame=0;if(drag&&dragAxis==="x"){paintGallery(galleryPosition);paintTouchPoint()}}
 function cancelCardDrag(){
  const n=filteredStories().length;const needsSettle=dragAxis==="x"||Math.abs(galleryPosition-Math.round(galleryPosition))>.001||(n&&wrapGalleryIndex(Math.round(galleryPosition),n)!==active);
  clearCardPointer();if(needsSettle)startGalleryGlide(Math.round(galleryPosition));
@@ -1878,39 +1891,45 @@ function cancelCardDrag(){
 stage.addEventListener("dragstart",e=>e.preventDefault());
 stage.addEventListener("pointerdown",e=>{
  if(!e.isPrimary||e.button!==0)return;
- stopGalleryGlide();dragStartPosition=galleryPosition;
+ dragCoast=galleryTarget!==null;stopGalleryGlide();dragStartPosition=galleryPosition;dragStride=cardShift();
  sx=e.clientX;sy=e.clientY;dragLastX=sx;dragLastTime=performance.now();dragVelocity=0;
  drag=true;dragAxis="";dragPointer=e.pointerId;suppressCardClick=false;
  const target=e.target.closest(".card");tapIndex=target?Array.from(stage.children).indexOf(target):-1;
+ if((e.pointerType==="touch"||e.pointerType==="pen")&&target&&!reducedMotion()){const b=target.getBoundingClientRect();touchBounds={left:b.left,top:b.top,width:Math.max(1,b.width),height:Math.max(1,b.height)};touchSample={x:sx,y:sy};paintTouchPoint();stage.classList.add("is-touching")}
 });
 stage.addEventListener("pointermove",e=>{
  if(!drag||e.pointerId!==dragPointer||!e.isPrimary)return;
- const dx=e.clientX-sx,dy=e.clientY-sy,now=performance.now(),dt=now-dragLastTime;
- if(dt>0){const v=(e.clientX-dragLastX)/dt;dragVelocity=dt>100?v:dragVelocity*.32+v*.68;dragLastX=e.clientX;dragLastTime=now}
- if(!dragAxis&&Math.max(Math.abs(dx),Math.abs(dy))>6){
+ const dx=e.clientX-sx,dy=e.clientY-sy,now=performance.now(),dt=now-dragLastTime;if(touchBounds)touchSample={x:e.clientX,y:e.clientY};
+ if(dt>0){const v=(e.clientX-dragLastX)/dt;const alpha=1-Math.exp(-dt/32);dragVelocity=dt>100?0:dragVelocity*(1-alpha)+v*alpha;dragLastX=e.clientX;dragLastTime=now}
+ if(!dragAxis&&Math.max(Math.abs(dx),Math.abs(dy))>4){
   if(Math.abs(dx)>Math.abs(dy)*1.15)dragAxis="x";
-  else if(Math.abs(dy)>Math.abs(dx)*1.15||Math.max(Math.abs(dx),Math.abs(dy))>16)dragAxis="y";
+  else if(Math.abs(dy)>Math.abs(dx)*1.15||Math.max(Math.abs(dx),Math.abs(dy))>14){dragAxis="y";stage.classList.remove("is-touching")}
   if(dragAxis==="x"&&filteredStories().length>1){try{stage.setPointerCapture(e.pointerId)}catch(_){}if(!reducedMotion()){stage.classList.add("is-dragging");document.body.classList.add("is-card-dragging")}}
  }
- if(dragAxis==="x"&&!reducedMotion()&&filteredStories().length>1){galleryPosition=dragStartPosition-dx/cardShift();if(!dragFrame)dragFrame=requestAnimationFrame(drawCardDrag)}
+ if(dragAxis==="x"&&!reducedMotion()&&filteredStories().length>1){galleryPosition=magneticGalleryPosition(dragStartPosition,dx,dragStride);if(!dragFrame)dragFrame=requestAnimationFrame(drawCardDrag)}
 });
 stage.addEventListener("pointerup",e=>{
  if(!drag||e.pointerId!==dragPointer||!e.isPrimary)return;
- const dx=e.clientX-sx,dy=e.clientY-sy,axis=dragAxis,shift=cardShift(),target=e.target.closest(".card"),n=filteredStories().length;
+ const dx=e.clientX-sx,dy=e.clientY-sy,axis=dragAxis,shift=dragStride,target=e.target.closest(".card"),n=filteredStories().length;
  const selected=tapIndex>=0&&target===stage.children[tapIndex]?filteredStories()[tapIndex]:null;
  if(axis==="x"&&n>1){
   suppressCardClick=true;
   if(reducedMotion()){const step=Math.abs(dx)>shift*.3?(dx<0?1:-1):0;clearCardPointer();settleGallery(active+step,!!step);return}
-  galleryPosition=dragStartPosition-dx/shift;
-  const v=performance.now()-dragLastTime>100?0:Math.max(-13,Math.min(13,-dragVelocity*1000/shift));
+  galleryPosition=magneticGalleryPosition(dragStartPosition,dx,shift);
+  const rest=Math.max(0,performance.now()-dragLastTime-28),v=Math.max(-10,Math.min(10,-dragVelocity*1000/shift))*Math.exp(-rest/48);
   // Momentum may carry the ribbon across several cards; a slow pull remains precise.
-  const projected=galleryPosition+Math.max(-2.2,Math.min(2.2,v*.17));
+  const projected=galleryPosition+Math.max(-1.65,Math.min(1.65,v*.145));
   const destination=Math.round(projected);
   clearCardPointer();paintGallery(galleryPosition);startGalleryGlide(destination,v);return;
  }
+ const wasCoasting=dragCoast,position=galleryPosition,selectedIndex=tapIndex;
  cancelCardDrag();
  if(axis){suppressCardClick=true;return}
- if(selected&&Math.abs(dx)<8&&Math.abs(dy)<8){suppressCardClick=true;openArticle(selected)}
+ if(wasCoasting){suppressCardClick=true;return}
+ if(selected&&Math.abs(dx)<8&&Math.abs(dy)<8){suppressCardClick=true;
+  const offset=relativeCardIndex(selectedIndex,position,n);
+  if(Math.abs(offset)>.5)startGalleryGlide(Math.round(position+offset));else openArticle(selected)
+ }
 });
 stage.addEventListener("pointercancel",()=>{if(drag){suppressCardClick=true;cancelCardDrag()}tapIndex=-1});
 stage.addEventListener("lostpointercapture",()=>{if(drag){suppressCardClick=true;cancelCardDrag()}});
