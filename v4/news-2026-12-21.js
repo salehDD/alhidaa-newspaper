@@ -5821,5 +5821,45 @@ const alhidaaDec21Cards = [
     ],
     "detailMethod": "قورنت الحصيلة الرسمية (112) بعدد دور النشر في الدورة الأولى (82) الوارد في الحرية نت. الزيادة المحسوبة 36.6%. الصورة حصرية من تغطية الحِداء لموقع المعرض.",
     "detailMethodFr": "Le chiffre officiel de 112 éditeurs a été comparé aux 82 de la première édition rapportés par Elhourriya ; la hausse calculée est de 36,6 %. Photographie exclusive du site du salon prise par ALHIDAA."
+  },
+  {
+    "id": "news-mauritania-missing-student-rabat-20261229",
+    "section": "mauritania",
+    "cat": "موريتانيا · مجتمع",
+    "catFr": "Mauritanie · Société",
+    "publishedAt": "2026-12-29T14:56:47Z",
+    "dateISO": "2026-12-29",
+    "date": "29 ديسمبر 2026",
+    "source": "بلاغ اتحاد الطلبة والمتدربين الموريتانيين بالمغرب ونداء الأسرة",
+    "sourceFr": "Communiqué de l’Union des étudiants mauritaniens au Maroc et appel de la famille",
+    "sourceUrl": "https://www.tefassil.mr/ar/node/10221",
+    "image": "images/alhidaa-missing-student-rabat-20261229.webp",
+    "credit": "صورة توضيحية معالجة بالذكاء الاصطناعي؛ ليست صورة تعريفية أصلية",
+    "creditFr": "Illustration retouchée par IA ; ne constitue pas une photo d’identification originale",
+    "title": "تواصل البحث عن طالب موريتاني مفقود بالمغرب",
+    "titleFr": "Maroc : les recherches se poursuivent pour retrouver un élève mauritanien",
+    "desc": "انقطع الاتصال بمحمد آدم حرمه ببانه منذ 24 ديسمبر في الرباط. الصورة توضيحية ومعالجة بالذكاء الاصطناعي.",
+    "descFr": "Mohamed Adam Harma Babana est sans nouvelles depuis le 24 décembre à Rabat. Illustration retouchée par IA.",
+    "full": "تتواصل جهود البحث عن الطالب الموريتاني محمد آدم حرمه ببانه في العاصمة المغربية الرباط، بعد انقطاع الاتصال به منذ الخميس 24 ديسمبر الجاري، حيث يتابع دراسته في مرحلة البكالوريا.\n\nوناشدت أسرته السلطات الموريتانية والمغربية، الاثنين، تكثيف جهود البحث للكشف عن مصيره، كما دعت المواطنين إلى المساعدة في نشر البلاغ والإبلاغ عن أي معلومة قد تسهم في العثور عليه.\n\nولم تعلن الأسرة، وفق آخر المعطيات المتاحة للحِداء، العثور على الطالب حتى وقت إعداد هذا الخبر.\n\nتنبيه: الصورة المرفقة توضيحية ومعالجة بالذكاء الاصطناعي، ولا ينبغي الاعتماد عليها للتعرف على الطالب؛ يُرجى الرجوع إلى صورة بلاغ البحث الأصلية.",
+    "fullFr": "Les recherches se poursuivent pour retrouver Mohamed Adam Harma Babana, un élève mauritanien qui prépare le baccalauréat à Rabat, au Maroc, et dont la famille est sans nouvelles depuis le jeudi 24 décembre.\n\nLundi, sa famille a appelé les autorités mauritaniennes et marocaines à intensifier les recherches et a invité le public à relayer l’avis de disparition et à transmettre toute information utile.\n\nSelon les dernières informations dont dispose ALHIDAA, la famille n’a pas annoncé avoir retrouvé le jeune homme au moment de la rédaction.\n\nNote : l’illustration a été retouchée par intelligence artificielle ; elle ne doit pas servir à identifier l’élève. Se référer à la photographie originale de l’avis de recherche.",
+    "detailSources": [
+      {
+        "label": "الأخبار — بلاغ اتحاد الطلبة",
+        "labelFr": "Alakhbar — communiqué de l’Union des étudiants",
+        "url": "https://www.alakhbar.info/6b2fe6d91d94e100013515a1/"
+      },
+      {
+        "label": "تفاصيل — نداء الأسرة في 28 ديسمبر",
+        "labelFr": "Tefassil — appel de la famille du 28 décembre",
+        "url": "https://www.tefassil.mr/ar/node/10221"
+      },
+      {
+        "label": "نوافذ — بلاغ البحث المصور",
+        "labelFr": "Nawafedh — avis de recherche illustré",
+        "url": "https://www.nawafedh.com/?q=node%2F37066"
+      }
+    ],
+    "detailMethod": "استند الخبر إلى بلاغ اتحاد الطلبة ونداء الأسرة في 28 ديسمبر. لم نعثر على إعلان لاحق يؤكد العثور عليه. الصورة المختارة من المستخدم معالجة بالذكاء الاصطناعي ولا تمثل مرجعًا للتعرف على المفقود.",
+    "detailMethodFr": "L’article s’appuie sur le communiqué de l’Union des étudiants et l’appel de la famille du 28 décembre. Aucune annonce ultérieure confirmant sa découverte n’a été trouvée. L’illustration fournie par l’utilisateur a été retouchée par IA et ne constitue pas une référence d’identification."
   }
 ];
