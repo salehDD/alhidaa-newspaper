@@ -1530,6 +1530,8 @@ body.reduce-motion #bulletinPlayer .bulletin-island{transition:none!important;tr
 }
 @media(max-width:360px){#stage{height:425px}#stage>.card{width:min(234px,66vw);height:346px}}
 @media(prefers-reduced-motion:reduce){#stage>.card{transition:none!important}}
+/* Keep the original vertical page scroll while explicitly reserving horizontal card gestures. */
+#stage,#stage>.card,#stage>.card *{touch-action:pan-y!important;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
 /* Tactile glass response without a sound or simulated motor. */
 #stage>.card{-webkit-tap-highlight-color:transparent;transition:scale 135ms cubic-bezier(.2,.8,.2,1)!important}
 #stage.is-touching>.card.is-active{scale:.985}
@@ -1878,62 +1880,103 @@ function update(haptic){let shown=filteredStories(),n=shown.length;if(!n){update
 function move(d){let n=filteredStories().length;if(n<2)return;const target=(galleryTarget===null?Math.round(galleryPosition):galleryTarget)+d;startGalleryGlide(target,galleryVelocity)}
 document.querySelectorAll("#categoryNav [data-filter]").forEach(b=>b.addEventListener("click",()=>{activeFilter=b.dataset.filter;active=0;cardRenderSelection="";cardRenderSignature="";document.querySelectorAll("#categoryNav button").forEach(x=>x.classList.toggle("active",x===b));render();if(b.dataset.filter==="all"){window.scrollTo({top:0,behavior:reducedMotion()?"instant":"smooth"});document.querySelector(".masthead .brand-home-link")?.focus({preventScroll:true})}else document.getElementById("stage").scrollIntoView({behavior:"smooth",block:"start"})}));
 document.getElementById("next").onclick=()=>move(1);document.getElementById("prev").onclick=()=>move(-1);
-let sx=0,sy=0,tapIndex=-1,drag=false,suppressCardClick=false,dragAxis="",dragPointer=null,dragFrame=0,dragStartPosition=0,dragLastX=0,dragLastTime=0,dragVelocity=0,dragStride=1,touchBounds=null,touchSample=null,dragCoast=false;
+let sx=0,sy=0,tapIndex=-1,drag=false,suppressCardClick=false,dragAxis="",dragPointer=null,dragFrame=0,dragStartPosition=0,dragLastX=0,dragLastTime=0,dragVelocity=0,dragStride=1,touchBounds=null,touchSample=null,dragCoast=false,dragSource="",dragStartedAt=0;
 function paintTouchPoint(){if(!touchBounds||!touchSample)return;const b=touchBounds,p=touchSample;stage.style.setProperty("--touch-x",Math.max(4,Math.min(96,(p.x-b.left)/b.width*100))+"%");stage.style.setProperty("--touch-y",Math.max(4,Math.min(96,(p.y-b.top)/b.height*100))+"%")}
 function reducedMotion(){return document.body.classList.contains("reduce-motion")||window.matchMedia("(prefers-reduced-motion: reduce)").matches}
-function clearCardPointer(){if(dragFrame)cancelAnimationFrame(dragFrame);dragFrame=0;drag=false;dragAxis="";dragPointer=null;dragVelocity=0;stage.classList.remove("is-dragging","is-touching");document.body.classList.remove("is-card-dragging");touchBounds=null;touchSample=null;dragCoast=false}
+function clearCardPointer(){if(dragFrame)cancelAnimationFrame(dragFrame);dragFrame=0;drag=false;dragAxis="";dragPointer=null;dragSource="";dragVelocity=0;stage.classList.remove("is-dragging","is-touching");document.body.classList.remove("is-card-dragging");touchBounds=null;touchSample=null;dragCoast=false}
 function resetCardDrag(){clearCardPointer();stopGalleryGlide();galleryPosition=active;galleryVisualIndex=-1}
 function drawCardDrag(){dragFrame=0;if(drag&&dragAxis==="x"){paintGallery(galleryPosition);paintTouchPoint()}}
 function cancelCardDrag(){
  const n=filteredStories().length;const needsSettle=dragAxis==="x"||Math.abs(galleryPosition-Math.round(galleryPosition))>.001||(n&&wrapGalleryIndex(Math.round(galleryPosition),n)!==active);
  clearCardPointer();if(needsSettle)startGalleryGlide(Math.round(galleryPosition));
 }
-stage.addEventListener("dragstart",e=>e.preventDefault());
-stage.addEventListener("pointerdown",e=>{
- if(!e.isPrimary||e.button!==0)return;
+// Touch Events are handled directly on mobile Safari; Pointer Events remain the mouse/pen fallback.
+const galleryNativeTouch=("ontouchstart" in window)||typeof window.TouchEvent==="function";
+function beginGalleryGesture(id,x,y,target,type,source){
+ if(drag)cancelCardDrag();
  dragCoast=galleryTarget!==null;stopGalleryGlide();dragStartPosition=galleryPosition;dragStride=cardShift();
- sx=e.clientX;sy=e.clientY;dragLastX=sx;dragLastTime=performance.now();dragVelocity=0;
- drag=true;dragAxis="";dragPointer=e.pointerId;suppressCardClick=false;
- const target=e.target.closest(".card");tapIndex=target?Array.from(stage.children).indexOf(target):-1;
- if((e.pointerType==="touch"||e.pointerType==="pen")&&target&&!reducedMotion()){const b=target.getBoundingClientRect();touchBounds={left:b.left,top:b.top,width:Math.max(1,b.width),height:Math.max(1,b.height)};touchSample={x:sx,y:sy};paintTouchPoint();stage.classList.add("is-touching")}
-});
-stage.addEventListener("pointermove",e=>{
- if(!drag||e.pointerId!==dragPointer||!e.isPrimary)return;
- const dx=e.clientX-sx,dy=e.clientY-sy,now=performance.now(),dt=now-dragLastTime;if(touchBounds)touchSample={x:e.clientX,y:e.clientY};
- if(dt>0){const v=(e.clientX-dragLastX)/dt;const alpha=1-Math.exp(-dt/32);dragVelocity=dt>100?0:dragVelocity*(1-alpha)+v*alpha;dragLastX=e.clientX;dragLastTime=now}
- if(!dragAxis&&Math.max(Math.abs(dx),Math.abs(dy))>4){
-  if(Math.abs(dx)>Math.abs(dy)*1.15)dragAxis="x";
-  else if(Math.abs(dy)>Math.abs(dx)*1.15||Math.max(Math.abs(dx),Math.abs(dy))>14){dragAxis="y";stage.classList.remove("is-touching")}
-  if(dragAxis==="x"&&filteredStories().length>1){try{stage.setPointerCapture(e.pointerId)}catch(_){}if(!reducedMotion()){stage.classList.add("is-dragging");document.body.classList.add("is-card-dragging")}}
+ sx=x;sy=y;dragLastX=x;dragStartedAt=dragLastTime=performance.now();dragVelocity=0;
+ drag=true;dragAxis="";dragPointer=id;dragSource=source;suppressCardClick=false;
+ const card=target?.closest?.(".card");tapIndex=card?Array.from(stage.children).indexOf(card):-1;
+ if((type==="touch"||type==="pen")&&card&&!reducedMotion()){
+  const b=card.getBoundingClientRect();touchBounds={left:b.left,top:b.top,width:Math.max(1,b.width),height:Math.max(1,b.height)};
+  touchSample={x,y};paintTouchPoint();stage.classList.add("is-touching")
  }
- if(dragAxis==="x"&&!reducedMotion()&&filteredStories().length>1){galleryPosition=magneticGalleryPosition(dragStartPosition,dx,dragStride);if(!dragFrame)dragFrame=requestAnimationFrame(drawCardDrag)}
-});
-stage.addEventListener("pointerup",e=>{
- if(!drag||e.pointerId!==dragPointer||!e.isPrimary)return;
- const dx=e.clientX-sx,dy=e.clientY-sy,axis=dragAxis,shift=dragStride,target=e.target.closest(".card"),n=filteredStories().length;
- const selected=tapIndex>=0&&target===stage.children[tapIndex]?filteredStories()[tapIndex]:null;
+}
+function classifyGalleryGesture(dx,dy){
+ if(dragAxis)return;
+ const a=Math.abs(dx),b=Math.abs(dy);
+ if(Math.max(a,b)<5)return;
+ if(a>b*1.12)dragAxis="x";
+ else if(b>a*1.12||Math.max(a,b)>15){dragAxis="y";stage.classList.remove("is-touching")}
+ if(dragAxis==="x"&&filteredStories().length>1&&!reducedMotion()){stage.classList.add("is-dragging");document.body.classList.add("is-card-dragging")}
+}
+function moveGalleryGesture(id,x,y,event,source){
+ if(!drag||id!==dragPointer||source!==dragSource)return;
+ const dx=x-sx,dy=y-sy,now=performance.now(),dt=now-dragLastTime;
+ const previousAxis=dragAxis;classifyGalleryGesture(dx,dy);
+ if(dragAxis==="x"&&filteredStories().length>1){
+  // Cancel horizontal browser gestures only; vertical page scrolling stays native.
+  if(event.cancelable)event.preventDefault();
+  if(!previousAxis&&source==="pointer")try{stage.setPointerCapture(id)}catch(_){}
+  if(!reducedMotion()){
+   if(touchBounds)touchSample={x,y};
+   galleryPosition=magneticGalleryPosition(dragStartPosition,dx,dragStride);
+   if(!dragFrame)dragFrame=requestAnimationFrame(drawCardDrag)
+  }
+ }
+ if(dt>0){const v=(x-dragLastX)/dt,alpha=1-Math.exp(-dt/32);dragVelocity=dt>100?0:dragVelocity*(1-alpha)+v*alpha;dragLastX=x;dragLastTime=now}
+}
+function endGalleryGesture(id,x,y,target,event,source){
+ if(!drag||id!==dragPointer||source!==dragSource)return;
+ const dx=x-sx,dy=y-sy,shift=dragStride,n=filteredStories().length;
+ classifyGalleryGesture(dx,dy);
+ const axis=dragAxis,selectedIndex=tapIndex,selected=selectedIndex>=0?filteredStories()[selectedIndex]:null;
  if(axis==="x"&&n>1){
-  suppressCardClick=true;
-  if(reducedMotion()){const step=Math.abs(dx)>shift*.3?(dx<0?1:-1):0;clearCardPointer();settleGallery(active+step,!!step);return}
+  if(event.cancelable)event.preventDefault();suppressCardClick=true;
+  const deliberate=Math.abs(dx)>=Math.max(24,shift*.26)&&Math.abs(dx)>Math.abs(dy)*1.05;
+  if(reducedMotion()){const step=deliberate?(dx<0?1:-1):0;clearCardPointer();settleGallery(active+step,!!step);return}
+  const initial=Math.round(dragStartPosition);
   galleryPosition=magneticGalleryPosition(dragStartPosition,dx,shift);
-  const rest=Math.max(0,performance.now()-dragLastTime-28),v=Math.max(-10,Math.min(10,-dragVelocity*1000/shift))*Math.exp(-rest/48);
-  // Momentum may carry the ribbon across several cards; a slow pull remains precise.
+  const now=performance.now(),elapsed=Math.max(1,now-dragStartedAt),rest=Math.max(0,now-dragLastTime-28);
+  const raw=dragVelocity||((elapsed<140)?dx/elapsed:0),v=Math.max(-10,Math.min(10,-raw*1000/shift))*Math.exp(-rest/48);
   const projected=galleryPosition+Math.max(-1.65,Math.min(1.65,v*.145));
-  const destination=Math.round(projected);
+  let destination=Math.round(projected);
+  if(deliberate&&destination===initial)destination=initial+(dx<0?1:-1);
   clearCardPointer();paintGallery(galleryPosition);startGalleryGlide(destination,v);return;
  }
- const wasCoasting=dragCoast,position=galleryPosition,selectedIndex=tapIndex;
+ const wasCoasting=dragCoast,position=galleryPosition;
  cancelCardDrag();
  if(axis){suppressCardClick=true;return}
- if(wasCoasting){suppressCardClick=true;return}
- if(selected&&Math.abs(dx)<8&&Math.abs(dy)<8){suppressCardClick=true;
+ if(wasCoasting){if(event.cancelable)event.preventDefault();suppressCardClick=true;return}
+ if(selected&&Math.abs(dx)<8&&Math.abs(dy)<8&&target?.closest?.(".card")===stage.children[selectedIndex]){
+  if(event.cancelable)event.preventDefault();suppressCardClick=true;
   const offset=relativeCardIndex(selectedIndex,position,n);
   if(Math.abs(offset)>.5)startGalleryGlide(Math.round(position+offset));else openArticle(selected)
  }
-});
-stage.addEventListener("pointercancel",()=>{if(drag){suppressCardClick=true;cancelCardDrag()}tapIndex=-1});
-stage.addEventListener("lostpointercapture",()=>{if(drag){suppressCardClick=true;cancelCardDrag()}});
-stage.addEventListener("pointerleave",e=>{if(drag&&e.pointerType==="mouse"&&!stage.hasPointerCapture(e.pointerId))cancelCardDrag()});
+}
+stage.addEventListener("dragstart",e=>e.preventDefault());
+stage.addEventListener("pointerdown",e=>{if(!e.isPrimary||(e.pointerType==="mouse"&&e.button!==0)||(e.pointerType==="touch"&&galleryNativeTouch))return;beginGalleryGesture(e.pointerId,e.clientX,e.clientY,e.target,e.pointerType,"pointer")});
+stage.addEventListener("pointermove",e=>{if(e.isPrimary)moveGalleryGesture(e.pointerId,e.clientX,e.clientY,e,"pointer")},{passive:false});
+stage.addEventListener("pointerup",e=>{if(e.isPrimary)endGalleryGesture(e.pointerId,e.clientX,e.clientY,e.target,e,"pointer")});
+stage.addEventListener("pointercancel",e=>{if(dragSource==="pointer"&&e.pointerId===dragPointer){suppressCardClick=true;cancelCardDrag();tapIndex=-1}});
+stage.addEventListener("lostpointercapture",e=>{if(dragSource==="pointer"&&e.pointerId===dragPointer){suppressCardClick=true;cancelCardDrag()}});
+stage.addEventListener("pointerleave",e=>{if(dragSource==="pointer"&&e.pointerType==="mouse"&&!stage.hasPointerCapture(e.pointerId))cancelCardDrag()});
+function galleryTouchById(list,id){for(let i=0;i<list.length;i++)if(list[i].identifier===id)return list[i];return null}
+stage.addEventListener("touchstart",e=>{
+ if(e.touches.length!==1){if(dragSource==="touch"){suppressCardClick=true;cancelCardDrag()}return}
+ const t=e.changedTouches[0];if(t)beginGalleryGesture(t.identifier,t.clientX,t.clientY,t.target||e.target,"touch","touch");
+},{passive:true,capture:true});
+stage.addEventListener("touchmove",e=>{
+ if(dragSource!=="touch")return;
+ if(e.touches.length!==1){suppressCardClick=true;cancelCardDrag();return}
+ const t=galleryTouchById(e.touches,dragPointer);if(t)moveGalleryGesture(t.identifier,t.clientX,t.clientY,e,"touch");
+},{passive:false,capture:true});
+stage.addEventListener("touchend",e=>{
+ if(dragSource!=="touch")return;
+ const t=galleryTouchById(e.changedTouches,dragPointer);if(t)endGalleryGesture(t.identifier,t.clientX,t.clientY,t.target||e.target,e,"touch");
+},{passive:false,capture:true});
+stage.addEventListener("touchcancel",e=>{if(dragSource==="touch"&&galleryTouchById(e.changedTouches,dragPointer)){suppressCardClick=true;cancelCardDrag();tapIndex=-1}},{passive:true,capture:true});
 window.addEventListener("resize",()=>{if(filteredStories().length)paintGallery(galleryPosition,true)},{passive:true});
 document.addEventListener("keydown",e=>{if(e.key==="ArrowRight")move(-1);if(e.key==="ArrowLeft")move(1)});
 function applyPageLanguage(next,renderNow=true,persist=true){
