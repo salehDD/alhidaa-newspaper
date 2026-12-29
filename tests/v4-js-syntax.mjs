@@ -47,3 +47,36 @@ for(const story of stories)for(const lang of ["ar","fr"]){
 assert(indexPage.includes("card.appendChild(createEditorialCardLabels(s,lang))"),"labels are mounted by the main card renderer");
 assert(indexPage.includes(".alhidaa-report-badge::before"),"report indicator has a red dot");
 console.log("Bilingual category labels and report markers passed");
+
+
+/* Editorial retention: regular cards expire at 20 hours; report cards at ten days.
+ * The reports archive stays complete, and the manually pinned lead stays selected. */
+const publicationHelper=indexPage.slice(indexPage.indexOf("function storyPublishedAt(s){"),indexPage.indexOf("function formatRelativePublication(s){"));
+const selectionHelpers=indexPage.slice(indexPage.indexOf("const editorialCardPolicy="),indexPage.indexOf("function rebuildStoryCollections(){"));
+const selectionApi=new Script(publicationHelper+"\n"+selectionHelpers+"\n;({editorialCardPolicy,selectEditorialCards,selectReportArchive})").runInNewContext();
+const now=Date.parse("2027-01-10T12:00:00Z"),hour=60*60*1000,day=24*hour;
+const makeStory=(id,age,extra={})=>({id,title:id,publishedAt:new Date(now-age).toISOString(),...extra});
+const fixture=[
+ makeStory("alhidaa-report-fresh",10*day-1),
+ makeStory("alhidaa-report-exactly-ten-days",10*day),
+ makeStory("alhidaa-report-old",11*day),
+ makeStory("report-generic",12*day,{cat:"تقرير · اقتصاد"}),
+ makeStory("report-generic-fresh",2*day,{section:"reports"}),
+ makeStory("fresh-news",20*hour-1),
+ makeStory("expired-news",20*hour),
+ makeStory("pinned-news",30*day),
+ makeStory("future-report",-hour,{section:"reports"}),
+ makeStory("withdrawn",hour)
+];
+const policy={...selectionApi.editorialCardPolicy,leadId:"pinned-news",withdrawnCardKeys:["withdrawn"]};
+assert.equal(policy.lifetimeHours,20);assert.equal(policy.reportLifetimeDays,10);
+const selection=selectionApi.selectEditorialCards(fixture,now,policy);
+assert.equal(selection.lead.id,"pinned-news");
+assert.deepEqual(Array.from(selection.cards,s=>s.id),["fresh-news","report-generic-fresh","alhidaa-report-fresh","pinned-news"]);
+const reportArchive=selectionApi.selectReportArchive(fixture,now);
+assert.deepEqual(Array.from(reportArchive,s=>s.id),["report-generic-fresh","alhidaa-report-fresh","alhidaa-report-exactly-ten-days","alhidaa-report-old","report-generic"]);
+assert(indexPage.includes("const reports=selectReportArchive(stories,Date.now());"),"report panel uses the unexpired archive");
+const later=selectionApi.selectEditorialCards(fixture,now+1,policy);
+assert(!later.cards.some(s=>s.id==="alhidaa-report-fresh"),"exact ten-day boundary removes a report from news cards");
+assert(selectionApi.selectReportArchive(fixture,now+1).some(s=>s.id==="alhidaa-report-fresh"),"expired report remains in reports");
+console.log("20-hour news and ten-day report card retention; report archive preserved");
