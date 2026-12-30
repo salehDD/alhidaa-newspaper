@@ -1581,7 +1581,7 @@ body.day.high-contrast #stage>.card.glass .copy{background:#fafaff;color:#151831
  body.day #stage>.card.glass .copy{background:#fafaff;color:#151831}
 }
 </style>
-</head>
+<script src="./navigation-memory.js?v=20261230-1"></script></head>
 <body class="day"><script src="./theme.js?v=20261222-1"></script>
 <dialog id="alhidaaLanguageGate" aria-labelledby="alhidaaGateTitle" dir="rtl">
  <div class="gate-frame">
@@ -1771,6 +1771,7 @@ async function loadPublishedArticles(){
    safeRenderSection("weekly",renderWeekly);
    bulletinController?.refreshAvailable();
    if(!hubPanel.hidden&&hubPanel.dataset.activePanel==="articles")renderReportsPanel();
+   window.AlhidaaNavigation?.refresh();
    liveArticlesLastSuccess=Date.now();
    document.documentElement.dataset.liveArticles="ok";
    document.documentElement.dataset.liveArticlesCount=String(dynamic.length);
@@ -1793,7 +1794,7 @@ function startLiveArticlesSync(){
  window.addEventListener("focus",()=>{if(Date.now()-liveArticlesLastSuccess>5000)loadPublishedArticles()});
 }
 function articleHref(s){return "./article.html?"+new URLSearchParams({lang,...(s.id?{id:s.id}:{story:s.title})})}
-function openArticle(s){location.href=articleHref(s)}
+function openArticle(s,fromCard=false){const href=articleHref(s);window.AlhidaaNavigation?.prepare(href,fromCard?stage:null,fromCard?{cardKey:String(s.id||s.title)}:null);location.href=href}
 document.getElementById("leadShare").addEventListener("click",e=>{e.stopPropagation();if(leadStory)window.AlhidaaShare?.open(leadStory,lang)});
 document.getElementById("cardShare").addEventListener("click",()=>{const story=filteredStories()[active];if(story)window.AlhidaaShare?.open(story,lang)});
 document.getElementById("cardStory").addEventListener("click",()=>{const story=filteredStories()[active];if(story)window.AlhidaaShare?.open(story,lang,"story")});
@@ -1852,14 +1853,46 @@ function renderWeekly(){
 }function formatPublicationDate(value){if(!value||lang!=="fr")return value;const months={"يناير":"janvier","فبراير":"février","مارس":"mars","أبريل":"avril","إبريل":"avril","مايو":"mai","يونيو":"juin","يوليو":"juillet","أغسطس":"août","سبتمبر":"septembre","أكتوبر":"octobre","نوفمبر":"novembre","ديسمبر":"décembre"};return value.replace(/يناير|فبراير|مارس|أبريل|إبريل|مايو|يونيو|يوليو|أغسطس|سبتمبر|أكتوبر|نوفمبر|ديسمبر/g,m=>months[m]||m).replace(/\s+/g,"-").replace(/-+/g,"-")}
 function renderArchive(){const list=document.getElementById("archiveList"),count=document.getElementById("archiveCount");if(!list)return;count.textContent=String(archiveStories.length).padStart(2,"0");if(!archiveStories.length){list.innerHTML='<p>لا توجد أخبار في الأرشيف حالياً.</p>';return}list.innerHTML=archiveStories.map((s,i)=>'<button type="button" class="archive-item" data-archive-index="'+i+'"><span class="archive-date">'+(s.date||"")+'</span><strong>'+(lang==="ar"?s.title:s.titleFr)+'</strong><span class="archive-open" aria-hidden="true">↗</span></button>').join("");list.querySelectorAll("[data-archive-index]").forEach(b=>b.addEventListener("click",()=>openArticle(archiveStories[Number(b.dataset.archiveIndex)])))}
 let cardRenderSignature="",cardRenderFilter="",cardRenderSelection="",lastRegisteredSelection="";
+let restoredCard=null,retainRestoredSelection=false;
+function captureHomeNavigation(target,context){
+ const shown=filteredStories(),card=target?.closest?.("#stage .card");
+ const clicked=card?Array.from(stage.children).indexOf(card):-1;
+ const visual=shown.length?wrapGalleryIndex(Math.round(galleryPosition),shown.length):0;
+ const key=context?.cardKey||(clicked>=0?String(shown[clicked]?.id||shown[clicked]?.title||""):String(shown[visual]?.id||shown[visual]?.title||""));
+ const index=key?shown.findIndex(s=>String(s.id||s.title)===key):visual;
+ return {filter:activeFilter,cardKey:key,cardIndex:index>=0?index:visual,panel:hubPanel.hidden?"":hubPanel.dataset.activePanel||""};
+}
+function restoreHomeSelection(saved){
+ if(!saved)return;
+ const filters=Array.from(document.querySelectorAll("#categoryNav [data-filter]"));
+ activeFilter=filters.some(b=>b.dataset.filter===saved.filter)?saved.filter:"all";
+ filters.forEach(b=>b.classList.toggle("active",b.dataset.filter===activeFilter));
+ active=Math.max(0,Number.isInteger(saved.cardIndex)?saved.cardIndex:0);
+ cardRenderSelection="";cardRenderSignature="";restoredCard=saved;retainRestoredSelection=true;
+}
+function restoreHomePanel(saved){
+ if(!saved?.panel)return;
+ if(!hubPanel.hidden&&hubPanel.dataset.activePanel===saved.panel)return;
+ const button=Array.from(document.querySelectorAll(".hub-tile, #headerSettings")).find(b=>b.dataset.panel===saved.panel);
+ button?.click();
+}
+function resolveRestoredCard(shown){
+ if(!restoredCard)return false;
+ if(!window.AlhidaaNavigation?.restoring){restoredCard=null;return false}
+ const i=shown.findIndex(s=>String(s.id||s.title)===restoredCard.cardKey);
+ if(i>=0){active=i;restoredCard=null;return true}
+ active=Math.min(Math.max(0,restoredCard.cardIndex||0),Math.max(0,shown.length-1));
+ return false;
+}
 function refreshCardDates(){const shown=filteredStories();stage.querySelectorAll(".card-date").forEach((el,i)=>{const s=shown[i];if(s){const value=(formatAlhidaaPublication(s)||(lang==="ar"?"التاريخ غير محدد":"Date non précisée"))+" · "+formatRelativePublication(s);if(el.textContent!==value)el.textContent=value}})}
 function render(){const shown=filteredStories(),seenImages=new Set();
  const signature=JSON.stringify([lang,activeFilter,shown.map(s=>[s.id,s.title,s.titleFr,s.image,s.section,s.cat,s.catFr,s.publishedAt,s.dateISO,s.date,s.desc,s.descFr,s.full,s.fullFr,s.source,s.sourceUrl,s.credit])]);
- if(signature===cardRenderSignature){refreshCardDates();return}
- if(active>0&&cardRenderFilter===activeFilter&&cardRenderSelection){const found=shown.findIndex(s=>(s.id||s.title)===cardRenderSelection);if(found>=0)active=found}
+ const desired=resolveRestoredCard(shown);
+ if(signature===cardRenderSignature){if(desired)update(false);refreshCardDates();return}
+ if(!desired&&!restoredCard&&(active>0||retainRestoredSelection)&&cardRenderFilter===activeFilter&&cardRenderSelection){const found=shown.findIndex(s=>(s.id||s.title)===cardRenderSelection);if(found>=0)active=found}
  active=Math.max(0,Math.min(active,shown.length-1));
  resetCardDrag();
- const fragment=document.createDocumentFragment();["cardShare","cardStory"].forEach(id=>{document.getElementById(id).disabled=!shown.length});shown.forEach((s,i)=>{let card=document.createElement("a");card.className="card glass";card.draggable=false;card.href=articleHref(s);card.style.color="inherit";card.style.textDecoration="none";card.setAttribute("aria-label",s.title);const imageUrl=s.image||"";if(imageUrl)seenImages.add(imageUrl);const media=!imageUrl?'<div class="card-image-fallback" role="img" aria-label="'+(lang==="ar"?"صورة غير متاحة لهذا الخبر":"Image indisponible pour cet article")+'"><span>'+(lang==="ar"?"الحِداء":"ALHIDAA")+'</span><small>'+(lang==="ar"?"صورة غير متاحة":"Image indisponible")+'</small></div>':'';card.innerHTML=media+'<div class="copy"><time class="card-date" datetime="'+(s.publishedAt||s.dateISO||"") +'">'+(formatAlhidaaPublication(s)|| (lang==="ar"?"التاريخ غير محدد":"Date non précisée"))+" · "+formatRelativePublication(s)+'</time><h3 class="headline-marker">'+(lang==="ar"?s.title:s.titleFr)+'</h3></div>';if(imageUrl){const img=document.createElement("img");img.draggable=false;img.dataset.src=imageUrl;img.alt=lang==="ar"?s.title:(s.titleFr||s.title);img.decoding="async";img.loading="lazy";img.addEventListener("error",()=>{const fallback=document.createElement("div");fallback.className="card-image-fallback";fallback.textContent=lang==="ar"?"صورة غير متاحة":"Image indisponible";img.replaceWith(fallback)},{once:true});card.prepend(img)}const reportCard=isEditorialReportCard(s);if(reportCard)card.dataset.report="alhidaa";card.appendChild(createEditorialCardLabels(s,lang));card.appendChild(createEditorialSignature());card.setAttribute("aria-label",[(reportCard?(lang==="ar"?"تقرير":"Reportage"):""),cardCategoryText(s,lang),(lang==="ar"?s.title:(s.titleFr||s.title))].filter(Boolean).join(" · "));card.onclick=e=>{if(suppressCardClick)e.preventDefault()};card.onkeydown=e=>{if(e.key===" "){e.preventDefault();openArticle(s)}};fragment.appendChild(card)});stage.replaceChildren(fragment);if(!shown.length){updateCarouselControls(0);cardRenderSignature=signature;cardRenderFilter=activeFilter;stage.innerHTML='<p class="empty glass">'+(lang==="ar"?"لا توجد أخبار منشورة في هذا القسم حاليًا.":"Aucune actualité publiée dans cette rubrique pour le moment.")+'</p>';return}active=Math.min(active,shown.length-1);update(false);cardRenderSignature=signature;cardRenderFilter=activeFilter}
+ const fragment=document.createDocumentFragment();["cardShare","cardStory"].forEach(id=>{document.getElementById(id).disabled=!shown.length});shown.forEach((s,i)=>{let card=document.createElement("a");card.className="card glass";card.draggable=false;card.href=articleHref(s);card.style.color="inherit";card.style.textDecoration="none";card.setAttribute("aria-label",s.title);const imageUrl=s.image||"";if(imageUrl)seenImages.add(imageUrl);const media=!imageUrl?'<div class="card-image-fallback" role="img" aria-label="'+(lang==="ar"?"صورة غير متاحة لهذا الخبر":"Image indisponible pour cet article")+'"><span>'+(lang==="ar"?"الحِداء":"ALHIDAA")+'</span><small>'+(lang==="ar"?"صورة غير متاحة":"Image indisponible")+'</small></div>':'';card.innerHTML=media+'<div class="copy"><time class="card-date" datetime="'+(s.publishedAt||s.dateISO||"") +'">'+(formatAlhidaaPublication(s)|| (lang==="ar"?"التاريخ غير محدد":"Date non précisée"))+" · "+formatRelativePublication(s)+'</time><h3 class="headline-marker">'+(lang==="ar"?s.title:s.titleFr)+'</h3></div>';if(imageUrl){const img=document.createElement("img");img.draggable=false;img.dataset.src=imageUrl;img.alt=lang==="ar"?s.title:(s.titleFr||s.title);img.decoding="async";img.loading="lazy";img.addEventListener("error",()=>{const fallback=document.createElement("div");fallback.className="card-image-fallback";fallback.textContent=lang==="ar"?"صورة غير متاحة":"Image indisponible";img.replaceWith(fallback)},{once:true});card.prepend(img)}const reportCard=isEditorialReportCard(s);if(reportCard)card.dataset.report="alhidaa";card.appendChild(createEditorialCardLabels(s,lang));card.appendChild(createEditorialSignature());card.setAttribute("aria-label",[(reportCard?(lang==="ar"?"تقرير":"Reportage"):""),cardCategoryText(s,lang),(lang==="ar"?s.title:(s.titleFr||s.title))].filter(Boolean).join(" · "));card.onclick=e=>{if(suppressCardClick)e.preventDefault()};card.onkeydown=e=>{if(e.key===" "){e.preventDefault();openArticle(s,true)}};fragment.appendChild(card)});stage.replaceChildren(fragment);if(!shown.length){updateCarouselControls(0);cardRenderSignature=signature;cardRenderFilter=activeFilter;stage.innerHTML='<p class="empty glass">'+(lang==="ar"?"لا توجد أخبار منشورة في هذا القسم حاليًا.":"Aucune actualité publiée dans cette rubrique pour le moment.")+'</p>';return}active=Math.min(active,shown.length-1);update(false);cardRenderSignature=signature;cardRenderFilter=activeFilter}
 function cardShift(w=stage.clientWidth||window.innerWidth){return w<700?Math.max(94,w*.32):Math.min(255,Math.max(160,w*.205))}
 function smoothGallery(t){t=Math.max(0,Math.min(1,t));return t*t*(3-2*t)}
 function swipeGalleryPosition(start,dx,shift){return start-dx/shift}
@@ -1944,7 +1977,7 @@ function startGalleryCoast(velocity){
 }
 function update(haptic){let shown=filteredStories(),n=shown.length;if(!n){updateCarouselControls(0);return}galleryPosition=active;paintGallery(galleryPosition,true);let s=shown[active];cardRenderSelection=s.id||s.title;document.getElementById("detailCategory").textContent=lang==="ar"?s.cat:s.catFr;document.getElementById("detailTitle").textContent=lang==="ar"?s.title:s.titleFr;const pubDate=document.getElementById("detailDate");if(pubDate)pubDate.textContent=(lang==="ar"?"نُشر في الحِداء: ":"Publié par Alhidaa : ")+(formatAlhidaaPublication(s)|| (lang==="ar"?"غير محدد":"Non précisée"));document.getElementById("detailText").textContent=lang==="ar"?s.desc:s.descFr;const detail=document.getElementById("detailMore");if(detail){detail.textContent=lang==="ar"?s.full:s.fullFr;detail.style.whiteSpace="pre-line"}paintRating(s);if(haptic||lastRegisteredSelection!==cardRenderSelection){registerVisit(s);lastRegisteredSelection=cardRenderSelection}}
 function move(d){let n=filteredStories().length;if(n<2)return;const target=(galleryTarget===null?Math.round(galleryPosition):galleryTarget)+d;startGalleryGlide(target,galleryCoasting?0:galleryVelocity)}
-document.querySelectorAll("#categoryNav [data-filter]").forEach(b=>b.addEventListener("click",()=>{activeFilter=b.dataset.filter;active=0;cardRenderSelection="";cardRenderSignature="";document.querySelectorAll("#categoryNav button").forEach(x=>x.classList.toggle("active",x===b));render();if(b.dataset.filter==="all"){window.scrollTo({top:0,behavior:reducedMotion()?"instant":"smooth"});document.querySelector(".masthead .brand-home-link")?.focus({preventScroll:true})}else document.getElementById("stage").scrollIntoView({behavior:"smooth",block:"start"})}));
+document.querySelectorAll("#categoryNav [data-filter]").forEach(b=>b.addEventListener("click",()=>{activeFilter=b.dataset.filter;active=0;restoredCard=null;retainRestoredSelection=false;cardRenderSelection="";cardRenderSignature="";document.querySelectorAll("#categoryNav button").forEach(x=>x.classList.toggle("active",x===b));render();if(b.dataset.filter==="all"){window.scrollTo({top:0,behavior:reducedMotion()?"instant":"smooth"});document.querySelector(".masthead .brand-home-link")?.focus({preventScroll:true})}else document.getElementById("stage").scrollIntoView({behavior:"smooth",block:"start"})}));
 document.getElementById("next").onclick=()=>move(1);document.getElementById("prev").onclick=()=>move(-1);
 let sx=0,sy=0,tapIndex=-1,drag=false,suppressCardClick=false,dragAxis="",dragPointer=null,dragFrame=0,dragStartPosition=0,dragLastX=0,dragLastTime=0,dragVelocity=0,dragStride=1,touchBounds=null,touchSample=null,dragCoast=false,dragSource="",dragStartedAt=0;
 function paintTouchPoint(){if(!touchBounds||!touchSample)return;const b=touchBounds,p=touchSample;stage.style.setProperty("--touch-x",Math.max(4,Math.min(96,(p.x-b.left)/b.width*100))+"%");stage.style.setProperty("--touch-y",Math.max(4,Math.min(96,(p.y-b.top)/b.height*100))+"%")}
@@ -2020,7 +2053,7 @@ function endGalleryGesture(id,x,y,target,event,source){
  if(selected&&Math.abs(dx)<8&&Math.abs(dy)<8&&target?.closest?.(".card")===stage.children[selectedIndex]){
   if(event.cancelable)event.preventDefault();suppressCardClick=true;
   const offset=relativeCardIndex(selectedIndex,position,n);
-  if(Math.abs(offset)>.5)startGalleryGlide(Math.round(position+offset));else openArticle(selected)
+  if(Math.abs(offset)>.5)startGalleryGlide(Math.round(position+offset));else openArticle(selected,true)
  }
 }
 stage.addEventListener("dragstart",e=>e.preventDefault());
@@ -2229,7 +2262,7 @@ function renderSettings(){
  });
  applyReaderPreferences(p);
 }
-document.querySelectorAll(".hub-tile, #headerSettings").forEach(btn=>btn.addEventListener("click",()=>{const p=btn.dataset.panel,trigger=document.getElementById("headerSettings");if(!hubPanel.hidden&&hubPanel.dataset.activePanel===p){hubPanel.hidden=true;delete hubPanel.dataset.activePanel;trigger.setAttribute("aria-expanded","false");return;}if(p==="settings"){document.querySelector("header.masthead").after(hubPanel)}else{const hub=document.getElementById("hub");hub.insertBefore(hubPanel,hub.querySelector(".version-line"))}trigger.setAttribute("aria-expanded",String(p==="settings"));hubPanel.dataset.activePanel=p;hubPanel.hidden=false;if(p==="research"){hubPanel.innerHTML=lang==="ar"?"<div class=\"research-hub-head\"><strong>البحث العلمي الموريتاني</strong><p>نافذة معرفية تجمع دراسات أكاديمية موريتانية وتفتح لكل دراسة صفحة مستقلة.</p></div><a class=\"research-entry\" href=\"./research.html?id=demography\"><span>السكان والتعليم · 2026</span><strong>التحولات الديموغرافية في موريتانيا وانعكاساتها على الخدمات التعليمية خلال الفترة 2000–2023</strong><small>أبو المعالي الحسن ديدي ←</small></a><a class=\"research-entry\" href=\"./research.html?id=iron\"><span>الاقتصاد والتنمية · 2025</span><strong>الآثار الاقتصادية والاجتماعية لاستغلال مناجم الحديد في موريتانيا</strong><small>شيخنا محمد الأمين ←</small></a>":"<div class=\"research-hub-head\"><strong>Recherche scientifique mauritanienne</strong><p>Une sélection d’études académiques, chacune avec sa page dédiée.</p></div><a class=\"research-entry\" href=\"./research.html?id=demography\"><span>Population et éducation · 2026</span><strong>Transformations démographiques en Mauritanie et leurs effets sur les services éducatifs (2000–2023)</strong><small>Abou El Maali El Hassan Didi ←</small></a><a class=\"research-entry\" href=\"./research.html?id=iron\"><span>Économie et développement · 2025</span><strong>Les effets économiques et sociaux de l’exploitation des mines de fer en Mauritanie</strong><small>Cheikhna Mohamed El Amine ←</small></a>";hubPanel.hidden=false;hubPanel.scrollIntoView({behavior:"smooth",block:"nearest"})}else if(p==="settings"){renderSettings()}else if(p==="articles"){renderReportsPanel();hubPanel.scrollIntoView({behavior:"smooth",block:"nearest"})}else if(p==="podcast"){hubPanel.innerHTML=lang==="ar"?"<strong>البودكاست</strong><p>مساحة البودكاست جاهزة للتطوير. لم تُنشر حلقات بعد.</p>":"<strong>Podcasts</strong><p>Espace prêt à accueillir les épisodes. Aucun épisode publié pour le moment.</p>"}else{
+document.querySelectorAll(".hub-tile, #headerSettings").forEach(btn=>btn.addEventListener("click",()=>{const p=btn.dataset.panel,trigger=document.getElementById("headerSettings");if(!hubPanel.hidden&&hubPanel.dataset.activePanel===p){hubPanel.hidden=true;delete hubPanel.dataset.activePanel;trigger.setAttribute("aria-expanded","false");return;}if(p==="settings"){document.querySelector("header.masthead").after(hubPanel)}else{const hub=document.getElementById("hub");hub.insertBefore(hubPanel,hub.querySelector(".version-line"))}trigger.setAttribute("aria-expanded",String(p==="settings"));hubPanel.dataset.activePanel=p;hubPanel.hidden=false;if(p==="research"){hubPanel.innerHTML=lang==="ar"?"<div class=\"research-hub-head\"><strong>البحث العلمي الموريتاني</strong><p>نافذة معرفية تجمع دراسات أكاديمية موريتانية وتفتح لكل دراسة صفحة مستقلة.</p></div><a class=\"research-entry\" href=\"./research.html?id=demography\"><span>السكان والتعليم · 2026</span><strong>التحولات الديموغرافية في موريتانيا وانعكاساتها على الخدمات التعليمية خلال الفترة 2000–2023</strong><small>أبو المعالي الحسن ديدي ←</small></a><a class=\"research-entry\" href=\"./research.html?id=iron\"><span>الاقتصاد والتنمية · 2025</span><strong>الآثار الاقتصادية والاجتماعية لاستغلال مناجم الحديد في موريتانيا</strong><small>شيخنا محمد الأمين ←</small></a>":"<div class=\"research-hub-head\"><strong>Recherche scientifique mauritanienne</strong><p>Une sélection d’études académiques, chacune avec sa page dédiée.</p></div><a class=\"research-entry\" href=\"./research.html?id=demography\"><span>Population et éducation · 2026</span><strong>Transformations démographiques en Mauritanie et leurs effets sur les services éducatifs (2000–2023)</strong><small>Abou El Maali El Hassan Didi ←</small></a><a class=\"research-entry\" href=\"./research.html?id=iron\"><span>Économie et développement · 2025</span><strong>Les effets économiques et sociaux de l’exploitation des mines de fer en Mauritanie</strong><small>Cheikhna Mohamed El Amine ←</small></a>";hubPanel.hidden=false;if(!window.AlhidaaNavigation?.restoring)hubPanel.scrollIntoView({behavior:"smooth",block:"nearest"})}else if(p==="settings"){renderSettings()}else if(p==="articles"){renderReportsPanel();if(!window.AlhidaaNavigation?.restoring)hubPanel.scrollIntoView({behavior:"smooth",block:"nearest"})}else if(p==="podcast"){hubPanel.innerHTML=lang==="ar"?"<strong>البودكاست</strong><p>مساحة البودكاست جاهزة للتطوير. لم تُنشر حلقات بعد.</p>":"<strong>Podcasts</strong><p>Espace prêt à accueillir les épisodes. Aucun épisode publié pour le moment.</p>"}else{
 hubPanel.innerHTML=lang==="ar"
 ?"<strong>استوديو الحِداء الصوتي</strong><p>اختر صوتًا نسائيًا متاحًا على جهازك، واستمع إلى الخبر المختار أو موجز الأخبار المنشورة.</p><div class='voice-controls'><label for='voiceChoice'>الصوت</label><select id='voiceChoice'></select><label for='voiceSpeed'>سرعة القراءة</label><select id='voiceSpeed'><option value='1.12'>هادئة · 1.12×</option><option value='1.22' selected>متوازنة · 1.22×</option><option value='1.32'>سريعة · 1.32×</option></select></div><div class='voice-actions'><button id='speakNews' class='play-glass'><span class='play-symbol'>▶</span> استمع إلى الخبر المختار</button><button id='speakDigest' class='play-glass'><span class='play-symbol'>▶</span> موجز أهم الأخبار</button><button id='previewVoice' class='stop-glass'>جرّب الصوت</button><button id='stopNews' class='stop-glass'>إيقاف</button></div><p class='voice-status' id='voiceStatus'>تُستخدم الأصوات المثبتة على جهازك، وقد تختلف جودتها وتوفرها.</p>"
 :"<strong>Studio audio Alhidaa</strong><p>Choisissez une voix féminine disponible sur votre appareil. Écoutez l’article sélectionné ou le résumé des actualités.</p><div class='voice-controls'><label for='voiceChoice'>Voix</label><select id='voiceChoice'></select><label for='voiceSpeed'>Vitesse</label><select id='voiceSpeed'><option value='1.12'>Posée · 1,12×</option><option value='1.22' selected>Équilibrée · 1,22×</option><option value='1.32'>Rapide · 1,32×</option></select></div><div class='voice-actions'><button id='speakNews' class='play-glass'><span class='play-symbol'>▶</span> Écouter l’article choisi</button><button id='speakDigest' class='play-glass'><span class='play-symbol'>▶</span> Résumé des actualités</button><button id='previewVoice' class='stop-glass'>Tester la voix</button><button id='stopNews' class='stop-glass'>Arrêter</button></div><p class='voice-status' id='voiceStatus'>Les voix installées sur votre appareil sont utilisées. Leur disponibilité dépend d’iOS et du navigateur.</p>";
@@ -2244,7 +2277,7 @@ document.getElementById("speakNews").onclick=()=>{const story=filteredStories()[
 document.getElementById("speakDigest").onclick=()=>{const items=allStories.map((x,i)=>(i+1)+". "+(lang==="ar"?x.title+". "+(x.desc||x.full||"") :x.titleFr+". "+(x.descFr||x.fullFr||""))).join(". ");say(lang==="ar"?"موجز الحِداء لأهم الأخبار المنشورة. نستعرض أبرز العناوين والتطورات. "+items+" كان هذا موجز الحِداء.":"Le résumé des actualités d’Alhidaa. Voici les principaux titres et développements publiés. "+items+" C’était le résumé d’Alhidaa.")};
 document.getElementById("stopNews").onclick=()=>{bulletinController?.stop();synth.cancel();document.getElementById("voiceStatus").textContent=lang==="ar"?"تم إيقاف القراءة.":"Lecture arrêtée."};
 }
-}hubPanel.scrollIntoView({behavior:"smooth",block:"nearest"})}));
+}if(!window.AlhidaaNavigation?.restoring)hubPanel.scrollIntoView({behavior:"smooth",block:"nearest"})}));
 if("serviceWorker" in navigator && location.protocol.startsWith("http"))window.addEventListener("load",()=>navigator.serviceWorker.register("./sw.js",{updateViaCache:"none"}).catch(()=>{}));
 // Each page region is initialized independently: one broken widget must not blank the newspaper.
 function safeRenderSection(name,fn){
@@ -2261,16 +2294,23 @@ window.addEventListener("unhandledrejection",event=>{
  console.error("Alhidaa unhandled async error:",event.reason);
 });
 applyPageLanguage(window.AlhidaaLanguage?.get()||"ar",false,false);
+ const navigation=window.AlhidaaNavigation;
+ navigation?.register({capture:captureHomeNavigation,restore(saved,persisted){
+  if(!saved)return;
+  if(persisted){restoreHomeSelection(saved);safeRenderSection("cards",render);restoreHomePanel(saved)}
+ }});
+ restoreHomeSelection(navigation?.saved);
 window.addEventListener("alhidaa:language-choice",event=>applyPageLanguage(event.detail));
 safeRenderSection("lead",renderLead);
 safeRenderSection("cards",render);
 safeRenderSection("archive",renderArchive);
 safeRenderSection("weekly",renderWeekly);
+safeRenderSection("navigationPanel",()=>restoreHomePanel(navigation?.saved));
 safeRenderSection("bulletin",()=>{const root=document.getElementById("bulletinPlayer");bulletinController=initBulletinPlayer(root,{language:()=>lang,items:locale=>makeBulletinItems(allStories,leadStory,locale,Date.now(),storyPublishedAt,isInstitutionReport),recordings:typeof bulletinEditions!=="undefined"?bulletinEditions:[],voiceSelector:root.querySelector("[data-bulletin-voice]"),audio:root.querySelector("[data-bulletin-audio]")})});
 try{startLiveArticlesSync()}catch(error){console.error("Alhidaa live sync initialization failed:",error);document.documentElement.dataset.liveArticles="error"}
 loadEditorialDailyPhoto();setInterval(()=>{if(document.visibilityState==="visible")loadEditorialDailyPhoto()},60000);document.addEventListener("visibilitychange",()=>{if(document.visibilityState==="visible")loadEditorialDailyPhoto()});
-window.scrollTo(0,0);
-requestAnimationFrame(()=>{window.scrollTo(0,0);requestAnimationFrame(()=>{window.scrollTo(0,0);document.body.classList.add("is-ready")})});
+if(!navigation?.restoring)window.scrollTo(0,0);
+ requestAnimationFrame(()=>{if(!navigation?.restoring&&!navigation?.saved)window.scrollTo(0,0);else navigation?.refresh();requestAnimationFrame(()=>{if(!navigation?.restoring&&!navigation?.saved)window.scrollTo(0,0);else navigation?.refresh();document.body.classList.add("is-ready")})});
 window.addEventListener("scroll",()=>document.body.classList.toggle("scrolled",window.scrollY>24),{passive:true});
 let motionScrollTimer=0,motionScrollFrame=0;
 window.addEventListener("scroll",()=>{if(!motionScrollFrame)motionScrollFrame=requestAnimationFrame(()=>{motionScrollFrame=0;document.body.classList.add("is-motion-scrolling");clearTimeout(motionScrollTimer);motionScrollTimer=setTimeout(()=>document.body.classList.remove("is-motion-scrolling"),180)})},{passive:true});

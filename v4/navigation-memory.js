@@ -1,0 +1,171 @@
+/* Alhidaa: each history entry owns its own browsing position. */
+(() => {
+  "use strict";
+  const KEY = "alhidaaNavV1", PENDING = "alhidaa_nav_pending_v1";
+  const navType = performance.getEntriesByType("navigation")[0]?.type || "navigate";
+  const canonical = value => {
+    try {
+      const u = new URL(value, location.href);
+      if (u.origin !== location.origin) return "";
+      const path = u.pathname.replace(/\/index(?:\.html)?$/i, "/").replace(/\.html$/i, "");
+      u.searchParams.sort();
+      return path + u.search;
+    } catch { return ""; }
+  };
+  const pages = /(?:\/|\/(?:index|article|space|research|about|essay-1956|privacy)(?:\.html)?)$/i;
+  const validPage = value => {
+    try { const u = new URL(value, location.href); return u.origin === location.origin && pages.test(u.pathname); }
+    catch { return false; }
+  };
+  const read = () => history.state?.[KEY] || null;
+  const write = entry => {
+    try { history.replaceState({...(history.state || {}), [KEY]: entry}, "", location.href); }
+    catch {}
+  };
+  let entry = read();
+  if (!entry?.id) {
+    let previous = null;
+    try {
+      const pending = JSON.parse(sessionStorage.getItem(PENDING) || "null");
+      // A redirect from /article.html to /article is equivalent; foreign or stale
+      // navigation must never cause the site's back button to exit the site.
+      if (navType === "navigate" && pending && Date.now() - pending.at < 30000 &&
+          pending.to === canonical(location.href) && pending.from === canonical(document.referrer) &&
+          pending.from !== pending.to && validPage(document.referrer)) previous = pending.from;
+      if (navType === "navigate") sessionStorage.removeItem(PENDING);
+    } catch {}
+    entry = {id: Date.now().toString(36) + "-" + Math.random().toString(36).slice(2), previous};
+    write(entry);
+  }
+  try { history.scrollRestoration = "manual"; } catch {}
+  let initial = entry.snapshot || null, hooks = null, prepared = false, restoring = !!initial;
+  let frame = 0, retries = [], deadline = 0, clickTarget = null;
+  const detailsKey = (el, i) => el.id ? "id:" + el.id : "n:" + i;
+  const usable = el => el && !el.closest("[hidden]") && el.getBoundingClientRect().height > 0;
+  function identify(el) {
+    if (!el) return null;
+    const card = el.closest?.("#stage .card");
+    if (card) el = document.getElementById("stage");
+    const a = el.closest?.("a[href]");
+    if (a && !a.id) return {href: a.href};
+    const named = el.closest?.("[id]");
+    return named ? {id: named.id} : null;
+  }
+  function findAnchor(anchor) {
+    if (!anchor) return null;
+    if (anchor.id) return document.getElementById(anchor.id);
+    if (anchor.href) return Array.from(document.querySelectorAll("a[href]")).find(a => a.href === anchor.href) || null;
+    return null;
+  }
+  function capture(target, context) {
+    const y = window.scrollY, x = window.scrollX;
+    let anchor = identify(target);
+    // A nav click can be in a fixed header. Prefer the content at the reading
+    // position if no meaningful, visible target exists.
+    let element = findAnchor(anchor);
+    const fixed = el => el && ["fixed","sticky"].includes(getComputedStyle(el).position);
+    if (!usable(element) || fixed(element) || element.closest("header,nav")) {
+      const sample = document.elementFromPoint(Math.round(innerWidth * .5), Math.min(innerHeight - 1, 150));
+      anchor = identify(sample); element = findAnchor(anchor);
+    }
+    if (y > 0 && usable(element) && !fixed(element)) anchor.offset = element.getBoundingClientRect().top;
+    else anchor = null;
+    const details = Array.from(document.querySelectorAll("details")).map((el, i) => [detailsKey(el,i),el.open]);
+    let custom = null;
+    try { custom = hooks?.capture?.(target, context) || null; } catch (e) { console.warn("Navigation state:",e); }
+    const snapshot = {x,y,anchor,details,custom};
+    entry = {...entry,snapshot};
+    write(entry);
+    return snapshot;
+  }
+  function prepare(url, target = null, context = null) {
+    if (!validPage(url)) return;
+    const to = canonical(url), from = canonical(location.href);
+    if (!to || !from || to === from) return;
+    capture(target || clickTarget,context); prepared = true;
+    try { sessionStorage.setItem(PENDING,JSON.stringify({from,to,at:Date.now()})); } catch {}
+  }
+  function stopRestore() {
+    restoring = false;
+    if (frame) cancelAnimationFrame(frame);
+    frame = 0;
+    retries.forEach(clearTimeout); retries = [];
+  }
+  function restoreDetails() {
+    const values = new Map(initial?.details || []);
+    document.querySelectorAll("details").forEach((el,i) => {
+      const k = detailsKey(el,i);
+      if (values.has(k) && el.open !== values.get(k)) el.open = values.get(k);
+    });
+  }
+  function position() {
+    frame = 0;
+    if (!restoring || !initial) return;
+    restoreDetails();
+    const el = findAnchor(initial.anchor);
+    let y = initial.y || 0;
+    if (usable(el) && Number.isFinite(initial.anchor?.offset))
+      y = window.scrollY + el.getBoundingClientRect().top - initial.anchor.offset;
+    const root = document.documentElement, old = root.style.scrollBehavior;
+    root.style.scrollBehavior = "auto";
+    window.scrollTo(initial.x || 0, Math.max(0,y));
+    root.style.scrollBehavior = old;
+  }
+  function refresh() {
+    if (!restoring || !initial || frame) return;
+    frame = requestAnimationFrame(position);
+  }
+  function beginRestore(persisted = false) {
+    if (!initial) return;
+    stopRestore(); restoring = true; deadline = Date.now() + 14000;
+    if (persisted) {
+      try { hooks?.restore?.(initial.custom,true); } catch (e) { console.warn("Navigation restore:",e); }
+    }
+    position();
+    // Layout can change when fonts, the live feed, or article content arrive.
+    for (const delay of [35,120,350,800,1600,3200,6000,12000,14000]) {
+      retries.push(setTimeout(() => { if (delay === 14000) stopRestore(); else if (Date.now()<deadline) refresh(); },delay));
+    }
+    document.fonts?.ready.then(refresh);
+  }
+  const cancelOnInput = () => { if (restoring) stopRestore(); };
+  for (const event of ["pointerdown","touchstart","wheel","keydown"]) {
+    window.addEventListener(event,cancelOnInput,{capture:true,passive:true});
+  }
+  window.addEventListener("pagehide", () => {
+    if (!prepared) capture(null,null);
+    prepared = false;
+    stopRestore();
+  });
+  window.addEventListener("pageshow", e => {
+    prepared = false;
+    if (e.persisted) {
+      entry = read() || entry;
+      initial = entry.snapshot || initial;
+      if (initial) beginRestore(true);
+    } else refresh();
+  });
+  document.addEventListener("DOMContentLoaded", () => { if (initial) beginRestore(); });
+  window.addEventListener("load",refresh);
+  document.addEventListener("load",refresh,true);
+  // Only designated return controls use history.back(). Global home/brand and
+  // section navigation remain fresh navigations, never implicit restores.
+  document.addEventListener("click", e => { clickTarget=e.target; queueMicrotask(()=>{clickTarget=null;}); },true);
+  document.addEventListener("click", e => {
+    if (e.defaultPrevented || e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+    const a = e.target.closest?.("a[href]");
+    if (!a || a.hasAttribute("download") || (a.target && a.target.toLowerCase() !== "_self")) return;
+    if (a.matches("[data-alhidaa-back]") && entry.previous && history.length > 1) {
+      e.preventDefault(); capture(a,null); prepared = true; history.back(); return;
+    }
+    if (validPage(a.href) && new URL(a.href).hash === "") prepare(a.href,a,null);
+  });
+  window.AlhidaaNavigation = {
+    get saved() { return initial?.custom || null; },
+    get restoring() { return restoring; },
+    get hasPrevious() { return !!entry.previous; },
+    register(adapter) { hooks = adapter; },
+    prepare, refresh,
+    cancel: stopRestore
+  };
+})();
