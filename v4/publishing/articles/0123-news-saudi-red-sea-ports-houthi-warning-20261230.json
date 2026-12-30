@@ -1,0 +1,37 @@
+{
+  "id": "news-saudi-red-sea-ports-houthi-warning-20261230",
+  "section": "middleeast",
+  "cat": "عربي · سياسة",
+  "catFr": "Monde arabe · Politique",
+  "title": "الحوثيون يدعون إلى إخلاء الموانئ السعودية على البحر الأحمر",
+  "titleFr": "Les Houthis appellent à évacuer les ports saoudiens de la mer Rouge",
+  "desc": "تحذير جديد وسط تصاعد المواجهات ومخاوف على أمن الملاحة والتجارة الإقليمية.",
+  "descFr": "Nouvel avertissement sur fond d’escalade et d’inquiétudes pour la navigation et le commerce régional.",
+  "full": "دعت جماعة الحوثيين إلى إخلاء الموانئ السعودية على البحر الأحمر في بيان صادر عن جهة تابعة لها، في تصعيد جديد للمواجهة مع المملكة يثير مخاوف بشأن سلامة النشاط التجاري والملاحة في المنطقة.\n\nوزعمت الجماعة تنفيذ هجمات على منشآت سعودية للطاقة، من دون أن تؤكد الرياض تلك المزاعم عند ورودها. وأعلن الدفاع المدني السعودي الأربعاء زوال خطر محتمل كان قد حذر منه في جنوب المملكة.\n\nوتأتي هذه التطورات في ظل احتدام المواجهات في اليمن. وتكتسب الموانئ السعودية على البحر الأحمر أهمية خاصة في حركة الشحن وصادرات الطاقة، ما يجعل استمرار التوتر مصدر قلق للأسواق وشركات النقل البحري.\n\nولا تعني دعوة الجماعة إلى الإخلاء أن حركة الموانئ توقفت؛ إذ لم يتأكد تنفيذ إخلاء عام حتى إعداد هذا الخبر.",
+  "fullFr": "Les Houthis ont appelé à évacuer les ports saoudiens de la mer Rouge dans un communiqué diffusé par un organisme qui leur est affilié. Cette nouvelle escalade suscite des inquiétudes pour la sécurité de la navigation et des échanges commerciaux dans la région.\n\nLe groupe a affirmé avoir mené des attaques contre des installations énergétiques saoudiennes, sans confirmation de Riyad au moment de ces annonces. Mercredi, la défense civile saoudienne a signalé la fin d’une menace potentielle dans le sud du royaume.\n\nCette évolution intervient sur fond d’intensification des affrontements au Yémen. Les ports saoudiens de la mer Rouge jouent un rôle important pour le transport maritime et les exportations énergétiques. La poursuite des tensions risque de peser sur les marchés et les acteurs du fret maritime.\n\nL’appel à l’évacuation ne signifie pas que le trafic portuaire a cessé : aucune évacuation générale n’a été confirmée au moment de la rédaction.",
+  "source": "رويترز",
+  "sourceFr": "Reuters",
+  "sourceUrl": "https://www.reuters.com/world/middle-east/yemens-houthis-say-they-attacked-energy-facilities-across-saudi-arabia-2026-12-29/",
+  "detailSources": [
+    {
+      "label": "رويترز — التحذير الحوثي ومزاعم الهجمات",
+      "labelFr": "Reuters — avertissement et revendications",
+      "url": "https://www.reuters.com/world/middle-east/yemens-houthis-say-they-attacked-energy-facilities-across-saudi-arabia-2026-12-29/"
+    },
+    {
+      "label": "الشروق عن رويترز — بيان الدفاع المدني السعودي",
+      "labelFr": "Al-Shorouk via Reuters — communication de la défense civile",
+      "url": "https://www.shorouknews.com/news/view.aspx?cdate=30122026&id=937f2c6b-05fc-4705-8a81-3e2544b12304"
+    }
+  ],
+  "detailMethod": "أعيد تحرير الوقائع مع التمييز بين بيان الجماعة والوقائع المؤكدة. الصورة التوضيحية من عام 2026 وتُظهر منارة ميناء جدة، وليست توثيقًا لإخلاء أو هجوم.",
+  "detailMethodFr": "Les revendications du groupe sont distinguées des faits confirmés. La photo d’illustration de 2026 montre le phare du port de Djeddah ; elle ne documente ni évacuation ni attaque.",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Jeddah_Lighthouse_at_Jeddah_Islamic_Port_%282026%29.jpg/960px-Jeddah_Lighthouse_at_Jeddah_Islamic_Port_%282026%29.jpg",
+  "credit": "منارة ميناء جدة الإسلامي، صورة توضيحية من 2026 · وكالة الأنباء السعودية (واس) / Wikimedia Commons · CC BY-SA 4.0",
+  "creditFr": "Phare du port islamique de Djeddah, illustration de 2026 · Saudi Press Agency (SPA) / Wikimedia Commons · CC BY-SA 4.0",
+  "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Jeddah_Lighthouse_at_Jeddah_Islamic_Port_(2026).jpg",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "publishedAt": "2026-12-30T11:43:13.702Z",
+  "dateISO": "2026-12-30",
+  "date": "30 ديسمبر 2026"
+}

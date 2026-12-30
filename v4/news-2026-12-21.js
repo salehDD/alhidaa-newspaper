@@ -5088,42 +5088,44 @@ const alhidaaDec21Cards = [
     "section": "world",
     "cat": "دولي · سياسة",
     "catFr": "Monde · Politique",
-    "title": "تصعيد أمريكي ضد كوبا",
-    "titleFr": "Escalade américaine contre Cuba",
-    "desc": "واشنطن تعلن ضربة عسكرية وهافانا تدينها وتؤكد حقها في الدفاع عن نفسها.",
-    "descFr": "Washington annonce une frappe militaire, condamnée par La Havane qui affirme son droit à la défense.",
-    "full": "أعلن الرئيس الأمريكي دونالد ترامب الاثنين 28 ديسمبر تنفيذ الولايات المتحدة ضربة عسكرية ضد كوبا، في تصعيد جديد للتوترات بين واشنطن وهافانا.\n\nوبرر ترامب التحرك بالقول إن برنامجًا عسكريًا كوبيًا يشكل تهديدًا لبلاده. وأوضح لاحقًا أنه لا يخطط حاليًا لضربات إضافية ما لم ترد كوبا، مع إبداء استعداد للتواصل مع القيادة الكوبية.\n\nوفي المقابل، أدانت الخارجية الكوبية الضربة، واعتبرتها انتهاكًا للقانون الدولي. وأكد وزير الخارجية برونو رودريغيز حق بلاده في الدفاع عن سيادتها واستقلالها.\n\nولم تتأكد بصورة مستقلة نتائج الضربة التي أعلنتها واشنطن عند إعداد هذا الخبر. ويأتي التصعيد في سياق علاقات متوترة بين البلدين منذ عقود، رغم استئناف العلاقات الدبلوماسية في 2015، واستمرار العقوبات الأمريكية على كوبا.",
-    "fullFr": "Le président américain Donald Trump a annoncé lundi 28 décembre une frappe militaire des États-Unis contre Cuba, marquant une nouvelle escalade des tensions entre Washington et La Havane.\n\nIl a justifié cette action en affirmant qu’un programme militaire cubain constituait une menace pour son pays. Il a indiqué par la suite ne pas prévoir de nouvelles frappes pour l’instant, sauf en cas de riposte cubaine, tout en se disant disposé à dialoguer avec les dirigeants cubains.\n\nLa diplomatie cubaine a pour sa part condamné la frappe, la qualifiant de violation du droit international. Le ministre des Affaires étrangères Bruno Rodríguez a affirmé le droit de son pays à défendre sa souveraineté et son indépendance.\n\nLes résultats de la frappe annoncée par Washington n’avaient pas été vérifiés de façon indépendante lors de la rédaction. Cette escalade s’inscrit dans des décennies de relations tendues, malgré leur rétablissement diplomatique en 2015 et le maintien des sanctions américaines contre Cuba.",
+    "title": "ترامب يدافع عن ضرب كوبا وسط رفض دولي",
+    "titleFr": "Trump défend la frappe contre Cuba sur fond de désaccord international",
+    "desc": "ترامب يتمسك بموقفه تجاه هافانا وبريطانيا وفرنسا ترفضان دعم العملية الأمريكية في مجلس الأمن.",
+    "descFr": "Trump maintient sa position envers La Havane ; Londres et Paris refusent de soutenir l’opération américaine au Conseil de sécurité.",
+    "full": "دافع الرئيس الأمريكي دونالد ترامب عن قرار ضرب كوبا خلال لقاء مع قادة من أمريكا اللاتينية والكاريبي، مؤكدًا عزمه مواصلة الضغط السياسي على هافانا، وسط تباين في المواقف الدولية تجاه التحرك الأمريكي.\n\nورفضت بريطانيا وفرنسا تأييد العملية العسكرية خلال اجتماع طارئ لمجلس الأمن، فيما أعربت روسيا عن تضامنها مع القيادة الكوبية. وأيدت بعض حكومات المنطقة موقف واشنطن، بينما دعت حكومات أخرى إلى تسوية سلمية.\n\nوكانت هافانا قد أدانت الضربة وقطعت ما تبقى من علاقاتها الدبلوماسية مع الولايات المتحدة. ورفض الرئيس الكوبي ميغيل دياز كانيل المبررات الأمنية التي قدمتها واشنطن، معتبرًا أنها لا تسوغ الاعتداء على بلاده.\n\nوتزيد هذه الخلافات من صعوبة احتواء الأزمة بين البلدين. وتركزت التطورات الموثقة حتى إعداد هذا التحديث على المواقف السياسية والدبلوماسية، ولم تتأكد ضربة أمريكية جديدة.",
+    "fullFr": "Le président américain Donald Trump a défendu sa décision de frapper Cuba lors d’une rencontre avec des dirigeants d’Amérique latine et des Caraïbes. Il a réaffirmé sa volonté de maintenir la pression politique sur La Havane, alors que l’opération divise la communauté internationale.\n\nLe Royaume-Uni et la France ont refusé de soutenir l’intervention lors d’une réunion d’urgence du Conseil de sécurité. La Russie a exprimé sa solidarité avec les autorités cubaines. Certains gouvernements de la région ont appuyé Washington, tandis que d’autres ont appelé à un règlement pacifique.\n\nLa Havane avait condamné la frappe et rompu les liens diplomatiques qui subsistaient avec les États-Unis. Le président cubain Miguel Díaz-Canel a rejeté les arguments sécuritaires américains, estimant qu’ils ne justifiaient pas une attaque contre son pays.\n\nCes divergences compliquent les efforts de désescalade. Les développements vérifiés au moment de cette mise à jour concernent principalement les positions politiques et diplomatiques ; aucune nouvelle frappe américaine n’a été confirmée.",
     "detailSources": [
       {
-        "label": "رويترز — إعلان ترامب",
-        "labelFr": "Reuters — annonce de Trump",
-        "url": "https://www.investing.com/news/world-news/trump-says-us-military-launched-precision-strike-against-cuba-5104274"
+        "label": "رويترز — مواقف ترامب وردود الفعل الدولية، 30 ديسمبر",
+        "labelFr": "Reuters — déclarations de Trump et réactions internationales, 30 décembre",
+        "url": "https://www.reuters.com/world/americas/trump-vows-free-cuba-he-defends-attack-summit-latin-american-allies-2026-12-30/"
       },
       {
-        "label": "الأناضول — تصريحات ترامب اللاحقة",
-        "labelFr": "Anadolu — déclarations ultérieures de Trump",
-        "url": "https://mobil.aa.com.tr/ar/دولي/ترامب-لا-نخطط-لهجوم-إضافي-على-كوبا-ما-لم-ترد/4173260"
+        "label": "أسوشيتد برس — التطورات الدبلوماسية عقب الضربة",
+        "labelFr": "Associated Press — rupture diplomatique après la frappe",
+        "url": "https://apnews.com/article/31f06da8fbbb543007301cf1b18bf8d1"
       },
       {
-        "label": "مدار — الموقف الكوبي نقلًا عن وكالة الصحافة الفرنسية",
-        "labelFr": "Madar — réaction cubaine rapportée par l’AFP",
-        "url": "https://madar.mr/news/cuba-condemns-us-strike-violation-international-law-rodriguez-self-defence-un-envoy-russia-mexico-caricom-reactions-20261228/"
+        "label": "البيت الأبيض — جدول لقاءات 29 ديسمبر",
+        "labelFr": "Maison-Blanche — agenda du 29 décembre",
+        "url": "https://www.whitehouse.gov/schedule/"
       }
     ],
-    "detailMethod": "قورنت تصريحات الرئيس الأمريكي المنقولة عن وكالات الأنباء بالموقف الكوبي الذي نقلته وكالة الصحافة الفرنسية. النتائج غير متحقق منها بصورة مستقلة. الصورة أرشيفية لترامب خلال إعلانه سياسة تجاه كوبا عام 2017، وليست من الضربة الحالية.",
-    "detailMethodFr": "Les déclarations américaines rapportées par les agences ont été confrontées à la réaction cubaine rapportée par l’AFP. Les résultats ne sont pas vérifiés indépendamment. La photographie d’archives date de la présentation de la politique cubaine de Trump en 2017, non de la frappe actuelle.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/8/8b/President_Trump_in_Miami_on_June_16%2C_2017%2C_signing_the_Presidential_Memorandum_for_the_new_Cuban_policy.jpg",
-    "credit": "دونالد ترامب يوقع مذكرة السياسة الأمريكية تجاه كوبا في ميامي، 16 يونيو 2017 (أرشيف) · Shealah Craighead / البيت الأبيض · ملكية عامة",
-    "creditFr": "Donald Trump signe le mémorandum sur la politique américaine envers Cuba à Miami, 16 juin 2017 (archives) · Shealah Craighead / Maison-Blanche · domaine public",
-    "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:President_Trump_in_Miami_on_June_16%2C_2017%2C_signing_the_Presidential_Memorandum_for_the_new_Cuban_policy.jpg",
-    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
-    "source": "رويترز — إعلان ترامب",
-    "sourceFr": "Reuters — annonce de Trump",
-    "sourceUrl": "https://www.investing.com/news/world-news/trump-says-us-military-launched-precision-strike-against-cuba-5104274",
-    "publishedAt": "2026-12-28T12:07:50.707Z",
-    "dateISO": "2026-12-28",
-    "date": "28 ديسمبر 2026"
+    "detailMethod": "تحديث جوهري لخبر الحِداء المنشور في 28 ديسمبر، مع الإبقاء على معرّفه وعدم إنشاء خبر مكرر. الصورة التوضيحية من هافانا في 16 نوفمبر 2026 وليست من الضربة أو الاجتماع.",
+    "detailMethodFr": "Mise à jour substantielle de l’article d’ALHIDAA publié le 28 décembre, avec conservation de son identifiant. Photo d’illustration prise à La Havane le 16 novembre 2026, sans lien avec la frappe ou la réunion.",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Cuba_sign_with_Cuban_flag_Malecon_Havana_2026.jpg/960px-Cuba_sign_with_Cuban_flag_Malecon_Havana_2026.jpg",
+    "credit": "العلم الكوبي على واجهة هافانا البحرية، 16 نوفمبر 2026 (صورة توضيحية) · Marcel601 / Wikimedia Commons · CC0 1.0",
+    "creditFr": "Drapeau cubain sur le front de mer de La Havane, 16 novembre 2026 (illustration) · Marcel601 / Wikimedia Commons · CC0 1.0",
+    "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Cuba_sign_with_Cuban_flag_Malecon_Havana_2026.jpg",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "رويترز ووكالة أسوشيتد برس",
+    "sourceFr": "Reuters et Associated Press",
+    "sourceUrl": "https://www.reuters.com/world/americas/trump-vows-free-cuba-he-defends-attack-summit-latin-american-allies-2026-12-30/",
+    "publishedAt": "2026-12-30T11:43:13.702Z",
+    "dateISO": "2026-12-30",
+    "date": "30 ديسمبر 2026",
+    "firstPublishedAt": "2026-12-28T12:07:50.707Z",
+    "updatedAt": "2026-12-30T11:43:13.702Z"
   },
   {
     "id": "news-nouakchott-book-fair-opening-20261228",
@@ -6123,6 +6125,43 @@ const alhidaaDec21Cards = [
     "detailMethod": "أُعيد تحرير الوقائع انطلاقًا من نص الوكالة الموريتانية للأنباء المنقول عبر مرصد والتغطية المحلية. الصورة حقيقية ومرخصة من عام 2020، ولا تمثل اجتماع سيلبابي أو أيًا من المشاركين فيه؛ لم يحدد مصدر الصورة المدينة.",
     "detailMethodFr": "Les faits ont été rédigés à partir du texte de l’AMI relayé par Marsad et de la couverture locale. La photo réelle et sous licence date de 2020 ; elle ne représente ni la réunion à Sélibaby ni ses participants. La ville n’est pas précisée par la source de l’image.",
     "publishedAt": "2026-12-30T11:06:14.121Z",
+    "dateISO": "2026-12-30",
+    "date": "30 ديسمبر 2026"
+  },
+  {
+    "id": "news-saudi-red-sea-ports-houthi-warning-20261230",
+    "section": "middleeast",
+    "cat": "عربي · سياسة",
+    "catFr": "Monde arabe · Politique",
+    "title": "الحوثيون يدعون إلى إخلاء الموانئ السعودية على البحر الأحمر",
+    "titleFr": "Les Houthis appellent à évacuer les ports saoudiens de la mer Rouge",
+    "desc": "تحذير جديد وسط تصاعد المواجهات ومخاوف على أمن الملاحة والتجارة الإقليمية.",
+    "descFr": "Nouvel avertissement sur fond d’escalade et d’inquiétudes pour la navigation et le commerce régional.",
+    "full": "دعت جماعة الحوثيين إلى إخلاء الموانئ السعودية على البحر الأحمر في بيان صادر عن جهة تابعة لها، في تصعيد جديد للمواجهة مع المملكة يثير مخاوف بشأن سلامة النشاط التجاري والملاحة في المنطقة.\n\nوزعمت الجماعة تنفيذ هجمات على منشآت سعودية للطاقة، من دون أن تؤكد الرياض تلك المزاعم عند ورودها. وأعلن الدفاع المدني السعودي الأربعاء زوال خطر محتمل كان قد حذر منه في جنوب المملكة.\n\nوتأتي هذه التطورات في ظل احتدام المواجهات في اليمن. وتكتسب الموانئ السعودية على البحر الأحمر أهمية خاصة في حركة الشحن وصادرات الطاقة، ما يجعل استمرار التوتر مصدر قلق للأسواق وشركات النقل البحري.\n\nولا تعني دعوة الجماعة إلى الإخلاء أن حركة الموانئ توقفت؛ إذ لم يتأكد تنفيذ إخلاء عام حتى إعداد هذا الخبر.",
+    "fullFr": "Les Houthis ont appelé à évacuer les ports saoudiens de la mer Rouge dans un communiqué diffusé par un organisme qui leur est affilié. Cette nouvelle escalade suscite des inquiétudes pour la sécurité de la navigation et des échanges commerciaux dans la région.\n\nLe groupe a affirmé avoir mené des attaques contre des installations énergétiques saoudiennes, sans confirmation de Riyad au moment de ces annonces. Mercredi, la défense civile saoudienne a signalé la fin d’une menace potentielle dans le sud du royaume.\n\nCette évolution intervient sur fond d’intensification des affrontements au Yémen. Les ports saoudiens de la mer Rouge jouent un rôle important pour le transport maritime et les exportations énergétiques. La poursuite des tensions risque de peser sur les marchés et les acteurs du fret maritime.\n\nL’appel à l’évacuation ne signifie pas que le trafic portuaire a cessé : aucune évacuation générale n’a été confirmée au moment de la rédaction.",
+    "source": "رويترز",
+    "sourceFr": "Reuters",
+    "sourceUrl": "https://www.reuters.com/world/middle-east/yemens-houthis-say-they-attacked-energy-facilities-across-saudi-arabia-2026-12-29/",
+    "detailSources": [
+      {
+        "label": "رويترز — التحذير الحوثي ومزاعم الهجمات",
+        "labelFr": "Reuters — avertissement et revendications",
+        "url": "https://www.reuters.com/world/middle-east/yemens-houthis-say-they-attacked-energy-facilities-across-saudi-arabia-2026-12-29/"
+      },
+      {
+        "label": "الشروق عن رويترز — بيان الدفاع المدني السعودي",
+        "labelFr": "Al-Shorouk via Reuters — communication de la défense civile",
+        "url": "https://www.shorouknews.com/news/view.aspx?cdate=30122026&id=937f2c6b-05fc-4705-8a81-3e2544b12304"
+      }
+    ],
+    "detailMethod": "أعيد تحرير الوقائع مع التمييز بين بيان الجماعة والوقائع المؤكدة. الصورة التوضيحية من عام 2026 وتُظهر منارة ميناء جدة، وليست توثيقًا لإخلاء أو هجوم.",
+    "detailMethodFr": "Les revendications du groupe sont distinguées des faits confirmés. La photo d’illustration de 2026 montre le phare du port de Djeddah ; elle ne documente ni évacuation ni attaque.",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Jeddah_Lighthouse_at_Jeddah_Islamic_Port_%282026%29.jpg/960px-Jeddah_Lighthouse_at_Jeddah_Islamic_Port_%282026%29.jpg",
+    "credit": "منارة ميناء جدة الإسلامي، صورة توضيحية من 2026 · وكالة الأنباء السعودية (واس) / Wikimedia Commons · CC BY-SA 4.0",
+    "creditFr": "Phare du port islamique de Djeddah, illustration de 2026 · Saudi Press Agency (SPA) / Wikimedia Commons · CC BY-SA 4.0",
+    "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Jeddah_Lighthouse_at_Jeddah_Islamic_Port_(2026).jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "publishedAt": "2026-12-30T11:43:13.702Z",
     "dateISO": "2026-12-30",
     "date": "30 ديسمبر 2026"
   }
