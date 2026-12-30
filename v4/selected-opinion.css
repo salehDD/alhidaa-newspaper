@@ -1,0 +1,23 @@
+/* External opinion, distinct from Alhidaa's original reporting. */
+.selected-opinion{margin:23px 0;min-width:0}
+.selected-opinion-heading{margin:0 2px 10px;font-size:clamp(17px,2.5vw,21px);line-height:1.55;font-weight:700;color:inherit}
+.selected-opinion-card{display:grid;grid-template-columns:116px minmax(0,1fr);gap:10px 17px;align-items:center;position:relative;min-width:0;padding:18px;border-radius:26px;border:1px solid rgba(212,199,255,.56);background:linear-gradient(140deg,rgba(255,255,255,.16),rgba(255,255,255,.05) 52%,rgba(139,111,242,.13));box-shadow:inset 0 1px 0 rgba(255,255,255,.62),0 10px 32px rgba(16,12,47,.16);-webkit-backdrop-filter:blur(25px);backdrop-filter:blur(25px)}
+body.day .selected-opinion-card{background:linear-gradient(145deg,rgba(255,255,255,.76),rgba(242,238,255,.61),rgba(203,192,255,.24));border-color:rgba(132,112,201,.34);box-shadow:inset 0 1px 0 #fff,0 10px 30px rgba(69,49,132,.12)}
+.selected-opinion-portrait{aspect-ratio:1;overflow:hidden;border-radius:50%;border:2px solid rgba(232,224,255,.82);box-shadow:0 6px 22px rgba(19,14,44,.19);background:#a29fbd33}
+.selected-opinion-portrait img{width:100%;height:100%;object-fit:cover;object-position:49% 28%;display:block}
+.selected-opinion-title{min-width:0;display:flex;flex-direction:column;gap:3px;text-align:start}
+.selected-opinion-kicker{font-size:11px;line-height:1.5;font-weight:700;color:#c6b4ff}
+body.day .selected-opinion-kicker{color:#6247ad}
+.selected-opinion-headline{margin:0;font-size:clamp(20px,3vw,29px);font-weight:700;line-height:1.4;overflow-wrap:anywhere;color:inherit}
+.selected-opinion-author{font-size:14px;font-weight:700;line-height:1.5;color:inherit}
+.selected-opinion-meta{font-size:11px;line-height:1.6;opacity:.76}
+.selected-opinion-summary{grid-column:1/-1;margin:3px 0 0;line-height:1.95;font-size:14px;text-align:start}
+.selected-opinion-action{grid-column:1/-1;display:flex;align-items:center;gap:8px 12px;flex-wrap:wrap}
+.selected-opinion-read{display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:42px;padding:8px 14px;border-radius:999px;border:1px solid #b9a4ff75;background:linear-gradient(145deg,#a58eff40,#866ddb21);font-size:12px;font-weight:700;text-decoration:none;color:inherit;transition:background .2s}
+.selected-opinion-read:hover{background:#a58eff55}
+.selected-opinion-read:focus-visible,.selected-opinion-credit a:focus-visible{outline:2px solid #a89aff;outline-offset:3px}
+.selected-opinion-disclaimer{font-size:10px;opacity:.75}
+.selected-opinion-credit{grid-column:1/-1;opacity:.77;font-size:10px;line-height:1.6;overflow-wrap:anywhere}
+.selected-opinion-credit a{color:inherit;text-decoration:underline;text-underline-offset:2px}
+@media(max-width:600px){.selected-opinion{margin:20px 0}.selected-opinion-card{grid-template-columns:92px minmax(0,1fr);gap:9px 12px;padding:14px;border-radius:22px}.selected-opinion-summary{font-size:13px}.selected-opinion-headline{font-size:20px}}
+@media(prefers-reduced-motion:reduce){.selected-opinion-read{transition:none}}
