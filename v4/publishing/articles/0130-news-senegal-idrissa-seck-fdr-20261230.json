@@ -24,13 +24,12 @@
       "url": "https://www.seneweb.com/fr/news/Politique/lappel-idrissa-seck-a-amadou-ba-et-cheikh-oumar-hann_n_999007747.html"
     }
   ],
-  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Idrissa_Seck_en_2024.jpg/250px-Idrissa_Seck_en_2024.jpg",
-  "credit": "إدريسا سيك في مارس 2024، صورة أرشيفية · Mamadoudiallo26 / Wikimedia Commons · CC0",
-  "creditFr": "Idrissa Seck en mars 2024, photo d’archives · Mamadoudiallo26 / Wikimedia Commons · CC0",
-  "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Idrissa_Seck_en_2024.jpg",
-  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-  "detailMethod": "نقلت الصحيفتان تصريحات السياسي، لا اتفاقًا مكتملًا على انضمام الشخصيات. الصورة له من عام 2024.",
-  "detailMethodFr": "Les médias rapportent un appel politique et non un accord d’adhésion. Portrait d’archives de 2024.",
+  "image": "images/selected-20261230-idrissa.png",
+  "credit": "إدريسا سيك – صورة أرشيفية منشورة لدى Jeune Afrique، لا توثق إطلاق التحالف الحالي.",
+  "creditFr": "Idrissa Seck – portrait d’archives publié par Jeune Afrique, ne documentant pas le lancement de l’alliance actuelle.",
+  "imageCreditUrl": "https://www.jeuneafrique.com/1662720/politique/au-senegal-un-mouvement-de-soutien-a-idrissa-seck-sans-lui/",
+  "detailMethod": "نقلت الصحيفتان تصريحات السياسي، لا اتفاقًا مكتملًا على انضمام الشخصيات. الصورة له من الأرشيف.",
+  "detailMethodFr": "Les médias rapportent un appel politique et non un accord d’adhésion. Portrait d’archives.",
   "publishedAt": "2026-12-30T17:19:56Z",
   "dateISO": "2026-12-30",
   "date": "30 ديسمبر 2026"

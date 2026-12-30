@@ -32,13 +32,12 @@
       "url": "https://mourassiloun.com/node/41791"
     }
   ],
-  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/32/Stockage_de_ciments.JPG/960px-Stockage_de_ciments.JPG",
-  "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Stockage_de_ciments.JPG",
-  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-  "credit": "أكياس إسمنت مكدسة في تونس — صورة توضيحية أرشيفية لا تمثل المحلات المغلقة في نواكشوط · Oussama zrafi / Wikimedia Commons · CC BY-SA 3.0",
-  "creditFr": "Sacs de ciment empilés en Tunisie — photo d’illustration d’archives ne montrant pas les commerces fermés à Nouakchott · Oussama zrafi / Wikimedia Commons · CC BY-SA 3.0",
-  "detailMethod": "تحديث للخبر السابق حول إغلاق المحلات دون إنشاء بطاقة مكررة. لم يثبت تغيير التسعيرة. الصورة أرشيفية للتوضيح.",
-  "detailMethodFr": "Mise à jour de l’article précédent sur les fermetures, sans doublon. Aucun changement de prix confirmé. Photo d’illustration.",
+  "image": "images/selected-20261230-cement.png",
+  "imageCreditUrl": "https://www.mafci.mr/",
+  "credit": "منتجات الإسمنت – صورة توضيحية من الموقع الرسمي لشركة MAFCI، لا تمثل محال البيع المعنية بالخبر.",
+  "creditFr": "Produits de ciment – illustration du site officiel de MAFCI, ne montrant pas les commerces concernés.",
+  "detailMethod": "تحديث للخبر السابق حول إغلاق المحلات دون إنشاء بطاقة مكررة. لم يثبت تغيير التسعيرة. الصورة توضيحية لمنتجات الإسمنت.",
+  "detailMethodFr": "Mise à jour de l’article précédent sur les fermetures, sans doublon. Aucun changement de prix confirmé. Illustration de produits de ciment.",
   "firstPublishedAt": "2026-12-24T23:43:21Z",
   "updatedAt": "2026-12-30T17:19:56Z"
 }
