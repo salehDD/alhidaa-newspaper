@@ -6546,5 +6546,82 @@ const alhidaaDec21Cards = [
     "publishedAt": "2026-12-30T17:19:56Z",
     "dateISO": "2026-12-30",
     "date": "30 ديسمبر 2026"
+  },
+  {
+    "id": "news-mauritania-super-d2-draw-20261230",
+    "section": "sports",
+    "cat": "رياضة · موريتانيا",
+    "catFr": "Sport · Mauritanie",
+    "title": "دوري الدرجة الثانية ينطلق في 11 يناير بمشاركة 14 ناديًا",
+    "titleFr": "La deuxième division mauritanienne débute le 11 janvier avec 14 clubs",
+    "desc": "قرعة الموسم الجديد تحدد سبع مواجهات في الجولة الأولى، بمشاركة أندية سبق لها اللعب في الدرجة الأولى.",
+    "descFr": "Le tirage du nouveau championnat fixe sept rencontres pour la première journée, avec plusieurs anciens pensionnaires de l’élite.",
+    "full": "تبدأ منافسات دوري الدرجة الثانية الموريتاني لموسم 2026–2027 في 11 يناير المقبل، بمشاركة 14 ناديًا، بعد إجراء القرعة يوم الاثنين 28 ديسمبر بمقر الاتحادية الموريتانية لكرة القدم في نواكشوط.\n\nوحددت القرعة سبع مباريات في الجولة الافتتاحية، تجمع لار 9 بالصداقة 2020، ونصر دار النعيم بلكصر، ودار البركة بالرياض. كما يلتقي إنتر نواكشوط مع الضفة، ونجم عرفات مع الكونكورد، والحرس الوطني مع لبراكنه، وأولمبيك السبخة مع النهضة.\n\nويشهد الموسم حضور أندية سبق لها المنافسة في دوري الدرجة الأولى، بينها لكصر والكونكورد والحرس الوطني، في بطولة تمثل المسار المؤدي إلى الصعود إلى الدوري الممتاز.",
+    "fullFr": "Le championnat mauritanien de deuxième division de la saison 2026-2027 débutera le 11 janvier prochain avec quatorze clubs, à la suite du tirage au sort organisé lundi 28 décembre au siège de la Fédération mauritanienne de football à Nouakchott.\n\nSept rencontres sont prévues pour la première journée. Parmi elles figurent Nasr Dar Naïm contre le Ksar, Nadjm Arafat contre la Concorde et la Garde nationale contre le Brakna.\n\nLe championnat réunit plusieurs anciens clubs de première division, notamment le Ksar, la Concorde et la Garde nationale. Il constitue la voie d’accès à l’élite du football mauritanien.",
+    "source": "تفاصيل — تغطية القرعة",
+    "sourceFr": "Tefassil — couverture du tirage",
+    "sourceUrl": "https://tefassil.mr/ar/news/%D8%A7%D9%84%D8%A7%D8%AA%D8%AD%D8%A7%D8%AF%D9%8A%D8%A9-%D8%AA%D8%AC%D8%B1%D9%8A-%D9%82%D8%B1%D8%B9%D8%A9-%D8%AF%D9%88%D8%B1%D9%8A-%D8%A7%D9%84%D8%AF%D8%B1%D8%AC%D8%A9-%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A%D8%A9-%D8%A8%D9%85%D8%B4%D8%A7%D8%B1%D9%83%D8%A9-14-%D9%86%D8%A7%D8%AF%D9%8A%D8%A7",
+    "detailSources": [
+      {
+        "label": "تفاصيل — قرعة الدوري والمواجهات",
+        "labelFr": "Tefassil — tirage et rencontres",
+        "url": "https://tefassil.mr/ar/news/%D8%A7%D9%84%D8%A7%D8%AA%D8%AD%D8%A7%D8%AF%D9%8A%D8%A9-%D8%AA%D8%AC%D8%B1%D9%8A-%D9%82%D8%B1%D8%B9%D8%A9-%D8%AF%D9%88%D8%B1%D9%8A-%D8%A7%D9%84%D8%AF%D8%B1%D8%AC%D8%A9-%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A%D8%A9-%D8%A8%D9%85%D8%B4%D8%A7%D8%B1%D9%83%D8%A9-14-%D9%86%D8%A7%D8%AF%D9%8A%D8%A7"
+      },
+      {
+        "label": "تكنت — موعد البداية ومباريات الجولة",
+        "labelFr": "Tiguent — date de reprise et rencontres",
+        "url": "https://tig.mr/contents/article/65634"
+      }
+    ],
+    "image": "images/super-d2-draw-20261228.jpg",
+    "credit": "مراسم قرعة دوري الدرجة الثانية للموسم 2026–2027 في مقر الاتحادية الموريتانية لكرة القدم، 28 ديسمبر 2026. الصورة: تفاصيل.",
+    "creditFr": "Tirage au sort de la deuxième division 2026-2027 au siège de la fédération mauritanienne, le 28 décembre 2026. Photo : Tefassil.",
+    "imageCreditUrl": "https://tefassil.mr/media/sized/1200/uploads/2026/12/09e178b5-a8f-img-5936.webp",
+    "detailMethod": "قورنت تغطيتان محليتان للقرعة ومواعيد المنافسة؛ الصورة المرفقة من تغطية القرعة نفسها، وليست أرشيفية.",
+    "detailMethodFr": "Deux couvertures locales du tirage et du calendrier ont été comparées. La photographie provient de la couverture du tirage lui-même.",
+    "publishedAt": "2026-12-30T21:53:00Z",
+    "dateISO": "2026-12-30",
+    "date": "30 ديسمبر 2026"
+  },
+  {
+    "id": "news-mauritania-anima-oran-cinema-20261230",
+    "section": "culture",
+    "cat": "فن · سينما",
+    "catFr": "Arts · Cinéma",
+    "title": "بعد تتويج «أنيما» في وهران.. دعوة لدعم السينما الموريتانية",
+    "titleFr": "Après le sacre d’« Anima » à Oran, un appel à soutenir le cinéma mauritanien",
+    "desc": "المخرج أبو بكر إبراهيم المامي يأمل أن يفتح التتويج العربي بابًا أوسع أمام الشباب السينمائي في موريتانيا.",
+    "descFr": "Le réalisateur Abou Bakr Ibrahim El Mami espère que cette distinction ouvrira de nouvelles perspectives aux jeunes cinéastes mauritaniens.",
+    "full": "أعاد تتويج الفيلم الموريتاني القصير «أنيما» في مهرجان وهران الدولي للفيلم العربي طرح مسألة دعم صناعة السينما الوطنية، بعدما أعرب مخرجه أبو بكر إبراهيم المامي، في حديث صحفي نُشر في 25 ديسمبر، عن أمله في أن يمنح الفوز دفعة جديدة للسينمائيين الموريتانيين.\n\nونال الفيلم يوم 24 ديسمبر جائزة «الوهر الذهبي» لأفضل فيلم روائي قصير، في الدورة الرابعة عشرة للمهرجان بالجزائر، التي شهدت منافسة 19 فيلمًا قصيرًا في المسابقة الرسمية.\n\nويتناول العمل تجربة طفل مصاب بالمهق يواجه التنمر والإقصاء الاجتماعي. واختار المامي أن يعتمد على الصورة والسرد الصامت في معالجة هذه القضية الإنسانية.\n\nوأشار المخرج إلى طموح الجيل الشاب من السينمائيين الموريتانيين وحاجته إلى مزيد من الدعم، في ظل محدودية البنية التحتية والتكوين السينمائي. ويمنح التتويج فرصة لإعادة النقاش حول سبل تحويل المواهب الفردية إلى نشاط فني مستدام يجد طريقه إلى الجمهور الموريتاني.",
+    "fullFr": "Le sacre du court métrage mauritanien « Anima » au Festival international du film arabe d’Oran remet en lumière la question du soutien au cinéma national. Dans un entretien publié le 25 décembre, son réalisateur Abou Bakr Ibrahim El Mami a exprimé l’espoir que cette distinction donne un nouvel élan aux cinéastes mauritaniens.\n\nLe film a remporté le 24 décembre le Wihr d’or du meilleur court métrage de fiction à la quatorzième édition du festival, en Algérie, où dix-neuf courts métrages étaient en compétition officielle.\n\nLe récit suit un enfant atteint d’albinisme confronté au harcèlement et à l’exclusion sociale. Le réalisateur privilégie les images et une narration sans dialogue pour traiter cette question humaine.\n\nLe cinéaste a souligné l’ambition de la jeune génération mauritanienne et la nécessité de lui apporter davantage de soutien, dans un contexte où les infrastructures et les possibilités de formation restent limitées. Cette récompense ouvre ainsi un débat sur les conditions permettant aux talents individuels de se développer durablement et de rencontrer le public mauritanien.",
+    "source": "العربي الجديد — حديث المخرج",
+    "sourceFr": "Al-Araby Al-Jadeed — entretien avec le réalisateur",
+    "sourceUrl": "https://www.alaraby.co.uk/entertainment_media/%D8%A7%D9%84%D9%85%D8%AE%D8%B1%D8%AC%C2%A0%D8%A3%D8%A8%D9%88-%D8%A8%D9%83%D8%B1-%D8%A7%D9%84%D9%85%D8%A7%D9%85%D9%8A-%D8%A3%D8%B5%D9%86%D8%B9-%D8%B3%D9%8A%D9%86%D9%85%D8%A7-%D8%A8%D8%B3%D9%8A%D8%B7%D8%A9-%D8%A8%D9%85%D9%88%D8%A7%D8%B6%D9%8A%D8%B9-%D9%82%D9%88%D9%8A%D8%A9",
+    "detailSources": [
+      {
+        "label": "العربي الجديد — مقابلة مع المخرج (25 ديسمبر)",
+        "labelFr": "Al-Araby Al-Jadeed — entretien du 25 décembre",
+        "url": "https://www.alaraby.co.uk/entertainment_media/%D8%A7%D9%84%D9%85%D8%AE%D8%B1%D8%AC%C2%A0%D8%A3%D8%A8%D9%88-%D8%A8%D9%83%D8%B1-%D8%A7%D9%84%D9%85%D8%A7%D9%85%D9%8A-%D8%A3%D8%B5%D9%86%D8%B9-%D8%B3%D9%8A%D9%86%D9%85%D8%A7-%D8%A8%D8%B3%D9%8A%D8%B7%D8%A9-%D8%A8%D9%85%D9%88%D8%A7%D8%B6%D9%8A%D8%B9-%D9%82%D9%88%D9%8A%D8%A9"
+      },
+      {
+        "label": "مدار — نتائج المسابقة",
+        "labelFr": "Madar — palmarès",
+        "url": "https://madar.mr/mauritanie/mauritania-short-film-anima-aboubakr-ibrahim-el-mami-golden-wihr-oran-arab-film-festival-20261225"
+      },
+      {
+        "label": "اليوم السابع — تغطية حفل التتويج",
+        "labelFr": "Youm7 — cérémonie de remise des prix",
+        "url": "https://www.youm7.com/story/2026/12/24/%C2%AB%D8%A3%D9%86%D9%8A%D9%85%D8%A7%C2%BB-%D8%A7%D9%84%D9%85%D9%88%D8%B1%D9%8A%D8%AA%D8%A7%D9%86%D9%8A-%D8%A3%D9%81%D8%B6%D9%84-%D9%81%D9%8A%D9%84%D9%85-%D9%82%D8%B5%D9%8A%D8%B1-%D9%81%D9%8A-%D9%85%D9%87%D8%B1%D8%AC%D8%A7%D9%86-%D9%88%D9%87%D8%B1%D8%A7%D9%86-%D9%84%D9%84%D9%81%D9%8A%D9%84%D9%85-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A/7667688"
+      }
+    ],
+    "image": "images/anima-oran-award-20261224.png",
+    "credit": "لحظة تتويج الفيلم الموريتاني «أنيما» بجائزة الوهر الذهبي، مهرجان وهران، 24 ديسمبر 2026. الصورة: اليوم السابع.",
+    "creditFr": "Remise du Wihr d’or au film mauritanien « Anima » à Oran, le 24 décembre 2026. Photo : Youm7.",
+    "imageCreditUrl": "https://img.youm7.com/xlarge/20261224100711711_12614.jpg",
+    "detailMethod": "خبر متابعة لتتويج وقع يوم 24 ديسمبر، يستند إلى نتائج المهرجان وحديث المخرج المنشور في 25 ديسمبر. الصورة من حفل التتويج نفسه.",
+    "detailMethodFr": "Suivi d’une distinction attribuée le 24 décembre, fondé sur le palmarès et l’entretien du 25 décembre. La photographie montre la remise du prix.",
+    "publishedAt": "2026-12-30T21:53:00Z",
+    "dateISO": "2026-12-30",
+    "date": "30 ديسمبر 2026"
   }
 ];
