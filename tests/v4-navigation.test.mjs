@@ -4,7 +4,7 @@ import vm from "node:vm";
 import { test } from "node:test";
 const script = fs.readFileSync(new URL("../v4/navigation-memory.js",import.meta.url),"utf8");
 
-function makePage(storage,{url="https://alhidaa.test/",referrer="",state=null,type="navigate",scroll=0,innerScroll=0,reportTop=1200}={}) {
+function makePage(storage,{url="https://alhidaa.test/",referrer="",state=null,type="navigate",legacyType=null,scroll=0,innerScroll=0,reportTop=1200}={}) {
   let y=scroll,back=0;
   const callbacks=new Map(),docCallbacks=new Map(),frames=[];
   const history={state,length:3,replaceState(value){this.state=value},back(){back++}};
@@ -21,7 +21,7 @@ function makePage(storage,{url="https://alhidaa.test/",referrer="",state=null,ty
     elementFromPoint:()=>stage,getElementById:id=>id==="hubPanel"?region:id==="stage"?stage:null,
     addEventListener:(ev,f)=>{const a=docCallbacks.get(ev)||[];a.push(f);docCallbacks.set(ev,a)}};
   const context={URL,Date,Math,Map,Array,Number,console,location:new URL(url),history,document:doc,
-    performance:{getEntriesByType:()=>[{type}]},sessionStorage:{getItem:k=>storage.get(k)||null,setItem:(k,v)=>storage.set(k,v),removeItem:k=>storage.delete(k)},
+    performance:{getEntriesByType:()=>legacyType===null?[{type}]:[],navigation:{type:legacyType}},sessionStorage:{getItem:k=>storage.get(k)||null,setItem:(k,v)=>storage.set(k,v),removeItem:k=>storage.delete(k)},
     innerWidth:390,innerHeight:844,scrollX:0,getComputedStyle:el=>({position:"relative",overflowY:el===region?"auto":"visible",overflowX:"visible"}),
     requestAnimationFrame:f=>{frames.push(f);return frames.length},cancelAnimationFrame(){},setTimeout:()=>1,clearTimeout(){},queueMicrotask,
     addEventListener:(ev,f)=>{const a=callbacks.get(ev)||[];a.push(f);callbacks.set(ev,a)},scrollTo:(_x,next)=>{y=next}};
@@ -77,4 +77,40 @@ test("explicit home reset clears the old snapshot while new external links canno
   assert.equal(returned.nav.restoring,false);
   const deep=makePage(new Map(),{url:"https://alhidaa.test/article?id=story-9",referrer:"https://other.test/"});
   assert.equal(deep.nav.hasPrevious,false);assert.equal(deep.clickBack(),false);
+});
+
+test("Safari native history traversal recovers a lost history.state from the tab-local backup",()=>{
+  const store=new Map(),home=makePage(store,{scroll:800,innerScroll:350});
+  home.nav.register({capture:()=>({cardKey:"exact-card",cardIndex:7,panel:"articles"})});
+  home.nav.prepare("./article?id=exact-card",home.stage);
+  makePage(store,{url:"https://alhidaa.test/article?id=exact-card",referrer:"https://alhidaa.test/"});
+  const returned=makePage(store,{state:null,type:"back_forward"});
+  assert.equal(returned.nav.saved.cardKey,"exact-card");returned.docEvent("DOMContentLoaded");
+  assert.equal(returned.y(),800);assert.equal(returned.region.scrollTop,350);
+  const legacy=makePage(store,{state:null,legacyType:2});
+  assert.equal(legacy.nav.saved.cardKey,"exact-card");
+  const fresh=makePage(store,{state:null,type:"navigate"});
+  assert.equal(fresh.nav.saved,null);
+});
+test("Safari back-forward cache cannot replace a just-saved card with stale history.state",()=>{
+  const store=new Map(),home=makePage(store,{scroll:800});
+  let restored=null;
+  home.nav.register({capture:()=>({cardKey:"new-card",cardIndex:4}),restore:s=>{restored=s}});
+  const outdated=JSON.parse(JSON.stringify(home.history.state));
+  home.nav.prepare("./article?id=new-card",home.stage);
+  home.event("pagehide");
+  home.history.state=outdated;
+  home.event("pageshow",{persisted:true});
+  assert.equal(restored.cardKey,"new-card");
+  assert.equal(home.nav.saved.cardKey,"new-card");
+  assert.equal(home.history.state.alhidaaNavV1.snapshot.custom.cardKey,"new-card");
+});
+test("a failed replaceState write on the outgoing Safari page still preserves the clicked card",()=>{
+  const store=new Map(),home=makePage(store,{scroll:800});
+  home.nav.register({capture:()=>({cardKey:"stored-card",cardIndex:6})});
+  home.history.replaceState=()=>{throw new Error("WebKit history unavailable")};
+  home.nav.prepare("./article?id=stored-card",home.stage);
+  assert.equal(home.history.state.alhidaaNavV1.snapshot,undefined);
+  const returned=makePage(store,{state:home.history.state,type:"back_forward"});
+  assert.equal(returned.nav.saved.cardKey,"stored-card");
 });

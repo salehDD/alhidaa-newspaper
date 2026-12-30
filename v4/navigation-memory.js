@@ -1,8 +1,11 @@
 /* Alhidaa: each history entry owns its own browsing position. */
 (() => {
   "use strict";
-  const KEY = "alhidaaNavV1", PENDING = "alhidaa_nav_pending_v1";
-  const navType = performance.getEntriesByType("navigation")[0]?.type || "navigate";
+  const KEY = "alhidaaNavV1", PENDING = "alhidaa_nav_pending_v1", MEMORY = "alhidaa_nav_entries_v2";
+  // WebKit may expose the legacy navigation type, especially in restored tabs.
+  const navType = performance.getEntriesByType?.("navigation")[0]?.type ||
+    (performance.navigation?.type===2?"back_forward":performance.navigation?.type===1?"reload":"navigate");
+  const historyTraversal = navType==="back_forward" || navType==="reload";
   const canonical = value => {
     try {
       const u = new URL(value, location.href);
@@ -17,12 +20,45 @@
     try { const u = new URL(value, location.href); return u.origin === location.origin && pages.test(u.pathname); }
     catch { return false; }
   };
+  const readMemory = () => {
+    try { const items = JSON.parse(sessionStorage.getItem(MEMORY)||"[]"); return Array.isArray(items)?items:[]; }
+    catch { return []; }
+  };
+  const writeMemory = items => {
+    try { sessionStorage.setItem(MEMORY,JSON.stringify(items.slice(0,40))); } catch {}
+  };
+  function remember(record) {
+    if (!record?.id || !record.snapshot) return;
+    const route=canonical(location.href);
+    if (!route) return;
+    const now=Date.now();
+    const items=readMemory().filter(x=>x?.id!==record.id && now-(Number(x?.at)||0)<86400000);
+    writeMemory([{id:record.id,route,previous:record.previous||null,snapshot:record.snapshot,at:now},...items]);
+  }
+  function recover(id,byRoute=false) {
+    const route=canonical(location.href),now=Date.now();
+    return readMemory().find(x=>x?.route===route && now-(Number(x.at)||0)<86400000 &&
+      (id?x.id===id:byRoute) && x.snapshot) || null;
+  }
+  function forget(id) {
+    writeMemory(readMemory().filter(x=>x?.id!==id));
+  }
+  function latest(...snapshots) {
+    return snapshots.filter(Boolean).sort((a,b)=>(Number(b.savedAt)||0)-(Number(a.savedAt)||0))[0] || null;
+  }
   const read = () => history.state?.[KEY] || null;
   const write = entry => {
     try { history.replaceState({...(history.state || {}), [KEY]: entry}, "", location.href); }
     catch {}
   };
   let entry = read();
+  // A native Safari back gesture can restore a document without its latest
+  // replaceState payload. Keep a tab-local redundant copy, used only for
+  // legitimate history traversal (never a fresh address-bar visit).
+  if (!entry?.id && historyTraversal) {
+    const cached=recover(null,true);
+    if (cached) { entry={id:cached.id,previous:cached.previous,snapshot:cached.snapshot};write(entry); }
+  }
   if (!entry?.id) {
     let previous = null;
     try {
@@ -38,8 +74,10 @@
     write(entry);
   }
   try { history.scrollRestoration = "manual"; } catch {}
-  let initial = entry.snapshot || null, hooks = null, prepared = false, restoring = !!initial;
-  let frame = 0, retries = [], deadline = 0, clickTarget = null, lastApplied = null;
+  const cachedInitial=recover(entry.id);
+  let initial = latest(entry.snapshot,cachedInitial?.snapshot), hooks = null, prepared = false, restoring = !!initial;
+  if (initial && initial!==entry.snapshot) { entry={...entry,snapshot:initial};write(entry); }
+  let frame = 0, retries = [], deadline = 0, clickTarget = null, lastApplied = null, restoreStarted = false;
   const readerPanels = ["ahReadSmart","ahReadProof"];
   const regionWrites = new Map();
   const detailsKey = (el, i) => el.id ? "id:" + el.id : "n:" + i;
@@ -121,8 +159,11 @@
     let custom = null;
     try { custom = hooks?.capture?.(target, context) || null; } catch (e) { console.warn("Navigation state:",e); }
     const readerPanel = readerPanels.find(id => document.getElementById(id)?.getAttribute("aria-expanded")==="true") || "";
-    const snapshot = {x,y,anchor,details,custom,readerPanel,regions};
+    const snapshot = {x,y,anchor,details,custom,readerPanel,regions,savedAt:Date.now()};
     entry = {...entry,snapshot};
+    // Store before touching history: native WebKit back navigation can freeze
+    // this page immediately, and the session copy survives a discarded document.
+    remember(entry);
     write(entry);
     return snapshot;
   }
@@ -180,7 +221,7 @@
   }
   function beginRestore(persisted = false) {
     if (!initial) return;
-    stopRestore(); restoring = true; lastApplied = null; regionWrites.clear(); deadline = Date.now() + 14000;
+    stopRestore(); restoreStarted = true; restoring = true; lastApplied = null; regionWrites.clear(); deadline = Date.now() + 14000;
     if (persisted) {
       try { hooks?.restore?.(initial.custom,true); } catch (e) { console.warn("Navigation restore:",e); }
     }
@@ -195,6 +236,10 @@
   for (const event of ["pointerdown","touchstart","wheel","keydown"]) {
     window.addEventListener(event,cancelOnInput,{capture:true,passive:true});
   }
+  // iOS can suspend or discard a tab as soon as it becomes hidden.
+  document.addEventListener("visibilitychange", () => {
+    if (document.hidden && !prepared && !restoring) capture(null,null);
+  });
   window.addEventListener("pagehide", () => {
     if (!prepared) capture(null,null);
     prepared = false;
@@ -203,10 +248,17 @@
   window.addEventListener("pageshow", e => {
     prepared = false;
     if (e.persisted) {
-      entry = read() || entry;
-      initial = entry.snapshot || null;
-      if (initial) beginRestore(true);
-    } else refresh();
+      const browserEntry=read();
+      const restoredEntry=browserEntry?.id?browserEntry:entry;
+      const cached=recover(restoredEntry.id);
+      // Prefer the newest snapshot rather than letting stale Safari state
+      // overwrite the snapshot saved immediately before opening the article.
+      const local=entry.id===restoredEntry.id?entry.snapshot:null;
+      initial=latest(restoredEntry.snapshot,local,cached?.snapshot);
+      entry={...restoredEntry,snapshot:initial};
+      if (initial) { remember(entry);write(entry);beginRestore(true); }
+    } else if (historyTraversal && initial && !restoreStarted) beginRestore();
+    else refresh();
   });
   document.addEventListener("DOMContentLoaded", () => { if (initial) beginRestore(); });
   window.addEventListener("load",refresh);
@@ -230,8 +282,8 @@
     register(adapter) { hooks = adapter; },
     prepare, refresh,
     reset() {
-      stopRestore(); initial = null; lastApplied = null; regionWrites.clear(); prepared = false;
-      entry = {...entry,snapshot:null}; write(entry);
+      stopRestore(); initial = null; lastApplied = null; regionWrites.clear(); prepared = false; restoreStarted = false;
+      forget(entry.id);entry = {...entry,snapshot:null}; write(entry);
       try { sessionStorage.removeItem(PENDING); } catch {}
     },
     cancel: stopRestore
