@@ -39,7 +39,8 @@
   }
   try { history.scrollRestoration = "manual"; } catch {}
   let initial = entry.snapshot || null, hooks = null, prepared = false, restoring = !!initial;
-  let frame = 0, retries = [], deadline = 0, clickTarget = null;
+  let frame = 0, retries = [], deadline = 0, clickTarget = null, lastApplied = null;
+  const readerPanels = ["ahReadSmart","ahReadProof"];
   const detailsKey = (el, i) => el.id ? "id:" + el.id : "n:" + i;
   const usable = el => el && !el.closest("[hidden]") && el.getBoundingClientRect().height > 0;
   function identify(el) {
@@ -73,7 +74,8 @@
     const details = Array.from(document.querySelectorAll("details")).map((el, i) => [detailsKey(el,i),el.open]);
     let custom = null;
     try { custom = hooks?.capture?.(target, context) || null; } catch (e) { console.warn("Navigation state:",e); }
-    const snapshot = {x,y,anchor,details,custom};
+    const readerPanel = readerPanels.find(id => document.getElementById(id)?.getAttribute("aria-expanded")==="true") || "";
+    const snapshot = {x,y,anchor,details,custom,readerPanel};
     entry = {...entry,snapshot};
     write(entry);
     return snapshot;
@@ -102,14 +104,28 @@
     frame = 0;
     if (!restoring || !initial) return;
     restoreDetails();
+    if (initial.readerPanel && readerPanels.includes(initial.readerPanel)) {
+      const button = document.getElementById(initial.readerPanel);
+      if (usable(button) && button.getAttribute("aria-expanded") !== "true") button.click();
+    }
     const el = findAnchor(initial.anchor);
     let y = initial.y || 0;
     if (usable(el) && Number.isFinite(initial.anchor?.offset))
       y = window.scrollY + el.getBoundingClientRect().top - initial.anchor.offset;
     const root = document.documentElement, old = root.style.scrollBehavior;
-    root.style.scrollBehavior = "auto";
-    window.scrollTo(initial.x || 0, Math.max(0,y));
-    root.style.scrollBehavior = old;
+    const desired = Math.max(0,y), current = window.scrollY, height = root.scrollHeight;
+    // Do not fight a deliberate scroll (including browser focus/scroll-to-element).
+    // Retry only when the layout actually changes or the initial target was clamped.
+    if (lastApplied && Math.abs(current-lastApplied.actual)>4 &&
+        Math.abs(desired-lastApplied.desired)<2 && height===lastApplied.height) {
+      stopRestore(); return;
+    }
+    if (Math.abs(current-desired)>1 || Math.abs(window.scrollX-(initial.x||0))>1) {
+      root.style.scrollBehavior = "auto";
+      window.scrollTo(initial.x || 0,desired);
+      root.style.scrollBehavior = old;
+    }
+    lastApplied = {actual:window.scrollY,desired,height};
   }
   function refresh() {
     if (!restoring || !initial || frame) return;
@@ -117,7 +133,7 @@
   }
   function beginRestore(persisted = false) {
     if (!initial) return;
-    stopRestore(); restoring = true; deadline = Date.now() + 14000;
+    stopRestore(); restoring = true; lastApplied = null; deadline = Date.now() + 14000;
     if (persisted) {
       try { hooks?.restore?.(initial.custom,true); } catch (e) { console.warn("Navigation restore:",e); }
     }
