@@ -1230,7 +1230,7 @@ body .carousel-controls .count,body.day .carousel-controls .count{
 }
 body.day .carousel-controls .count{color:#3d3b69}
 body .carousel-controls .carousel-progress{display:block;width:43px;height:2.5px;overflow:hidden;border-radius:999px;background:rgba(180,178,238,.29);direction:ltr}
-body .carousel-controls #carouselProgress{display:block;width:33.333%;height:100%;border-radius:inherit;background:#bca6ff;transition:width .27s ease}
+body .carousel-controls #carouselProgress{display:block;width:100%;height:100%;border-radius:inherit;background:#bca6ff;transform:scaleX(.33333);transform-origin:left center;transition:transform .22s cubic-bezier(.2,.8,.25,1)}
 body.day .carousel-controls .carousel-progress{background:rgba(97,83,175,.20)}
 body.day .carousel-controls #carouselProgress{background:#7960dd}
 @media(max-width:680px){
@@ -1532,19 +1532,18 @@ body.reduce-motion #bulletinPlayer .bulletin-island{transition:none!important;tr
 @media(prefers-reduced-motion:reduce){#stage>.card{transition:none!important}}
 /* Keep the original vertical page scroll while explicitly reserving horizontal card gestures. */
 #stage,#stage>.card,#stage>.card *{touch-action:pan-y!important;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
-/* During free-spinning, prioritize the card transforms rather than unrelated motion. */
-body.is-gallery-coasting::before,body.is-gallery-coasting::after{animation-play-state:paused}
-body.is-gallery-coasting #carouselProgress{transition:none!important}
-#stage.is-coasting>.card,#stage.is-dragging>.card{box-shadow:0 10px 20px #18112d35,inset 0 1px 0 #ffffff75;transition:none!important;-webkit-box-reflect:none}
+/* The photo and glass stay stable while the compositor moves the ribbon. */
+body.is-gallery-moving::before,body.is-gallery-moving::after{animation-play-state:paused}
+body.is-gallery-moving #carouselProgress{transition:none!important}
+#stage.is-moving>.card{transition:none!important;-webkit-box-reflect:none}
 #stage>.card:not(.is-active) .editorial-card-labels{opacity:.72}
-#stage.is-dragging>.card.is-active::before{background:linear-gradient(145deg,#ffffff18,transparent 54%)!important}
 @media(max-width:680px){#stage>.card.is-near{-webkit-box-reflect:none}#stage::before{filter:blur(14px)}}
-/* Tactile glass response without a sound or simulated motor. */
-#stage>.card{-webkit-tap-highlight-color:transparent;transition:scale 135ms cubic-bezier(.2,.8,.2,1)!important}
-#stage.is-touching>.card.is-active{scale:.985}
-#stage.is-touching>.card.is-active::before{background:radial-gradient(ellipse at var(--touch-x,50%) var(--touch-y,50%),rgba(236,225,255,.24),transparent 45%),linear-gradient(145deg,rgba(255,255,255,.12),transparent 54%);box-shadow:inset 0 1px 1px #ffffffb8,inset 0 0 28px #c9b9ff22}
-@media(prefers-reduced-motion:reduce){#stage>.card,#stage.is-touching>.card.is-active{scale:1!important;transition:none!important}}
-body.reduce-motion #stage>.card,body.reduce-motion #stage.is-touching>.card.is-active{scale:1!important;transition:none!important}
+/* Optical touch feedback only: no extra zoom, vibration or sound. */
+#stage>.card{-webkit-tap-highlight-color:transparent;transition:none!important}
+#stage>.card>img{transform:none!important;transition:none!important}
+#stage.is-touching:not(.is-moving)>.card.is-active::before{background:radial-gradient(ellipse at var(--touch-x,50%) var(--touch-y,50%),rgba(236,225,255,.24),transparent 45%),linear-gradient(145deg,rgba(255,255,255,.12),transparent 54%);box-shadow:inset 0 1px 1px #ffffffb8,inset 0 0 28px #c9b9ff22}
+@media(prefers-reduced-motion:reduce){#stage>.card{scale:1!important;transition:none!important}}
+body.reduce-motion #stage>.card{scale:1!important;transition:none!important}
 </style><style id="alhidaa-silky-glass-overlap">
 /* Soft glass overlap: preserve the existing bidirectional touch and coast physics. */
 body #stage>.card.glass,body.day #stage>.card.glass{
@@ -1905,9 +1904,25 @@ function render(){const shown=filteredStories(),seenImages=new Set();
 function cardShift(w=stage.clientWidth||window.innerWidth){return w<700?Math.max(94,w*.32):Math.min(255,Math.max(160,w*.205))}
 function smoothGallery(t){t=Math.max(0,Math.min(1,t));return t*t*(3-2*t)}
 function swipeGalleryPosition(start,dx,shift){return start-dx/shift}
-function updateCarouselControls(n,index=0){const count=document.getElementById("count"),progress=document.getElementById("carouselProgress");const current=n?Math.max(0,Math.min(n-1,index))+1:0;const label=String(current).padStart(2,"0")+" / "+String(n).padStart(2,"0");if(count.textContent!==label)count.textContent=label;progress.style.width=(n?current/n*100:0)+"%";document.getElementById("prev").disabled=n<2;document.getElementById("next").disabled=n<2}
+let galleryControls=null;
+function updateCarouselControls(n,index=0){
+ const c=galleryControls||(galleryControls={count:document.getElementById("count"),progress:document.getElementById("carouselProgress"),prev:document.getElementById("prev"),next:document.getElementById("next")});
+ const current=n?Math.max(0,Math.min(n-1,index))+1:0,label=String(current).padStart(2,"0")+" / "+String(n).padStart(2,"0");
+ if(c.count.textContent!==label)c.count.textContent=label;
+ const value="scaleX("+(n?current/n:0).toFixed(5)+")";
+ if(c.progress.style.transform!==value)c.progress.style.transform=value;
+ const disabled=n<2;if(c.prev.disabled!==disabled)c.prev.disabled=disabled;if(c.next.disabled!==disabled)c.next.disabled=disabled;
+}
 function wrapGalleryIndex(i,n){return ((i%n)+n)%n}
 function relativeCardIndex(i,position,n){return wrapGalleryIndex(i-position+n/2,n)-n/2}
+const galleryPaintCache=new WeakMap(),galleryOpticKeys=["--gallery-focus","--gallery-labels","--gallery-rim","--gallery-veil"];
+function paintCardOptics(card,transform,alpha,focus,labels,rim,veil){
+ const next=[transform,alpha,focus.toFixed(3),labels.toFixed(3),rim.toFixed(3),veil.toFixed(3)],prev=galleryPaintCache.get(card);
+ if(!prev||prev[0]!==next[0])card.style.transform=transform;
+ if(!prev||prev[1]!==next[1])card.style.opacity=alpha;
+ for(let i=0;i<galleryOpticKeys.length;i++)if(!prev||prev[i+2]!==next[i+2])card.style.setProperty(galleryOpticKeys[i],next[i+2]);
+ galleryPaintCache.set(card,next);
+}
 function paintCardPosition(card,d,shift,compact,w,n){
  const a=Math.abs(d),sign=Math.sign(d),turn=smoothGallery(a),far=Math.max(0,a-1);
  const fan=compact?Math.max(36,w*.13):Math.min(106,w*.087);
@@ -1920,13 +1935,9 @@ function paintCardPosition(card,d,shift,compact,w,n){
  const scale=1-.055*turn-.016*Math.min(3,tail);
  const visibleLimit=Math.min(compact?3.4:4.6,n/2);
  const opacity=smoothGallery((visibleLimit-a)*1.7)*(1-.16*turn-.07*Math.min(3,tail));
- card.style.transform='translate3d('+x+'px, '+(3*turn+tail*2)+'px, '+(-depth)+'px) rotateY('+angle+'deg) scale('+scale+')';
- card.style.opacity=String(opacity);
- const focus=1-smoothGallery((a-.12)/.84);
- card.style.setProperty("--gallery-focus",focus.toFixed(3));
- card.style.setProperty("--gallery-labels",(1-.32*turn).toFixed(3));
- card.style.setProperty("--gallery-rim",(.92-.42*turn).toFixed(3));
- card.style.setProperty("--gallery-veil",(.02+.17*turn).toFixed(3));
+ const transform='translate3d('+x.toFixed(2)+'px, '+(3*turn+tail*2).toFixed(2)+'px, '+(-depth).toFixed(2)+'px) rotateY('+angle.toFixed(2)+'deg) scale('+scale.toFixed(5)+')';
+ const alpha=opacity.toFixed(3),focus=1-smoothGallery((a-.12)/.84);
+ paintCardOptics(card,transform,alpha,focus,1-.32*turn,.92-.42*turn,.02+.17*turn);
  const layer=String(1000-Math.round(a*100));if(card.style.zIndex!==layer)card.style.zIndex=layer;
 }
 let galleryPosition=0,galleryTarget=null,galleryFrame=0,galleryVelocity=0,galleryLastTime=0,galleryVisualIndex=-1,galleryCoasting=false,galleryCoastStarted=0,galleryWidth=0,galleryNear=new Set();
@@ -1945,46 +1956,63 @@ function paintGallery(position,force=false){
   const accessible=a<1.45,hidden=String(!accessible);
   if(force||c.getAttribute("aria-hidden")!==hidden){c.style.pointerEvents=accessible?"auto":"none";c.tabIndex=accessible?0:-1;c.setAttribute("aria-hidden",hidden)}
  }
- const hide=i=>{const c=cards[i];if(!c)return;c.classList.remove("is-near","is-active");c.style.opacity="0";c.style.pointerEvents="none";c.tabIndex=-1;c.setAttribute("aria-hidden","true")};
+ const hide=i=>{const c=cards[i];if(!c)return;galleryPaintCache.delete(c);c.classList.remove("is-near","is-active");c.style.opacity="0";c.style.pointerEvents="none";c.tabIndex=-1;c.setAttribute("aria-hidden","true")};
  if(force){for(let i=0;i<n;i++)if(!nextNear.has(i))hide(i)}
  else for(const i of galleryNear)if(!nextNear.has(i))hide(i);
  galleryNear=nextNear;
- if(changed&&galleryCoasting){const dir=Math.sign(galleryVelocity)||1;galleryLoadImage(cards[wrapGalleryIndex(nearest+dir*(reach+1),n)]);galleryLoadImage(cards[wrapGalleryIndex(nearest+dir*(reach+2),n)])}
+ if(changed&&stage.classList.contains("is-moving")){const dir=Math.sign(galleryVelocity)||Math.sign(position-center)||1;galleryLoadImage(cards[wrapGalleryIndex(nearest+dir*(reach+1),n)]);galleryLoadImage(cards[wrapGalleryIndex(nearest+dir*(reach+2),n)]);galleryLoadImage(cards[wrapGalleryIndex(nearest-dir*(reach+1),n)])}
 }
-function stopGalleryGlide(){if(galleryFrame)cancelAnimationFrame(galleryFrame);galleryFrame=0;galleryTarget=null;galleryVelocity=0;galleryLastTime=0;galleryCoasting=false;galleryCoastStarted=0;stage.classList.remove('is-coasting');document.body.classList.remove('is-gallery-coasting')}
+/* Frame-rate-independent motion: direct finger tracking, a soft spring and
+   speed-sensitive natural deceleration. The same curve applies in both directions. */
+const galleryMotion=Object.freeze({maxVelocity:12,coastThreshold:2.1,snapSpeed:.38,maxCoastMs:10000,omega:20});
+function clampGalleryVelocity(v){return Math.max(-galleryMotion.maxVelocity,Math.min(galleryMotion.maxVelocity,v))}
+function gallerySpringStep(position,velocity,target,dt){
+ const omega=galleryMotion.omega,displacement=position-target,j=velocity+omega*displacement,decay=Math.exp(-omega*dt);
+ return {position:target+(displacement+j*dt)*decay,velocity:(velocity-omega*j*dt)*decay};
+}
+function galleryCoastStep(position,velocity,dt){
+ // Fast flicks coast freely; resistance rises gracefully as the cards slow.
+ const friction=.46+.36/(1+Math.abs(velocity)*.48),decay=Math.exp(-friction*dt);
+ return {position:position+velocity*(-Math.expm1(-friction*dt))/friction,velocity:velocity*decay};
+}
+function markGalleryMotion(moving){
+ stage.classList.toggle("is-moving",moving);document.body.classList.toggle("is-gallery-moving",moving);
+}
+function stopGalleryGlide(keepMotion=false){
+ if(galleryFrame)cancelAnimationFrame(galleryFrame);galleryFrame=0;galleryTarget=null;galleryVelocity=0;galleryLastTime=0;galleryCoasting=false;galleryCoastStarted=0;
+ stage.classList.remove("is-coasting");if(!keepMotion)markGalleryMotion(false);
+}
 function settleGallery(target,changed=true){const n=filteredStories().length;stopGalleryGlide();if(!n)return;active=wrapGalleryIndex(Math.round(target),n);galleryPosition=active;update(changed)}
 function startGalleryGlide(target,velocity=0){
  const n=filteredStories().length;if(!n)return;
- if(reducedMotion()){settleGallery(target);return}
- stopGalleryGlide();galleryTarget=target;galleryVelocity=Math.max(-13,Math.min(13,velocity));galleryLastTime=performance.now();
+ if(reducedMotion()||(Math.abs(target-galleryPosition)<.002&&Math.abs(velocity)<.04)){settleGallery(target,wrapGalleryIndex(Math.round(target),n)!==active);return}
+ stopGalleryGlide(true);galleryTarget=target;galleryVelocity=clampGalleryVelocity(velocity);galleryLastTime=performance.now();markGalleryMotion(true);
  function tick(now){
   galleryFrame=0;if(galleryTarget===null)return;
-  const dt=Math.min(.05,Math.max(.001,(now-galleryLastTime)/1000));galleryLastTime=now;
-  // Analytic critically damped spring: the same curve at 60Hz or 120Hz.
-  const omega=17,displacement=galleryPosition-galleryTarget,j=galleryVelocity+omega*displacement,decay=Math.exp(-omega*dt);
-  galleryPosition=galleryTarget+(displacement+j*dt)*decay;
-  galleryVelocity=(galleryVelocity-omega*j*dt)*decay;
-  paintGallery(galleryPosition);
-  if(reducedMotion()||(Math.abs(galleryTarget-galleryPosition)<.003&&Math.abs(galleryVelocity)<.035)){const target=galleryTarget;settleGallery(target,wrapGalleryIndex(Math.round(target),n)!==active);return}
+  const dt=Math.min(.08,Math.max(.001,(now-galleryLastTime)/1000));galleryLastTime=now;
+  const next=gallerySpringStep(galleryPosition,galleryVelocity,galleryTarget,dt);
+  galleryPosition=next.position;galleryVelocity=next.velocity;paintGallery(galleryPosition);
+  if(reducedMotion()||(Math.abs(galleryTarget-galleryPosition)<.002&&Math.abs(galleryVelocity)<.04)){const target=galleryTarget;settleGallery(target,wrapGalleryIndex(Math.round(target),n)!==active);return}
   galleryFrame=requestAnimationFrame(tick);
  }
  galleryFrame=requestAnimationFrame(tick);
 }
 function startGalleryCoast(velocity){
- const n=filteredStories().length;if(n<3||reducedMotion()){startGalleryGlide(Math.round(galleryPosition+velocity*.14),velocity);return}
- stopGalleryGlide();galleryCoasting=true;galleryVelocity=Math.sign(velocity)*Math.min(9.5,Math.max(2.0,Math.abs(velocity)));galleryCoastStarted=galleryLastTime=performance.now();
- stage.classList.add('is-coasting');document.body.classList.add('is-gallery-coasting');
+ const n=filteredStories().length;if(n<3||reducedMotion()){startGalleryGlide(Math.round(galleryPosition+velocity*.17),velocity);return}
+ stopGalleryGlide(true);galleryCoasting=true;galleryVelocity=clampGalleryVelocity(velocity);galleryCoastStarted=galleryLastTime=performance.now();
+ markGalleryMotion(true);stage.classList.add("is-coasting");
  function coastTick(now){
   galleryFrame=0;if(!galleryCoasting)return;
-  const dt=Math.min(.055,Math.max(.001,(now-galleryLastTime)/1000)),friction=.19,decay=Math.exp(-friction*dt);galleryLastTime=now;
-  galleryPosition+=galleryVelocity*(1-decay)/friction;galleryVelocity*=decay;
-  paintGallery(galleryPosition);
-  if(reducedMotion()||Math.abs(galleryVelocity)<.46||now-galleryCoastStarted>15000){const v=galleryVelocity;startGalleryGlide(v>=0?Math.ceil(galleryPosition-.001):Math.floor(galleryPosition+.001),v);return}
+  const dt=Math.min(.08,Math.max(.001,(now-galleryLastTime)/1000));galleryLastTime=now;
+  const next=galleryCoastStep(galleryPosition,galleryVelocity,dt);galleryPosition=next.position;galleryVelocity=next.velocity;paintGallery(galleryPosition);
+  if(reducedMotion()||Math.abs(galleryVelocity)<galleryMotion.snapSpeed||now-galleryCoastStarted>galleryMotion.maxCoastMs){
+   const v=galleryVelocity;startGalleryGlide(Math.round(galleryPosition+v*.12),v);return
+  }
   galleryFrame=requestAnimationFrame(coastTick);
  }
  galleryFrame=requestAnimationFrame(coastTick);
 }
-function update(haptic){let shown=filteredStories(),n=shown.length;if(!n){updateCarouselControls(0);return}galleryPosition=active;paintGallery(galleryPosition,true);let s=shown[active];cardRenderSelection=s.id||s.title;document.getElementById("detailCategory").textContent=lang==="ar"?s.cat:s.catFr;document.getElementById("detailTitle").textContent=lang==="ar"?s.title:s.titleFr;const pubDate=document.getElementById("detailDate");if(pubDate)pubDate.textContent=(lang==="ar"?"نُشر في الحِداء: ":"Publié par Alhidaa : ")+(formatAlhidaaPublication(s)|| (lang==="ar"?"غير محدد":"Non précisée"));document.getElementById("detailText").textContent=lang==="ar"?s.desc:s.descFr;const detail=document.getElementById("detailMore");if(detail){detail.textContent=lang==="ar"?s.full:s.fullFr;detail.style.whiteSpace="pre-line"}paintRating(s);if(haptic||lastRegisteredSelection!==cardRenderSelection){registerVisit(s);lastRegisteredSelection=cardRenderSelection}}
+function update(haptic){let shown=filteredStories(),n=shown.length;if(!n){updateCarouselControls(0);return}galleryPosition=active;paintGallery(galleryPosition,!galleryWidth||galleryVisualIndex<0);let s=shown[active];cardRenderSelection=s.id||s.title;document.getElementById("detailCategory").textContent=lang==="ar"?s.cat:s.catFr;document.getElementById("detailTitle").textContent=lang==="ar"?s.title:s.titleFr;const pubDate=document.getElementById("detailDate");if(pubDate)pubDate.textContent=(lang==="ar"?"نُشر في الحِداء: ":"Publié par Alhidaa : ")+(formatAlhidaaPublication(s)|| (lang==="ar"?"غير محدد":"Non précisée"));document.getElementById("detailText").textContent=lang==="ar"?s.desc:s.descFr;const detail=document.getElementById("detailMore");if(detail){detail.textContent=lang==="ar"?s.full:s.fullFr;detail.style.whiteSpace="pre-line"}paintRating(s);if(haptic||lastRegisteredSelection!==cardRenderSelection){registerVisit(s);lastRegisteredSelection=cardRenderSelection}}
 function move(d){let n=filteredStories().length;if(n<2)return;const target=(galleryTarget===null?Math.round(galleryPosition):galleryTarget)+d;startGalleryGlide(target,galleryCoasting?0:galleryVelocity)}
 document.querySelectorAll("#categoryNav [data-filter]").forEach(b=>b.addEventListener("click",()=>{activeFilter=b.dataset.filter;active=0;restoredCard=null;retainRestoredSelection=false;cardRenderSelection="";cardRenderSignature="";document.querySelectorAll("#categoryNav button").forEach(x=>x.classList.toggle("active",x===b));render();if(b.dataset.filter==="all"){window.AlhidaaNavigation?.reset();const panel=document.getElementById("hubPanel");if(panel){panel.hidden=true;panel.scrollTop=0;delete panel.dataset.activePanel}document.getElementById("headerSettings")?.setAttribute("aria-expanded","false");document.querySelectorAll("details[open]").forEach(el=>el.open=false);window.scrollTo({top:0,behavior:reducedMotion()?"instant":"smooth"});document.querySelector(".masthead .brand-home-link")?.focus({preventScroll:true})}else document.getElementById("stage").scrollIntoView({behavior:"smooth",block:"start"})}));
 document.querySelector(".masthead .brand-home-link")?.addEventListener("click",e=>{if(e.defaultPrevented||e.button!==0||e.metaKey||e.ctrlKey||e.shiftKey||e.altKey)return;e.preventDefault();document.querySelector('#categoryNav [data-filter="all"]')?.click()});
@@ -1992,18 +2020,18 @@ document.getElementById("next").onclick=()=>move(1);document.getElementById("pre
 let sx=0,sy=0,tapIndex=-1,drag=false,suppressCardClick=false,dragAxis="",dragPointer=null,dragFrame=0,dragStartPosition=0,dragLastX=0,dragLastTime=0,dragVelocity=0,dragStride=1,touchBounds=null,touchSample=null,dragCoast=false,dragSource="",dragStartedAt=0;
 function paintTouchPoint(){if(!touchBounds||!touchSample)return;const b=touchBounds,p=touchSample;stage.style.setProperty("--touch-x",Math.max(4,Math.min(96,(p.x-b.left)/b.width*100))+"%");stage.style.setProperty("--touch-y",Math.max(4,Math.min(96,(p.y-b.top)/b.height*100))+"%")}
 function reducedMotion(){return document.body.classList.contains("reduce-motion")||window.matchMedia("(prefers-reduced-motion: reduce)").matches}
-function clearCardPointer(){if(dragFrame)cancelAnimationFrame(dragFrame);dragFrame=0;drag=false;dragAxis="";dragPointer=null;dragSource="";dragVelocity=0;stage.classList.remove("is-dragging","is-touching");document.body.classList.remove("is-card-dragging");touchBounds=null;touchSample=null;dragCoast=false}
+function clearCardPointer(keepMotion=false){if(dragFrame)cancelAnimationFrame(dragFrame);dragFrame=0;drag=false;dragAxis="";dragPointer=null;dragSource="";dragVelocity=0;stage.classList.remove("is-dragging","is-touching");document.body.classList.remove("is-card-dragging");touchBounds=null;touchSample=null;dragCoast=false;if(!keepMotion&&galleryTarget===null&&!galleryCoasting)markGalleryMotion(false)}
 function resetCardDrag(){clearCardPointer();stopGalleryGlide();galleryPosition=active;galleryVisualIndex=-1;galleryNear=new Set();galleryWidth=0}
 function drawCardDrag(){dragFrame=0;if(drag&&dragAxis==="x")paintGallery(galleryPosition)}
 function cancelCardDrag(){
  const n=filteredStories().length;const needsSettle=dragAxis==="x"||Math.abs(galleryPosition-Math.round(galleryPosition))>.001||(n&&wrapGalleryIndex(Math.round(galleryPosition),n)!==active);
- clearCardPointer();if(needsSettle)startGalleryGlide(Math.round(galleryPosition));
+ clearCardPointer(needsSettle);if(needsSettle)startGalleryGlide(Math.round(galleryPosition));
 }
 // Touch Events are handled directly on mobile Safari; Pointer Events remain the mouse/pen fallback.
 const galleryNativeTouch=("ontouchstart" in window)||typeof window.TouchEvent==="function";
 function beginGalleryGesture(id,x,y,target,type,source){
  if(drag)cancelCardDrag();
- dragCoast=galleryCoasting||galleryTarget!==null;stopGalleryGlide();dragStartPosition=galleryPosition;dragStride=cardShift();
+ dragCoast=galleryCoasting||galleryTarget!==null;stopGalleryGlide();dragStartPosition=galleryPosition;dragStride=cardShift(galleryWidth||stage.clientWidth||window.innerWidth);
  sx=x;sy=y;dragLastX=x;dragStartedAt=dragLastTime=performance.now();dragVelocity=0;
  drag=true;dragAxis="";dragPointer=id;dragSource=source;suppressCardClick=false;
  const card=target?.closest?.(".card");tapIndex=card?Array.from(stage.children).indexOf(card):-1;
@@ -2015,14 +2043,14 @@ function beginGalleryGesture(id,x,y,target,type,source){
 function classifyGalleryGesture(dx,dy){
  if(dragAxis)return;
  const a=Math.abs(dx),b=Math.abs(dy);
- if(Math.max(a,b)<5)return;
- if(a>b*1.12)dragAxis="x";
- else if(b>a*1.12||Math.max(a,b)>15){dragAxis="y";stage.classList.remove("is-touching")}
- if(dragAxis==="x"&&filteredStories().length>1&&!reducedMotion()){stage.classList.add("is-dragging");document.body.classList.add("is-card-dragging")}
+ if(Math.max(a,b)<4)return;
+ if(a>b*1.08)dragAxis="x";
+ else if(b>a*1.10||Math.max(a,b)>16){dragAxis="y";stage.classList.remove("is-touching")}
+ if(dragAxis==="x"&&filteredStories().length>1&&!reducedMotion()){markGalleryMotion(true);stage.classList.add("is-dragging");document.body.classList.add("is-card-dragging")}
 }
 function moveGalleryGesture(id,x,y,event,source){
  if(!drag||id!==dragPointer||source!==dragSource)return;
- const dx=x-sx,dy=y-sy,now=performance.now(),dt=now-dragLastTime;
+ const dx=x-sx,dy=y-sy,now=performance.now();
  const previousAxis=dragAxis;classifyGalleryGesture(dx,dy);
  if(dragAxis==="x"&&filteredStories().length>1){
   // Cancel horizontal browser gestures only; vertical page scrolling stays native.
@@ -2033,7 +2061,12 @@ function moveGalleryGesture(id,x,y,event,source){
    if(!dragFrame)dragFrame=requestAnimationFrame(drawCardDrag)
   }
  }
- if(dt>0){const v=(x-dragLastX)/dt,alpha=1-Math.exp(-dt/32);dragVelocity=dt>100?0:dragVelocity*(1-alpha)+v*alpha;dragLastX=x;dragLastTime=now}
+ trackGalleryVelocity(x,now);
+}
+function trackGalleryVelocity(x,now){
+ const dt=now-dragLastTime;if(dt<=0)return;
+ const instant=(x-dragLastX)/dt,alpha=instant*dragVelocity<0?Math.max(.78,1-Math.exp(-dt/22)):1-Math.exp(-dt/22);
+ dragVelocity=dt>105?instant*.7:dragVelocity*(1-alpha)+instant*alpha;dragLastX=x;dragLastTime=now;
 }
 function endGalleryGesture(id,x,y,target,event,source){
  if(!drag||id!==dragPointer||source!==dragSource)return;
@@ -2046,20 +2079,22 @@ function endGalleryGesture(id,x,y,target,event,source){
   if(reducedMotion()){const step=deliberate?(dx<0?1:-1):0;clearCardPointer();settleGallery(active+step,!!step);return}
   const initial=Math.round(dragStartPosition);
   galleryPosition=swipeGalleryPosition(dragStartPosition,dx,shift);
-  const now=performance.now(),elapsed=Math.max(1,now-dragStartedAt),rest=Math.max(0,now-dragLastTime-28);
-  const raw=dragVelocity||((elapsed<140)?dx/elapsed:0),v=Math.max(-9.5,Math.min(9.5,-raw*1000/shift))*Math.exp(-rest/48);
-  const projected=galleryPosition+Math.max(-1.35,Math.min(1.35,v*.145));
+  const now=performance.now();if(x!==dragLastX)trackGalleryVelocity(x,now);
+  const rest=Math.max(0,now-dragLastTime-16);
+  const v=clampGalleryVelocity(-dragVelocity*1000/shift)*Math.exp(-rest/42);
+  const projected=galleryPosition+Math.max(-1.2,Math.min(1.2,v*.17));
   let destination=Math.round(projected);
   if(deliberate&&destination===initial)destination=initial+(dx<0?1:-1);
-  clearCardPointer();paintGallery(galleryPosition);
-  if(n>=3&&!reducedMotion()&&Math.abs(v)>2.0&&Math.abs(dx)>=17)startGalleryCoast(v);else startGalleryGlide(destination,v);return;
+  clearCardPointer(true);paintGallery(galleryPosition);
+  if(n>=3&&!reducedMotion()&&Math.abs(v)>galleryMotion.coastThreshold&&Math.abs(dx)>=17)startGalleryCoast(v);else startGalleryGlide(destination,v);return;
  }
  const wasCoasting=dragCoast,position=galleryPosition;
- cancelCardDrag();
- if(axis){suppressCardClick=true;return}
- if(wasCoasting){if(event.cancelable)event.preventDefault();suppressCardClick=true;
-  if(selected&&Math.abs(dx)<8&&Math.abs(dy)<8){const offset=relativeCardIndex(selectedIndex,position,n);startGalleryGlide(Math.round(position+offset),0)}return
+ if(axis){cancelCardDrag();suppressCardClick=true;return}
+ if(wasCoasting){clearCardPointer(true);if(event.cancelable)event.preventDefault();suppressCardClick=true;
+  const target=selected&&n&&Math.abs(dx)<8&&Math.abs(dy)<8?Math.round(position+relativeCardIndex(selectedIndex,position,n)):Math.round(position);
+  startGalleryGlide(target,0);return
  }
+ cancelCardDrag();
  if(selected&&Math.abs(dx)<8&&Math.abs(dy)<8&&target?.closest?.(".card")===stage.children[selectedIndex]){
   if(event.cancelable)event.preventDefault();suppressCardClick=true;
   const offset=relativeCardIndex(selectedIndex,position,n);
@@ -2089,7 +2124,7 @@ stage.addEventListener("touchend",e=>{
 },{passive:false,capture:true});
 stage.addEventListener("touchcancel",e=>{if(dragSource==="touch"&&galleryTouchById(e.changedTouches,dragPointer)){suppressCardClick=true;cancelCardDrag();tapIndex=-1}},{passive:true,capture:true});
 window.addEventListener("resize",()=>{if(filteredStories().length)paintGallery(galleryPosition,true)},{passive:true});
-document.addEventListener("visibilitychange",()=>{if(document.hidden&&galleryCoasting)settleGallery(Math.round(galleryPosition),false)});
+document.addEventListener("visibilitychange",()=>{if(document.hidden&&(galleryCoasting||galleryTarget!==null))settleGallery(galleryTarget===null?Math.round(galleryPosition):galleryTarget,false)});
 document.addEventListener("keydown",e=>{if(e.key==="ArrowRight")move(-1);if(e.key==="ArrowLeft")move(1)});
 function applyPageLanguage(next,renderNow=true,persist=true){
  if(next!=="ar"&&next!=="fr")return;
@@ -2326,7 +2361,7 @@ window.addEventListener("scroll",()=>document.body.classList.toggle("scrolled",w
 let motionScrollTimer=0,motionScrollFrame=0;
 window.addEventListener("scroll",()=>{if(!motionScrollFrame)motionScrollFrame=requestAnimationFrame(()=>{motionScrollFrame=0;document.body.classList.add("is-motion-scrolling");clearTimeout(motionScrollTimer);motionScrollTimer=setTimeout(()=>document.body.classList.remove("is-motion-scrolling"),180)})},{passive:true});
 let lightFrame=0,lightEvent=null;
-if(stage)stage.addEventListener("pointermove",e=>{if(e.pointerType!=="mouse"||drag||reducedMotion())return;lightEvent=e;if(!lightFrame)lightFrame=requestAnimationFrame(()=>{lightFrame=0;const ev=lightEvent,r=ev.target.closest(".card.is-active");if(!r)return;const b=r.getBoundingClientRect();if(b.width&&b.height){r.style.setProperty("--light-x",((ev.clientX-b.left)/b.width*100)+"%");r.style.setProperty("--light-y",((ev.clientY-b.top)/b.height*100)+"%")}})},{passive:true});
+if(stage)stage.addEventListener("pointermove",e=>{if(e.pointerType!=="mouse"||drag||galleryCoasting||galleryTarget!==null||reducedMotion())return;lightEvent=e;if(!lightFrame)lightFrame=requestAnimationFrame(()=>{lightFrame=0;const ev=lightEvent,r=ev.target.closest(".card.is-active");if(!r)return;const b=r.getBoundingClientRect();if(b.width&&b.height){r.style.setProperty("--light-x",((ev.clientX-b.left)/b.width*100)+"%");r.style.setProperty("--light-y",((ev.clientY-b.top)/b.height*100)+"%")}})},{passive:true});
 </script><script>
 (function(){
  "use strict";
