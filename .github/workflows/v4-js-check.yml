@@ -6,6 +6,7 @@ on:
       - 'v4/**'
       - 'cloudflare/alhidaa-space-api/**'
       - 'tests/v4-space*'
+      - 'tests/v4-navigation*'
       - '.github/workflows/v4-js-check.yml'
   pull_request:
     branches: [v4-dynamic-foundation]
@@ -13,6 +14,7 @@ on:
       - 'v4/**'
       - 'cloudflare/alhidaa-space-api/**'
       - 'tests/v4-space*'
+      - 'tests/v4-navigation*'
       - '.github/workflows/v4-js-check.yml'
   workflow_dispatch:
 permissions:
@@ -37,11 +39,11 @@ jobs:
           raw=(-H "Accept: application/vnd.github.raw+json")
           files=(
             v4/index.html v4/article.html v4/research.html v4/essay-1956.html
-            v4/space.html v4/space-nav.js v4/sw.js v4/news-2026-12-21.js v4/stories-catalog.js v4/bulletin-player.js v4/bulletin-recordings.js v4/bulletin-20261222-lamia.mp3 v4/robots.txt v4/sitemap.xml v4/_headers
+            v4/space.html v4/about.html v4/privacy.html v4/space-nav.js v4/navigation-memory.js v4/sw.js v4/news-2026-12-21.js v4/stories-catalog.js v4/bulletin-player.js v4/bulletin-recordings.js v4/bulletin-20261222-lamia.mp3 v4/robots.txt v4/sitemap.xml v4/_headers
             cloudflare/alhidaa-space-api/worker.js
             cloudflare/alhidaa-space-api/schema.sql
             cloudflare/alhidaa-space-api/002_daily_photo_metadata.sql
-            tests/v4-js-syntax.mjs tests/v4-space.test.mjs tests/v4-space-sql.py
+            tests/v4-js-syntax.mjs tests/v4-navigation.test.mjs tests/v4-space.test.mjs tests/v4-space-sql.py
           )
           ref="$SOURCE_SHA"
           branch_sha() {
@@ -65,6 +67,8 @@ jobs:
       - name: Check every V4 inline and external script
         run: |
           node tests/v4-js-syntax.mjs
+      - name: Navigation memory regression checks
+        run: node --test tests/v4-navigation.test.mjs
       - name: Space regression checks
         run: |
           node --test tests/v4-space.test.mjs

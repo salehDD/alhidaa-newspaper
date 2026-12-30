@@ -41,6 +41,7 @@
   let initial = entry.snapshot || null, hooks = null, prepared = false, restoring = !!initial;
   let frame = 0, retries = [], deadline = 0, clickTarget = null, lastApplied = null;
   const readerPanels = ["ahReadSmart","ahReadProof"];
+  const regionWrites = new Map();
   const detailsKey = (el, i) => el.id ? "id:" + el.id : "n:" + i;
   const usable = el => el && !el.closest("[hidden]") && el.getBoundingClientRect().height > 0;
   function identify(el) {
@@ -58,6 +59,50 @@
     if (anchor.href) return Array.from(document.querySelectorAll("a[href]")).find(a => a.href === anchor.href) || null;
     return null;
   }
+  function captureRegions(anchor, element) {
+    const regions = [];
+    for (const el of document.querySelectorAll("[id]")) {
+      if (!el.clientHeight || !el.clientWidth) continue;
+      const style = getComputedStyle(el);
+      const scrolls = value => /^(auto|scroll|overlay)$/.test(value);
+      if (!(scrolls(style.overflowY) && el.scrollHeight > el.clientHeight+1) &&
+          !(scrolls(style.overflowX) && el.scrollWidth > el.clientWidth+1)) continue;
+      if (!usable(el)) continue;
+      const saved = {id:el.id,x:el.scrollLeft,y:el.scrollTop};
+      if (anchor && element && element !== el && el.contains(element) && usable(element)) {
+        saved.anchor = {...anchor, offset:element.getBoundingClientRect().top - el.getBoundingClientRect().top};
+      }
+      regions.push(saved);
+    }
+    return regions;
+  }
+  function restoreRegions() {
+    for (const saved of initial?.regions || []) {
+      const region = document.getElementById(saved.id);
+      if (!usable(region) || !region.clientHeight || !region.clientWidth) continue;
+      let y = Number(saved.y)||0, x = Number(saved.x)||0;
+      const target = findAnchor(saved.anchor);
+      if (usable(target) && region.contains(target) && Number.isFinite(saved.anchor?.offset)) {
+        y = region.scrollTop + target.getBoundingClientRect().top - region.getBoundingClientRect().top - saved.anchor.offset;
+      }
+      y = Math.max(0,Math.min(y,region.scrollHeight-region.clientHeight));
+      // Negative horizontal scroll positions are valid in right-to-left containers.
+      const last = regionWrites.get(saved.id);
+      const sameLayout = last && last.height===region.scrollHeight && last.width===region.scrollWidth &&
+        Math.abs(last.targetY-y)<2 && Math.abs(last.targetX-x)<2;
+      if (sameLayout && (Math.abs(last.y-region.scrollTop)>4 || Math.abs(last.x-region.scrollLeft)>4)) {
+        stopRestore(); return false;
+      }
+      if (Math.abs(region.scrollTop-y)>1 || Math.abs(region.scrollLeft-x)>1) {
+        const old = region.style.scrollBehavior;
+        region.style.scrollBehavior = "auto";
+        region.scrollTop = y; region.scrollLeft = x;
+        region.style.scrollBehavior = old;
+      }
+      regionWrites.set(saved.id,{x:region.scrollLeft,y:region.scrollTop,targetX:x,targetY:y,height:region.scrollHeight,width:region.scrollWidth});
+    }
+    return true;
+  }
   function capture(target, context) {
     const y = window.scrollY, x = window.scrollX;
     let anchor = identify(target);
@@ -69,13 +114,14 @@
       const sample = document.elementFromPoint(Math.round(innerWidth * .5), Math.min(innerHeight - 1, 150));
       anchor = identify(sample); element = findAnchor(anchor);
     }
+    const regions = captureRegions(anchor,element);
     if (y > 0 && usable(element) && !fixed(element)) anchor.offset = element.getBoundingClientRect().top;
     else anchor = null;
     const details = Array.from(document.querySelectorAll("details")).map((el, i) => [detailsKey(el,i),el.open]);
     let custom = null;
     try { custom = hooks?.capture?.(target, context) || null; } catch (e) { console.warn("Navigation state:",e); }
     const readerPanel = readerPanels.find(id => document.getElementById(id)?.getAttribute("aria-expanded")==="true") || "";
-    const snapshot = {x,y,anchor,details,custom,readerPanel};
+    const snapshot = {x,y,anchor,details,custom,readerPanel,regions};
     entry = {...entry,snapshot};
     write(entry);
     return snapshot;
@@ -108,6 +154,7 @@
       const button = document.getElementById(initial.readerPanel);
       if (usable(button) && button.getAttribute("aria-expanded") !== "true") button.click();
     }
+    if (!restoreRegions()) return;
     const el = findAnchor(initial.anchor);
     let y = initial.y || 0;
     if (usable(el) && Number.isFinite(initial.anchor?.offset))
@@ -133,7 +180,7 @@
   }
   function beginRestore(persisted = false) {
     if (!initial) return;
-    stopRestore(); restoring = true; lastApplied = null; deadline = Date.now() + 14000;
+    stopRestore(); restoring = true; lastApplied = null; regionWrites.clear(); deadline = Date.now() + 14000;
     if (persisted) {
       try { hooks?.restore?.(initial.custom,true); } catch (e) { console.warn("Navigation restore:",e); }
     }
@@ -157,7 +204,7 @@
     prepared = false;
     if (e.persisted) {
       entry = read() || entry;
-      initial = entry.snapshot || initial;
+      initial = entry.snapshot || null;
       if (initial) beginRestore(true);
     } else refresh();
   });
@@ -182,6 +229,11 @@
     get hasPrevious() { return !!entry.previous; },
     register(adapter) { hooks = adapter; },
     prepare, refresh,
+    reset() {
+      stopRestore(); initial = null; lastApplied = null; regionWrites.clear(); prepared = false;
+      entry = {...entry,snapshot:null}; write(entry);
+      try { sessionStorage.removeItem(PENDING); } catch {}
+    },
     cancel: stopRestore
   };
 })();
