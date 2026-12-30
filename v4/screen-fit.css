@@ -1,0 +1,84 @@
+/* Alhidaa responsive screen-fit layout. Keep the glass identity and original
+   carousel transforms, touch handling, motion and editorial content unchanged. */
+html[data-alhidaa-layout]{
+ --screen-gutter:clamp(5px,.8vw,16px);
+ --safe-top:env(safe-area-inset-top,0px);
+ --safe-right:env(safe-area-inset-right,0px);
+ --safe-bottom:env(safe-area-inset-bottom,0px);
+ --safe-left:env(safe-area-inset-left,0px);
+ min-height:100%;
+ background-color:#e2e4ff;
+}
+html[data-alhidaa-layout][data-alhidaa-theme="night"]{background-color:#090a18}
+html[data-alhidaa-layout] body{
+ box-sizing:border-box;margin:0;min-height:100vh;min-height:100dvh;
+ padding:var(--safe-top) var(--safe-right) var(--safe-bottom) var(--safe-left);
+}
+html[data-alhidaa-layout] body>main{
+ box-sizing:border-box;width:calc(100% - 2 * var(--screen-gutter));max-width:none;min-width:0;
+ min-height:calc(100vh - var(--safe-top) - var(--safe-bottom));
+ min-height:calc(100dvh - var(--safe-top) - var(--safe-bottom));margin-inline:auto;
+}
+/* Leave an unobstructed, almost edge-to-edge canvas; scrolling remains native.
+   Fixed scrolling content is not stretched to a fixed viewport height. */
+html[data-alhidaa-layout="home"] body>main{margin-block:0}
+html[data-alhidaa-layout="home"] body .lead-story{width:100%;max-width:none}
+html[data-alhidaa-layout="home"] .lead-media{height:clamp(360px,52vh,620px);height:clamp(360px,52svh,620px)}
+html[data-alhidaa-layout="home"] .lead-copy{max-width:900px}
+html[data-alhidaa-layout="home"] #stage{
+ --screen-card-height:clamp(414px,60vh,590px);
+ --screen-card-height:clamp(414px,60svh,590px);
+ width:calc(100% + 2 * var(--screen-gutter));max-width:none;
+ margin-inline:calc(-1 * var(--screen-gutter));
+ height:calc(var(--screen-card-height) + 86px);
+}
+html[data-alhidaa-layout="home"] #stage>.card{width:min(53%,680px);height:var(--screen-card-height)}
+/* Let the article's glass panel and cover fill the width; retain readable lines. */
+html[data-alhidaa-layout="article"] body>main.article-page{margin-block:12px 0}
+html[data-alhidaa-layout="article"] .article-shell{width:100%;max-width:none}
+html[data-alhidaa-layout="article"] .article-cover{height:clamp(260px,53vh,640px);height:clamp(260px,53svh,640px)}
+html[data-alhidaa-layout="article"] .article-content{
+ max-width:1080px;width:100%;margin-inline:auto;
+ padding:clamp(18px,3vw,42px) clamp(16px,3vw,42px) 36px;
+}
+/* Other reading surfaces use the full panel width, without excessively long
+   lines of continuous text on very wide displays. */
+html[data-alhidaa-layout="essay"] body>main{padding:14px 0 28px}
+html[data-alhidaa-layout="essay"] .essay>.body{max-width:1060px;margin-inline:auto}
+html[data-alhidaa-layout="opinion"] .opinion-detail-body{max-width:1040px;margin-inline:auto}
+html[data-alhidaa-layout="opinion"] .opinion-detail-top{max-width:1040px;margin-inline:auto}
+html[data-alhidaa-layout="research"] :is(.bodycopy,.notice){max-width:1050px}
+html[data-alhidaa-layout="about"] :is(.editorial-section,.intro)>:is(p,ul,ol){max-width:1000px}
+html[data-alhidaa-layout="saved"] body>main{padding:25px clamp(12px,2vw,30px) 35px}
+html[data-alhidaa-layout="saved"] .saved-article-link{overflow-wrap:anywhere}
+html[data-alhidaa-layout="privacy"] body>main{padding:clamp(18px,3vw,32px);margin-block:10px}
+html[data-alhidaa-layout="privacy"] body>main p{max-width:1000px}
+@media(max-width:680px){
+ html[data-alhidaa-layout]{--screen-gutter:4px}
+ html[data-alhidaa-layout="home"] .lead-media{height:auto;min-height:0}
+ html[data-alhidaa-layout="home"] .lead-media>img{height:clamp(220px,36vh,365px);height:clamp(220px,36svh,365px)}
+ html[data-alhidaa-layout="home"] #stage{
+  --screen-card-height:clamp(350px,56vh,500px);
+  --screen-card-height:clamp(350px,56svh,500px);
+  height:calc(var(--screen-card-height) + 58px);
+ }
+ html[data-alhidaa-layout="home"] #stage>.card{width:min(80%,390px);height:var(--screen-card-height)}
+ html[data-alhidaa-layout="home"] .hub{padding-inline:12px}
+ html[data-alhidaa-layout="article"] body>main.article-page{margin-block:5px 0}
+ html[data-alhidaa-layout="article"] .article-cover{height:clamp(240px,43vh,420px);height:clamp(240px,43svh,420px)}
+ html[data-alhidaa-layout="article"] .article-content{padding:20px 16px 28px}
+ html[data-alhidaa-layout="essay"] .essay>.body{padding-inline:16px}
+}
+@media(max-width:360px){
+ html[data-alhidaa-layout="home"] #stage{
+  --screen-card-height:clamp(336px,54vh,440px);
+  --screen-card-height:clamp(336px,54svh,440px);
+ }
+ html[data-alhidaa-layout="home"] #stage>.card{width:82%}
+}
+@media(orientation:landscape) and (max-height:540px){
+ html[data-alhidaa-layout="home"] #stage{--screen-card-height:clamp(290px,78vh,414px);--screen-card-height:clamp(290px,78svh,414px)}
+ html[data-alhidaa-layout="home"] .lead-media{min-height:0}
+ @media(min-width:681px){html[data-alhidaa-layout="home"] .lead-media{height:clamp(260px,78vh,430px);height:clamp(260px,78svh,430px)}}
+}
+@media(display-mode:standalone){html[data-alhidaa-layout] body>main{min-height:calc(100dvh - var(--safe-top) - var(--safe-bottom))}}
