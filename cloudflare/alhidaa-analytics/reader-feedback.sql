@@ -1,0 +1,7 @@
+CREATE TABLE IF NOT EXISTS reader_feedback (
+ event_id TEXT PRIMARY KEY, recorded_at INTEGER NOT NULL, session_day TEXT NOT NULL,
+ article_id TEXT NOT NULL DEFAULT '', language TEXT NOT NULL CHECK(language IN ('ar','fr')),
+ kind TEXT NOT NULL CHECK(kind IN ('helpful','clarification','new_information','deeper_understanding','more_details'))
+);
+CREATE INDEX IF NOT EXISTS reader_feedback_recorded ON reader_feedback(recorded_at);
+CREATE INDEX IF NOT EXISTS reader_feedback_session_time ON reader_feedback(session_day,recorded_at);

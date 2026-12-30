@@ -1,0 +1,26 @@
+/* Liquid glass reader controls — scoped to article details and the saved library. */
+#readerFeedback{--rg-ink:#f1efff;--rg-accent:#c3b5ff;--rg-rim:#f0ebff3d;--rg-light:#ffffff26;--rg-low:#b7a5f40b;--rg-selected:#aca0ff25;margin:30px 0 12px;color:var(--rg-ink)}
+body.day #readerFeedback{--rg-ink:#30294a;--rg-accent:#5e46b5;--rg-rim:#a498cf49;--rg-light:#ffffff99;--rg-low:#e3dcff1f;--rg-selected:#a994ed23}
+#readerFeedback .reader-glass{display:grid;gap:3px;padding:5px;border:1px solid var(--rg-rim);border-radius:22px;background:linear-gradient(150deg,var(--rg-light),var(--rg-low));box-shadow:inset 0 1px 0 #ffffff60,0 5px 16px #2817570c;-webkit-backdrop-filter:blur(18px) saturate(145%);backdrop-filter:blur(18px) saturate(145%)}
+#readerFeedback .reader-actionbar{grid-template-columns:repeat(4,minmax(0,1fr))}
+#readerFeedback .reader-valuebar{grid-template-columns:repeat(3,minmax(0,1fr))}
+#readerFeedback .reader-glass button{appearance:none;-webkit-appearance:none;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;min-width:0;min-height:65px;width:100%;padding:9px 3px;border:1px solid transparent;border-radius:16px;background:transparent;color:var(--rg-ink);box-shadow:none;font-family:inherit;font-size:clamp(11px,2.4vw,13px);font-weight:500;line-height:1.3;text-align:center;cursor:pointer;-webkit-tap-highlight-color:transparent;touch-action:manipulation;transition:background .2s ease,border-color .2s ease,color .2s ease,scale .17s cubic-bezier(.22,.82,.26,1)}
+#readerFeedback .reader-glass button svg{width:23px;height:23px;flex-shrink:0}
+#readerFeedback .reader-glass button[aria-pressed="true"]{background:var(--rg-selected);border-color:var(--rg-rim);color:var(--rg-accent);box-shadow:inset 0 1px 0 #ffffff36;font-weight:650}
+#readerFeedback .reader-glass button[aria-pressed="true"] svg{stroke-width:2}
+#readerFeedback #reactSave[aria-pressed="true"] svg{fill:var(--rg-selected)}
+#readerFeedback .reader-glass button:active{scale:.96;transform:none}
+#readerFeedback .reader-glass button:focus-visible,#readerFeedback .reader-utility :is(a,button):focus-visible{outline:2px solid var(--rg-accent);outline-offset:2px}
+@media(hover:hover){#readerFeedback .reader-glass button:hover{background:var(--rg-selected)}}
+#readerFeedback .reader-value-title{margin:21px 3px 9px;font-size:clamp(14px,3.4vw,17px);font-weight:650;line-height:1.5;color:var(--rg-ink)}
+#readerFeedback .reader-valuebar button{min-height:62px}
+#readerFeedback .reader-valuebar button svg{width:22px;height:22px}
+#readerFeedback .reader-status{font-size:12px;min-height:1.5em;margin:8px 3px 0;line-height:1.5;color:var(--rg-accent)}
+#readerFeedback .reader-utility{display:flex;align-items:center;gap:8px 15px;flex-wrap:wrap;margin:1px 3px 0}
+#readerFeedback .reader-utility :is(a,button){display:inline-flex;align-items:center;gap:5px;min-height:44px;appearance:none;border:0;padding:0;background:transparent;color:var(--rg-ink);font-family:inherit;font-size:12px;text-decoration:none;cursor:pointer;opacity:.85;touch-action:manipulation}
+#readerFeedback .reader-utility a{margin-inline-end:auto}
+#readerFeedback .reader-utility svg{width:16px;height:16px}
+@media(max-width:360px){#readerFeedback .reader-glass{padding:3px;gap:2px;border-radius:18px}#readerFeedback .reader-glass button{padding:8px 2px;border-radius:14px}}
+@media(prefers-reduced-motion:reduce){#readerFeedback .reader-glass button{transition:none!important;scale:1!important}}
+@media(prefers-contrast:more){#readerFeedback .reader-glass,#readerFeedback .reader-glass button[aria-pressed="true"]{border-color:currentColor}}
+@media(prefers-reduced-transparency:reduce){#readerFeedback .reader-glass{-webkit-backdrop-filter:none;backdrop-filter:none;background:#28233e}body.day #readerFeedback .reader-glass{background:#f5f1fc}}

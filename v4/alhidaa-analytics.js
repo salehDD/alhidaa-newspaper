@@ -68,11 +68,18 @@
  // Record affirmative actions only. An undo is not a new like or save.
  document.addEventListener("click",e=>{
   if(!started||off()||!(e.target instanceof Element))return;
-  const reaction=e.target.closest("#reactLike,#reactDislike,#reactSave");
+  const reaction=e.target.closest("#reactLike,#reactDislike,#reactSave:not([data-reader-choice])");
   if(reaction){const types={reactLike:"like",reactDislike:"dislike",reactSave:"save"};setTimeout(()=>{if(reaction.getAttribute("aria-pressed")==="true")send(types[reaction.id])},0);return}
   const star=e.target.closest("[data-star]");if(star&&star.closest("#stars,#storyRating")){const selected=star.closest("#storyRating")?document.querySelector("#stage .card.is-active"):null;send("rating",{rating:Number(star.dataset.star),article:selected?fromUrl(selected.href||""):fromUrl()});return}
   const share=e.target.closest(".ah-sharing [data-ah=copy],.ah-sharing [data-ah=share],.ah-sharing [data-ah=shareImage],.ah-sharing [data-ah=download],.ah-sharing .ah-platform");
   if(share){const field=share.closest(".ah-sharing")?.querySelector("[data-ah=linkField]");send("share",{article:fromUrl(field?.value||location.href)});}
  },true);
+ document.addEventListener("alhidaa-reader-choice",e=>{
+  if(!started||off()||page!=="article")return;
+  const k=e.detail?.kind;if(!["helpful","clarification","save","new_information","deeper_understanding","more_details"].includes(k))return;
+  const id=typeof e.detail?.article==="string"&&safeId.test(e.detail.article)?e.detail.article:fromUrl();
+  send(k,{article:id});
+ });
+ document.addEventListener("alhidaa-native-share",()=>{if(started&&!off()&&page==="article")send("share")});
  resume();
 })();
