@@ -1,0 +1,42 @@
+{
+  "id": "news-mauritania-kitab-khidmati-20261230",
+  "section": "mauritania",
+  "cat": "موريتانيا · رقمنة",
+  "catFr": "Mauritanie · Numérique",
+  "title": "إتاحة خدمة «كتاب» للمراسلات الإدارية عبر «خدماتي»",
+  "titleFr": "La messagerie administrative KITAB accessible via Khidmati",
+  "desc": "دمج الخدمة في تطبيق خدماتي يتيح لموظفي الجهات المرتبطة بالنظام متابعة المراسلات عبر الهاتف.",
+  "descFr": "L’intégration dans Khidmati permet aux agents des organismes raccordés de suivre leurs correspondances sur mobile.",
+  "full": "أُتيحت خدمة «كتاب» الخاصة بالمراسلات الإدارية عبر تطبيق «خدماتي»، في خطوة جديدة نحو رقمنة تداول الوثائق داخل الإدارة الموريتانية، وفق ما أفادت به تغطيات محلية.\n\nوتمكن الخدمة موظفي الجهات العمومية المرتبطة بالنظام من الاطلاع على المراسلات الإدارية ومتابعتها عبر الهاتف الذكي، وفق الصلاحيات الممنوحة لكل مستخدم.\n\nويتعلق هذا التطور بالمراسلات الداخلية للإدارة، وليس بفتح خدمة عامة للمواطنين لإرسال المراسلات إلى مختلف الجهات. ولم تُعلن التغطيات المتاحة عدد المؤسسات المرتبطة بالخدمة أو جدول تعميمها.\n\nويعتمد نجاح مثل هذه المبادرات على اعتمادها الفعلي داخل المؤسسات، وتدريب الموظفين، وتأمين تداول الوثائق الرسمية وحماية البيانات.",
+  "fullFr": "Le service KITAB, dédié à la correspondance administrative, est désormais accessible dans l’application Khidmati, selon les informations relayées par la presse locale. Cette intégration constitue une nouvelle étape dans la numérisation des échanges documentaires de l’administration mauritanienne.\n\nElle permet aux agents des organismes publics raccordés au système de consulter et de suivre la correspondance administrative depuis leur smartphone, selon leurs droits d’accès.\n\nIl s’agit d’un outil interne à l’administration, et non d’un service général permettant aux citoyens d’écrire à tous les organismes. Les informations disponibles ne précisent ni le nombre d’institutions raccordées ni le calendrier de généralisation.\n\nLa réussite de ce type d’initiative dépend de son adoption effective au sein des institutions, de la formation des agents, de la sécurisation des documents officiels et de la protection des données.",
+  "source": "تقدمي — خدمة كتاب عبر خدماتي",
+  "sourceFr": "Tig — intégration de KITAB dans Khidmati",
+  "sourceUrl": "https://tig.mr/contents/article/65675",
+  "detailSources": [
+    {
+      "label": "تقدمي — خدمة كتاب عبر خدماتي",
+      "labelFr": "Tig — intégration de KITAB dans Khidmati",
+      "url": "https://tig.mr/contents/article/65675"
+    },
+    {
+      "label": "طوارئ — إعلان رقمنة المراسلات",
+      "labelFr": "Tawari — annonce de numérisation",
+      "url": "https://tawari.info/article/22757"
+    },
+    {
+      "label": "مدار — تحديثات الخدمات الرقمية",
+      "labelFr": "Madar — évolution des services numériques",
+      "url": "https://madar.mr/mauritanie/mauritania-anrpts-population-register-seven-new-centres-2026-civil-status-extracts-fully-digital-interior-minister-visit-kitab-khidmati-20261230"
+    }
+  ],
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Woman_sits_at_desk_working_on_laptop_in_home_office.jpg/960px-Woman_sits_at_desk_working_on_laptop_in_home_office.jpg",
+  "credit": "صورة توضيحية لاستخدام الحاسوب في العمل الرقمي، أغسطس 2026، لا تعرض تطبيق كتاب · Shixart1985 / Wikimedia Commons · CC BY 2.0",
+  "creditFr": "Illustration de travail numérique sur ordinateur, août 2026, ne montrant pas KITAB · Shixart1985 / Wikimedia Commons · CC BY 2.0",
+  "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Woman_sits_at_desk_working_on_laptop_in_home_office.jpg",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "detailMethod": "حرر الخبر من التغطيات المتاحة مع توضيح أن الخدمة مخصصة للموظفين المخولين. الصورة توضيحية.",
+  "detailMethodFr": "Rédaction à partir des médias disponibles, en précisant que le service est destiné aux agents habilités. Photo d’illustration.",
+  "publishedAt": "2026-12-30T17:19:56Z",
+  "dateISO": "2026-12-30",
+  "date": "30 ديسمبر 2026"
+}

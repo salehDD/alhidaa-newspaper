@@ -1,0 +1,37 @@
+{
+  "id": "news-somelec-planned-outages-20261230",
+  "section": "mauritania",
+  "cat": "موريتانيا · خدمات",
+  "catFr": "Mauritanie · Services",
+  "title": "صوملك تعلن انقطاعات مبرمجة شمال نواكشوط",
+  "titleFr": "La SOMELEC annonce des coupures programmées au nord de Nouakchott",
+  "desc": "أعمال صيانة الخميس 31 ديسمبر والثلاثاء 5 يناير تمس عدة مناطق ومحاور.",
+  "descFr": "Des travaux de maintenance le 31 décembre et le 5 janvier concernent plusieurs zones et axes.",
+  "full": "أعلنت الشركة الموريتانية للكهرباء «صوملك» عن انقطاعات مبرمجة في مناطق شمال نواكشوط يومي الخميس 31 ديسمبر 2026 والثلاثاء 5 يناير 2027، في إطار أعمال صيانة على مستوى المحطة الشمالية.\n\nومن المقرر أن تشمل الانقطاعات الخميس، من الساعة التاسعة صباحًا إلى منتصف النهار، محور مطار أم التونسي وعددًا من المناطق الواقعة على الطريق شمال العاصمة، من بينها أغنودرت وميناء تانيت وبلواخ.\n\nأما أعمال الثلاثاء 5 يناير، فمن المقرر أن تمتد من التاسعة صباحًا إلى الرابعة عصرًا، وتشمل المنطقة الصناعية ومصانع الإسمنت المعنية.\n\nودعت الشركة المشتركين إلى اتخاذ الاحتياطات اللازمة، والتنبه إلى أن الشبكة ينبغي اعتبارها تحت التوتر الكهربائي خلال فترة الأعمال.",
+  "fullFr": "La Société mauritanienne d’électricité (SOMELEC) annonce des coupures programmées dans des zones au nord de Nouakchott le jeudi 31 décembre 2026 et le mardi 5 janvier 2027, dans le cadre d’opérations de maintenance au poste Nord.\n\nJeudi, de 9 h à midi, les interruptions prévues concernent l’axe de l’aéroport d’Oumtounsy et plusieurs localités au nord de la capitale, dont Agonodert, le port de Tanit et Blawakh.\n\nLe mardi 5 janvier, les travaux doivent se dérouler de 9 h à 16 h et concerner la zone industrielle ainsi que les cimenteries visées par l’annonce.\n\nLa société appelle les abonnés à prendre les précautions nécessaires et à considérer le réseau comme étant sous tension pendant les travaux.",
+  "source": "صحراء ميديا — إعلان صوملك",
+  "sourceFr": "Sahara Médias — annonce SOMELEC",
+  "sourceUrl": "https://saharamedias.net/272409/",
+  "detailSources": [
+    {
+      "label": "صحراء ميديا — إعلان صوملك",
+      "labelFr": "Sahara Médias — annonce SOMELEC",
+      "url": "https://saharamedias.net/272409/"
+    },
+    {
+      "label": "طوارئ — مواعيد الانقطاعات",
+      "labelFr": "Tawari — horaires des coupures",
+      "url": "https://www.tawari.info/article/22694"
+    }
+  ],
+  "image": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Nouakchott%E2%80%93Oumtounsy_International_Airport%EF%BC%88birdsight%EF%BC%89.jpg",
+  "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Nouakchott%E2%80%93Oumtounsy_International_Airport%EF%BC%88birdsight%EF%BC%89.jpg",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "credit": "مطار أم التونسي، أحد المحاور الواردة في الإعلان، صورة جوية 23 مارس 2025 · SummmerSky / Wikimedia Commons · CC0",
+  "creditFr": "Aéroport d’Oumtounsy, un des axes mentionnés dans l’annonce, vue aérienne du 23 mars 2025 · SummmerSky / Wikimedia Commons · CC0",
+  "detailMethod": "حرر الإعلان من التغطية المحلية مع ذكر المواعيد كما أعلنتها الشركة. الصورة لمطار أم التونسي ولا توثق أعمال الصيانة.",
+  "detailMethodFr": "Annonce rédigée à partir des médias locaux, avec les horaires communiqués par la société. La photo montre l’aéroport, pas les travaux.",
+  "publishedAt": "2026-12-30T17:19:56Z",
+  "dateISO": "2026-12-30",
+  "date": "30 ديسمبر 2026"
+}

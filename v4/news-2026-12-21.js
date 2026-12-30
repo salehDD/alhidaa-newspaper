@@ -2892,23 +2892,28 @@ const alhidaaDec21Cards = [
     "creditFr": "Palais présidentiel de Nouakchott, archive de contexte ne montrant pas l’incident · Ivik93 / Wikimedia Commons · CC BY-SA 4.0"
   },
   {
-    "dateISO": "2026-12-24",
-    "date": "24 ديسمبر 2026",
-    "publishedAt": "2026-12-24T23:43:21Z",
+    "dateISO": "2026-12-30",
+    "date": "30 ديسمبر 2026",
+    "publishedAt": "2026-12-30T17:19:56Z",
     "id": "news-nouakchott-cement-shops-20261224",
     "section": "mauritania",
     "cat": "موريتانيا · الاقتصاد",
     "catFr": "Mauritanie · Économie",
-    "title": "إغلاق 39 محلاً لبيع الإسمنت في نواكشوط",
-    "titleFr": "Fermeture de 39 commerces de ciment à Nouakchott",
-    "desc": "وزارة التجارة تعلن إغلاق محلات إثر مخالفات تتعلق بضبط الأسعار، أبرزها غياب الفوترة.",
-    "descFr": "Le ministère du Commerce annonce des fermetures pour des manquements aux règles de contrôle des prix, notamment l’absence de factures.",
-    "full": "نواكشوط | الحِداء\n\nأعلنت وزارة التجارة والسياحة إغلاق 39 محلاً لبيع الإسمنت في ولايات نواكشوط الثلاث خلال 24 ساعة، إثر حملة تفتيش رصدت مخالفات تتعلق بتطبيق إجراءات ضبط الأسعار، خصوصاً غياب الفوترة.\n\nوبموجب اتفاق 29 نوفمبر، حُدد سقف سعر كيس الإسمنت للمستهلك عند 310 أواق جديدة للفئة 42.5، و295 أوقية جديدة للفئة 32.5. وأعلنت الوزارة استمرار حملات الرقابة لتشمل أسواق العاصمة والداخل.\n\nوتأتي الحملة ضمن مساعي الحد من المضاربة وضمان وصول مواد البناء بالسعر المحدد. ويظل انتظام المعروض وتتبع مسارات توزيعه إلى جانب التفتيش من العوامل المؤثرة في استقرار أسعار الإسمنت بالسوق.",
-    "fullFr": "Nouakchott | ALHIDAA\n\nLe ministère du Commerce et du Tourisme a annoncé la fermeture de 39 commerces de ciment dans les trois wilayas de Nouakchott en vingt-quatre heures, après des inspections ayant relevé des manquements aux règles de contrôle des prix, notamment l’absence de factures.\n\nL’accord du 29 novembre plafonne le prix du sac destiné au consommateur à 310 nouvelles ouguiyas pour la classe 42,5 et à 295 pour la classe 32,5. Le ministère a annoncé la poursuite des contrôles dans la capitale et à l’intérieur du pays.\n\nCette campagne vise à limiter la spéculation et à faire respecter les prix fixés. La régularité de l’offre et le suivi des circuits de distribution, au-delà des inspections, restent des facteurs déterminants pour la stabilité du marché.",
-    "source": "صحراء ميديا · مراسلون، نقلاً عن وزارة التجارة",
-    "sourceFr": "Sahara Médias · Mourassiloun, d’après le ministère du Commerce",
-    "sourceUrl": "https://saharamedias.net/271943/",
+    "title": "وزارة التجارة تتحرك لاحتواء أزمة سوق الإسمنت",
+    "titleFr": "Le Commerce tente d’apaiser les tensions sur le marché du ciment",
+    "desc": "لقاء مع صناع اللبن وباعة الإسمنت بعد احتجاجات، في إطار مساعي ضبط الأسعار والتوزيع.",
+    "descFr": "Rencontre avec les producteurs de blocs et les détaillants après des protestations, dans le cadre du contrôle des prix et de la distribution.",
+    "full": "بحث الأمين العام لوزارة التجارة والسياحة، يحي بوب الطالب، الثلاثاء 29 ديسمبر، مطالب صناع اللبن وباعة الإسمنت، خلال اجتماع أعقب احتجاجات نفذها عاملون في القطاع أمام مقر الوزارة.\n\nوتناول اللقاء الصعوبات التي يواجهها المتعاملون في السوق، ومسار توزيع الإسمنت، ومدى الالتزام بالأسعار المحددة. وأكدت الوزارة مواصلة العمل للحد من المضاربة وضمان احترام التسعيرة المعتمدة.\n\nوكانت الوزارة قد أعلنت في وقت سابق إغلاق 39 محلًا لبيع الإسمنت في ولايات نواكشوط الثلاث، إثر عمليات تفتيش رصدت مخالفات، خصوصًا غياب الفوترة.\n\nويحدد اتفاق 29 نوفمبر سقف سعر الكيس للمستهلك عند 310 أواق جديدة للإسمنت من فئة 42.5 و295 أوقية للفئة 32.5. ولم يُعلن عقب الاجتماع قرار جديد بتعديل الأسعار.",
+    "fullFr": "Le secrétaire général du ministère du Commerce et du Tourisme, Yahya Boub Taleb, a examiné mardi 29 décembre les revendications des fabricants de blocs et des détaillants de ciment, lors d’une réunion qui faisait suite à des protestations de professionnels du secteur devant le ministère.\n\nLes échanges ont porté sur les difficultés rencontrées par les professionnels, les circuits de distribution du ciment et le respect des tarifs fixés. Le ministère a réaffirmé sa volonté de lutter contre la spéculation et de faire respecter les prix en vigueur.\n\nIl avait auparavant annoncé la fermeture de 39 commerces dans les trois wilayas de Nouakchott après des inspections révélant notamment l’absence de factures.\n\nL’accord du 29 novembre fixe le plafond du sac de ciment vendu au consommateur à 310 nouvelles ouguiyas pour la classe 42,5 et 295 pour la classe 32,5. Aucun nouveau changement tarifaire n’a été annoncé à l’issue de la réunion.",
+    "source": "مدار، صحراء ميديا ومراسلون",
+    "sourceFr": "Madar, Sahara Médias et Mourassiloun",
+    "sourceUrl": "https://madar.mr/اجتماع-بوزارة-التجارة-يبحث-مطالب-صناع-اللبن-وباعة-الإسمنت",
     "detailSources": [
+      {
+        "label": "مدار — اجتماع وزارة التجارة مع المتعاملين",
+        "labelFr": "Madar — réunion du ministère avec les professionnels",
+        "url": "https://madar.mr/اجتماع-بوزارة-التجارة-يبحث-مطالب-صناع-اللبن-وباعة-الإسمنت"
+      },
       {
         "label": "صحراء ميديا: حملة التفتيش",
         "labelFr": "Sahara Médias : inspections",
@@ -2924,7 +2929,11 @@ const alhidaaDec21Cards = [
     "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Stockage_de_ciments.JPG",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
     "credit": "أكياس إسمنت مكدسة في تونس — صورة توضيحية أرشيفية لا تمثل المحلات المغلقة في نواكشوط · Oussama zrafi / Wikimedia Commons · CC BY-SA 3.0",
-    "creditFr": "Sacs de ciment empilés en Tunisie — photo d’illustration d’archives ne montrant pas les commerces fermés à Nouakchott · Oussama zrafi / Wikimedia Commons · CC BY-SA 3.0"
+    "creditFr": "Sacs de ciment empilés en Tunisie — photo d’illustration d’archives ne montrant pas les commerces fermés à Nouakchott · Oussama zrafi / Wikimedia Commons · CC BY-SA 3.0",
+    "detailMethod": "تحديث للخبر السابق حول إغلاق المحلات دون إنشاء بطاقة مكررة. لم يثبت تغيير التسعيرة. الصورة أرشيفية للتوضيح.",
+    "detailMethodFr": "Mise à jour de l’article précédent sur les fermetures, sans doublon. Aucun changement de prix confirmé. Photo d’illustration.",
+    "firstPublishedAt": "2026-12-24T23:43:21Z",
+    "updatedAt": "2026-12-30T17:19:56Z"
   },
   {
     "dateISO": "2026-12-24",
@@ -5088,13 +5097,23 @@ const alhidaaDec21Cards = [
     "section": "world",
     "cat": "دولي · سياسة",
     "catFr": "Monde · Politique",
-    "title": "ترامب يدافع عن ضرب كوبا وسط رفض دولي",
-    "titleFr": "Trump défend la frappe contre Cuba sur fond de désaccord international",
-    "desc": "ترامب يتمسك بموقفه تجاه هافانا وبريطانيا وفرنسا ترفضان دعم العملية الأمريكية في مجلس الأمن.",
-    "descFr": "Trump maintient sa position envers La Havane ; Londres et Paris refusent de soutenir l’opération américaine au Conseil de sécurité.",
-    "full": "دافع الرئيس الأمريكي دونالد ترامب عن قرار ضرب كوبا خلال لقاء مع قادة من أمريكا اللاتينية والكاريبي، مؤكدًا عزمه مواصلة الضغط السياسي على هافانا، وسط تباين في المواقف الدولية تجاه التحرك الأمريكي.\n\nورفضت بريطانيا وفرنسا تأييد العملية العسكرية خلال اجتماع طارئ لمجلس الأمن، فيما أعربت روسيا عن تضامنها مع القيادة الكوبية. وأيدت بعض حكومات المنطقة موقف واشنطن، بينما دعت حكومات أخرى إلى تسوية سلمية.\n\nوكانت هافانا قد أدانت الضربة وقطعت ما تبقى من علاقاتها الدبلوماسية مع الولايات المتحدة. ورفض الرئيس الكوبي ميغيل دياز كانيل المبررات الأمنية التي قدمتها واشنطن، معتبرًا أنها لا تسوغ الاعتداء على بلاده.\n\nوتزيد هذه الخلافات من صعوبة احتواء الأزمة بين البلدين. وتركزت التطورات الموثقة حتى إعداد هذا التحديث على المواقف السياسية والدبلوماسية، ولم تتأكد ضربة أمريكية جديدة.",
-    "fullFr": "Le président américain Donald Trump a défendu sa décision de frapper Cuba lors d’une rencontre avec des dirigeants d’Amérique latine et des Caraïbes. Il a réaffirmé sa volonté de maintenir la pression politique sur La Havane, alors que l’opération divise la communauté internationale.\n\nLe Royaume-Uni et la France ont refusé de soutenir l’intervention lors d’une réunion d’urgence du Conseil de sécurité. La Russie a exprimé sa solidarité avec les autorités cubaines. Certains gouvernements de la région ont appuyé Washington, tandis que d’autres ont appelé à un règlement pacifique.\n\nLa Havane avait condamné la frappe et rompu les liens diplomatiques qui subsistaient avec les États-Unis. Le président cubain Miguel Díaz-Canel a rejeté les arguments sécuritaires américains, estimant qu’ils ne justifiaient pas une attaque contre son pays.\n\nCes divergences compliquent les efforts de désescalade. Les développements vérifiés au moment de cette mise à jour concernent principalement les positions politiques et diplomatiques ; aucune nouvelle frappe américaine n’a été confirmée.",
+    "title": "واشنطن تواصل بحث خياراتها تجاه كوبا وسط تضارب الروايات",
+    "titleFr": "Washington examine ses options face à Cuba sur fond de versions contradictoires",
+    "desc": "اتصالات دبلوماسية أمريكية غير معلنة الأطراف، فيما تنفي هافانا طلب التفاوض.",
+    "descFr": "Contacts diplomatiques américains sans interlocuteurs dévoilés ; La Havane dément avoir sollicité des discussions.",
+    "full": "تواصل واشنطن بحث خياراتها السياسية تجاه كوبا عقب الضربة الأمريكية، فيما يواجه البيت الأبيض تساؤلات بشأن مبررات العملية ومسار الأزمة بين البلدين.\n\nوتحدثت الإدارة الأمريكية عن اتصالات أجراها وزير الخارجية ماركو روبيو، من دون الكشف عن هوية الأطراف التي شملتها. ونفت هافانا أنها طلبت الدخول في محادثات مع واشنطن، وهو ما يترك مستقبل أي مسار تفاوضي غير واضح.\n\nوفي تطور آخر، أفادت رويترز، نقلًا عن ثلاثة أشخاص مطلعين لم تسمهم، بأن ترامب تلقى تقييمًا استخباراتيًا إسرائيليًا يتعلق بتهديد محتمل من كوبا. ولم تؤكد المعلومات المتاحة بصورة مستقلة صحة ذلك التقييم أو أنه كان مدعومًا بتقدير استخباراتي أمريكي مماثل.\n\nوكان ترامب قد دافع عن قرار الضربة خلال لقاء مع قادة من أمريكا اللاتينية والكاريبي، في وقت رفضت فيه بريطانيا وفرنسا تأييد العملية في مجلس الأمن. وأعربت روسيا عن تضامنها مع هافانا، التي رفضت المبررات الأمريكية وقطعت ما تبقى من علاقاتها الدبلوماسية مع واشنطن.\n\nولا تؤكد هذه التطورات وقوع ضربة أمريكية جديدة؛ فالمستجد الموثق يتعلق أساسًا بالاتصالات والمواقف السياسية والجدل حول المعلومات التي سبقت القرار.",
+    "fullFr": "Washington continue d’examiner ses options politiques vis-à-vis de Cuba après la frappe américaine, tandis que la Maison-Blanche fait face à des questions sur les justifications de l’opération et l’évolution de la crise.\n\nL’administration américaine a évoqué des échanges téléphoniques du secrétaire d’État Marco Rubio, sans révéler l’identité de ses interlocuteurs. La Havane a démenti avoir demandé l’ouverture de discussions avec Washington, laissant incertain l’avenir d’un éventuel processus de négociation.\n\nReuters a par ailleurs rapporté, en citant trois personnes informées dont les noms n’ont pas été dévoilés, que Trump avait reçu une évaluation du renseignement israélien concernant une menace potentielle émanant de Cuba. Ni la véracité de cette évaluation ni l’existence d’une appréciation américaine concordante n’ont été confirmées de manière indépendante.\n\nTrump avait défendu la frappe lors d’une rencontre avec des dirigeants d’Amérique latine et des Caraïbes. Le Royaume-Uni et la France avaient refusé de soutenir l’opération au Conseil de sécurité. La Russie avait exprimé sa solidarité avec La Havane, qui a rejeté les justifications américaines et rompu les liens diplomatiques subsistants avec Washington.\n\nCes développements ne confirment aucune nouvelle frappe américaine : les nouveautés documentées concernent principalement les contacts, les positions politiques et le débat sur les renseignements précédant la décision.",
     "detailSources": [
+      {
+        "label": "رويترز — واشنطن تبحث الخطوات المقبلة",
+        "labelFr": "Reuters — examen des prochaines étapes",
+        "url": "https://www.reuters.com/legal/government/trump-faces-mounting-questions-over-cuba-strikes-us-weighs-next-steps-2026-12-29/"
+      },
+      {
+        "label": "رويترز — معلومات استخباراتية منسوبة إلى مصادر غير مسماة",
+        "labelFr": "Reuters — renseignements rapportés par des sources anonymes",
+        "url": "https://www.reuters.com/world/trump-was-briefed-israeli-intelligence-asserting-cuba-drone-threat-sources-say-2026-12-29/"
+      },
       {
         "label": "رويترز — مواقف ترامب وردود الفعل الدولية، 30 ديسمبر",
         "labelFr": "Reuters — déclarations de Trump et réactions internationales, 30 décembre",
@@ -5111,21 +5130,21 @@ const alhidaaDec21Cards = [
         "url": "https://www.whitehouse.gov/schedule/"
       }
     ],
-    "detailMethod": "تحديث جوهري لخبر الحِداء المنشور في 28 ديسمبر، مع الإبقاء على معرّفه وعدم إنشاء خبر مكرر. الصورة التوضيحية من هافانا في 16 نوفمبر 2026 وليست من الضربة أو الاجتماع.",
-    "detailMethodFr": "Mise à jour substantielle de l’article d’ALHIDAA publié le 28 décembre, avec conservation de son identifiant. Photo d’illustration prise à La Havane le 16 novembre 2026, sans lien avec la frappe ou la réunion.",
+    "detailMethod": "تحديث الخبر الموجود دون إنشاء بطاقة مكررة؛ تصريحات الإدارة الأمريكية ونفي هافانا ورواية المصادر غير المسماة منفصلة عن الوقائع المؤكدة. الصورة أرشيفية.",
+    "detailMethodFr": "Mise à jour sans doublon ; distinction entre les déclarations américaines, le démenti cubain, les sources anonymes et les faits confirmés. Photo d’archives.",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Cuba_sign_with_Cuban_flag_Malecon_Havana_2026.jpg/960px-Cuba_sign_with_Cuban_flag_Malecon_Havana_2026.jpg",
     "credit": "العلم الكوبي على واجهة هافانا البحرية، 16 نوفمبر 2026 (صورة توضيحية) · Marcel601 / Wikimedia Commons · CC0 1.0",
     "creditFr": "Drapeau cubain sur le front de mer de La Havane, 16 novembre 2026 (illustration) · Marcel601 / Wikimedia Commons · CC0 1.0",
     "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Cuba_sign_with_Cuban_flag_Malecon_Havana_2026.jpg",
     "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-    "source": "رويترز ووكالة أسوشيتد برس",
+    "source": "رويترز وأسوشيتد برس",
     "sourceFr": "Reuters et Associated Press",
-    "sourceUrl": "https://www.reuters.com/world/americas/trump-vows-free-cuba-he-defends-attack-summit-latin-american-allies-2026-12-30/",
-    "publishedAt": "2026-12-30T11:43:13.702Z",
+    "sourceUrl": "https://www.reuters.com/legal/government/trump-faces-mounting-questions-over-cuba-strikes-us-weighs-next-steps-2026-12-29/",
+    "publishedAt": "2026-12-30T17:19:56Z",
     "dateISO": "2026-12-30",
     "date": "30 ديسمبر 2026",
     "firstPublishedAt": "2026-12-28T12:07:50.707Z",
-    "updatedAt": "2026-12-30T11:43:13.702Z"
+    "updatedAt": "2026-12-30T17:19:56Z"
   },
   {
     "id": "news-nouakchott-book-fair-opening-20261228",
@@ -6162,6 +6181,379 @@ const alhidaaDec21Cards = [
     "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Jeddah_Lighthouse_at_Jeddah_Islamic_Port_(2026).jpg",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
     "publishedAt": "2026-12-30T11:43:13.702Z",
+    "dateISO": "2026-12-30",
+    "date": "30 ديسمبر 2026"
+  },
+  {
+    "id": "news-senegal-adji-sarr-exile-mauritania-20261230",
+    "section": "africa",
+    "cat": "إفريقيا · سياسة",
+    "catFr": "Afrique · Politique",
+    "title": "لوموند تكشف تفاصيل خروج آجي سار من السنغال عبر موريتانيا",
+    "titleFr": "Le Monde revient sur le départ d’Adji Sarr du Sénégal via la Mauritanie",
+    "desc": "رواية صحفية عن مغادرة الشابة السنغالية بلادها في مارس 2024 عقب القضية التي أثارت جدلًا سياسيًا واسعًا.",
+    "descFr": "Une enquête revient sur le départ de la jeune Sénégalaise en mars 2024 après une affaire au retentissement politique majeur.",
+    "full": "كشفت صحيفة لوموند الفرنسية، في تحقيق نشرته الثلاثاء 29 ديسمبر، تفاصيل جديدة عن مغادرة السنغالية آجي سار بلادها في مارس 2024، بعدما أصبحت طرفًا في قضية قضائية مثيرة للجدل اتهمت فيها السياسي عثمان سونكو باعتداء جنسي.\n\nونقلت الصحيفة عن الصحفي السنغالي ماديامبال دياني روايته عن ترتيبات خروج سار قبل الانتخابات الرئاسية، من بينها حصولها على جواز سفر دبلوماسي وانتقالها برًا إلى موريتانيا، قبل أن تغادر نواكشوط جوًا إلى باريس.\n\nوالتقت لوموند بسار في جنيف، حيث تحدثت عن تجربتها في المنفى. وتظل تفاصيل ترتيبات مغادرتها منسوبة إلى رواية دياني، ولا تثبت بحد ذاتها مشاركة السلطات الموريتانية فيها. كما أن المرور عبر موريتانيا يعود إلى عام 2024، وليس تطورًا ميدانيًا جديدًا.\n\nويعيد التحقيق إلى الواجهة جانبًا من الأزمة السياسية التي سبقت الانتخابات السنغالية، من خلال روايات الأطراف المعنية.",
+    "fullFr": "Dans une enquête publiée le mardi 29 décembre, Le Monde revient sur le départ du Sénégal d’Adji Sarr en mars 2024. La jeune femme avait été au cœur d’une affaire judiciaire très controversée dans laquelle elle avait accusé le responsable politique Ousmane Sonko d’agression sexuelle.\n\nLe journal rapporte le témoignage du journaliste sénégalais Madiambal Diagne au sujet des préparatifs du départ de Sarr avant l’élection présidentielle. Selon son récit, elle avait obtenu un passeport diplomatique, rejoint la Mauritanie par la route puis pris un avion depuis Nouakchott vers Paris.\n\nLe Monde a rencontré Sarr à Genève, où elle a évoqué son expérience de l’exil. Les détails relatifs à son départ restent attribués au témoignage de Diagne et ne suffisent pas à établir une participation des autorités mauritaniennes. Le passage par la Mauritanie remonte à 2024 et ne constitue pas un nouvel événement sur le terrain.\n\nL’enquête éclaire ainsi un aspect de la crise politique précédant l’élection sénégalaise, à travers les récits des personnes concernées.",
+    "source": "لوموند — تحقيق 29 ديسمبر",
+    "sourceFr": "Le Monde — enquête du 29 décembre",
+    "sourceUrl": "https://www.lemonde.fr/afrique/article/2026/12/29/adji-sarr-poussee-a-fuir-le-senegal-apres-avoir-accuse-ousmane-sonko-de-viol-poursuit-son-combat-en-exil-les-juges-m-ont-sacrifiee-pour-que-la-paix-revienne_6826260_3212.html",
+    "detailSources": [
+      {
+        "label": "لوموند — تحقيق 29 ديسمبر",
+        "labelFr": "Le Monde — enquête du 29 décembre",
+        "url": "https://www.lemonde.fr/afrique/article/2026/12/29/adji-sarr-poussee-a-fuir-le-senegal-apres-avoir-accuse-ousmane-sonko-de-viol-poursuit-son-combat-en-exil-les-juges-m-ont-sacrifiee-pour-que-la-paix-revienne_6826260_3212.html"
+      }
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/61/Ville_de_Dakar.jpg",
+    "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Ville_de_Dakar.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "credit": "داكار، صورة أرشيفية توضيحية لا توثق مغادرة سار · Babacar Dioum / Wikimedia Commons · CC BY-SA 4.0",
+    "creditFr": "Dakar, illustration d’archives ne documentant pas le départ de Sarr · Babacar Dioum / Wikimedia Commons · CC BY-SA 4.0",
+    "detailMethod": "صياغة أصلية انطلاقًا من تحقيق لوموند، مع نسبة الرواية إلى صاحبها وعدم تحويل الاتهامات إلى وقائع ثابتة. الصورة توضيحية وليست من الواقعة.",
+    "detailMethodFr": "Rédaction originale à partir de l’enquête du Monde, avec attribution des témoignages et distinction entre allégations et faits établis. Photo d’illustration.",
+    "publishedAt": "2026-12-30T17:19:56Z",
+    "dateISO": "2026-12-30",
+    "date": "30 ديسمبر 2026"
+  },
+  {
+    "id": "news-mauritania-school-directors-proposed-20261230",
+    "section": "mauritania",
+    "cat": "موريتانيا · تعليم",
+    "catFr": "Mauritanie · Éducation",
+    "title": "وزارة التربية تقترح تعيين 23 مديرًا لمؤسسات التعليم",
+    "titleFr": "L’Éducation propose la nomination de 23 directeurs d’établissement",
+    "desc": "لجنة تدرس 96 ملف ترشح وفق معايير قرار وزاري وتقدم مقترحات للتعيين.",
+    "descFr": "Une commission examine 96 dossiers selon les critères d’un arrêté ministériel et formule des propositions.",
+    "full": "أنهت لجنة بوزارة التربية وإصلاح النظام التعليمي دراسة ملفات الترشح لإدارة مؤسسات تعليمية، واقترحت تعيين 23 مديرًا من أصل 96 مترشحًا، وفق ما أفادت به تقارير محلية الثلاثاء.\n\nواستندت عملية المفاضلة إلى المعايير المحددة في القرار رقم 269 لسنة 2026، وشملت مؤسسات في عدد من ولايات البلاد.\n\nوتأتي الخطوة ضمن مسار تنظيم الولوج إلى المسؤوليات الإدارية في قطاع التعليم، بما يضع معايير الاختيار والكفاءة المهنية في صلب عملية التعيين.\n\nوالمعلن حتى الآن هو مقترح اللجنة؛ ولم يتأكد صدور قرارات التعيين النهائية.",
+    "fullFr": "Une commission du ministère de l’Éducation et de la Réforme du système éducatif a achevé l’examen des candidatures à la direction d’établissements scolaires. Elle a proposé la nomination de 23 directeurs parmi 96 candidats, selon la presse locale mardi.\n\nLa sélection repose sur les critères définis par l’arrêté n° 269 de 2026 et concerne des établissements de plusieurs wilayas.\n\nCette démarche s’inscrit dans un processus d’organisation de l’accès aux responsabilités administratives dans l’éducation, où les critères de sélection et les compétences professionnelles constituent des enjeux centraux.\n\nIl s’agit pour l’instant des propositions de la commission ; la publication des décisions définitives de nomination n’a pas été confirmée.",
+    "source": "مدار — تفاصيل المقترح والملفات",
+    "sourceFr": "Madar — propositions et candidatures",
+    "sourceUrl": "https://eng.madar.mr/maghreb/mauritania/mauritania-education-ministry-23-school-directors-appointed-96-applications-digital-platform-decision-269-2026-editor-20261229",
+    "detailSources": [
+      {
+        "label": "مدار — تفاصيل المقترح والملفات",
+        "labelFr": "Madar — propositions et candidatures",
+        "url": "https://eng.madar.mr/maghreb/mauritania/mauritania-education-ministry-23-school-directors-appointed-96-applications-digital-platform-decision-269-2026-editor-20261229"
+      }
+    ],
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Students_in_secondary_school_education.jpg/960px-Students_in_secondary_school_education.jpg",
+    "credit": "طلاب في التعليم الثانوي، صورة توضيحية من 2024 لا تمثل المؤسسات المعنية · Asamoah Daniel Kwame Oware / Wikimedia Commons · CC0",
+    "creditFr": "Élèves du secondaire, illustration de 2024 sans lien avec les établissements concernés · Asamoah Daniel Kwame Oware / Wikimedia Commons · CC0",
+    "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Students_in_secondary_school_education.jpg",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "detailMethod": "التفاصيل مستندة إلى التغطية المحلية؛ لم تتوفر لنا قرارات التعيين النهائية. الصورة توضيحية وليست من موريتانيا بالضرورة.",
+    "detailMethodFr": "Les détails proviennent de la presse locale ; les décisions définitives n’ont pas pu être consultées. Illustration qui ne montre pas nécessairement la Mauritanie.",
+    "publishedAt": "2026-12-30T17:19:56Z",
+    "dateISO": "2026-12-30",
+    "date": "30 ديسمبر 2026"
+  },
+  {
+    "id": "news-mauritania-ukraine-diplomatic-request-20261230",
+    "section": "mauritania",
+    "cat": "موريتانيا · دبلوماسية",
+    "catFr": "Mauritanie · Diplomatie",
+    "title": "أوكرانيا تطلب من موريتانيا دعم جهود حماية المدنيين",
+    "titleFr": "L’Ukraine sollicite la Mauritanie pour soutenir la protection des civils",
+    "desc": "مذكرة دبلوماسية متداولة تطلب دعمًا وفق الإمكانات في مجالات إنسانية وبنية تحتية وتحرك دولي.",
+    "descFr": "Une note diplomatique relayée par la presse sollicite un soutien selon les moyens disponibles dans les domaines humanitaire, des infrastructures et de l’action internationale.",
+    "full": "طلبت أوكرانيا من موريتانيا دعم جهود حماية المدنيين ومعالجة آثار الحرب، وفق مذكرة دبلوماسية مؤرخة في 29 ديسمبر تناقلتها وسائل إعلام محلية.\n\nوتتضمن المذكرة طلب المساندة في إصلاح مرافق الطاقة والمياه والنقل المتضررة، إلى جانب دعم الجهود الدولية لحماية السكان وتعزيز الضغط الدبلوماسي على روسيا، كل ذلك في حدود الإمكانات المتاحة لنواكشوط.\n\nويأتي الطلب في سياق تعزيز العلاقات الثنائية، بعد افتتاح السفارة الأوكرانية في موريتانيا في مايو 2024، وفي وقت تواصل فيه نواكشوط علاقاتها مع موسكو وشركائها الغربيين.\n\nولم يصدر، حتى إعداد الخبر، رد موريتاني معلن على المذكرة المتداولة، التي لم يتسن للحِداء الحصول على نسخة رسمية مستقلة منها.",
+    "fullFr": "L’Ukraine a demandé à la Mauritanie de soutenir les efforts de protection des civils et de réponse aux conséquences de la guerre, selon une note diplomatique datée du 29 décembre relayée par plusieurs médias locaux.\n\nLa note sollicite notamment une aide à la remise en état des infrastructures d’énergie, d’eau et de transport endommagées, ainsi qu’un soutien aux initiatives internationales de protection de la population et à la pression diplomatique sur la Russie, dans la limite des moyens disponibles à Nouakchott.\n\nCette sollicitation intervient après l’ouverture de l’ambassade ukrainienne en Mauritanie en mai 2024, alors que Nouakchott entretient aussi des relations avec Moscou et ses partenaires occidentaux.\n\nAu moment de la rédaction, aucune réponse mauritanienne publique à cette note n’a été confirmée. ALHIDAA n’a pas pu obtenir de copie officielle indépendante du document relayé.",
+    "source": "كريديم — نص المذكرة كما نقلته الصحافة",
+    "sourceFr": "Cridem — note relayée par la presse",
+    "sourceUrl": "https://market.cridem.org/C_Info.php?article=799846",
+    "detailSources": [
+      {
+        "label": "كريديم — نص المذكرة كما نقلته الصحافة",
+        "labelFr": "Cridem — note relayée par la presse",
+        "url": "https://market.cridem.org/C_Info.php?article=799846"
+      },
+      {
+        "label": "طوارئ — التغطية المحلية",
+        "labelFr": "Tawari — couverture locale",
+        "url": "https://tawari.info/article/22772"
+      },
+      {
+        "label": "الخارجية الأوكرانية — افتتاح السفارة 2024",
+        "labelFr": "MAE ukrainien — ouverture de l’ambassade en 2024",
+        "url": "https://mfa.gov.ua/en/news/maksim-subh-vzyav-uchast-u-ceremoniyi-oficijnogo-zapochatkuvannya-diyalnosti-posolstva-ukrayini-v-mavritaniyi"
+      }
+    ],
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/FCO_Ukraine_flag_26_02_22.jpg/960px-FCO_Ukraine_flag_26_02_22.jpg",
+    "credit": "علم أوكرانيا في لندن، 26 فبراير 2022، صورة توضيحية لا تمثل السفارة بنواكشوط · GrindtXX / Wikimedia Commons · CC BY-SA 4.0",
+    "creditFr": "Drapeau ukrainien à Londres, 26 février 2022, illustration ne montrant pas l’ambassade à Nouakchott · GrindtXX / Wikimedia Commons · CC BY-SA 4.0",
+    "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:FCO_Ukraine_flag_26_02_22.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "detailMethod": "المصدران المحليان يرويان المذكرة ذاتها ولا يشكلان تأكيدًا مستقلاً. لم يثبت قبول موريتانيا الطلب. الصورة أرشيفية.",
+    "detailMethodFr": "Les deux médias locaux relaient la même note et ne constituent pas des confirmations indépendantes. Aucune acceptation mauritanienne n’est établie. Photo d’archives.",
+    "publishedAt": "2026-12-30T17:19:56Z",
+    "dateISO": "2026-12-30",
+    "date": "30 ديسمبر 2026"
+  },
+  {
+    "id": "news-snim-reorganization-three-poles-20261230",
+    "section": "mauritania",
+    "cat": "موريتانيا · اقتصاد",
+    "catFr": "Mauritanie · Économie",
+    "title": "اسنيم تعيد تنظيم هيكلها الإداري في ثلاثة أقطاب",
+    "titleFr": "La SNIM réorganise son administration en trois pôles",
+    "desc": "إعادة توزيع للمهام الإدارية والتشغيلية، وتعيينات تدخل حيز التنفيذ في الخامس من يناير.",
+    "descFr": "Redistribution des fonctions administratives et opérationnelles et nominations prenant effet le 5 janvier.",
+    "full": "أقرت الشركة الوطنية للصناعة والمناجم «اسنيم» إعادة تنظيم هيكلها الإداري، وفق مقررات تداولتها وسائل إعلام موريتانية الثلاثاء، على أن تدخل التعيينات المرتبطة بالهيكلة حيز التنفيذ في الخامس من يناير 2027.\n\nويقوم التنظيم الجديد على ثلاثة أقطاب رئيسية: العمليات، والتنمية الاستراتيجية والصناعية، والخدمات المؤسسية، إلى جانب إدارات أخرى مرتبطة مباشرة بالإدارة العامة.\n\nوتضمنت المقررات تعيين الهادي اعل إبراهيم، ومحمد المصطفى ادخيله، وأحمد مولاي ارشيد ضمن الهيكلة الجديدة.\n\nوتأتي إعادة التنظيم في قطاع يشكل ركيزة للصادرات الموريتانية. ويظل أثر الهيكلة على الأداء والإنتاج والاستثمارات رهينًا بكيفية تنفيذها، إذ لم تتضمن التفاصيل المتداولة مؤشرات كمية للأهداف المنتظرة.",
+    "fullFr": "La Société nationale industrielle et minière (SNIM) a adopté une réorganisation de sa structure administrative, selon des décisions relayées mardi par les médias mauritaniens. Les nominations associées à la nouvelle organisation doivent prendre effet le 5 janvier 2027.\n\nLa structure s’articule autour de trois pôles principaux : les opérations, le développement stratégique et industriel, et les services institutionnels. D’autres directions sont directement rattachées à la direction générale.\n\nLes décisions mentionnent notamment les nominations d’El Hady Ely Brahim, de Mohamed El Moustapha Dkhila et d’Ahmed Moulaye Ercheid au sein de cette nouvelle structure.\n\nCette évolution concerne un secteur essentiel aux exportations mauritaniennes. Ses effets sur la performance, la production et les investissements dépendront de la mise en œuvre ; les informations relayées ne précisent pas d’objectifs chiffrés.",
+    "source": "صحراء ميديا — الهيكلة والتعيينات",
+    "sourceFr": "Sahara Médias — réorganisation et nominations",
+    "sourceUrl": "https://saharamedias.net/272392/",
+    "detailSources": [
+      {
+        "label": "صحراء ميديا — الهيكلة والتعيينات",
+        "labelFr": "Sahara Médias — réorganisation et nominations",
+        "url": "https://saharamedias.net/272392/"
+      },
+      {
+        "label": "مدار — الأقطاب الإدارية",
+        "labelFr": "Madar — pôles administratifs",
+        "url": "https://madar.mr/mauritanie/mauritania-snim-restructuring-three-poles-operations-strategic-industrial-development-institutional-services-appointments-5-january-20261229"
+      },
+      {
+        "label": "الحرية — المقررات",
+        "labelFr": "El Hourriya — décisions",
+        "url": "https://elhourriya.net/?p=147889"
+      }
+    ],
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Mine_near_Zou%C3%A9rat%2C_aerial_photograph.jpg/960px-Mine_near_Zou%C3%A9rat%2C_aerial_photograph.jpg",
+    "credit": "منجم قرب ازويرات، صورة جوية أرشيفية من يناير 2013 · acediscovery / Wikimedia Commons · CC BY 4.0",
+    "creditFr": "Mine près de Zouerate, vue aérienne d’archives de janvier 2013 · acediscovery / Wikimedia Commons · CC BY 4.0",
+    "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Mine_near_Zou%C3%A9rat%2C_aerial_photograph.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "detailMethod": "قورنت تغطيات محلية متعددة؛ الأقطاب الثلاثة محددة في المقررات المتداولة. الصورة أرشيفية للمجال المنجمي، لا توثق اجتماعًا إداريًا.",
+    "detailMethodFr": "Plusieurs couvertures locales ont été comparées ; les trois pôles sont identifiés dans les décisions relayées. Photo minière d’archives.",
+    "publishedAt": "2026-12-30T17:19:56Z",
+    "dateISO": "2026-12-30",
+    "date": "30 ديسمبر 2026"
+  },
+  {
+    "id": "news-somelec-planned-outages-20261230",
+    "section": "mauritania",
+    "cat": "موريتانيا · خدمات",
+    "catFr": "Mauritanie · Services",
+    "title": "صوملك تعلن انقطاعات مبرمجة شمال نواكشوط",
+    "titleFr": "La SOMELEC annonce des coupures programmées au nord de Nouakchott",
+    "desc": "أعمال صيانة الخميس 31 ديسمبر والثلاثاء 5 يناير تمس عدة مناطق ومحاور.",
+    "descFr": "Des travaux de maintenance le 31 décembre et le 5 janvier concernent plusieurs zones et axes.",
+    "full": "أعلنت الشركة الموريتانية للكهرباء «صوملك» عن انقطاعات مبرمجة في مناطق شمال نواكشوط يومي الخميس 31 ديسمبر 2026 والثلاثاء 5 يناير 2027، في إطار أعمال صيانة على مستوى المحطة الشمالية.\n\nومن المقرر أن تشمل الانقطاعات الخميس، من الساعة التاسعة صباحًا إلى منتصف النهار، محور مطار أم التونسي وعددًا من المناطق الواقعة على الطريق شمال العاصمة، من بينها أغنودرت وميناء تانيت وبلواخ.\n\nأما أعمال الثلاثاء 5 يناير، فمن المقرر أن تمتد من التاسعة صباحًا إلى الرابعة عصرًا، وتشمل المنطقة الصناعية ومصانع الإسمنت المعنية.\n\nودعت الشركة المشتركين إلى اتخاذ الاحتياطات اللازمة، والتنبه إلى أن الشبكة ينبغي اعتبارها تحت التوتر الكهربائي خلال فترة الأعمال.",
+    "fullFr": "La Société mauritanienne d’électricité (SOMELEC) annonce des coupures programmées dans des zones au nord de Nouakchott le jeudi 31 décembre 2026 et le mardi 5 janvier 2027, dans le cadre d’opérations de maintenance au poste Nord.\n\nJeudi, de 9 h à midi, les interruptions prévues concernent l’axe de l’aéroport d’Oumtounsy et plusieurs localités au nord de la capitale, dont Agonodert, le port de Tanit et Blawakh.\n\nLe mardi 5 janvier, les travaux doivent se dérouler de 9 h à 16 h et concerner la zone industrielle ainsi que les cimenteries visées par l’annonce.\n\nLa société appelle les abonnés à prendre les précautions nécessaires et à considérer le réseau comme étant sous tension pendant les travaux.",
+    "source": "صحراء ميديا — إعلان صوملك",
+    "sourceFr": "Sahara Médias — annonce SOMELEC",
+    "sourceUrl": "https://saharamedias.net/272409/",
+    "detailSources": [
+      {
+        "label": "صحراء ميديا — إعلان صوملك",
+        "labelFr": "Sahara Médias — annonce SOMELEC",
+        "url": "https://saharamedias.net/272409/"
+      },
+      {
+        "label": "طوارئ — مواعيد الانقطاعات",
+        "labelFr": "Tawari — horaires des coupures",
+        "url": "https://www.tawari.info/article/22694"
+      }
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Nouakchott%E2%80%93Oumtounsy_International_Airport%EF%BC%88birdsight%EF%BC%89.jpg",
+    "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Nouakchott%E2%80%93Oumtounsy_International_Airport%EF%BC%88birdsight%EF%BC%89.jpg",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "credit": "مطار أم التونسي، أحد المحاور الواردة في الإعلان، صورة جوية 23 مارس 2025 · SummmerSky / Wikimedia Commons · CC0",
+    "creditFr": "Aéroport d’Oumtounsy, un des axes mentionnés dans l’annonce, vue aérienne du 23 mars 2025 · SummmerSky / Wikimedia Commons · CC0",
+    "detailMethod": "حرر الإعلان من التغطية المحلية مع ذكر المواعيد كما أعلنتها الشركة. الصورة لمطار أم التونسي ولا توثق أعمال الصيانة.",
+    "detailMethodFr": "Annonce rédigée à partir des médias locaux, avec les horaires communiqués par la société. La photo montre l’aéroport, pas les travaux.",
+    "publishedAt": "2026-12-30T17:19:56Z",
+    "dateISO": "2026-12-30",
+    "date": "30 ديسمبر 2026"
+  },
+  {
+    "id": "news-mauritania-kitab-khidmati-20261230",
+    "section": "mauritania",
+    "cat": "موريتانيا · رقمنة",
+    "catFr": "Mauritanie · Numérique",
+    "title": "إتاحة خدمة «كتاب» للمراسلات الإدارية عبر «خدماتي»",
+    "titleFr": "La messagerie administrative KITAB accessible via Khidmati",
+    "desc": "دمج الخدمة في تطبيق خدماتي يتيح لموظفي الجهات المرتبطة بالنظام متابعة المراسلات عبر الهاتف.",
+    "descFr": "L’intégration dans Khidmati permet aux agents des organismes raccordés de suivre leurs correspondances sur mobile.",
+    "full": "أُتيحت خدمة «كتاب» الخاصة بالمراسلات الإدارية عبر تطبيق «خدماتي»، في خطوة جديدة نحو رقمنة تداول الوثائق داخل الإدارة الموريتانية، وفق ما أفادت به تغطيات محلية.\n\nوتمكن الخدمة موظفي الجهات العمومية المرتبطة بالنظام من الاطلاع على المراسلات الإدارية ومتابعتها عبر الهاتف الذكي، وفق الصلاحيات الممنوحة لكل مستخدم.\n\nويتعلق هذا التطور بالمراسلات الداخلية للإدارة، وليس بفتح خدمة عامة للمواطنين لإرسال المراسلات إلى مختلف الجهات. ولم تُعلن التغطيات المتاحة عدد المؤسسات المرتبطة بالخدمة أو جدول تعميمها.\n\nويعتمد نجاح مثل هذه المبادرات على اعتمادها الفعلي داخل المؤسسات، وتدريب الموظفين، وتأمين تداول الوثائق الرسمية وحماية البيانات.",
+    "fullFr": "Le service KITAB, dédié à la correspondance administrative, est désormais accessible dans l’application Khidmati, selon les informations relayées par la presse locale. Cette intégration constitue une nouvelle étape dans la numérisation des échanges documentaires de l’administration mauritanienne.\n\nElle permet aux agents des organismes publics raccordés au système de consulter et de suivre la correspondance administrative depuis leur smartphone, selon leurs droits d’accès.\n\nIl s’agit d’un outil interne à l’administration, et non d’un service général permettant aux citoyens d’écrire à tous les organismes. Les informations disponibles ne précisent ni le nombre d’institutions raccordées ni le calendrier de généralisation.\n\nLa réussite de ce type d’initiative dépend de son adoption effective au sein des institutions, de la formation des agents, de la sécurisation des documents officiels et de la protection des données.",
+    "source": "تقدمي — خدمة كتاب عبر خدماتي",
+    "sourceFr": "Tig — intégration de KITAB dans Khidmati",
+    "sourceUrl": "https://tig.mr/contents/article/65675",
+    "detailSources": [
+      {
+        "label": "تقدمي — خدمة كتاب عبر خدماتي",
+        "labelFr": "Tig — intégration de KITAB dans Khidmati",
+        "url": "https://tig.mr/contents/article/65675"
+      },
+      {
+        "label": "طوارئ — إعلان رقمنة المراسلات",
+        "labelFr": "Tawari — annonce de numérisation",
+        "url": "https://tawari.info/article/22757"
+      },
+      {
+        "label": "مدار — تحديثات الخدمات الرقمية",
+        "labelFr": "Madar — évolution des services numériques",
+        "url": "https://madar.mr/mauritanie/mauritania-anrpts-population-register-seven-new-centres-2026-civil-status-extracts-fully-digital-interior-minister-visit-kitab-khidmati-20261230"
+      }
+    ],
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Woman_sits_at_desk_working_on_laptop_in_home_office.jpg/960px-Woman_sits_at_desk_working_on_laptop_in_home_office.jpg",
+    "credit": "صورة توضيحية لاستخدام الحاسوب في العمل الرقمي، أغسطس 2026، لا تعرض تطبيق كتاب · Shixart1985 / Wikimedia Commons · CC BY 2.0",
+    "creditFr": "Illustration de travail numérique sur ordinateur, août 2026, ne montrant pas KITAB · Shixart1985 / Wikimedia Commons · CC BY 2.0",
+    "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Woman_sits_at_desk_working_on_laptop_in_home_office.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "detailMethod": "حرر الخبر من التغطيات المتاحة مع توضيح أن الخدمة مخصصة للموظفين المخولين. الصورة توضيحية.",
+    "detailMethodFr": "Rédaction à partir des médias disponibles, en précisant que le service est destiné aux agents habilités. Photo d’illustration.",
+    "publishedAt": "2026-12-30T17:19:56Z",
+    "dateISO": "2026-12-30",
+    "date": "30 ديسمبر 2026"
+  },
+  {
+    "id": "news-senegal-idrissa-seck-fdr-20261230",
+    "section": "africa",
+    "cat": "إفريقيا · سياسة",
+    "catFr": "Afrique · Politique",
+    "title": "إدريسا سيك يدعو إلى توسيع صفوف المعارضة السنغالية",
+    "titleFr": "Idrissa Seck appelle à élargir les rangs de l’opposition sénégalaise",
+    "desc": "دعوة لضم شخصيات سياسية إلى جبهة الدفاع عن الجمهورية وتوضيح موعد الانتخابات التشريعية.",
+    "descFr": "Appel à intégrer de nouvelles figures au Front pour la défense de la République et à clarifier le calendrier des législatives.",
+    "full": "دعا السياسي السنغالي إدريسا سيك إلى توسيع قاعدة جبهة الدفاع عن الجمهورية، التي تضم قوى معارضة، عبر استقطاب شخصيات سياسية إضافية، من بينها أمادو با وشيخ عمر آن.\n\nوجاءت دعوته، الثلاثاء 29 ديسمبر، قبيل لقاء مرتقب للجبهة. كما طالب بتوضيح الجدول الزمني للانتخابات التشريعية، في ظل نقاش داخل الأوساط السياسية حول المرحلة المقبلة.\n\nوتسعى الدعوة إلى تعزيز التنسيق بين مكونات المعارضة السنغالية، لكن لم يتأكد انضمام الشخصيات المذكورة إلى الجبهة أو التوصل إلى اتفاق نهائي بشأن توسيعها.",
+    "fullFr": "Le responsable politique sénégalais Idrissa Seck a appelé à élargir la base du Front pour la défense de la République, qui réunit des forces d’opposition, en y associant d’autres personnalités, notamment Amadou Ba et Cheikh Oumar Hann.\n\nCet appel a été formulé mardi 29 décembre, à la veille d’une rencontre annoncée du Front. Seck a également demandé une clarification du calendrier des élections législatives, dans un contexte de débats politiques sur les prochaines échéances.\n\nL’initiative vise à renforcer la coordination de l’opposition sénégalaise. Toutefois, aucune adhésion des personnalités citées ni aucun accord définitif sur l’élargissement n’ont été confirmés.",
+    "source": "SenePlus — تصريحات إدريسا سيك",
+    "sourceFr": "SenePlus — déclarations d’Idrissa Seck",
+    "sourceUrl": "https://www.seneplus.com/article/idrissa-seck-veut-elargir-le-fdr-et-appelle-clarifier-le-calendrier-des-legislatives",
+    "detailSources": [
+      {
+        "label": "SenePlus — تصريحات إدريسا سيك",
+        "labelFr": "SenePlus — déclarations d’Idrissa Seck",
+        "url": "https://www.seneplus.com/article/idrissa-seck-veut-elargir-le-fdr-et-appelle-clarifier-le-calendrier-des-legislatives"
+      },
+      {
+        "label": "Seneweb — الدعوة إلى أمادو با وشيخ عمر آن",
+        "labelFr": "Seneweb — appel à Amadou Ba et Cheikh Oumar Hann",
+        "url": "https://www.seneweb.com/fr/news/Politique/lappel-idrissa-seck-a-amadou-ba-et-cheikh-oumar-hann_n_999007747.html"
+      }
+    ],
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Idrissa_Seck_en_2024.jpg/250px-Idrissa_Seck_en_2024.jpg",
+    "credit": "إدريسا سيك في مارس 2024، صورة أرشيفية · Mamadoudiallo26 / Wikimedia Commons · CC0",
+    "creditFr": "Idrissa Seck en mars 2024, photo d’archives · Mamadoudiallo26 / Wikimedia Commons · CC0",
+    "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Idrissa_Seck_en_2024.jpg",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "detailMethod": "نقلت الصحيفتان تصريحات السياسي، لا اتفاقًا مكتملًا على انضمام الشخصيات. الصورة له من عام 2024.",
+    "detailMethodFr": "Les médias rapportent un appel politique et non un accord d’adhésion. Portrait d’archives de 2024.",
+    "publishedAt": "2026-12-30T17:19:56Z",
+    "dateISO": "2026-12-30",
+    "date": "30 ديسمبر 2026"
+  },
+  {
+    "id": "news-hormuz-tanker-warnings-20261230",
+    "section": "middleeast",
+    "cat": "عربي · ملاحة",
+    "catFr": "Monde arabe · Navigation",
+    "title": "تصعيد يهدد الملاحة في مضيق هرمز",
+    "titleFr": "Une escalade menace la navigation dans le détroit d’Ormuz",
+    "desc": "تحذيران بحريان متتاليان بعد حوادث طالت ناقلات، دون تحديد الجهة المسؤولة.",
+    "descFr": "Deux alertes maritimes successives après des incidents touchant des pétroliers, sans attribution confirmée.",
+    "full": "أصدرت هيئة عمليات التجارة البحرية البريطانية تحذيرًا جديدًا الثلاثاء 29 ديسمبر، بعد تعرض ناقلة لمقذوف مجهول في محيط مضيق هرمز، في ظل تصاعد المخاطر على السفن التجارية في المنطقة.\n\nوقالت الهيئة إن أفراد طاقم الناقلة بخير، ولم ترد تقارير عن آثار بيئية ناجمة عن الحادث. وكانت الهيئة قد سجلت حادثًا منفصلًا طال ناقلة أخرى في اليوم السابق، وأفادت بإخماد الحريق الذي اندلع على متنها.\n\nولم تحدد التحذيرات اسم الجهة المسؤولة عن الحادثين، ولا توضحها بصورة مستقلة مزاعم متداولة على وسائل التواصل.\n\nويثير تكرار الحوادث قلق شركات الشحن والنقل، نظرًا لأهمية مضيق هرمز في حركة التجارة العالمية وصادرات الطاقة. إلا أن التحذيرات لا تعني إغلاق المضيق أو توقف جميع حركة الملاحة فيه.",
+    "fullFr": "Le service britannique de veille pour le commerce maritime (UKMTO) a émis une nouvelle alerte mardi 29 décembre après qu’un pétrolier a été touché par un projectile non identifié dans les environs du détroit d’Ormuz, sur fond de risques croissants pour les navires marchands.\n\nSelon le service, tous les membres de l’équipage sont sains et saufs et aucun impact environnemental n’a été signalé. Une alerte précédente concernait un incident distinct sur un autre pétrolier la veille, où un incendie à bord avait été maîtrisé.\n\nLes alertes ne désignent pas les responsables des deux incidents et les affirmations circulant sur les réseaux sociaux ne permettent pas de les identifier de manière indépendante.\n\nLa répétition des incidents inquiète les acteurs du transport maritime compte tenu du rôle du détroit dans le commerce mondial et les exportations énergétiques. Les alertes ne signifient toutefois pas que le détroit est fermé ou que toute navigation y est interrompue.",
+    "source": "UKMTO — التحذير 279/26",
+    "sourceFr": "UKMTO — alerte 279/26",
+    "sourceUrl": "https://www.ukmto.org/-/media/ukmto/products/20261229-ukmto_warning_279_26.pdf?rev=0a2db7c551c94303a03f6ac5969332c6",
+    "detailSources": [
+      {
+        "label": "UKMTO — التحذير 279/26",
+        "labelFr": "UKMTO — alerte 279/26",
+        "url": "https://www.ukmto.org/-/media/ukmto/products/20261229-ukmto_warning_279_26.pdf?rev=0a2db7c551c94303a03f6ac5969332c6"
+      },
+      {
+        "label": "UKMTO — التحذير 278/26",
+        "labelFr": "UKMTO — alerte 278/26",
+        "url": "https://www.ukmto.org/-/media/ukmto/products/20261229-ukmto_warning_278-26.pdf?rev=ab9e6fa541ec49f5b23a0f47edade444"
+      }
+    ],
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/2025_Ingrid_Knutsen_IMO_9649225_-_by_2eight_-_9SC7492.jpg/960px-2025_Ingrid_Knutsen_IMO_9649225_-_by_2eight_-_9SC7492.jpg",
+    "credit": "ناقلة نفط في ألمانيا، 14 سبتمبر 2025، صورة توضيحية لا تمثل الناقلتين المعنيتين · Stefan Brending / Wikimedia Commons · CC BY-SA 3.0 DE",
+    "creditFr": "Pétrolier en Allemagne, 14 septembre 2025, illustration ne montrant aucun des navires concernés · Stefan Brending / Wikimedia Commons · CC BY-SA 3.0 DE",
+    "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:2025_Ingrid_Knutsen_IMO_9649225_-_by_2eight_-_9SC7492.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/",
+    "detailMethod": "اعتمدت المادة على التحذيرين البحريين الأصليين؛ لا تنسب المسؤولية لطرف محدد. الصورة توضيحية من عام 2025.",
+    "detailMethodFr": "Article fondé sur les deux alertes maritimes originales, sans attribution de responsabilité. Illustration de 2025.",
+    "publishedAt": "2026-12-30T17:19:56Z",
+    "dateISO": "2026-12-30",
+    "date": "30 ديسمبر 2026"
+  },
+  {
+    "id": "alhidaa-report-mauritania-moscow-kyiv-20261230",
+    "section": "mauritania",
+    "cat": "تقارير صحيفة الحِداء · سياسة",
+    "catFr": "Reportages ALHIDAA · Politique",
+    "title": "موريتانيا بين موسكو وكييف.. كيف تدير نواكشوط توازناتها الدبلوماسية؟",
+    "titleFr": "La Mauritanie entre Moscou et Kyiv : comment Nouakchott gère-t-elle ses équilibres diplomatiques ?",
+    "desc": "بين المصالح الاقتصادية والاعتبارات الإنسانية وأمن الساحل، قراءة في مساحة المناورة الدبلوماسية المتاحة لنواكشوط.",
+    "descFr": "Entre intérêts économiques, enjeux humanitaires et sécurité du Sahel, analyse de la marge de manœuvre de Nouakchott.",
+    "full": "لم يكن طلب الدعم الأوكراني المتداول في نواكشوط، نهاية ديسمبر، مجرد تفصيل في مسار الحرب الروسية الأوكرانية. فالرسالة التي نقلتها الصحافة المحلية عن مذكرة دبلوماسية مؤرخة في 29 ديسمبر، والتي تركز على حماية المدنيين وإصلاح البنية التحتية والتحرك الدبلوماسي، جاءت بعد أيام من مباحثات موريتانية روسية في موسكو. وبين الحدثين تتضح إحدى أهم مسائل السياسة الخارجية الموريتانية: كيف تحافظ البلاد على علاقاتها مع شركاء تتعارض مصالحهم، دون أن تتحول ساحتها الدبلوماسية إلى امتداد لمواجهاتهم؟\n\nولا توجد حتى الآن استجابة موريتانية معلنة للطلب الأوكراني، ولم يتسن للحِداء الحصول على تأكيد مستقل للمذكرة من مصدرها الرسمي. غير أن ما هو مؤكد أن العلاقات مع كييف لم تعد محصورة في الاتصالات المتباعدة. ففي مايو 2024 افتتحت أوكرانيا سفارتها في نواكشوط، بعد عقود من إقامة العلاقات الدبلوماسية عام 1992. وللبلدين تاريخ من التعاون الاقتصادي والبحري، من بينه اتفاق للصيد والملاحة التجارية يعود إلى عام 2003.\n\nوفي المقابل تملك موسكو شبكة علاقات مع موريتانيا تمتد إلى مجالات الاقتصاد والتعليم والتعاون الحكومي. وخلال عام 2026 شهدت الاتصالات الثنائية محطات عدة، بينها مذكرة تعاون اقتصادي في يوليو ومشاركة موريتانيا في القمة الروسية الإفريقية في أكتوبر، ثم مباحثات وزير الخارجية محمد سالم ولد مرزوك مع نظيره الروسي في ديسمبر. لا تثبت هذه المحطات أن نواكشوط اختارت موقعًا داخل المعسكر الروسي؛ لكنها تكشف أن العلاقة مع موسكو تحظى بمكان في حساباتها الخارجية.\n\nالمسألة تتجاوز الشريكين الروسي والأوكراني. فموريتانيا بلد يقع على تماس مع منطقة الساحل، حيث تغيرت علاقات القوى الخارجية وبات الأمن والحدود وحركة التجارة جزءًا من معادلة دبلوماسية واحدة. وفي أكتوبر زار ممثل حلف شمال الأطلسي الخاص بالجوار الجنوبي نواكشوط، في استمرار لاتصالاتها مع شركاء غربيين. ومن مصلحة البلاد ألا تجعل تعاونها مع أي طرف مشروطًا بإغلاق مسارات تعاونها مع الآخرين.\n\nولكن إبقاء الأبواب مفتوحة لا يعني غياب التكاليف. فالحرب تؤثر في أسواق الغذاء والطاقة والشحن والأسمدة، وهي قطاعات تتصل مباشرة بأمن إمدادات الدول المستوردة وقدرتها على تحمل ارتفاع الأسعار. كما أن استمرار الصراع يضيّق فرص الاستثمار والتمويل حين تتحول العلاقات الاقتصادية إلى أدوات ضغط سياسية. لذلك ينبغي أن تترجم الدبلوماسية إلى شروط أفضل للتجارة وتنويع الشركاء ومصادر التوريد.\n\nأمام نواكشوط مساحة من الخيارات. يمكنها التعامل مع الطلب الأوكراني في بعده الإنساني، عبر تأييد حماية المدنيين وسلامة البنية الأساسية وفق مبادئ القانون الدولي، دون إعلان التزامات لا تتناسب مع إمكاناتها. ويمكنها مواصلة الحوار الاقتصادي مع روسيا ضمن التزاماتها الدولية ومصالحها الوطنية. وتصبح دراسة كل التزام على حدة مهمة خاصة في المسائل التي تمس الأمن أو تنطوي على مخاطر عقوبات أو اصطفاف عسكري.\n\nولا ينبغي الخلط بين المرونة الدبلوماسية والحياد القانوني أو السياسي المعلن؛ فلم تتأكد في هذا السياق سياسة حياد جديدة أو اصطفاف رسمي مع أحد الطرفين. كما أن مبادئ ميثاق الأمم المتحدة، ولا سيما سيادة الدول وتسوية النزاعات بالوسائل السلمية، توفر إطارًا يمكن لدولة صغيرة نسبيًا أن تدافع فيه عن استقلال خياراتها دون تجاهل حقوق الآخرين.\n\nويبقى الاختبار الحقيقي في القدرة على تحويل هذا التنوع الدبلوماسي إلى نتائج قابلة للقياس: تعاون اقتصادي لا يخلق تبعية، شراكات أمنية لا تفتح جبهات جديدة، ومواقف خارجية تحفظ مصداقية الدولة. فما تحتاجه نواكشوط ليس أن تكون على المسافة نفسها من كل طرف في كل قضية، بل أن تكون واضحة بشأن مصالحها وقواعد تعاملها معها، وأن تترك مساحة للتحرك حين تتغير الظروف.",
+    "fullFr": "La demande de soutien ukrainienne relayée à Nouakchott à la fin de décembre n’est pas un simple détail de la guerre russo-ukrainienne. La note diplomatique du 29 décembre, rapportée par les médias locaux, porte sur la protection des civils, la réparation des infrastructures et l’action diplomatique. Elle intervient quelques jours après des discussions mauritano-russes à Moscou. Ces deux événements éclairent une question majeure de la politique étrangère mauritanienne : comment entretenir des relations avec des partenaires aux intérêts divergents sans transformer son espace diplomatique en prolongement de leurs confrontations ?\n\nAucune réponse mauritanienne publique à la sollicitation ukrainienne n’est confirmée. ALHIDAA n’a pas pu vérifier indépendamment la note auprès de sa source officielle. Il est toutefois établi que les relations avec Kyiv dépassent désormais des contacts occasionnels. En mai 2024, l’Ukraine a ouvert son ambassade à Nouakchott, plusieurs décennies après l’établissement des relations diplomatiques en 1992. Les deux pays ont un historique de coopération économique et maritime, dont un accord relatif à la pêche et à la navigation commerciale conclu en 2003.\n\nMoscou entretient de son côté des relations avec la Mauritanie dans les domaines économique, éducatif et intergouvernemental. En 2026, un mémorandum de coopération économique en juillet, la participation mauritanienne au sommet Russie-Afrique en octobre et les discussions du ministre des Affaires étrangères Mohamed Salem Ould Merzoug avec son homologue russe en décembre ont marqué les échanges bilatéraux. Ces étapes ne démontrent pas un alignement de Nouakchott sur le camp russe, mais témoignent de la place de Moscou dans ses calculs diplomatiques.\n\nL’enjeu dépasse les partenaires russe et ukrainien. La Mauritanie jouxte le Sahel, où les relations entre puissances extérieures ont évolué et où sécurité, frontières et échanges commerciaux relèvent d’une même équation diplomatique. En octobre, le représentant spécial de l’OTAN pour le voisinage sud a visité Nouakchott, dans la continuité de ses contacts occidentaux. Le pays a intérêt à ne pas subordonner sa coopération avec un acteur à la fermeture de ses autres voies de dialogue.\n\nGarder ces portes ouvertes n’est pas sans coût. La guerre pèse sur les marchés alimentaires, énergétiques, du fret et des engrais, qui touchent directement à la sécurité des approvisionnements des pays importateurs et à leur capacité d’absorber les hausses de prix. La politisation des relations économiques peut aussi réduire les possibilités d’investissement et de financement. La diplomatie devrait donc contribuer à de meilleures conditions commerciales et à la diversification des partenaires et des fournisseurs.\n\nNouakchott dispose de plusieurs options. Elle peut aborder la demande ukrainienne sous son angle humanitaire, soutenir la protection des civils et des infrastructures conformément au droit international sans annoncer d’engagements disproportionnés à ses moyens. Elle peut poursuivre le dialogue économique avec la Russie dans le cadre de ses obligations internationales et de ses intérêts nationaux. Une évaluation au cas par cas est particulièrement importante pour les engagements touchant à la sécurité, aux risques de sanctions ou à l’alignement militaire.\n\nIl ne faut pas confondre cette souplesse diplomatique avec une neutralité juridique ou politique officiellement déclarée : aucune nouvelle politique de neutralité ni aucun alignement officiel sur l’une des parties n’est établi dans ce contexte. Les principes de la Charte des Nations unies, notamment la souveraineté des États et le règlement pacifique des différends, offrent un cadre permettant à un pays relativement petit de défendre l’autonomie de ses choix sans ignorer les droits des autres.\n\nLe véritable test sera de transformer cette diversité diplomatique en résultats mesurables : une coopération économique qui ne crée pas de dépendance, des partenariats sécuritaires qui n’ouvrent pas de nouveaux fronts et des positions extérieures qui préservent la crédibilité de l’État. Nouakchott n’a pas nécessairement besoin de rester à égale distance de tous les acteurs sur chaque question ; elle a besoin d’identifier clairement ses intérêts et ses règles d’engagement, avec une marge de manœuvre lorsque les circonstances changent.",
+    "source": "الحِداء — تحليل تحريري أصلي",
+    "sourceFr": "ALHIDAA — analyse rédactionnelle originale",
+    "sourceUrl": "https://alhidaa-v4.pages.dev/",
+    "detailSources": [
+      {
+        "label": "الحِداء — تحليل تحريري أصلي",
+        "labelFr": "ALHIDAA — analyse rédactionnelle originale",
+        "url": "https://alhidaa-v4.pages.dev/"
+      },
+      {
+        "label": "كريديم — المذكرة الأوكرانية المتداولة",
+        "labelFr": "Cridem — note ukrainienne relayée",
+        "url": "https://market.cridem.org/C_Info.php?article=799846"
+      },
+      {
+        "label": "الخارجية الأوكرانية — تاريخ العلاقات الثنائية",
+        "labelFr": "MAE ukrainien — relations bilatérales",
+        "url": "https://mfa.gov.ua/en/about-ukraine/bilateral-cooperation/middle-east-and-africa"
+      },
+      {
+        "label": "الخارجية الأوكرانية — افتتاح السفارة",
+        "labelFr": "MAE ukrainien — ouverture de l’ambassade",
+        "url": "https://mfa.gov.ua/en/news/maksim-subh-vzyav-uchast-u-ceremoniyi-oficijnogo-zapochatkuvannya-diyalnosti-posolstva-ukrayini-v-mavritaniyi"
+      },
+      {
+        "label": "إنترفاكس — مباحثات موسكو 22 ديسمبر",
+        "labelFr": "Interfax — entretien de Moscou du 22 décembre",
+        "url": "https://www.interfax.ru/russia/1138106"
+      },
+      {
+        "label": "الوكالة الموريتانية للأنباء — تعاون اقتصادي يوليو",
+        "labelFr": "AMI — coopération économique de juillet",
+        "url": "https://ami.mr/en/archives/33146"
+      },
+      {
+        "label": "الوكالة الموريتانية للأنباء — القمة الروسية الإفريقية",
+        "labelFr": "AMI — sommet Russie-Afrique",
+        "url": "https://www.ami.mr/archives/271595"
+      },
+      {
+        "label": "حلف شمال الأطلسي — زيارة أكتوبر",
+        "labelFr": "OTAN — visite d’octobre",
+        "url": "https://nato.int/en/news-and-events/articles/news/2026/10/12/natos-special-representative-for-the-southern-neighbourhood-concludes-his-second-trip-to-mauritania"
+      },
+      {
+        "label": "الأمم المتحدة — قرار الجمعية العامة بشأن أوكرانيا",
+        "labelFr": "ONU — résolution de l’Assemblée générale sur l’Ukraine",
+        "url": "https://digitallibrary.un.org/record/3965290/files/A_RES_ES-11_1-EN.pdf"
+      }
+    ],
+    "detailMethod": "تقرير تحليلي أصلي للحِداء يستند إلى مصادر رسمية وتغطيات محلية مع التمييز بين الوقائع والروايات والتحليل والخيارات المحتملة. لا ينسب لموريتانيا قبول الطلب الأوكراني أو اتخاذ موقف حياد رسمي.",
+    "detailMethodFr": "Analyse originale d’ALHIDAA, fondée sur des sources officielles et des médias locaux ; distinction entre faits, témoignages, analyse et options possibles. Elle n’attribue à la Mauritanie ni acceptation de la demande ukrainienne ni position officielle de neutralité.",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Vladimir_Putin_and_Mohamed_Ould_Cheikh_El_Ghazouani_at_the_Third_Russia-Africa_Summit_%28October_2026%29.jpg/960px-Vladimir_Putin_and_Mohamed_Ould_Cheikh_El_Ghazouani_at_the_Third_Russia-Africa_Summit_%28October_2026%29.jpg",
+    "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Vladimir_Putin_and_Mohamed_Ould_Cheikh_El_Ghazouani_at_the_Third_Russia-Africa_Summit_(October_2026).jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "credit": "الرئيس محمد ولد الشيخ الغزواني وفلاديمير بوتين خلال القمة الروسية الإفريقية، 28 أكتوبر 2026 · المكتب الإعلامي للرئاسة الروسية / kremlin.ru / Wikimedia Commons · CC BY 4.0",
+    "creditFr": "Mohamed Ould Cheikh El Ghazouani et Vladimir Poutine au sommet Russie-Afrique, 28 octobre 2026 · Présidence russe / kremlin.ru / Wikimedia Commons · CC BY 4.0",
+    "publishedAt": "2026-12-30T17:19:56Z",
     "dateISO": "2026-12-30",
     "date": "30 ديسمبر 2026"
   }
