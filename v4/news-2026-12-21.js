@@ -1380,15 +1380,15 @@ const alhidaaDec21Cards = [
     "section": "mauritania",
     "cat": "موريتانيا · اقتصاد وبنية تحتية",
     "catFr": "Mauritanie · Économie et infrastructures",
-    "title": "260.9 مليون يورو لإنشاء ميناء المياه العميقة بنواذيبو",
-    "titleFr": "260,9 millions d’euros pour les infrastructures du port en eaux profondes de Nouadhibou",
-    "desc": "عقد للبنية التحتية البحرية يشمل رصيفًا بطول 650 مترًا ومنصة تبلغ 21 هكتارًا، وسط متابعة دولية لرهان موريتانيا اللوجستي.",
-    "descFr": "Le contrat d’infrastructure prévoit un quai de 650 mètres et une plateforme de 21 hectares, sur fond d’ambitions logistiques régionales.",
-    "full": "أعاد تقرير اقتصادي نُشر في 24 ديسمبر تسليط الضوء على مشروع ميناء المياه العميقة في نواذيبو، الذي وقعت موريتانيا في 17 ديسمبر عقد إنجاز بنيته التحتية بتكلفة تبلغ 260.9 مليون يورو، أي نحو 12.5 مليار أوقية جديدة وفق التقدير الرسمي.\n\nويتولى ائتلاف الشركتين البلجيكيتين BESIX وJan De Nul تنفيذ الأعمال وفق صيغة تشمل الهندسة والتوريد والإنجاز وترتيب التمويل المصرفي. ويضم المشروع رصيفًا رئيسيًا بطول 650 مترًا وعمقًا يصل إلى 16 مترًا، فضلًا عن منصة مينائية تقارب 21 هكتارًا.\n\nويستهدف الميناء توسيع الطاقة الاستيعابية للسفن الكبيرة ومناولة الحاويات والبضائع العامة والمنتجات السمكية، وتعزيز موقع نواذيبو في التجارة البحرية بين شمال وغرب إفريقيا. ويعتمد تحقق هذه الأهداف على تكامل الميناء مع شبكات النقل والخدمات اللوجستية.\n\nوفي 21 ديسمبر، وافقت لجنة وزارية على مقترح إسناد صفقة منفصلة تخص تمويل وإنجاز وتشغيل وصيانة منشآت البنية الفوقية للميناء. ولم يحدد الإعلان الرسمي قيمة هذه الصفقة أو هوية المتعهد المقترح. لذلك لا يمثل مبلغ 260.9 مليون يورو تكلفة جميع أجزاء المشروع، بل قيمة عقد البنية التحتية الموقّع في 17 ديسمبر.\n\nتحديث لتغطية الحِداء المنشورة في 22 ديسمبر، في ضوء التقرير الاقتصادي الصادر في 24 ديسمبر.",
-    "fullFr": "Un article économique paru le 24 décembre revient sur le projet de port en eaux profondes de Nouadhibou. La Mauritanie a signé le 17 décembre un contrat d’infrastructures d’un montant de 260,9 millions d’euros, soit environ 12,5 milliards de nouvelles ouguiyas selon l’estimation officielle.\n\nLe groupement belge BESIX–Jan De Nul doit réaliser les travaux selon une formule associant ingénierie, approvisionnement, construction et mobilisation d’un financement bancaire. Le projet comprend un quai principal de 650 mètres, une profondeur maximale de 16 mètres et une plateforme portuaire d’environ 21 hectares.\n\nLe port vise à accueillir de grands navires, des conteneurs, du fret général et des produits halieutiques, et à renforcer la place de Nouadhibou dans le commerce maritime entre l’Afrique du Nord et l’Afrique de l’Ouest. La réalisation de ces ambitions dépendra de l’intégration des réseaux de transport et de logistique.\n\nLe 21 décembre, un comité ministériel a validé la proposition d’attribution d’un marché distinct portant sur le financement, la réalisation, l’exploitation et la maintenance des superstructures. Le communiqué ne précise ni le montant ni le candidat retenu. Les 260,9 millions d’euros concernent donc le contrat d’infrastructure signé le 17 décembre, et non le coût total de toutes les composantes.\n\nMise à jour de l’article d’Alhidaa du 22 décembre à la lumière du rapport économique du 24 décembre.",
-    "source": "إذاعة موريتانيا · الوكالة الموريتانية للأنباء",
-    "sourceFr": "Radio Mauritanie · Agence mauritanienne d’information",
-    "sourceUrl": "https://www.radiomauritanie.mr/ar/node/6750",
+    "title": "ميناء نواذيبو العميق.. خطوة نحو إبرام عقد التشغيل",
+    "titleFr": "Port de Nouadhibou : une étape vers le contrat d’exploitation",
+    "desc": "الحكومة توافق على اختيار المتعهد للبنية الفوقية وتكلف الوزيرين المعنيين بإتمام صياغة العقد.",
+    "descFr": "Le gouvernement valide le candidat aux superstructures et charge les ministres concernés de finaliser le contrat.",
+    "full": "وافقت اللجنة الوزارية المكلفة بالشراكة بين القطاعين العام والخاص، الأربعاء 30 ديسمبر، على اختيار المتعهد المقترح لتمويل وتجهيز وتشغيل وصيانة البنية الفوقية لميناء المياه العميقة بنواذيبو، بعد مراجعة الملف والاستماع إلى الفريق الفني.\n\nوكلفت اللجنة، في اجتماع برئاسة الوزير الأول المختار ولد اجاي، وزير الشؤون الاقتصادية والتنمية ووزيرة الصيد والبنية التحتية البحرية والمينائية بالإشراف على وضع الصيغة النهائية للعقد. ولم يُعلن اسم المتعهد أو قيمة الصفقة أو مدة الاستغلال في الإيجاز المنشور.\n\nويختلف هذا العقد عن اتفاق إنجاز البنية التحتية البحرية الذي وقعته الحكومة في 17 ديسمبر مع ائتلاف الشركتين البلجيكيتين BESIX وJan De Nul بقيمة 260.9 مليون يورو. ويشمل المشروع رصيفًا رئيسيًا بطول 650 مترًا وعمقًا يصل إلى 16 مترًا ومنصة مساحتها نحو 21 هكتارًا.\n\nيستهدف المشروع رفع القدرة على استقبال السفن الكبيرة ومناولة البضائع والحاويات والمنتجات السمكية. وتبقى صياغة عقد البنية الفوقية وتوقيعه خطوة لاحقة؛ فقرار اللجنة لا يعني بدء تشغيل الميناء أو اكتمال إنجازه.\n\nتحديث لتغطية الحِداء السابقة بشأن الميناء، استنادًا إلى قرار 30 ديسمبر.",
+    "fullFr": "Le comité interministériel chargé du partenariat public-privé a validé mercredi 30 décembre le choix du candidat proposé pour financer, réaliser, exploiter et entretenir les superstructures du port en eaux profondes de Nouadhibou, après examen du dossier et audition de l’équipe technique.\n\nRéuni sous la présidence du Premier ministre Mokhtar Ould Diay, le comité a chargé les ministres des Affaires économiques et du Développement ainsi que de la Pêche et des Infrastructures maritimes et portuaires de superviser la rédaction finale du contrat. Le communiqué ne précise ni l’identité du candidat, ni la valeur du marché, ni la durée d’exploitation.\n\nCe marché est distinct du contrat d’infrastructures maritimes signé le 17 décembre avec le groupement belge BESIX–Jan De Nul pour 260,9 millions d’euros. Le projet prévoit notamment un quai principal de 650 mètres, une profondeur maximale de 16 mètres et une plateforme d’environ 21 hectares.\n\nLe projet vise à accueillir de grands navires et à développer la manutention des conteneurs, du fret et des produits halieutiques. La finalisation et la signature du contrat de superstructures restent des étapes à venir ; la décision ne signifie ni l’achèvement ni la mise en service du port.\n\nMise à jour de la couverture antérieure d’Alhidaa, à la lumière de la décision du 30 décembre.",
+    "source": "الوكالة الموريتانية للأنباء — قرار 30 ديسمبر",
+    "sourceFr": "AMI — décision du 30 décembre",
+    "sourceUrl": "https://ami.mr/category/أنشطة-حكومية/article/209893-اجتماع-اللجنة-الوزارية-المكلفة-بتطوير-الشراكة-بين-القطاعين-العام-والخاص",
     "detailFacts": [
       {
         "label": "عقد البنية التحتية",
@@ -1411,13 +1411,18 @@ const alhidaaDec21Cards = [
     ],
     "detailSections": [
       {
-        "heading": "وثيقتان ومرحلتان مختلفتان",
+        "heading": "خطوتان مختلفتان",
         "headingFr": "Deux étapes distinctes",
-        "text": "إيجاز 21 ديسمبر يخص البنية الفوقية، أما عقد البنية التحتية السابق فيخص الأعمال البحرية. لا يجوز إسناد قيمة العقد السابق إلى الصفقة الجديدة.",
-        "textFr": "Le communiqué du 21 décembre vise les superstructures. Le contrat antérieur porte sur les infrastructures maritimes ; son montant ne doit pas être attribué au nouveau marché."
+        "text": "القرار الجديد يتعلق بتجهيز واستغلال البنية الفوقية؛ أما قيمة 260.9 مليون يورو فتخص عقد الأعمال البحرية السابق، ولا تعبر عن تكلفة الصفقة الجديدة.",
+        "textFr": "La décision concerne les superstructures ; les 260,9 millions d’euros correspondent au contrat antérieur d’infrastructures maritimes, et non au nouveau marché."
       }
     ],
     "detailSources": [
+      {
+        "label": "الوكالة الموريتانية للأنباء — اجتماع 30 ديسمبر",
+        "labelFr": "AMI — réunion du 30 décembre",
+        "url": "https://ami.mr/category/أنشطة-حكومية/article/209893-اجتماع-اللجنة-الوزارية-المكلفة-بتطوير-الشراكة-بين-القطاعين-العام-والخاص"
+      },
       {
         "label": "إذاعة موريتانيا: قرار اللجنة، 21 ديسمبر",
         "labelFr": "Radio Mauritanie : décision du 21 décembre",
@@ -1444,10 +1449,12 @@ const alhidaaDec21Cards = [
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
     "credit": "ميناء الصيد التقليدي في نواذيبو، أكتوبر 2010 (أرشيف؛ ليس الميناء الجديد) · Bertramz / Wikimedia Commons · CC BY-SA 3.0",
     "creditFr": "Port artisanal de Nouadhibou, octobre 2010 (archives ; pas le nouveau port) · Bertramz / Wikimedia Commons · CC BY-SA 3.0",
-    "publishedAt": "2026-12-26T14:22:05Z",
-    "dateISO": "2026-12-26",
-    "date": "26 ديسمبر 2026",
-    "originalPublishedAt": "2026-12-22T17:23:52.726Z"
+    "publishedAt": "2026-12-31T18:37:42Z",
+    "dateISO": "2026-12-31",
+    "date": "31 ديسمبر 2026",
+    "originalPublishedAt": "2026-12-22T17:23:52.726Z",
+    "detailMethod": "تحديث للمادة السابقة بعد قرار 30 ديسمبر. تمييز بين عقد البنية التحتية الموقع في 17 ديسمبر والصفقة الجديدة الخاصة بالبنية الفوقية. الصورة أرشيفية لميناء الصيد القائم وليست صورة للميناء الجديد.",
+    "detailMethodFr": "Mise à jour après la décision du 30 décembre. Distinction entre le contrat d’infrastructure signé le 17 décembre et le marché de superstructures. La photo d’archives montre le port de pêche existant, non le futur port."
   },
   {
     "id": "news-morocco-inflation-november-20261222",
@@ -6623,5 +6630,42 @@ const alhidaaDec21Cards = [
     "publishedAt": "2026-12-30T21:53:00Z",
     "dateISO": "2026-12-30",
     "date": "30 ديسمبر 2026"
+  },
+  {
+    "id": "news-mauritania-laakoud-digital-land-services-20261231",
+    "section": "technology",
+    "cat": "موريتانيا · تكنولوجيا",
+    "catFr": "Mauritanie · Technologie",
+    "title": "موريتانيا ترقمن المعاملات العقارية",
+    "titleFr": "La Mauritanie numérise les démarches foncières",
+    "desc": "إطلاق عشر خدمات عقارية عبر «خدماتي» وخطة لتعميمها على جميع الولايات بحلول نهاية 2027.",
+    "descFr": "Dix services fonciers sont lancés sur Khadamati, avec une extension prévue à toutes les wilayas d’ici fin 2027.",
+    "full": "أطلقت موريتانيا الأربعاء 30 ديسمبر خدمة «لعكود» عبر البوابة الحكومية «خدماتي»، لإتاحة عشر معاملات عقارية رقمية، يستطيع المواطنون من خلالها الوصول إلى المعلومات واستكمال الإجراءات المتاحة دون التنقل إلى المكاتب الإدارية.\n\nوأُطلقت الخدمة في نواكشوط بإشراف وزير العقارات وأملاك الدولة والإصلاح العقاري مامودو مامادو انيانغ، ووزير التحول الرقمي وعصرنة الإدارة أحمد سالم بده أتشفغ. وتأتي ضمن إصلاحات تستهدف تأمين وثائق الملكية وتحسين إدارة المعلومات العقارية.\n\nوأوضح وزير العقارات أن القطاع يسعى إلى إنشاء سجل حضري محدد جغرافيًا، وتوسيع مخططات التقسيم في المدن الكبرى، وتحسين متابعة استخدام الأراضي. وأعلن أن الخدمات ستُعمم تدريجيًا على الولايات بحلول نهاية 2027، ثم على كامل التراب الوطني بحلول نهاية 2028.\n\nوتبرز أهمية الخطوة في إمكانية الحد من الوقت والجهد اللازمين لإنجاز المعاملات، لكن نجاحها عمليًا سيظل مرتبطًا بتحديث السجلات وجودة البيانات وإتاحة الخدمة للمستفيدين. ولم يتضمن الإعلان المنشور قائمة تفصيلية بالمعاملات العشر.",
+    "fullFr": "La Mauritanie a lancé mercredi 30 décembre le service numérique « Laakoud » sur le portail public Khadamati. Dix démarches foncières deviennent accessibles à distance afin de permettre aux citoyens de consulter les informations et d’accomplir les procédures disponibles sans se déplacer dans les administrations.\n\nLe lancement à Nouakchott s’est déroulé sous la supervision des ministres des Domaines, du Patrimoine de l’État et de la Réforme foncière, Mamadou Mamadou Niang, et de la Transformation numérique et de la Modernisation de l’administration, Ahmed Salem Bedde Etechfegh. Le dispositif s’inscrit dans les réformes destinées à sécuriser les titres de propriété et à améliorer la gestion de l’information foncière.\n\nLe ministre chargé du foncier a annoncé la préparation d’un registre urbain géoréférencé, l’extension des plans de lotissement dans les grandes villes et le renforcement du suivi de l’utilisation des sols. Le déploiement doit progressivement couvrir toutes les wilayas d’ici fin 2027, puis l'ensemble du territoire national d’ici fin 2028.\n\nLa mesure pourrait réduire le temps et les déplacements nécessaires aux démarches. Son efficacité dépendra cependant de la qualité des données, de l’actualisation des registres et de l’accès effectif au service. La liste détaillée des dix démarches n’a pas été publiée dans l’annonce consultée.",
+    "source": "الوكالة الموريتانية للأنباء",
+    "sourceFr": "Agence mauritanienne d’information",
+    "sourceUrl": "https://ami.mr/category/أنشطة-حكومية/article/209898-إطلاق-خدمة-لعكود-الرقمية-عبر-بوابة-خدماتي",
+    "detailSources": [
+      {
+        "label": "الوكالة الموريتانية للأنباء — إعلان إطلاق الخدمة",
+        "labelFr": "AMI — lancement officiel",
+        "url": "https://ami.mr/category/أنشطة-حكومية/article/209898-إطلاق-خدمة-لعكود-الرقمية-عبر-بوابة-خدماتي"
+      },
+      {
+        "label": "صحراء ميديا — تفاصيل الخدمة",
+        "labelFr": "Sahara Médias — détails du service",
+        "url": "https://saharamedias.net/272432/"
+      }
+    ],
+    "detailMethod": "قورن الإعلان الرسمي بتغطية صحراء ميديا. آجال التعميم أهداف معلنة وليست إنجازات مؤكدة. الصورة الفضائية توضح النطاق العمراني لنواكشوط عام 2026، ولا توثق حفل إطلاق الخدمة.",
+    "detailMethodFr": "Annonce officielle confrontée à la couverture de Sahara Médias. Les échéances de déploiement sont des objectifs annoncés, non des réalisations confirmées. L’image satellite représente l’étendue urbaine de Nouakchott en 2026, non la cérémonie.",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Urban_Growth_in_Nouakchott%2C_Mauritania_%28SVS15007_-_NatColor_Print%29.jpg",
+    "credit": "صورة فضائية لنواكشوط عام 2026 · NASA Scientific Visualization Studio / SSAI / Ross K. Walter · ملكية عامة",
+    "creditFr": "Image satellite de Nouakchott en 2026 · NASA Scientific Visualization Studio / SSAI / Ross K. Walter · domaine public",
+    "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Urban_Growth_in_Nouakchott,_Mauritania_(SVS15007_-_NatColor_Print).jpg",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "publishedAt": "2026-12-31T18:37:42Z",
+    "dateISO": "2026-12-31",
+    "date": "31 ديسمبر 2026"
   }
 ];
