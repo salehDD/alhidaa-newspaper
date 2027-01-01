@@ -1579,6 +1579,10 @@ body.day.high-contrast #stage>.card.glass .copy{background:#fafaff;color:#151831
  body #stage>.card.glass .copy{background:#141832;color:#fff}
  body.day #stage>.card.glass .copy{background:#fafaff;color:#151831}
 }
+/* Alhidaa motion refinement — stable optics while dragging and coasting. */
+#stage.is-moving>.card.glass{box-shadow:0 9px 22px rgba(25,26,62,.14)}
+#stage.is-moving>.card.glass::before{box-shadow:inset 0 1px 1px rgba(255,255,255,.65)}
+#stage>.card.glass .copy>*,#stage>.card.glass .editorial-card-labels{transition:none!important}
 </style>
 <link rel="stylesheet" href="./podcast.css?v=20261231-1"><script src="./navigation-memory.js?v=20261230-safari3"></script><link rel="stylesheet" href="./selected-opinion.css?v=20261230-2">
 <link rel="stylesheet" href="./screen-fit.css?v=20261230-1"></head>
@@ -1926,19 +1930,19 @@ function paintCardOptics(card,transform,alpha,focus,labels,rim,veil){
 }
 function paintCardPosition(card,d,shift,compact,w,n){
  const a=Math.abs(d),sign=Math.sign(d),turn=smoothGallery(a),far=Math.max(0,a-1);
- const fan=compact?Math.max(36,w*.13):Math.min(106,w*.087);
+ const fan=compact?Math.max(40,w*.14):Math.min(110,w*.09);
  // Continuous first derivative: no sudden change of speed at the edge of a card.
  const x=sign*(a<1?shift*a+(shift-fan)*a*a*(1-a):shift+fan*far);
  // Blend depth, glass and editorial focus continuously, independently of active-card switches.
  const tail=far-.22*(1-Math.exp(-far/.22));
- const depth=(compact?53:76)*turn+(compact?25:34)*tail;
- const angle=sign*(compact?38:46)*turn;
+ const depth=(compact?46:65)*turn+(compact?23:31)*tail;
+ const angle=sign*(compact?31:39)*turn;
  const scale=1-.055*turn-.016*Math.min(3,tail);
  const visibleLimit=Math.min(compact?3.4:4.6,n/2);
- const opacity=smoothGallery((visibleLimit-a)*1.7)*(1-.16*turn-.07*Math.min(3,tail));
+ const opacity=n===1?1:smoothGallery((visibleLimit-a)*1.7)*(1-.11*turn-.06*Math.min(3,tail));
  const transform='translate3d('+x.toFixed(2)+'px, '+(3*turn+tail*2).toFixed(2)+'px, '+(-depth).toFixed(2)+'px) rotateY('+angle.toFixed(2)+'deg) scale('+scale.toFixed(5)+')';
  const alpha=opacity.toFixed(3),focus=1-smoothGallery((a-.12)/.84);
- paintCardOptics(card,transform,alpha,focus,1-.32*turn,.92-.42*turn,.02+.17*turn);
+ paintCardOptics(card,transform,alpha,focus,1-.25*turn,.96-.32*turn,.015+.135*turn);
  const layer=String(1000-Math.round(a*100));if(card.style.zIndex!==layer)card.style.zIndex=layer;
 }
 let galleryPosition=0,galleryTarget=null,galleryFrame=0,galleryVelocity=0,galleryLastTime=0,galleryVisualIndex=-1,galleryCoasting=false,galleryCoastStarted=0,galleryWidth=0,galleryNear=new Set();
@@ -1952,7 +1956,7 @@ function paintGallery(position,force=false){
  for(let k=-reach;k<=reach;k++){const i=wrapGalleryIndex(center+k,n),c=cards[i],d=relativeCardIndex(i,position,n),a=Math.abs(d);
   if(a>range||nextNear.has(i))continue;nextNear.add(i);
   if(force||!galleryNear.has(i)){c.classList.add("is-near");galleryLoadImage(c,i===nearest?"high":"low")}
-  if(changed)c.classList.toggle("is-active",i===nearest);
+  if(changed){c.classList.toggle("is-active",i===nearest);if(i===nearest)galleryLoadImage(c,"high")}
   paintCardPosition(c,d,shift,compact,w,n);
   const accessible=a<1.45,hidden=String(!accessible);
   if(force||c.getAttribute("aria-hidden")!==hidden){c.style.pointerEvents=accessible?"auto":"none";c.tabIndex=accessible?0:-1;c.setAttribute("aria-hidden",hidden)}
@@ -1965,7 +1969,7 @@ function paintGallery(position,force=false){
 }
 /* Frame-rate-independent motion: direct finger tracking, a soft spring and
    speed-sensitive natural deceleration. The same curve applies in both directions. */
-const galleryMotion=Object.freeze({maxVelocity:12,coastThreshold:2.1,snapSpeed:.38,maxCoastMs:10000,omega:20});
+const galleryMotion=Object.freeze({maxVelocity:12,coastThreshold:2.1,snapSpeed:.42,maxCoastMs:10000,omega:23});
 function clampGalleryVelocity(v){return Math.max(-galleryMotion.maxVelocity,Math.min(galleryMotion.maxVelocity,v))}
 function gallerySpringStep(position,velocity,target,dt){
  const omega=galleryMotion.omega,displacement=position-target,j=velocity+omega*displacement,decay=Math.exp(-omega*dt);
@@ -2032,7 +2036,7 @@ function cancelCardDrag(){
 const galleryNativeTouch=("ontouchstart" in window)||typeof window.TouchEvent==="function";
 function beginGalleryGesture(id,x,y,target,type,source){
  if(drag)cancelCardDrag();
- dragCoast=galleryCoasting||galleryTarget!==null;stopGalleryGlide();dragStartPosition=galleryPosition;dragStride=cardShift(galleryWidth||stage.clientWidth||window.innerWidth);
+ dragCoast=galleryCoasting||galleryTarget!==null;stopGalleryGlide(dragCoast);dragStartPosition=galleryPosition;dragStride=cardShift(galleryWidth||stage.clientWidth||window.innerWidth);
  sx=x;sy=y;dragLastX=x;dragStartedAt=dragLastTime=performance.now();dragVelocity=0;
  drag=true;dragAxis="";dragPointer=id;dragSource=source;suppressCardClick=false;
  const card=target?.closest?.(".card");tapIndex=card?Array.from(stage.children).indexOf(card):-1;
@@ -2066,7 +2070,7 @@ function moveGalleryGesture(id,x,y,event,source){
 }
 function trackGalleryVelocity(x,now){
  const dt=now-dragLastTime;if(dt<=0)return;
- const instant=(x-dragLastX)/dt,alpha=instant*dragVelocity<0?Math.max(.78,1-Math.exp(-dt/22)):1-Math.exp(-dt/22);
+ const instant=(x-dragLastX)/dt,alpha=instant*dragVelocity<0?Math.max(.85,1-Math.exp(-dt/16)):1-Math.exp(-dt/16);
  dragVelocity=dt>105?instant*.7:dragVelocity*(1-alpha)+instant*alpha;dragLastX=x;dragLastTime=now;
 }
 function endGalleryGesture(id,x,y,target,event,source){
@@ -2081,7 +2085,7 @@ function endGalleryGesture(id,x,y,target,event,source){
   const initial=Math.round(dragStartPosition);
   galleryPosition=swipeGalleryPosition(dragStartPosition,dx,shift);
   const now=performance.now();if(x!==dragLastX)trackGalleryVelocity(x,now);
-  const rest=Math.max(0,now-dragLastTime-16);
+  const rest=Math.max(0,now-dragLastTime-12);
   const v=clampGalleryVelocity(-dragVelocity*1000/shift)*Math.exp(-rest/42);
   const projected=galleryPosition+Math.max(-1.2,Math.min(1.2,v*.17));
   let destination=Math.round(projected);
