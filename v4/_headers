@@ -4,3 +4,9 @@
   X-Content-Type-Options: nosniff
   X-Frame-Options: SAMEORIGIN
   Referrer-Policy: strict-origin-when-cross-origin
+
+# Editorial HTML and scripts remain no-store. Images can be stored but must
+# revalidate on every revisit, so replacements never require a manual cache clear.
+/images/*
+  ! Cache-Control
+  Cache-Control: public, max-age=0, must-revalidate
