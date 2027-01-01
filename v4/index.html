@@ -1679,63 +1679,6 @@ html body #carouselSeek{
 @media(prefers-reduced-transparency:reduce){html body .controls.carousel-controls{background:#292944!important}html body.day .controls.carousel-controls{background:#f0edff!important}}
 @media(forced-colors:active){html body #carouselSeek{appearance:auto;-webkit-appearance:auto}html body .controls.carousel-controls{border:1px solid ButtonText!important}}
 </style>
-<style id="ah-photographic-cover">
-/* Front page — photographic cover */
-html:not([data-ah-tool]) body header.masthead{
- min-height:0!important;padding:14px 22px!important;margin-block:4px 16px!important;
- display:flex!important;align-items:center;justify-content:space-between;gap:12px!important
-}
-html:not([data-ah-tool]) .masthead .identity{display:flex!important;align-items:center;gap:24px;flex:1;min-width:0}
-html:not([data-ah-tool]) .masthead .brand-top{width:min(100%,236px)!important;grid-template-columns:minmax(0,1fr) 30px!important;margin:0!important}
-html:not([data-ah-tool]) .masthead .brand-motto,html:not([data-ah-tool]) #introLine.glass{display:none!important}
-html body #leadStory{
- --paper:#1b1923;--type:#fffaf1;--accent:#c4afff;
- padding:0!important;border-radius:22px!important;background:var(--paper)!important;
- box-shadow:0 12px 34px #110d2524!important;border:1px solid #9989ba44!important
-}
-html body.day #leadStory{--paper:#faf7ef;--type:#211d29;--accent:#67439b}
-#leadStory::before,#leadStory::after,#leadStory .lead-shade{display:none!important}
-#leadStory .lead-media{
- display:grid;grid-template-columns:43% 57%;grid-template-rows:auto 1fr;
- min-height:clamp(400px,55svh,630px);height:auto;background:transparent;border-radius:0;
-}
-#leadStory #leadImage{grid-area:1/2/3/3;position:absolute;inset:0;width:100%;height:100%;border-radius:0;filter:none}
-#leadStory .lead-media>.editorial-signature{left:auto;right:auto;inset-inline-end:20px;top:20px}
-#leadStory .lead-tag{
- grid-area:1/1;position:static;justify-self:start;margin:clamp(24px,3.4vw,60px) 0 0;margin-inline-start:8%;
- display:flex;align-items:center;gap:12px;color:var(--accent)!important;font-weight:700;
- background:none!important;border:none!important;box-shadow:none!important;padding:0;backdrop-filter:none
-}
-#leadStory .lead-tag::before{content:"";width:42px;height:1px;background:currentColor}
-#leadStory .lead-copy{grid-area:2/1;position:static;align-self:center;padding:6% 8% 10%;min-width:0}
-#leadStory #leadTitle{font:700 clamp(32px,3.45vw,66px)/1.36 'Noto Naskh Arabic',serif;letter-spacing:0;text-wrap:balance;color:var(--type);text-shadow:none;margin:0 0 16px}
-#leadStory[dir=ltr] #leadTitle{font:normal clamp(30px,3.05vw,61px)/1.12 Georgia,serif;letter-spacing:-.025em;overflow-wrap:anywhere}
-#leadStory #leadDescription{font-size:clamp(15px,1.24vw,21px);line-height:1.75;color:var(--type);opacity:.8;text-shadow:none;display:block}
-#leadStory .lead-footer{background:var(--paper);border-top:1px solid #958a9d55;padding:12px 3.4%}
-#leadStory #leadDate{color:var(--type);font-size:13px}
-#leadStory :is(#leadRead,#leadShare){background:var(--type)!important;color:var(--paper)!important;width:44px;height:44px;flex-basis:44px;border:0;box-shadow:none}
-#leadStory .lead-media:has(#leadImage[hidden]){grid-template-columns:100%;min-height:0}
-#leadStory #leadImage[hidden]{display:none}
-@media(max-width:850px){
- html:not([data-ah-tool]) body header.masthead{padding:10px 12px!important;flex-wrap:wrap;justify-content:center}
- html:not([data-ah-tool]) .masthead .brand-copy{display:none}
- html:not([data-ah-tool]) .masthead .identity{min-width:124px}
- #leadStory .lead-media{display:flex;flex-direction:column;min-height:0}
- #leadStory #leadImage{position:static;height:clamp(200px,61vw,370px)}
- #leadStory .lead-tag{margin:20px 6% 0;font-size:13px}
- #leadStory .lead-copy{padding:10px 6% 18px}
- #leadStory #leadTitle,#leadStory[dir=ltr] #leadTitle{font-size:clamp(26px,7vw,38px);margin-bottom:8px}
- #leadStory #leadDescription{font-size:14px}
- #leadStory #leadDate{font-size:11px}
- #leadStory .lead-footer{padding:10px 5%}
-}
-/* The sticky home button only appears on scroll. */
-html:not([data-ah-tool]) body #categoryNav.nav.glass{height:0;min-height:0;padding-block:0;margin-block:0;border-width:0;align-items:flex-start}
-@media(max-width:380px){
- html:not([data-ah-tool]) .masthead .brand-top{margin-inline:auto!important}
- html:not([data-ah-tool]) .masthead .identity{flex-basis:100%}
-}
-</style>
 </head>
 <body class="day"><script src="./theme.js?v=20261222-1"></script>
 <dialog id="alhidaaLanguageGate" aria-labelledby="alhidaaGateTitle" dir="rtl">
