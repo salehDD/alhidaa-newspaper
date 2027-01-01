@@ -424,11 +424,13 @@ body.day .research-fact span,body.day .research-section p,body.day .research-met
 /* Gentle glass interaction on article pages; no full-page animation layer. */
 .article-page :is(.article-back,.article-actions button,.reader-reactions button,.article-source,.article-stars button,.ah-share-icon,.actions .btn){touch-action:manipulation;transition:scale 180ms cubic-bezier(.22,.82,.26,1),transform 180ms cubic-bezier(.22,.82,.26,1),opacity 180ms ease}
 .article-page :is(.article-back,.article-actions button,.reader-reactions button,.article-source,.article-stars button,.ah-share-icon,.actions .btn):active{scale:.965}
-.article-shell:not([hidden]) .article-cover{animation:ahArticleArrival 300ms cubic-bezier(.22,.82,.26,1) both}
-@keyframes ahArticleArrival{from{opacity:.82;transform:translateY(4px)}to{opacity:1;transform:translateY(0)}}
+.article-shell:not([hidden]) .article-cover{animation:ahArticleArrival 260ms cubic-bezier(.16,1,.3,1) both}
+.article-shell:not([hidden]) .article-content{animation:ahArticleTextArrival 230ms cubic-bezier(.16,1,.3,1) both}
+@keyframes ahArticleArrival{from{opacity:.89;transform:translateY(7px)}to{opacity:1;transform:translateY(0)}}
+@keyframes ahArticleTextArrival{from{opacity:.9;transform:translateY(5px)}to{opacity:1;transform:translateY(0)}}
 @media(max-width:700px){body{background-attachment:scroll}.article-page .article-toolbar,.article-page .masthead{backdrop-filter:blur(16px) saturate(145%);-webkit-backdrop-filter:blur(16px) saturate(145%)}}
-@media(prefers-reduced-motion:reduce){.article-shell:not([hidden]) .article-cover,.article-page :is(.article-back,.article-actions button,.reader-reactions button,.article-source,.article-stars button,.ah-share-icon,.actions .btn){animation:none!important;transition:none!important;scale:1!important}}
-body.reduce-motion .article-shell:not([hidden]) .article-cover{animation:none!important}
+@media(prefers-reduced-motion:reduce){.article-shell:not([hidden]) :is(.article-cover,.article-content),.article-page :is(.article-back,.article-actions button,.reader-reactions button,.article-source,.article-stars button,.ah-share-icon,.actions .btn){animation:none!important;transition:none!important;scale:1!important}}
+body.reduce-motion .article-shell:not([hidden]) :is(.article-cover,.article-content){animation:none!important}
 
 /* Reader tools — compact, bilingual, non-blocking and theme-aware. */
 .ah-reader-tools{--reader-ink:#efedff;--reader-muted:#c9c9e5;--reader-edge:#ffffff49;--reader-surface:linear-gradient(140deg,#ffffff19,#9693e514);margin:18px 0 24px;color:var(--reader-ink)}
