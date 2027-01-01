@@ -15,7 +15,7 @@
       return path + u.search;
     } catch { return ""; }
   };
-  const pages = /(?:\/|\/(?:index|article|space|research|about|essay-1956|privacy|opinion)(?:\.html)?)$/i;
+  const pages = /(?:\/|\/(?:index|article|space|research|about|essay-1956|privacy|opinion|saved)(?:\.html)?)$/i;
   const validPage = value => {
     try { const u = new URL(value, location.href); return u.origin === location.origin && pages.test(u.pathname); }
     catch { return false; }
@@ -76,6 +76,22 @@
   try { history.scrollRestoration = "manual"; } catch {}
   const cachedInitial=recover(entry.id);
   let initial = latest(entry.snapshot,cachedInitial?.snapshot), hooks = null, prepared = false, restoring = !!initial;
+  const motionRoot=document.documentElement;
+  const setRestoreMotion=on=>{if(on)motionRoot.dataset.ahRestoring="true";else delete motionRoot.dataset.ahRestoring};
+  motionRoot.dataset.ahNavMotion=historyTraversal||initial?"restore":entry.previous?"forward":"fresh";
+  setRestoreMotion(restoring);
+  // The newspaper’s motion preference applies to every page, not only the home settings.
+  function syncMotionPreference(){
+    let reduced=false;try{reduced=!!JSON.parse(localStorage.getItem("alhidaa_preferences_v1")||"{}")?.reduceMotion}catch{}
+    motionRoot.dataset.ahReducedMotion=String(reduced);document.body?.classList.toggle("reduce-motion",reduced);
+  }
+  syncMotionPreference();
+  function bindMotionPreference(){
+    syncMotionPreference();if(!document.body||typeof MutationObserver!=="function")return;
+    new MutationObserver(()=>{const value=String(document.body.classList.contains("reduce-motion"));if(motionRoot.dataset.ahReducedMotion!==value)motionRoot.dataset.ahReducedMotion=value}).observe(document.body,{attributes:true,attributeFilter:["class"]});
+  }
+  if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",bindMotionPreference,{once:true});else bindMotionPreference();
+  window.addEventListener("storage",e=>{if(e.key==="alhidaa_preferences_v1"||e.key===null)syncMotionPreference()});
   if (initial && initial!==entry.snapshot) { entry={...entry,snapshot:initial};write(entry); }
   let frame = 0, retries = [], deadline = 0, clickTarget = null, lastApplied = null, restoreStarted = false;
   const readerPanels = ["ahReadSmart","ahReadProof"];
@@ -175,7 +191,7 @@
     try { sessionStorage.setItem(PENDING,JSON.stringify({from,to,at:Date.now()})); } catch {}
   }
   function stopRestore() {
-    restoring = false;
+    restoring = false;setRestoreMotion(false);
     if (frame) cancelAnimationFrame(frame);
     frame = 0;
     retries.forEach(clearTimeout); retries = [];
@@ -221,7 +237,7 @@
   }
   function beginRestore(persisted = false) {
     if (!initial) return;
-    stopRestore(); restoreStarted = true; restoring = true; lastApplied = null; regionWrites.clear(); deadline = Date.now() + 14000;
+    stopRestore(); restoreStarted = true; restoring = true; motionRoot.dataset.ahNavMotion="restore";setRestoreMotion(true); lastApplied = null; regionWrites.clear(); deadline = Date.now() + 14000;
     if (persisted) {
       try { hooks?.restore?.(initial.custom,true); } catch (e) { console.warn("Navigation restore:",e); }
     }
@@ -241,12 +257,13 @@
     if (document.hidden && !prepared && !restoring) capture(null,null);
   });
   window.addEventListener("pagehide", () => {
-    if (!prepared) capture(null,null);
+    if (!prepared && !restoring) capture(null,null);
     prepared = false;
     stopRestore();
   });
   window.addEventListener("pageshow", e => {
-    prepared = false;
+    prepared = false;syncMotionPreference();
+    if(e.persisted)motionRoot.dataset.ahNavMotion="restore";
     if (e.persisted) {
       const browserEntry=read();
       const restoredEntry=browserEntry?.id?browserEntry:entry;

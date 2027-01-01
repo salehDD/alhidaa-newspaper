@@ -1,0 +1,34 @@
+/* ALHIDAA V4 — a unified, quiet motion vocabulary for public pages. */
+:root{--ah-ease:cubic-bezier(.16,1,.3,1);--ah-press-time:180ms;--ah-disclose-time:210ms;--ah-page-time:240ms}
+@keyframes ahPageEntry{from{opacity:.9}to{opacity:1}}
+@keyframes ahDisclosureEntry{from{opacity:.81}to{opacity:1}}
+/* Only a confirmed forward visit gets an entry effect. Native browser history,
+   back-swipe, BFCache and reload are left free of decorative arrival animations. */
+html[data-ah-nav-motion="forward"]:not([data-alhidaa-layout="home"]):not([data-alhidaa-layout="article"]) main{animation:ahPageEntry var(--ah-page-time) var(--ah-ease) both}
+html[data-alhidaa-layout="home"] body.is-ready :is(.head,.nav,.kicker,.intro-panel,.controls,.hint,.story,.foot){animation:ahPageEntry var(--ah-page-time) var(--ah-ease) both}
+html[data-alhidaa-layout="article"] .article-shell:not([hidden]) :is(.article-cover,.article-content){animation-duration:var(--ah-page-time);animation-timing-function:var(--ah-ease)}
+/* Never replay the hero / cover animations over a restored reading position. */
+html[data-ah-nav-motion="restore"] body.is-ready :is(.head,.nav,.kicker,.intro-panel,.controls,.hint,.story,.foot),
+html[data-ah-nav-motion="restore"] .article-shell:not([hidden]) :is(.article-cover,.article-content),
+html[data-ah-nav-motion="restore"] .intro :is(.over,.word,p){animation:none!important;opacity:1!important;transform:none!important;filter:none!important}
+html[data-ah-restoring="true"],html[data-ah-restoring="true"] *{scroll-behavior:auto!important}
+html[data-ah-restoring="true"] :is(#hubPanel,#ahReadPanel,#ahProofPanel,.settings-options){animation:none!important;transition:none!important;opacity:1!important}
+:is(#ahReadPanel,#ahProofPanel):not([hidden]),.settings-group[open]>.settings-options{animation:ahDisclosureEntry var(--ah-disclose-time) var(--ah-ease) both}
+.settings-group summary span{transition:transform var(--ah-disclose-time) var(--ah-ease)}
+/* Scope tactile controls; card motion, reader reaction animations and the audio
+   island keep their own specialised physics. */
+main :is(.article-back,a.back,#back,#opinionBack,#homeLink,#headerSettings,.article-toolbar .ah-share-icon,.actions .btn,.tools .tool,.settings-head button,.ah-reader-buttons button){touch-action:manipulation;transition:scale var(--ah-press-time) var(--ah-ease),opacity var(--ah-press-time) ease,background-color var(--ah-press-time) ease}
+main :is(.article-back,a.back,#back,#opinionBack,#homeLink,#headerSettings,.article-toolbar .ah-share-icon,.actions .btn,.tools .tool,.settings-head button,.ah-reader-buttons button):active{scale:.965}
+main :is(.article-back,a.back,#back,#opinionBack,#homeLink,#headerSettings,.article-toolbar .ah-share-icon,.actions .btn,.tools .tool,.settings-head button,.ah-reader-buttons button):focus-visible{outline:2px solid var(--violet,#8873e3);outline-offset:3px}
+html[data-ah-reduced-motion="true"]{scroll-behavior:auto!important}
+html[data-ah-reduced-motion="true"] main,
+html[data-ah-reduced-motion="true"] body.is-ready :is(.head,.nav,.kicker,.intro-panel,.controls,.hint,.story,.foot),
+html[data-ah-reduced-motion="true"] .article-shell:not([hidden]) :is(.article-cover,.article-content),
+html[data-ah-reduced-motion="true"] .intro :is(.over,.word,p),
+html[data-ah-reduced-motion="true"] :is(#ahReadPanel,#ahProofPanel,.settings-options){animation:none!important;opacity:1!important;transform:none!important;filter:none!important}
+html[data-ah-reduced-motion="true"] main :is(.article-back,a.back,#back,#opinionBack,#homeLink,#headerSettings,.article-toolbar .ah-share-icon,.actions .btn,.tools .tool,.settings-head button,.ah-reader-buttons button){animation:none!important;transition:none!important;scale:1!important}
+@media(prefers-reduced-motion:reduce){
+ html{scroll-behavior:auto!important}
+ html[data-ah-nav-motion] main,html[data-ah-nav-motion] body.is-ready :is(.head,.nav,.kicker,.intro-panel,.controls,.hint,.story,.foot),html[data-ah-nav-motion] .article-shell:not([hidden]) :is(.article-cover,.article-content),html[data-ah-nav-motion] .intro :is(.over,.word,p),:is(#ahReadPanel,#ahProofPanel,.settings-options){animation:none!important;opacity:1!important;transform:none!important;filter:none!important}
+ main :is(.article-back,a.back,#back,#opinionBack,#homeLink,#headerSettings,.article-toolbar .ah-share-icon,.actions .btn,.tools .tool,.settings-head button,.ah-reader-buttons button){transition:none!important;scale:1!important}
+}
