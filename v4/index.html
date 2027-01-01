@@ -1603,8 +1603,8 @@ body.day.high-contrast #stage>.card.glass .copy{background:#fafaff;color:#151831
 #stage.is-moving>.card.glass::before{box-shadow:inset 0 1px 1px rgba(255,255,255,.65)}
 #stage>.card.glass .copy>*,#stage>.card.glass .editorial-card-labels{transition:none!important}
 </style>
-<link rel="stylesheet" href="./podcast.css?v=20261231-1"><script src="./navigation-memory.js?v=20270101-unified-motion-1"></script><script defer src="./organic-glass.js?v=20270101-clear-glass-3"></script><link rel="stylesheet" href="./selected-opinion.css?v=20261230-2">
-<link rel="stylesheet" href="./screen-fit.css?v=20261230-1"><link rel="stylesheet" href="./motion-system.css?v=20270101-unified-motion-1"><link rel="stylesheet" href="./organic-glass.css?v=20270101-clear-glass-3"><link rel="stylesheet" href="./depth-components.css?v=20270101-wide-1"><script defer src="./depth-ribbons.js?v=20270101-wide-1"></script><link rel="stylesheet" href="./tool-pages.css?v=20270101-1"><link rel="stylesheet" href="./alhidaa-components.css?v=20270101-shadcn-2"></head>
+<link rel="stylesheet" href="./podcast.css?v=20261231-1"><script src="./navigation-memory.js?v=20270101-unified-motion-1"></script><script defer src="./alhidaa-motion.js?v=15.1.0-1"></script><script defer src="./organic-glass.js?v=20270101-motion-1"></script><link rel="stylesheet" href="./selected-opinion.css?v=20261230-2">
+<link rel="stylesheet" href="./screen-fit.css?v=20261230-1"><link rel="stylesheet" href="./motion-system.css?v=20270101-motion-1"><link rel="stylesheet" href="./organic-glass.css?v=20270101-clear-glass-3"><link rel="stylesheet" href="./depth-components.css?v=20270101-wide-1"><script defer src="./depth-ribbons.js?v=20270101-wide-1"></script><link rel="stylesheet" href="./tool-pages.css?v=20270101-1"><link rel="stylesheet" href="./alhidaa-components.css?v=20270101-shadcn-2"></head>
 <body class="day"><script src="./theme.js?v=20261222-1"></script>
 <dialog id="alhidaaLanguageGate" aria-labelledby="alhidaaGateTitle" dir="rtl">
  <div class="gate-frame">
@@ -2008,10 +2008,11 @@ function startGalleryGlide(target,velocity=0){
  const n=filteredStories().length;if(!n)return;
  if(reducedMotion()||(Math.abs(target-galleryPosition)<.002&&Math.abs(velocity)<.04)){settleGallery(target,wrapGalleryIndex(Math.round(target),n)!==active);return}
  stopGalleryGlide(true);galleryTarget=target;galleryVelocity=clampGalleryVelocity(velocity);galleryLastTime=performance.now();markGalleryMotion(true);
+ const motionSpring=window.AlhidaaMotion?.gallerySpring(galleryPosition,target,galleryVelocity);let elapsed=0;if(motionSpring)stage.dataset.gallerySpring="motion";
  function tick(now){
   galleryFrame=0;if(galleryTarget===null)return;
   const dt=Math.min(.08,Math.max(.001,(now-galleryLastTime)/1000));galleryLastTime=now;
-  const next=gallerySpringStep(galleryPosition,galleryVelocity,galleryTarget,dt);
+  elapsed+=dt*1000;const next=motionSpring?motionSpring.sample(elapsed):gallerySpringStep(galleryPosition,galleryVelocity,galleryTarget,dt);
   galleryPosition=next.position;galleryVelocity=next.velocity;paintGallery(galleryPosition);
   if(reducedMotion()||(Math.abs(galleryTarget-galleryPosition)<.002&&Math.abs(galleryVelocity)<.04)){const target=galleryTarget;settleGallery(target,wrapGalleryIndex(Math.round(target),n)!==active);return}
   galleryFrame=requestAnimationFrame(tick);

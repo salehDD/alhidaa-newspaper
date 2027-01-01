@@ -34,12 +34,12 @@
  }
  function resetShape(el){for(const k of ["--ag-round","--ag-pill","--ag-dx","--ag-dy"])el.style.removeProperty(k)}
  function resetLight(el){for(const k of ["--ag-x","--ag-y"])el.style.removeProperty(k)}
- function clearRebound(el){clearTimeout(timers.get(el));el.removeAttribute("data-ah-blob-rebound")}
+ function clearRebound(el){window.AlhidaaMotion?.cancel(el);clearTimeout(timers.get(el));el.removeAttribute("data-ah-blob-rebound")}
  function finish(rebound){
   if(frame)cancelAnimationFrame(frame);frame=0;pending=null;
   if(!active)return;const el=active.el;active=null;el.removeAttribute("data-ah-blob-pressed");resetShape(el);
   if(!hover||hover.el!==el)resetLight(el);
-  if(rebound&&!isReduced()){clearRebound(el);el.setAttribute("data-ah-blob-rebound","");timers.set(el,setTimeout(()=>el.removeAttribute("data-ah-blob-rebound"),430))}
+  if(rebound&&!isReduced()){clearRebound(el);if(window.AlhidaaMotion?.rebound(el))return;el.setAttribute("data-ah-blob-rebound","");timers.set(el,setTimeout(()=>el.removeAttribute("data-ah-blob-rebound"),430))}
  }
  function leaveHover(){if(!hover)return;const el=hover.el;hover=null;el.removeAttribute("data-ah-blob-hover");if(!active||active.el!==el)resetLight(el)}
  function queue(e,obj,pressed){

@@ -32,3 +32,11 @@ html[data-ah-reduced-motion="true"] main :is(.article-back,a.back,#back,#opinion
  html[data-ah-nav-motion] main,html[data-ah-nav-motion] body.is-ready :is(.head,.nav,.kicker,.intro-panel,.controls,.hint,.story,.foot),html[data-ah-nav-motion] .article-shell:not([hidden]) :is(.article-cover,.article-content),html[data-ah-nav-motion] .intro :is(.over,.word,p),:is(#ahReadPanel,#ahProofPanel,.settings-options){animation:none!important;opacity:1!important;transform:none!important;filter:none!important}
  main :is(.article-back,a.back,#back,#opinionBack,#homeLink,#headerSettings,.article-toolbar .ah-share-icon,.actions .btn,.tools .tool,.settings-head button,.ah-reader-buttons button){transition:none!important;scale:1!important}
 }
+
+/* Motion runtime owns only the rebound scale and a short entry opacity.
+   All original refraction, background waves, card transforms and touch gestures stay intact. */
+html body :is([data-ah-blob="control"],[data-ah-blob="symbol"],[data-ah-blob="label"])[data-ah-motion-rebound]:not([data-ah-blob-pressed]){scale:var(--ah-motion-rebound-scale,1)!important;transition:scale 0s!important;animation:none!important}
+html body :is([data-ah-blob="wordmark"],[data-ah-blob="arrow"])[data-ah-motion-rebound]:not([data-ah-blob-pressed])::before{scale:var(--ah-motion-rebound-scale,1)!important;transition:scale 0s!important;animation:none!important}
+html body [data-ah-motion-entry]{animation:none!important}
+html[data-ah-reduced-motion="true"] body [data-ah-motion-rebound],html[data-ah-reduced-motion="true"] body [data-ah-motion-rebound]::before{scale:1!important;animation:none!important}
+@media(prefers-reduced-motion:reduce){html body [data-ah-motion-rebound],html body [data-ah-motion-rebound]::before{scale:1!important;animation:none!important}}

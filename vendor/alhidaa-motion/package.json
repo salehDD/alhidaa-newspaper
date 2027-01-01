@@ -1,0 +1,12 @@
+{
+  "name": "motion-build",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "esbuild alhidaa-motion-entry.js --bundle --minify --format=iife --target=es2020 --define:process.env.NODE_ENV='\"production\"' --legal-comments=inline --outfile=../../v4/alhidaa-motion.js"
+  },
+  "dependencies": {
+    "esbuild": "0.28.2",
+    "motion": "15.1.0"
+  }
+}
