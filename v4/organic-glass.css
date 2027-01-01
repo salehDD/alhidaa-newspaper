@@ -81,3 +81,10 @@ html[data-ah-reduced-motion="true"] body [data-ah-blob],html[data-ah-reduced-mot
 html body.high-contrast :is([data-ah-blob="control"],[data-ah-blob="label"]):not(:is(.active,.selected,[aria-pressed="true"],[aria-selected="true"],[aria-expanded="true"])),html body.high-contrast #introLine.glass{background:#30364d!important;box-shadow:none!important;border-color:#a6afcc!important}
 html body.day.high-contrast :is([data-ah-blob="control"],[data-ah-blob="label"]):not(:is(.active,.selected,[aria-pressed="true"],[aria-selected="true"],[aria-expanded="true"])),html body.day.high-contrast #introLine.glass{background:#f4f2ff!important;border-color:#78708f!important}
 @media(forced-colors:active){html body :is([data-ah-blob="control"],[data-ah-blob="symbol"],[data-ah-blob="label"],#introLine.glass,.editorial-signature),html body .carousel-controls .arrow[data-ah-blob]::before{background:ButtonFace!important;border-color:ButtonText!important;box-shadow:none!important;color:ButtonText!important}html body [data-ah-blob="wordmark"]::before{display:none}}
+
+/* Performance pass: retain the elastic shape and optical response, but avoid timing
+   animations on paint-heavy radii and shadows across all page layouts. */
+html body :is([data-ah-blob="control"],[data-ah-blob="symbol"],[data-ah-blob="label"]),html body #introLine.glass{transition-property:scale,translate!important;transition-duration:280ms,200ms!important}
+html body [data-ah-blob="wordmark"]::before,html body .carousel-controls .arrow[data-ah-blob]::before{transition-property:scale,translate,opacity!important;transition-duration:280ms,200ms,180ms!important}
+html body [data-ah-blob="wordmark"],html body .carousel-controls .arrow[data-ah-blob]{transition-property:none!important}
+@media(prefers-reduced-motion:reduce){html body [data-ah-blob],html body [data-ah-blob]::before,html body #introLine.glass{transition:none!important}}
