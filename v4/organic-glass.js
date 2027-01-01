@@ -3,7 +3,7 @@
  const marker="[data-ah-blob]", selectors="button,a,summary,[role=button]";
  const symbols=".brand-signature,.footer-signature,.space-about-signature";
  const wordmarks=".brand-home-link,#homeBrand,#brand,#aboutHome,a.identity";
- const controlLinks="#categoryNav a,.article-source,.article-back,.back,#back,#opinionBack,#homeLink,#spaceLink,#researchLink,#privacyLink,.lead-read,.ah-share-icon,.source.secondary,.pdf-cloud,.history-more,.photo-source,.history-source,.history-credit,.selected-opinion-read,#articleStory";
+ const controlLinks="#categoryNav a,.article-source,.article-back,.back,#back,#opinionBack,#homeLink,#spaceLink,#researchLink,#privacyLink,#homeReaderLibrary,#readerLibrary,.lead-read,.ah-share-icon,.source.secondary,.pdf-cloud,.history-more,.photo-source,.history-source,.history-credit,.selected-opinion-read,#articleStory";
  const exclusions=".bulletin-island,.prism-tool,.photo-hero,.weekly-card,.selected-opinion-card,.weekly-editorial,.archive-item,.research-entry,.podcast-episode,.episode-card,.history-prism-trigger";
  function mark(el){
   if(el.hasAttribute("data-ah-blob")||el.closest(exclusions))return;

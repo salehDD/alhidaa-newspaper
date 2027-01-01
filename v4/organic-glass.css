@@ -89,3 +89,9 @@ html body.day.high-contrast [data-ah-blob="control"]:not(:is(.active,.selected,[
 /* Preserve the geometry of the home icon and all existing selected colors. */
 html body #categoryNav button[data-ah-blob-round]{border-radius:var(--ag-round-radius)!important}
 html body #categoryNav button[data-ah-blob-pressed]{border-radius:57% 43% 42% 58% / 39% 60% 40% 61%!important}
+
+/* Resolve layered optical variables at each surface, so theme and contact coordinates inherit locally. */
+html body :is([data-ah-blob],#introLine.glass,.masthead .tag){
+ --ag-surface:radial-gradient(ellipse at var(--ag-x,28%) var(--ag-y,12%),var(--ag-top),transparent 59%),radial-gradient(ellipse at 83% 96%,var(--ag-accent),transparent 57%),linear-gradient(144deg,var(--ag-glint),var(--ag-mid) 53%,var(--ag-base));
+ --ag-shadow-in:inset 0 1px 1px var(--ag-top),inset 0 -2px 4px var(--ag-low),0 4px 10px var(--ag-shadow);
+}
