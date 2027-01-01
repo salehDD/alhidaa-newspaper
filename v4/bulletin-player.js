@@ -25,86 +25,124 @@ function earlierBulletinRecordings(editions,language,items,now){
  const current=new Set(availableBulletinRecordings(editions,language,items,now).map(track=>track.id));
  return editions.filter(track=>validBulletinRecording(track,language,now)&&!current.has(track.id)).map(track=>({...track,archived:true}));
 }
-/* ALHIDAA: a liquid particle island, with coherent clusters that split and reunite. */
+/* ALHIDAA — an original organic particle island driven by live audio features. */
+function bulletinAudioFeatures(time,freq,sampleRate,fftSize,previous){
+ let sum=0;
+ for(let i=0;i<time.length;i++){const v=(time[i]-128)/128;sum+=v*v}
+ const rms=Math.sqrt(sum/Math.max(1,time.length)),clamp=x=>Math.min(1,Math.max(0,x));
+ // Ignore the quantization/noise floor and retain dynamic range for quiet voices.
+ const level=clamp(1-Math.exp(-Math.max(0,rms-.009)*8.2));
+ let low=0,mid=0,high=0,lc=0,mc=0,hc=0,flux=0,total=0;
+ for(let i=1;i<freq.length;i++){
+  const hz=i*sampleRate/fftSize;if(hz>6500)break;if(hz<70)continue;
+  const v=freq[i]/255;
+  if(hz<400){low+=v;lc++}else if(hz<1900){mid+=v;mc++}else{high+=v;hc++}
+  flux+=Math.max(0,v-(previous[i]||0));total++;previous[i]=v;
+ }
+ return {level,low:lc?low/lc:0,mid:mc?mid/mc:0,high:hc?high/hc:0,flux:level*clamp(total?flux/total*7:0)};
+}
 function createBulletinOrb(root){
  const canvas=root.querySelector("[data-bulletin-orb]");
  const noOrb={sync(){},beat(){},touch(){},prepareRecording(){}};
  if(!canvas||!canvas.getContext)return noOrb;
  let ctx;try{ctx=canvas.getContext("2d")}catch{}
  if(!ctx)return noOrb;
- const count=216,TAU=Math.PI*2;
+ const count=216,TAU=Math.PI*2,clamp=(value,lo,hi)=>Math.min(hi,Math.max(lo,value));
  const points=Array.from({length:count},(_,i)=>{
   const y=1-2*(i+.5)/count,r=Math.sqrt(1-y*y),a=i*Math.PI*(3-Math.sqrt(5));
-  return {x:Math.cos(a)*r,y,z:Math.sin(a)*r,size:.42+((i*37)%17)/21,hue:220+(i*17)%65,scatter:.16+((i*43)%101)/112,phase:i*2.39996,satellite:i%7===0};
+  return {x:Math.cos(a)*r,y,z:Math.sin(a)*r,size:.43+((i*37)%17)/21,hue:220+(i*17)%65,scatter:.16+((i*43)%101)/112,phase:i*2.39996,satellite:i%7===0};
  });
+ // Reuse projected points each frame: no per-particle object allocation during playback.
+ const projected=points.map(p=>({p,x:0,y:0,z:0}));
  const reduced=window.matchMedia?.("(prefers-reduced-motion: reduce)");
- let frame=0,rotation=.67,energy=0,peak=0,fracture=0,impulse=0,lastTime=0,lastBeat=0,active=false,mode="",context=null,source=null,analyser=null,samples=null;
- const clamp=(value,lo,hi)=>Math.min(hi,Math.max(lo,value));
- function draw(level,split){
+ let frame=0,rotation=.67,energy=0,peak=0,fracture=0,spark=0,slow=0,impulse=0,lastTime=0,lastBeat=0,active=false,mode="",visible=true,context=null,source=null,analyser=null,samples=null,spectrum=null,previous=null;
+ let low=0,mid=0,high=0,touchAngle=0,response="";
+ const clusterMotion=[0,0,0];
+ const smooth=(value,target,dt,attack,release)=>value+(target-value)*(1-Math.exp(-dt/(target>value?attack:release)));
+ function setResponse(next){if(response!==next){response=next;root.dataset.orbResponse=next}}
+ function draw(level,split,transient){
   const w=canvas.width,h=canvas.height,scale=Math.min(w,h)/52;
   ctx.clearRect(0,0,w,h);
-  const c=Math.cos(rotation),s=Math.sin(rotation),tilt=.32,ct=Math.cos(tilt),st=Math.sin(tilt);
-  const radius=17+level*1.4;
-  const day=document.body?.classList.contains("day");
-  const projected=points.map(p=>{const x=p.x*c+p.z*s,z=-p.x*s+p.z*c;return {...p,x,y:p.y*ct-z*st,z:p.y*st+z*ct}}).sort((a,b)=>a.z-b.z);
-  for(const p of projected){
-   const depth=(p.z+1)/2,zoom=.86+.22*depth;
-   // Three directional fragments part company as a single liquid-like gesture.
-   const direction=Math.atan2(p.y,p.x),offset=rotation*.42;
-   const cluster=Math.round((direction-offset)/(TAU/3))*(TAU/3)+offset;
-   const splitDistance=split*(4.4+depth*.9);
-   const flare=split*p.scatter*(p.satellite?8.2:2.7)*(.64+.36*Math.sin(p.phase+rotation*7));
-   const ripple=level*1.25*Math.sin(p.phase+rotation*9);
-   let px=(p.x*(radius+flare)*zoom+ripple*p.y)*(1-.12*split)+Math.cos(cluster)*splitDistance;
-   let py=(p.y*(radius+flare)*zoom-ripple*p.x)*(1-.12*split)+Math.sin(cluster)*splitDistance;
-   const distance=Math.hypot(px,py);
-   if(distance>24){px*=24/distance;py*=24/distance}
-   const size=(p.size*(.62+.67*depth)+level*.13+(p.satellite?split*.12:0))*scale;
+  const c=Math.cos(rotation),s=Math.sin(rotation),tilt=.29+.1*low,ct=Math.cos(tilt),st=Math.sin(tilt);
+  const radius=18.1+level*2.1,day=document.body?.classList.contains("day");
+  for(const q of projected){const p=q.p,z=-p.x*s+p.z*c;q.x=p.x*c+p.z*s;q.y=p.y*ct-z*st;q.z=p.y*st+z*ct}
+  projected.sort((a,b)=>a.z-b.z);
+  for(const q of projected){
+   const p=q.p,depth=(q.z+1)/2,zoom=.86+.22*depth;
+   const direction=Math.atan2(q.y,q.x),offset=rotation*.42,sector=Math.round((direction-offset)/(TAU/3)),cluster=sector*(TAU/3)+offset;
+   const index=((sector%3)+3)%3,part=clusterMotion[index],separation=split*(3.4+depth*1.25)+part*2.6;
+   const satellite=p.satellite?1:0;
+   // Connected fragments stretch outwards on accented syllables, then rejoin together.
+   const flare=(split*2.1+transient*(satellite?6.1:1.9))*p.scatter*(.68+.32*Math.sin(p.phase+rotation*4));
+   const ripple=(level*.9+high*.55)*Math.sin(p.phase+rotation*5);
+   const touch=impulse*Math.max(0,Math.cos(direction-touchAngle))*1.65;
+   const radial=(radius+flare+touch)*zoom;
+   let px=(q.x*radial+ripple*q.y)*(1-.16*split)+Math.cos(cluster)*separation;
+   let py=(q.y*radial-ripple*q.x)*(1-.16*split)+Math.sin(cluster)*separation;
+   const distance=Math.hypot(px,py);if(distance>24.1){px*=24.1/distance;py*=24.1/distance}
+   const size=(p.size*(.60+.72*depth)+level*.12+satellite*transient*.20)*scale;
+   const hue=p.hue+Math.round(8*mid-6*low),light=(day?38+17*depth:59+17*depth)+transient*3;
+   const alpha=clamp(.27+.64*depth+split*.07+satellite*transient*.06,0,1);
    ctx.beginPath();ctx.arc(w/2+px*scale,h/2+py*scale,size,0,TAU);
-   ctx.fillStyle="hsla("+p.hue+", "+(day?76:80)+"%, "+(day?39+16*depth:59+17*depth)+"%, "+clamp(.29+.65*depth+split*.07,0,1)+")";ctx.fill();
+   ctx.fillStyle="hsla("+hue+", "+(day?76:80)+"%, "+light+"%, "+alpha+")";ctx.fill();
   }
  }
- function motionAllowed(){return !document.hidden&&!reduced?.matches&&!document.body?.classList.contains("reduce-motion")&&typeof window.requestAnimationFrame==="function"}
- function shouldMove(){return motionAllowed()&&(active||impulse>.015||energy>.02||fracture>.02)}
- function recordedLevel(){
-  if(!analyser||context?.state!=="running"||!samples)return null;
-  try{analyser.getByteTimeDomainData(samples);let sum=0;for(const x of samples){const v=(x-128)/128;sum+=v*v}return Math.min(1,Math.sqrt(sum/samples.length)*6.2)}catch{return null}
+ function motionAllowed(){return visible&&!document.hidden&&!reduced?.matches&&!document.body?.classList.contains("reduce-motion")&&typeof window.requestAnimationFrame==="function"}
+ function shouldMove(){return motionAllowed()&&(active||impulse>.015||energy>.02||fracture>.02||spark>.02)}
+ function recordedFeatures(){
+  if(!analyser||context?.state!=="running"||!samples||!spectrum)return null;
+  try{analyser.getByteTimeDomainData(samples);analyser.getByteFrequencyData(spectrum);return bulletinAudioFeatures(samples,spectrum,context.sampleRate,analyser.fftSize,previous)}catch{return null}
  }
+ function clearMotion(){energy=peak=fracture=spark=slow=impulse=low=mid=high=0;clusterMotion.fill(0);lastTime=0;draw(0,0,0)}
  function tick(t){
-  frame=0;if(!shouldMove()){energy=peak=fracture=impulse=0;draw(0,0);return}
+  frame=0;if(!shouldMove()){clearMotion();return}
   const dt=lastTime?Math.min(50,Math.max(0,t-lastTime)):16;lastTime=t;
-  peak*=Math.exp(-dt/180);impulse*=Math.exp(-dt/220);
-  const measured=active&&mode==="recorded"?recordedLevel():null;
-  // Native speech exposes word boundaries rather than PCM; use a soft rhythmic
-  // fallback only on platforms which do not report those boundaries.
-  const fallback=.18+.53*Math.pow(.5+.5*Math.sin(t*.009),3);
-  const spoken=!active?0:measured===null?Math.max(peak,(mode==="device"&&lastBeat&&t-lastBeat<1050)?.13:fallback):measured;
-  const target=Math.max(spoken,impulse*.94);
-  energy+=(target-energy)*(1-Math.exp(-dt/(target>energy?56:170)));
-  const wave=.35+.65*Math.pow(.5+.5*Math.sin(t*.0063),1.45);
-  const splitTarget=clamp(Math.max(impulse,energy*1.5*wave),0,1);
-  fracture+=(splitTarget-fracture)*(1-Math.exp(-dt/(splitTarget>fracture?83:220)));
-  rotation+=dt*(active?.00055+energy*.00039:.00014*energy);
-  draw(energy,fracture);frame=window.requestAnimationFrame(tick);
+  peak*=Math.exp(-dt/155);impulse*=Math.exp(-dt/235);
+  const measured=active&&mode==="recorded"?recordedFeatures():null;
+  const hasBoundaries=active&&mode==="device"&&lastBeat>0&&t-lastBeat<1100;
+  // Device TTS has no PCM access. Word boundaries provide timing; ambient motion
+  // is deliberately subtle where the browser exposes neither samples nor boundaries.
+  const ambient=active?.13+.045*Math.sin(t*.0025):0;
+  let spoken=0,onset=0;
+  if(measured){spoken=measured.level;onset=clamp(Math.max(0,spoken-slow)*2.6+measured.flux*.85,0,1);setResponse("measured")}
+  else if(hasBoundaries){spoken=Math.max(.09,peak*.77);onset=peak*.80;setResponse("speech-boundary")}
+  else if(active){spoken=ambient;setResponse("ambient")}else setResponse("idle");
+  slow=smooth(slow,spoken,dt,190,330);
+  const target=Math.max(spoken,impulse*.68);
+  energy=smooth(energy,target,dt,42,205);
+  low=smooth(low,measured?measured.low*measured.level:energy*.36,dt,65,230);
+  mid=smooth(mid,measured?measured.mid*measured.level:energy*.57,dt,65,185);
+  high=smooth(high,measured?measured.high*measured.level:energy*.30,dt,38,155);
+  const splitTarget=clamp(Math.max(impulse*.86,energy*.66+onset*.8),0,1);
+  fracture=smooth(fracture,splitTarget,dt,57,275);
+  spark=smooth(spark,Math.max(impulse*.78,onset),dt,33,230);
+  for(let i=0;i<3;i++){const band=[low,mid,high][i];clusterMotion[i]=smooth(clusterMotion[i],clamp((band+onset*.36)*fracture,0,1),dt,85+i*16,280+i*25)}
+  rotation+=dt*(active?.00038+energy*.00044:.00008*energy);
+  draw(energy,fracture,spark);frame=window.requestAnimationFrame(tick);
  }
  function schedule(){
   if(shouldMove()){if(!frame){lastTime=0;frame=window.requestAnimationFrame(tick)}}
-  else{if(frame)window.cancelAnimationFrame(frame);frame=0;lastTime=0;energy=peak=fracture=impulse=0;draw(0,0)}
+  else{if(frame)window.cancelAnimationFrame(frame);frame=0;clearMotion()}
  }
  function sync(playing,nextMode){
-  if(active&&!playing){lastBeat=0;peak=0}
-  active=playing;mode=nextMode;schedule();
+  if(active&&!playing){lastBeat=0;peak=0;if(previous)previous.fill(0)}
+  active=playing;mode=nextMode;if(!active)setResponse("idle");schedule();
  }
- function touch(){
+ function touch(event){
   if(!motionAllowed())return;
-  impulse=1;draw(Math.max(energy,.35),Math.max(fracture,.25));schedule();
+  if(event?.detail>0){const r=canvas.getBoundingClientRect();touchAngle=Math.atan2(event.clientY-(r.top+r.height/2),event.clientX-(r.left+r.width/2))}
+  impulse=1;draw(Math.max(energy,.28),Math.max(fracture,.24),Math.max(spark,.18));schedule();
  }
  function prepareRecording(audio){
-  // The audio element remains audible through the destination; analyser only observes.
+  // Same-origin recording: route audio to destination independently of analysis.
   try{
    const AudioCtor=window.AudioContext||window.webkitAudioContext;if(!AudioCtor||!audio)return;
    if(!context)context=new AudioCtor();
-   const connect=()=>{if(context.state!=="running"||source)return;const probe=context.createAnalyser();probe.fftSize=256;source=context.createMediaElementSource(audio);source.connect(context.destination);source.connect(probe);analyser=probe;samples=new Uint8Array(probe.fftSize)};
+   const connect=()=>{if(context.state!=="running"||source)return;
+    const probe=context.createAnalyser();probe.fftSize=1024;probe.smoothingTimeConstant=.42;
+    source=context.createMediaElementSource(audio);source.connect(context.destination);source.connect(probe);
+    analyser=probe;samples=new Uint8Array(probe.fftSize);spectrum=new Uint8Array(probe.frequencyBinCount);previous=new Float32Array(probe.frequencyBinCount)
+   };
    if(context.state==="running")connect();else context.resume().then(connect).catch(()=>{});
   }catch{}
  }
@@ -112,7 +150,8 @@ function createBulletinOrb(root){
  document.addEventListener("visibilitychange",refresh);
  reduced?.addEventListener?.("change",refresh);
  if(typeof MutationObserver==="function"&&document.body)new MutationObserver(refresh).observe(document.body,{attributes:true,attributeFilter:["class"]});
- draw(0,0);
+ if(typeof IntersectionObserver==="function")new IntersectionObserver(entries=>{visible=entries.some(e=>e.isIntersecting);schedule()},{threshold:.01}).observe(canvas);
+ setResponse("idle");draw(0,0,0);
  return {sync,touch,beat(){peak=1;lastBeat=window.performance?.now?.()||0},prepareRecording};
 }
 function initBulletinPlayer(root,options){
@@ -235,8 +274,8 @@ function initBulletinPlayer(root,options){
   if(!engine||!Utterance){state="unavailable";paint();return}
   mode="device";voice=selected?.voice||null;try{engine.cancel();speakPart(generation)}catch{fail()}
  }
- toggle.addEventListener("click",()=>{
-  orb.touch();
+ toggle.addEventListener("click",event=>{
+  orb.touch(event);
   if(state==="loading"){reset();return}
   if(state==="playing"){try{mode==="recorded"?audio.pause():engine.pause();state="paused";clearWatch();paint()}catch{fail()}return}
   if(state==="paused"){try{if(mode==="recorded"){state="loading";paint();const token=generation;orb.prepareRecording(audio);const p=audio.play();if(p&&typeof p.catch==="function")p.catch(()=>{if(token===generation)fail()})}else{engine.resume();state="playing";paint()}}catch{fail()}return}
