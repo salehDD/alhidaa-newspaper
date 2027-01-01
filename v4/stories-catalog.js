@@ -146,10 +146,10 @@ const alhidaaEconomy2027 = {
   "title": "اقتصاد موريتانيا في 2027.. من وعود النمو إلى اختبار النتائج",
   "titleFr": "Mauritanie, économie 2027 : des promesses de croissance à l’épreuve des résultats",
   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Iron_Ore_Train_-_Choum%2C_Mauritania.jpg/1280px-Iron_Ore_Train_-_Choum%2C_Mauritania.jpg",
-  "desc": "ملف الحِداء الرقابي لعام 2027: الناتج والضرائب والحديد والغاز والاستثمار، ومواعيد قياس الأداء الفعلي.",
-  "descFr": "Le dossier de suivi d’ALHIDAA : PIB, fiscalité, fer, gaz, investissement et échéances de redevabilité.",
-  "full": "تدخل موريتانيا عام 2027 أمام اختبار يتجاوز قدرة الاقتصاد على تسجيل نسبة نمو إيجابية: هل تتحول عائدات الحديد والغاز والثروة السمكية والجباية إلى استثمارات مكتملة، وخدمات أفضل، وفرص عمل، واستقرار في أسعار ما تشتريه الأسر؟ لا يكفي أن يرتفع الناتج المحلي أو أن تتحسن خزينة الدولة؛ فالمقياس النهائي هو قدرة المواطن على رؤية أثر ذلك في مكان عيشه وعمله. ولهذا تضع الحِداء منذ بداية السنة خطاً أساسياً للمتابعة، بحيث يمكن العودة إليه عند كل إعلان رسمي ومقارنة الوعود بالنتائج.\n\nتتوقع الحكومة نمواً حقيقياً قدره 5% في 2027، مع ناتج محلي اسمي يبلغ 600.9 مليار أوقية جديدة، مقابل تقدير 552.9 ملياراً في 2026 وفق السلسلة نفسها في ملحق عمليات الدولة المالية. وتعادل هذه الزيادة الاسمية نحو 8.7%، لكنها ليست زيادة حقيقية في الإنتاج بالمقدار نفسه، لأنها تشمل تغير الأسعار. ويبلغ الناتج المتوقع 6.009 تريليونات بالأوقية القديمة. كما تستهدف فرضيات الميزانية متوسط تضخم قدره 3.3% ونمواً في القطاع الاستخراجي يبلغ 12.8%. وهذه تقديرات وليست نتائج محققة.\n\nفي المقابل، رسم صندوق النقد الدولي في تقريره الصادر في يونيو 2026 مساراً أكثر تحفظاً: نمو حقيقي قدره 4.7% في 2027، ونمو في الأنشطة غير الاستخراجية بنسبة 4.3% مقابل 6.3% للاستخراجية. وتوقع تضخماً يبلغ 4.5% في نهاية الفترة، خلافاً لمتوسط التضخم السنوي في فرضيات الحكومة، ولذلك لا يصح طرح الرقمين مباشرة باعتبارهما قياساً واحداً. ويتوقع التقرير عجز الحساب الجاري بنحو 5.8% من الناتج، واحتياطيات خارجية تقارب 1.869 مليار دولار، تغطي 5.5 أشهر من الواردات غير الاستخراجية، وديناً عاماً خارجياً في حدود 30.4% من الناتج. اختلاف تاريخ التوقعات وفرضياتها يجعل المقارنة أداة لاختبار المخاطر لا حكماً مسبقاً على نجاح الحكومة.\n\nتبلغ إيرادات الدولة المتوقعة في ملحق قانون المالية 152.11 مليار أوقية جديدة، مقابل 139.52 ملياراً في تقديرات السنة السابقة، فيما يبلغ الإنفاق وصافي الإقراض 145.91 ملياراً، مقابل 140.34 ملياراً. والفارق المتوقع فائض إجمالي يبلغ 6.20 مليارات، بعد عجز مقدر بنحو 820 مليون أوقية في 2026. ومن الضروري التمييز بين الناتج المحلي، الذي يقيس النشاط الاقتصادي الوطني، وإيرادات الخزينة التي تمثل موارد الدولة، وبين الأوقية الجديدة والقديمة؛ فكل أوقية جديدة تعادل عشر أواقٍ قديمة.\n\nوتمثل الضرائب والرسوم مركز تمويل هذه الميزانية: 104.17 مليارات أوقية، مقابل 93.72 ملياراً في 2026، أي زيادة متوقعة بنحو 11.2%. وتساوي هذه الحصيلة نحو 68.5% من الإيرادات و17.3% من الناتج الاسمي المتوقع؛ والنسبة الأخيرة مؤشر على حجم الحصيلة، لا معدل ضريبة يدفعه كل مواطن. وتتوزع التقديرات بين 36.97 ملياراً على الدخل والأرباح، و44.82 ملياراً على السلع والخدمات، و18.30 ملياراً على التجارة الدولية، و4.08 مليارات من الضرائب الأخرى. نجاح هذا المسار لا يقاس بزيادة التحصيل وحدها، وإنما بتوسيع القاعدة الضريبية بعدالة وتقليل التهرب وتبسيط إجراءات الشركات الصغيرة، دون تحميل المستهلك وحده عبء الزيادة.\n\nأما على جانب الإنفاق، فتصل النفقات الجارية إلى 79.81 مليار أوقية، والاستثمار إلى 66.10 ملياراً، أي نحو 11% من الناتج، مقابل 60.24 ملياراً في تقديرات 2026. وتبلغ فوائد الدين 4.90 مليارات. وترصد الميزانية كذلك عجزاً أولياً هيكلياً غير استخراجي قدره 21.03 مليار أوقية، أو 3.5% من الناتج. وهذا المؤشر يلفت إلى أن فائض الحساب الإجمالي لا يعني استقلال المالية العامة عن الموارد الاستخراجية؛ فالاختبار الأصعب هو تمويل سياسة عامة مستدامة عندما تتراجع أسعار المواد الأولية أو تتأخر الإيرادات.\n\nترتكز آفاق 2027 أولاً على التعدين. فالحديد يظل مصدر صادرات وعملة صعبة وفرص عمل، لكن ارتفاع الإنتاج وحده لا يكفي. ينبغي تتبع كميات الإنتاج والتصدير لدى الشركة الوطنية للصناعة والمناجم، ومتوسط سعر البيع، وتكاليف الشحن والطاقة، والأرباح والضرائب والأرباح المحولة للدولة. وإذا ارتفعت الكميات بينما تراجع السعر العالمي، فقد لا يتحقق العائد المالي المنتظر. ويجب أن تتصل زيادة الإنتاج بتنمية المناطق التعدينية، من الخدمات الأساسية إلى التدريب والتشغيل المحلي، لا أن تبقى محصورة في أرقام الصادرات.\n\nالغاز هو الركيزة الثانية. مع تطور حقل السلحفاة آحميم الكبير المشترك مع السنغال، لا يجوز مساواة قيمة الشحنات الإجمالية بحصة موريتانيا أو ما دخل خزنتها. المطلوب نشر أحجام الغاز المسال المصدرة، وحصة الدولة الفعلية، والمبالغ المحصلة وتكاليف المشروع كما تسمح العقود والبيانات العامة، والفصل بين عائدات المشروع والتدفقات النقدية للخزينة. أما محلياً، فتتمثل الفرصة في البنية التحتية والطاقة والتكوين المهني والمقاولات التي تحصل على عقود حقيقية. وتبقى المخاطر قائمة إذا تأخر الإنتاج أو تراجعت الأسعار أو اختلف توقيت تحصيل العائدات عما افترضته الميزانية.\n\nالصيد البحري ركيزة ثالثة؛ تشير تقديرات الدولة إلى موارد غير ضريبية من الصيد تبلغ نحو 10.10 مليارات أوقية. غير أن نجاح القطاع يقاس كذلك بأطنان الأسماك المفرغة محلياً، ونسبة التصنيع داخل البلاد، واستدامة المخزون البحري، والدخل وفرص العمل للصيادين. وتدخل تربية المواشي والزراعة في صلب التنويع أيضاً: يقتضي تقييمهما مقارنة الإنتاج المحلي والواردات الغذائية وأسعار الأعلاف واللحوم والحبوب، ورصد سلاسل التبريد والتصنيع والأسواق والبنية المائية. لا يصح اعتبار كل مشروع ممول مشروعاً منتجاً قبل أن تظهر نتائج تشغيله.\n\nتقدر الإيرادات الاستخراجية الإجمالية في جدول المالية بـ32.13 مليار أوقية، أي ما يقارب خمس موارد الدولة، مقابل 26.44 ملياراً في 2026. وهي تشمل بنوداً قد تتداخل مع التصنيفات الضريبية وغير الضريبية، فلا تضاف مجدداً إلى مجموع الإيرادات. وفي اختبار حساسية مبسط، إذا جاءت هذه الإيرادات أقل من التقدير بعشرة في المئة، مع ثبات بقية البنود، فإن الفائض المتوقع ينخفض من 6.20 إلى نحو 2.99 مليار أوقية؛ وإذا كان النقص عشرين في المئة، يتحول إلى عجز يقارب 230 مليوناً. ليس هذا توقعاً بوقوع العجز، بل توضيح لمقدار تعرض الميزانية لصدمات الموارد.\n\nعلى صعيد المواطن، أول مؤشر ينبغي مراقبته شهرياً هو مؤشر الأسعار لدى وكالة الإحصاء؛ فتباطؤ التضخم لا يعني انخفاض أسعار الغذاء تلقائياً، بل تباطؤ ارتفاعها. ويجب مقارنة تكاليف الغذاء والنقل والسكن بين العاصمة والولايات وفق ما تسمح البيانات، ومتابعة القدرة الشرائية والأجور والوظائف الجديدة الصافية لا مجرد إعلانات التوظيف. وعلى صعيد الأعمال ينبغي تتبع تأسيس الشركات واستمرارها، وقدرتها على الوصول إلى التمويل والكهرباء والأسواق، ومقدار المشتريات المحلية من المشاريع الكبرى. أما بيانات البنك المركزي حول الاحتياطيات والقطاع الخارجي فتساعد على اكتشاف ضغوط الواردات والعملات قبل انتقالها إلى أسعار المستهلك.\n\nتبدأ المحاسبة في أبريل 2027، عند توفر حصيلة الأشهر الثلاثة الأولى: نبحث عن تحصيل الضرائب والتنفيذ الفعلي للاستثمار، والتضخم، وتطور الصادرات. وفي يوليو، بعد النصف الأول، تصبح مقارنة البرامج والمشاريع وآجالها أكثر جدية؛ وفي أكتوبر نراجع رصيد الميزانية ومخاطر بلوغ أهداف السنة. ثم في يناير إلى مارس 2028 نحلل النتائج الأولية للسنة كاملة عند توفرها، ونستكمل المحاسبة بعد نشر الحسابات النهائية وتقارير الرقابة ومحكمة الحسابات. لا ينبغي انتظار نهاية السنة للتعامل مع تعطل مشروع أو نقص موارد جوهري، ولا ينبغي اتهام جهة بالتقصير قبل حلول أجل الالتزام وظهور بيانات قابلة للتحقق.\n\nللمتابعة العملية، يمكن استخدام أرباع الهدف السنوي كمرجع حسابي استرشادي، لا التزام قانوني أو توقع موسمي: الضرائب 26.04 ملياراً نهاية مارس، و52.09 نهاية يونيو، و78.13 نهاية سبتمبر، و104.17 نهاية ديسمبر؛ والاستثمار 16.53، ثم 33.05، ثم 49.58، ثم 66.10 ملياراً على التوالي. يجب تعديل التفسير وفق موسمية الإيرادات ومراحل الصفقات. ولا يكفي إنفاق الاعتماد؛ إذا دفعت الدولة نصف مخصصات مشروع وتأخر إنجاز نصفه الميداني، فهذه فجوة تستوجب تفسيراً. لذلك سنفرق بين الاعتمادات والالتزام والصرف والإتمام الفعلي، ونطالب بتوثيق موقع المشروع وآجاله وكلفته ومؤشرات استفادة السكان.\n\nفي نهاية المطاف، ستبنى حصيلة 2027 لدى الحِداء على خمسة اختبارات مترابطة: مدى تحقق النمو الحقيقي، وعدالة الجباية، ومتانة المالية العامة أمام صدمات الحديد والغاز، وقدرة الاستثمار على إنتاج خدمات وأعمال مكتملة، وأثر ذلك في الأسعار والعمل والمعيشة. وستظل أرقام البداية منشورة كما هي مع أي مراجعة واضحة وتاريخها، حتى لا تختلط التوقعات الأصلية بالأرقام المعدلة. النجاح ليس أن تنتهي السنة بإعلان طموح جديد؛ بل أن نتمكن من قياس الفرق بين ما وعدت به الدولة في يناير وما حصل عليه المواطن فعلاً في ديسمبر.",
-  "fullFr": "En 2027, la Mauritanie sera confrontée à un test qui dépasse la seule croissance du PIB : les recettes du fer, du gaz, de la pêche et de la fiscalité se traduiront-elles par des investissements achevés, des services meilleurs, des emplois et une plus grande stabilité du coût de la vie ? ALHIDAA fixe dès le début de l’année une référence chiffrée pour confronter les annonces aux réalisations.\n\nLe gouvernement prévoit une croissance réelle de 5 %, un PIB nominal de 600,9 milliards MRU, contre 552,9 milliards estimés pour 2026 dans la même série du tableau des opérations financières de l’État. La hausse nominale, d’environ 8,7 %, ne représente pas une hausse équivalente du volume de production. Le PIB prévu équivaut à 6 009 milliards d’anciennes ouguiyas. Les hypothèses budgétaires retiennent une inflation moyenne de 3,3 % et une croissance extractive de 12,8 %. Ce sont des prévisions, non des résultats.\n\nDans son rapport de juin 2026, le FMI retient un scénario plus prudent pour 2027 : croissance réelle de 4,7 %, secteur non extractif de 4,3 %, extractif de 6,3 %. Il prévoit une inflation de fin de période de 4,5 %, indicateur distinct de l’inflation moyenne annuelle du gouvernement. Il anticipe aussi un déficit courant de 5,8 % du PIB, des réserves de 1,869 milliard USD couvrant 5,5 mois d’importations non extractives et une dette publique extérieure de 30,4 % du PIB. Les hypothèses et dates de ces projections diffèrent ; leur comparaison éclaire les risques sans préjuger des résultats.\n\nLes recettes publiques prévues dans l’annexe financière atteignent 152,11 milliards MRU, contre 139,52 milliards estimés en 2026. Les dépenses et prêts nets s’élèvent à 145,91 milliards, contre 140,34 milliards. L’excédent global attendu atteint 6,20 milliards, après un déficit estimé à 820 millions en 2026. Il faut distinguer le PIB, qui mesure l’activité nationale, des recettes de l’État, et l’ouguiya actuelle de l’ancienne, dix fois plus petite.\n\nLes recettes fiscales sont au cœur du financement : 104,17 milliards MRU contre 93,72 en 2026, soit une hausse attendue de 11,2 %. Elles représentent environ 68,5 % des recettes et 17,3 % du PIB nominal prévu ; ce dernier ratio n’est pas le taux d’imposition individuel. Sont prévus 36,97 milliards sur les revenus et bénéfices, 44,82 sur les biens et services, 18,30 sur le commerce international et 4,08 pour les autres impôts. La réussite suppose une assiette plus équitable, moins de fraude et des formalités simplifiées pour les petites entreprises, sans reporter la totalité de l’effort sur les consommateurs.\n\nLes dépenses courantes s’élèvent à 79,81 milliards MRU et l’investissement à 66,10 milliards, environ 11 % du PIB, contre 60,24 milliards estimés en 2026. Les intérêts de la dette atteignent 4,90 milliards. Le déficit primaire structurel non extractif est prévu à 21,03 milliards, soit 3,5 % du PIB. Un excédent global ne signifie donc pas que les finances publiques se sont affranchies des ressources extractives ; il faut pouvoir soutenir les services publics lorsque les cours baissent ou les recettes tardent.\n\nLe premier pilier est le secteur minier. Le fer fournit des exportations, des devises et des emplois. Il faudra suivre les volumes produits et exportés par la SNIM, le prix moyen de vente, les coûts de transport et d’énergie, les bénéfices, les impôts et les dividendes versés à l’État. Une hausse des volumes ne garantit aucunement une hausse des recettes si les prix mondiaux reculent. L’exploitation doit également profiter aux régions minières, à leurs services, à la formation et à l’emploi local.\n\nLe gaz constitue le deuxième pilier. Avec le développement de Grand Tortue Ahmeyim, projet partagé avec le Sénégal, la valeur brute des cargaisons ne saurait être confondue avec la part mauritanienne ou les recettes effectivement encaissées par le Trésor. Il faut documenter les volumes exportés, la part publique et les encaissements réels, ainsi que les coûts lorsque les données et contrats le permettent. Sur le plan local, les opportunités concernent l’énergie, les infrastructures, les compétences et les contrats attribués aux entreprises. Retards, baisse des cours ou décalage des recettes demeurent des risques.\n\nLa pêche est un troisième pilier : les recettes non fiscales de la pêche sont estimées à environ 10,10 milliards MRU. Son évaluation doit aussi inclure les débarquements, la transformation locale, la durabilité du stock, les revenus et les emplois des pêcheurs. L’élevage et l’agriculture sont essentiels à la diversification : comparer les productions, les importations alimentaires et les prix du fourrage, de la viande et des céréales ; suivre le froid, la transformation, l’eau et les marchés. Un projet financé n’est pas encore un projet productif.\n\nLes recettes extractives totales attendues atteignent 32,13 milliards MRU, près d’un cinquième des ressources publiques, contre 26,44 en 2026. Elles recoupent certaines catégories fiscales et non fiscales : il ne faut pas les additionner une seconde fois. Dans un exercice de sensibilité, si elles étaient inférieures de 10 % aux prévisions, toutes choses égales par ailleurs, l’excédent de 6,20 milliards tomberait à environ 2,99 milliards ; avec une baisse de 20 %, il deviendrait un déficit d’environ 230 millions. Ce n’est pas une prédiction, mais une mesure simple de l’exposition aux chocs.\n\nPour les ménages, le premier indicateur mensuel est l’indice des prix de l’agence statistique. Une inflation plus faible ne signifie pas nécessairement des prix alimentaires en baisse. Il faut comparer les coûts de l’alimentation, du transport et du logement suivant les données disponibles, et suivre le pouvoir d’achat, les revenus et les emplois nets. Pour les entreprises, suivre les créations et la pérennité, le crédit, l’électricité, l’accès aux marchés et les achats locaux. Les données de la Banque centrale sur les réserves et les échanges extérieurs éclairent les tensions sur les importations avant leur transmission aux consommateurs.\n\nLe premier rendez-vous de redevabilité est en avril 2027, lorsque les résultats du premier trimestre seront disponibles : recettes fiscales, investissements, inflation, exportations. En juillet, la revue semestrielle doit examiner l’avancement et les délais des projets ; en octobre, le solde budgétaire et les risques d’écart aux objectifs. Entre janvier et mars 2028, analyser les résultats annuels préliminaires dès leur publication, puis les comptes définitifs et rapports de contrôle et de la Cour des comptes. Il ne faut ni attendre décembre pour signaler un écart majeur, ni conclure à une faute avant les échéances et l’existence d’éléments vérifiables.\n\nÀ titre de repères arithmétiques, sans valeur d’objectif trimestriel légal ni de prévision saisonnière, les quarts de l’objectif fiscal correspondent à 26,04 milliards fin mars, 52,09 fin juin, 78,13 fin septembre et 104,17 fin décembre. Pour l’investissement : 16,53, 33,05, 49,58 et 66,10 milliards. Interpréter ces repères selon la saisonnalité et les phases des marchés. Si la moitié des crédits est payée mais que l’avancement physique est inférieur, l’écart mérite une explication. Distinguer crédits, engagements, paiements et achèvement ; documenter le site, les coûts, les délais et les bénéficiaires des projets.\n\nALHIDAA retiendra cinq tests pour le bilan 2027 : la croissance réelle, l’équité fiscale, la résistance des finances publiques aux chocs du fer et du gaz, les services et travaux achevés grâce aux investissements, et leurs effets sur les prix, le travail et les conditions de vie. Les prévisions initiales resteront accessibles, et les éventuelles révisions seront datées et expliquées. La réussite ne se résumera pas à une nouvelle annonce : elle se mesurera à l’écart entre les engagements de janvier et ce que la population aura réellement obtenu en décembre.",
+  "desc": "ملف الحِداء الرقابي لعام 2027: الناتج والضرائب والاستثمار والتوظيف والرواتب والصحة والزراعة والثقافة والتحويلات، ومواعيد قياس الأداء الفعلي.",
+  "descFr": "Le dossier de suivi d’ALHIDAA : PIB, fiscalité, investissements, emploi, rémunérations, santé, agriculture, culture, flux extérieurs et échéances.",
+  "full": "تدخل موريتانيا عام 2027 أمام اختبار يتجاوز قدرة الاقتصاد على تسجيل نسبة نمو إيجابية: هل تتحول عائدات الحديد والغاز والثروة السمكية والجباية إلى استثمارات مكتملة، وخدمات أفضل، وفرص عمل، واستقرار في أسعار ما تشتريه الأسر؟ لا يكفي أن يرتفع الناتج المحلي أو أن تتحسن خزينة الدولة؛ فالمقياس النهائي هو قدرة المواطن على رؤية أثر ذلك في مكان عيشه وعمله. ولهذا تضع الحِداء منذ بداية السنة خطاً أساسياً للمتابعة، بحيث يمكن العودة إليه عند كل إعلان رسمي ومقارنة الوعود بالنتائج.\n\nتتوقع الحكومة نمواً حقيقياً قدره 5% في 2027، مع ناتج محلي اسمي يبلغ 600.9 مليار أوقية جديدة، مقابل تقدير 552.9 ملياراً في 2026 وفق السلسلة نفسها في ملحق عمليات الدولة المالية. وتعادل هذه الزيادة الاسمية نحو 8.7%، لكنها ليست زيادة حقيقية في الإنتاج بالمقدار نفسه، لأنها تشمل تغير الأسعار. ويبلغ الناتج المتوقع 6.009 تريليونات بالأوقية القديمة. كما تستهدف فرضيات الميزانية متوسط تضخم قدره 3.3% ونمواً في القطاع الاستخراجي يبلغ 12.8%. وهذه تقديرات وليست نتائج محققة.\n\nفي المقابل، رسم صندوق النقد الدولي في تقريره الصادر في يونيو 2026 مساراً أكثر تحفظاً: نمو حقيقي قدره 4.7% في 2027، ونمو في الأنشطة غير الاستخراجية بنسبة 4.3% مقابل 6.3% للاستخراجية. وتوقع تضخماً يبلغ 4.5% في نهاية الفترة، خلافاً لمتوسط التضخم السنوي في فرضيات الحكومة، ولذلك لا يصح طرح الرقمين مباشرة باعتبارهما قياساً واحداً. ويتوقع التقرير عجز الحساب الجاري بنحو 5.8% من الناتج، واحتياطيات خارجية تقارب 1.869 مليار دولار، تغطي 5.5 أشهر من الواردات غير الاستخراجية، وديناً عاماً خارجياً في حدود 30.4% من الناتج. اختلاف تاريخ التوقعات وفرضياتها يجعل المقارنة أداة لاختبار المخاطر لا حكماً مسبقاً على نجاح الحكومة.\n\nتبلغ إيرادات الدولة المتوقعة في ملحق قانون المالية 152.11 مليار أوقية جديدة، مقابل 139.52 ملياراً في تقديرات السنة السابقة، فيما يبلغ الإنفاق وصافي الإقراض 145.91 ملياراً، مقابل 140.34 ملياراً. والفارق المتوقع فائض إجمالي يبلغ 6.20 مليارات، بعد عجز مقدر بنحو 820 مليون أوقية في 2026. ومن الضروري التمييز بين الناتج المحلي، الذي يقيس النشاط الاقتصادي الوطني، وإيرادات الخزينة التي تمثل موارد الدولة، وبين الأوقية الجديدة والقديمة؛ فكل أوقية جديدة تعادل عشر أواقٍ قديمة.\n\nوتمثل الضرائب والرسوم مركز تمويل هذه الميزانية: 104.17 مليارات أوقية، مقابل 93.72 ملياراً في 2026، أي زيادة متوقعة بنحو 11.2%. وتساوي هذه الحصيلة نحو 68.5% من الإيرادات و17.3% من الناتج الاسمي المتوقع؛ والنسبة الأخيرة مؤشر على حجم الحصيلة، لا معدل ضريبة يدفعه كل مواطن. وتتوزع التقديرات بين 36.97 ملياراً على الدخل والأرباح، و44.82 ملياراً على السلع والخدمات، و18.30 ملياراً على التجارة الدولية، و4.08 مليارات من الضرائب الأخرى. نجاح هذا المسار لا يقاس بزيادة التحصيل وحدها، وإنما بتوسيع القاعدة الضريبية بعدالة وتقليل التهرب وتبسيط إجراءات الشركات الصغيرة، دون تحميل المستهلك وحده عبء الزيادة.\n\nأما على جانب الإنفاق، فتصل النفقات الجارية إلى 79.81 مليار أوقية، والاستثمار إلى 66.10 ملياراً، أي نحو 11% من الناتج، مقابل 60.24 ملياراً في تقديرات 2026. وتبلغ فوائد الدين 4.90 مليارات. وترصد الميزانية كذلك عجزاً أولياً هيكلياً غير استخراجي قدره 21.03 مليار أوقية، أو 3.5% من الناتج. وهذا المؤشر يلفت إلى أن فائض الحساب الإجمالي لا يعني استقلال المالية العامة عن الموارد الاستخراجية؛ فالاختبار الأصعب هو تمويل سياسة عامة مستدامة عندما تتراجع أسعار المواد الأولية أو تتأخر الإيرادات.\n\nترتكز آفاق 2027 أولاً على التعدين. فالحديد يظل مصدر صادرات وعملة صعبة وفرص عمل، لكن ارتفاع الإنتاج وحده لا يكفي. ينبغي تتبع كميات الإنتاج والتصدير لدى الشركة الوطنية للصناعة والمناجم، ومتوسط سعر البيع، وتكاليف الشحن والطاقة، والأرباح والضرائب والأرباح المحولة للدولة. وإذا ارتفعت الكميات بينما تراجع السعر العالمي، فقد لا يتحقق العائد المالي المنتظر. ويجب أن تتصل زيادة الإنتاج بتنمية المناطق التعدينية، من الخدمات الأساسية إلى التدريب والتشغيل المحلي، لا أن تبقى محصورة في أرقام الصادرات.\n\nالغاز هو الركيزة الثانية. مع تطور حقل السلحفاة آحميم الكبير المشترك مع السنغال، لا يجوز مساواة قيمة الشحنات الإجمالية بحصة موريتانيا أو ما دخل خزنتها. المطلوب نشر أحجام الغاز المسال المصدرة، وحصة الدولة الفعلية، والمبالغ المحصلة وتكاليف المشروع كما تسمح العقود والبيانات العامة، والفصل بين عائدات المشروع والتدفقات النقدية للخزينة. أما محلياً، فتتمثل الفرصة في البنية التحتية والطاقة والتكوين المهني والمقاولات التي تحصل على عقود حقيقية. وتبقى المخاطر قائمة إذا تأخر الإنتاج أو تراجعت الأسعار أو اختلف توقيت تحصيل العائدات عما افترضته الميزانية.\n\nالصيد البحري ركيزة ثالثة؛ تشير تقديرات الدولة إلى موارد غير ضريبية من الصيد تبلغ نحو 10.10 مليارات أوقية. غير أن نجاح القطاع يقاس كذلك بأطنان الأسماك المفرغة محلياً، ونسبة التصنيع داخل البلاد، واستدامة المخزون البحري، والدخل وفرص العمل للصيادين. وتدخل تربية المواشي والزراعة في صلب التنويع أيضاً: يقتضي تقييمهما مقارنة الإنتاج المحلي والواردات الغذائية وأسعار الأعلاف واللحوم والحبوب، ورصد سلاسل التبريد والتصنيع والأسواق والبنية المائية. لا يصح اعتبار كل مشروع ممول مشروعاً منتجاً قبل أن تظهر نتائج تشغيله.\n\nتقدر الإيرادات الاستخراجية الإجمالية في جدول المالية بـ32.13 مليار أوقية، أي ما يقارب خمس موارد الدولة، مقابل 26.44 ملياراً في 2026. وهي تشمل بنوداً قد تتداخل مع التصنيفات الضريبية وغير الضريبية، فلا تضاف مجدداً إلى مجموع الإيرادات. وفي اختبار حساسية مبسط، إذا جاءت هذه الإيرادات أقل من التقدير بعشرة في المئة، مع ثبات بقية البنود، فإن الفائض المتوقع ينخفض من 6.20 إلى نحو 2.99 مليار أوقية؛ وإذا كان النقص عشرين في المئة، يتحول إلى عجز يقارب 230 مليوناً. ليس هذا توقعاً بوقوع العجز، بل توضيح لمقدار تعرض الميزانية لصدمات الموارد.\n\nعلى صعيد المواطن، أول مؤشر ينبغي مراقبته شهرياً هو مؤشر الأسعار لدى وكالة الإحصاء؛ فتباطؤ التضخم لا يعني انخفاض أسعار الغذاء تلقائياً، بل تباطؤ ارتفاعها. ويجب مقارنة تكاليف الغذاء والنقل والسكن بين العاصمة والولايات وفق ما تسمح البيانات، ومتابعة القدرة الشرائية والأجور والوظائف الجديدة الصافية لا مجرد إعلانات التوظيف. وعلى صعيد الأعمال ينبغي تتبع تأسيس الشركات واستمرارها، وقدرتها على الوصول إلى التمويل والكهرباء والأسواق، ومقدار المشتريات المحلية من المشاريع الكبرى. أما بيانات البنك المركزي حول الاحتياطيات والقطاع الخارجي فتساعد على اكتشاف ضغوط الواردات والعملات قبل انتقالها إلى أسعار المستهلك.\n\nالاستثمار العمومي والمشاريع: لا يقتصر الرصد على رقم 66.10 مليار أوقية في جدول عمليات الدولة. فملحق الميزانية الموحدة للاستثمار (12) يبرمج 69.406 مليار أوقية في 2027 ضمن نطاقه الأوسع الذي يضم إدارات وشركات ومؤسسات عمومية وجماعات محلية: 52.906 ملياراً بتمويل وطني، و10.755 مليارات قروضاً خارجية، و5.745 مليارات منحاً خارجية. لا يجوز جمع الرقمين 66.10 و69.406 أو معاملتهما كرقم واحد لاختلاف نطاقهما. ويخصص الملحق 7.258 مليارات للبنية الطرقية، و5.232 مليارات للمياه الحضرية والصرف الصحي، و10.428 مليارات للطاقة، و4.691 مليارات للإسكان والعمران والنقل. سنراقب أيضاً الاستثمار الخاص والأجنبي، ونميز المشروع المسجل أو المتعهد بتمويله من المال المحول فعلاً والمصنع أو الورشة التي دخلت الإنتاج.\n\nيتضمن برنامج التنمية المحلية 2025–2027 غلافاً متعدد السنوات يبلغ 26.44 مليار أوقية، منه 8.04 مليارات للصحة و7.50 للتعليم و4.04 للكهرباء و2.59 للمياه و1.59 لفك العزلة و1.51 للزراعة و960 مليوناً للشباب و210 ملايين للتنمية الحيوانية. وتشمل أهداف البرنامج عبر مدته، لا خلال 2027 وحدها، بناء 6,115 حجرة دراسية و104 منشآت صحية وحفر 939 بئراً وتمويل أكثر من 2,300 مؤسسة يقودها الشباب. كما تتضمن المرحلة الثانية لتنمية نواكشوط 510 حجرات دراسية، وأقسام طوارئ في أربعة مستشفيات وثلاثة مراكز لغسيل الكلى و70 كم من الطرق الجديدة و330 كم من خطوط الإنارة وخمسة جسور. وستتابع الحِداء، من بين مشاريع الملحق، جسر روصو، وطريق أطار–شنقيط، ومستشفى الملك سلمان، ومشاريع المياه والتنمية الزراعية؛ بنشر التكلفة المحينة، والتمويل، والشركة المنفذة، ونسبة الإنجاز الفعلي، وموعد التسليم والتشغيل.\n\nالتوظيف والبطالة: تظهر لقطة بوابة الوكالة الوطنية للتشغيل TECHGHIL المتاحة عند إعداد هذا التقرير 306,386 مسجلاً و2,092 عرضاً وطنياً و375 عرضاً في إطار الموريتنة و406 مشغلين يقومون بالتوظيف. هذه عدادات المنصة وليست حصيلة سنوية للتوظيف ولا إحصاءً للبطالة؛ لا نعلم من هذه العدادات وحدها عدد العقود الموقعة أو من بقي في العمل. ويبرمج ملحق الاستثمار 1.031 مليار أوقية لقطاع التشغيل (منها 759.7 مليوناً بتمويل وطني)، بينما بلغت ميزانية وزارة تمكين الشباب والتشغيل والرياضة والخدمة المدنية المعروضة على لجنة المالية 2.492 مليار. المطلوب من الوكالة نشر عدد المسجلين الجدد والفريدين، وعدد المقبولين والملتحقين فعلاً بعقود مدفوعة والأجور ومدد العقود، وعدد من استمروا بعد 3 و6 أشهر، وعدد المشاريع التي تلقت التمويل واستمرت، موزعة حسب الجنس والولاية والمؤهل. وسنقارنها بمسوح سوق العمل لدى وكالة الإحصاء، ونفصل التدريب والتربص عن الوظيفة الدائمة أو المؤقتة.\n\nموظفو الدولة: يسجل ملحق الأعداد حسب الوزارات رقم 71,422 موظفاً ووكيلاً في أكتوبر 2026، بما يعادل 70,293.25 وحدة بدوام كامل لأغراض تقدير تكلفة سنة 2027، لا لقياس المواظبة. من بينهم 31,947 في وزارة التربية، و12,817 في الصحة، و1,771 في التعليم العالي والبحث العلمي، و1,121 في التكوين المهني، و3,377 في الثقافة والفنون والاتصال والعلاقات مع البرلمان، و813 في الزراعة، و908 في وزارة الشباب والتشغيل والرياضة. هذه أعداد العاملين في كل وزارة بما فيهم الإداريون وغيرهم، وليست عدد المدرسين أو الأطباء أو الوظائف الجديدة. وفي خطة الخزينة التقديرية رُصد 34.22 مليار أوقية للرواتب والأجور، و1.64 مليار لصرف المعاشات؛ لا يجوز قسمة كتلة الأجور على هذه الأعداد واعتبار الناتج راتباً حقيقياً لموظف محدد لاختلاف التغطية والرتب والعلاوات. ويجب متابعة المكتتبين فعلاً، والمغادرين والمتقاعدين، وصافي التغير، وتوزيع الوظائف عبر الولايات، ومواعيد صرف الرواتب.\n\nالدخل والتعليم: بلغت ميزانيتا التربية والتعليم العالي المعروضتان على لجنة المالية في ديسمبر 2026 نحو 12.976 و2.342 مليار أوقية جديدة، على التوالي، فيما برمج ملحق الاستثمار 4.151 مليارات للتعليم وفق تصنيفه القطاعي. وفي 2 أكتوبر 2026 أعلنت الوزارة انتقال 1,151 مدرساً جديداً إلى مقار عملهم، منهم 983 معلماً و168 أستاذاً؛ وهذا عدد دفعة محددة وليس إجمالي المدرسين. وفي 2026 أعلن وزير التعليم العالي أن عدد الأساتذة المباشرين بلغ 921، وأنه يستهدف 1,041 بعد الاكتتاب الجديد، مع 51,214 طالباً. ابتداءً من يناير 2027 أعلنت الحكومة زيادة الراتب بمقدار 1,000 أوقية جديدة، وزيادة علاوة الطبشور بمقدار 1,000 للفئات المستحقة. وكانت الحكومة قد أعلنت في يوليو 2026 علاوة طبشور شهرية صافية قدرها 6,500 أوقية للمدرسين المؤهلين من الموظفين طوال 12 شهراً، و8,666 للمتعاقدين المستوفين الشروط طوال 9 أشهر. يجب التحقق من كشوف يناير وتطبيق النصوص، ونشر جداول الدخل الصافي بحسب الدرجة والأقدمية؛ ولا نضع راتباً واحداً لجميع المعلمين والأساتذة دون سلم رسمي محدّث. نقيس الأداء كذلك بعدد التلاميذ لكل مدرس، والغياب، والحجرات المستعملة، والنجاح والتسرب، وليس عدد المنشآت وحده.\n\nالصحة والطب: بلغت ميزانية الوزارة المعروضة في ديسمبر 10.183 مليارات أوقية، بينما يبلغ الاستثمار المبرمج للصحة والشؤون الاجتماعية 5.621 مليارات وفق ملحق الاستثمار (مجموع قطاعي مختلف، فلا يضاف إلى ميزانية الوزارة). وفي منتصف 2026 أعلن وزير الصحة وجود نحو 11 ألف عامل في القطاع العمومي، منهم 649 طبيباً اختصاصياً و689 طبيباً عاماً و120 طبيب أسنان و93 صيدلانياً و4,984 ممرضاً وقابلة و772 فنياً؛ وهي لقطة أقدم ومختلفة عن عدد العاملين في ملحق الوزارة. وتشمل زيادات يناير المعلنة 1,000 أوقية جديدة للراتب و500 زيادة في علاوة الخطر لشبه الطبيين المستحقين. نطلب نشر الرواتب والعلاوات والمداومات الفعلية للأطباء العامين والمتخصصين والممرضين بحسب الرتبة والمكان، ونراقب عدد الاستشارات والأطباء الممارسين لكل ولاية، والمستشفيات والأجهزة العاملة وتوفر الأدوية، والتحويلات للعلاج خارج البلاد وكلفتها، والانتظار والإنفاق من جيب الأسرة. لا نعتبر زيادة عدد الموظفين دليلاً بذاته على توافر الخدمات.\n\nالمتقاعدون والحماية: أعلنت وزيرة الوظيفة العمومية في ديسمبر 2026 أن نحو 30 ألف متقاعد مدني وعسكري سيشملهم رفع المعاشات. الزيادة الشهرية المعلنة اعتباراً من يناير 2027 تبلغ 1,000 أوقية جديدة، والحد الأدنى لمعاش الأقدمية 5,000 أوقية جديدة. كما عرضت الحكومة مشروع تعديل نظام المعاشات، برفع نسبة الاشتراك من 18% إلى 22% (8% على الموظف و14% على الدولة) ونسبة احتساب المعاش عن كل سنة خدمة من 2% إلى 2.75%، مع تغيير قاعدة الاحتساب؛ يجب التحقق من اكتمال المسار القانوني والتنفيذ. عدد الثلاثين ألفاً يخص المستفيدين المعلنين من الإصلاح العمومي، لا مجموع متقاعدي البلاد، ولا يشمل بالضرورة نظام الصندوق الوطني للضمان الاجتماعي (CNSS). سنراقب عدد المستفيدين الفعلي، وتوزيع المعاشات ومواعيد الصرف ومتوسطها ووسيطها، ونشر بيانات الضمان الاجتماعي منفصلة، وقياس قدرة المعاش على تغطية كلفة المعيشة والعلاج، لا الاكتفاء بزيادة اسمية.\n\nالزراعة والسيادة الغذائية: بلغت ميزانية الوزارة المعروضة على اللجنة 7.074 مليارات أوقية، وبلغت برمجة الاستثمار الزراعي في الملحق 4.644 مليارات، منها 3.277 مليارات وطنية، و705 ملايين قروض و662 مليوناً منحاً؛ وبلغ الاستثمار في التنمية الحيوانية 939.47 مليون أوقية. من المشاريع برنامج التحول الزراعي وتطوير الشعب الزراعية والتهيئة الريفية، وتستوجب الرقابة نشر المساحات المستصلحة والمزروعة فعلاً والهكتارات المسقية ومردودية الهكتار وأطنان الحبوب والخضروات المحلية المبيعة، ومقدار المياه المستعملة وكلفة الإنتاج ونسبة الاستيراد. أما الثروة الحيوانية فسنراقب صحة القطعان، وتوفر الأعلاف، وإنتاج الألبان واللحوم وتصنيعها وصادراتها، ووصول التمويل للمزارع والمربي الصغير؛ لا الإنفاق المعلن فقط.\n\nالثقافة والفنون والمهرجانات: بلغت الميزانية المقترحة لوزارة الثقافة والفنون والاتصال والعلاقات مع البرلمان المعروضة في 11 ديسمبر 2026 نحو 1.790 مليار أوقية. ويبرمج ملحق الاستثمار 16 مليون أوقية في بند الثقافة الضيق: 13 مليوناً للحفريات الأثرية، ومليوناً لإنشاء أوركسترا وطنية ومليونين لدعم اللجنة الوطنية لليونسكو؛ وهذا ليس إجمالي إنفاق الثقافة ولا ميزانية المهرجانات. كما تبلغ اعتمادات الدفع الاستثمارية للوزارة الأوسع 212.9 مليوناً في الملحق بحسب الباب الوزاري، ومن ضمنها الاتصال والإعلام. لم نعثر في الوثائق التي راجعناها على جدول شامل موثق بتكلفة كل مهرجان لعام 2027. سنرصد لكل مهرجان، بما فيه مدائن التراث، نفقات التنظيم والإنتاج والضيافة والنقل والإعلانات، والتمويل الحكومي والجهوي والرعاية الخاصة، والصفقات والمبالغ المصروفة فعلاً، وأتعاب الفنانين وفرص العمل والإيرادات المحلية؛ ونفصل مكونته التنموية الدائمة (الطرق والمياه والمنشآت) عن تكلفة أيام الاحتفال. وسنتابع التمويل الموجه للفنون التشكيلية والمسرح والسينما والكتاب والموسيقى والمكتبات حتى نقيّم ما يعود على الفنانين والجمهور.\n\nالأموال من وإلى الخارج: بحسب تقرير البنك المركزي لسنة 2025، بلغ صافي التحويلات الجارية 15.3 مليار أوقية، مقابل 13.3 في 2024، منها صافي التحويلات الخاصة 8.1 مليارات والرسمية 7.3 مليارات (مقربة). وبحسب سلسلة البنك الدولي للتحويلات الشخصية، سجلت موريتانيا في 2024 نحو 94.54 مليون دولار واردة و69.30 مليوناً مدفوعة للخارج، بفارق 25.24 مليون دولار؛ لا يمثل هذا إجمالي الأموال المتحركة ولا الإيرادات الحكومية. وفي توقع صندوق النقد الصادر في يونيو 2026 لعام 2027 تبلغ صادرات السلع 5.569 مليارات دولار والواردات 4.935 مليارات، وصافي ميزان التجارة 634 مليوناً؛ لكن الحساب الجاري يظل بعجز 810 ملايين مع حسابات الخدمات والدخول والتحويلات. ويبلغ الاستثمار الأجنبي المباشر الصافي المتوقع 439 مليون دولار، وصافي التحويلات الجارية 391 مليوناً. يجب مراقبة الأموال الداخلة والخارجة وفق ميزان المدفوعات لا عبر الخلط بينها: الصادرات والواردات، الخدمات، فوائد الدين، أرباح الأجانب والأجور المحولة، تحويلات الجاليات، القروض والمنح المسحوبة، الاستثمارات الأجنبية الصافية، السداد الفعلي للدين وحركة الاحتياطي. ونطلب من البنك المركزي إظهار القيم الإجمالية الواردة والصادرة كلما توفرت والتغير في سعر الصرف؛ فالتدفق المالي ليس كله دخلاً ولا خروجه كله خسارة.\n\nتبدأ المحاسبة في أبريل 2027، عند توفر حصيلة الأشهر الثلاثة الأولى: نبحث عن تحصيل الضرائب والتنفيذ الفعلي للاستثمار، والتضخم، وتطور الصادرات. وفي يوليو، بعد النصف الأول، تصبح مقارنة البرامج والمشاريع وآجالها أكثر جدية؛ وفي أكتوبر نراجع رصيد الميزانية ومخاطر بلوغ أهداف السنة. ثم في يناير إلى مارس 2028 نحلل النتائج الأولية للسنة كاملة عند توفرها، ونستكمل المحاسبة بعد نشر الحسابات النهائية وتقارير الرقابة ومحكمة الحسابات. لا ينبغي انتظار نهاية السنة للتعامل مع تعطل مشروع أو نقص موارد جوهري، ولا ينبغي اتهام جهة بالتقصير قبل حلول أجل الالتزام وظهور بيانات قابلة للتحقق.\n\nللمتابعة العملية، يمكن استخدام أرباع الهدف السنوي كمرجع حسابي استرشادي، لا التزام قانوني أو توقع موسمي: الضرائب 26.04 ملياراً نهاية مارس، و52.09 نهاية يونيو، و78.13 نهاية سبتمبر، و104.17 نهاية ديسمبر؛ والاستثمار 16.53، ثم 33.05، ثم 49.58، ثم 66.10 ملياراً على التوالي. يجب تعديل التفسير وفق موسمية الإيرادات ومراحل الصفقات. ولا يكفي إنفاق الاعتماد؛ إذا دفعت الدولة نصف مخصصات مشروع وتأخر إنجاز نصفه الميداني، فهذه فجوة تستوجب تفسيراً. لذلك سنفرق بين الاعتمادات والالتزام والصرف والإتمام الفعلي، ونطالب بتوثيق موقع المشروع وآجاله وكلفته ومؤشرات استفادة السكان.\n\nفي نهاية المطاف، ستبنى حصيلة 2027 لدى الحِداء على خمسة اختبارات مترابطة: مدى تحقق النمو الحقيقي، وعدالة الجباية، ومتانة المالية العامة أمام صدمات الحديد والغاز، وقدرة الاستثمار على إنتاج خدمات وأعمال مكتملة، وأثر ذلك في الأسعار والعمل والمعيشة. وستظل أرقام البداية منشورة كما هي مع أي مراجعة واضحة وتاريخها، حتى لا تختلط التوقعات الأصلية بالأرقام المعدلة. النجاح ليس أن تنتهي السنة بإعلان طموح جديد؛ بل أن نتمكن من قياس الفرق بين ما وعدت به الدولة في يناير وما حصل عليه المواطن فعلاً في ديسمبر.",
+  "fullFr": "En 2027, la Mauritanie sera confrontée à un test qui dépasse la seule croissance du PIB : les recettes du fer, du gaz, de la pêche et de la fiscalité se traduiront-elles par des investissements achevés, des services meilleurs, des emplois et une plus grande stabilité du coût de la vie ? ALHIDAA fixe dès le début de l’année une référence chiffrée pour confronter les annonces aux réalisations.\n\nLe gouvernement prévoit une croissance réelle de 5 %, un PIB nominal de 600,9 milliards MRU, contre 552,9 milliards estimés pour 2026 dans la même série du tableau des opérations financières de l’État. La hausse nominale, d’environ 8,7 %, ne représente pas une hausse équivalente du volume de production. Le PIB prévu équivaut à 6 009 milliards d’anciennes ouguiyas. Les hypothèses budgétaires retiennent une inflation moyenne de 3,3 % et une croissance extractive de 12,8 %. Ce sont des prévisions, non des résultats.\n\nDans son rapport de juin 2026, le FMI retient un scénario plus prudent pour 2027 : croissance réelle de 4,7 %, secteur non extractif de 4,3 %, extractif de 6,3 %. Il prévoit une inflation de fin de période de 4,5 %, indicateur distinct de l’inflation moyenne annuelle du gouvernement. Il anticipe aussi un déficit courant de 5,8 % du PIB, des réserves de 1,869 milliard USD couvrant 5,5 mois d’importations non extractives et une dette publique extérieure de 30,4 % du PIB. Les hypothèses et dates de ces projections diffèrent ; leur comparaison éclaire les risques sans préjuger des résultats.\n\nLes recettes publiques prévues dans l’annexe financière atteignent 152,11 milliards MRU, contre 139,52 milliards estimés en 2026. Les dépenses et prêts nets s’élèvent à 145,91 milliards, contre 140,34 milliards. L’excédent global attendu atteint 6,20 milliards, après un déficit estimé à 820 millions en 2026. Il faut distinguer le PIB, qui mesure l’activité nationale, des recettes de l’État, et l’ouguiya actuelle de l’ancienne, dix fois plus petite.\n\nLes recettes fiscales sont au cœur du financement : 104,17 milliards MRU contre 93,72 en 2026, soit une hausse attendue de 11,2 %. Elles représentent environ 68,5 % des recettes et 17,3 % du PIB nominal prévu ; ce dernier ratio n’est pas le taux d’imposition individuel. Sont prévus 36,97 milliards sur les revenus et bénéfices, 44,82 sur les biens et services, 18,30 sur le commerce international et 4,08 pour les autres impôts. La réussite suppose une assiette plus équitable, moins de fraude et des formalités simplifiées pour les petites entreprises, sans reporter la totalité de l’effort sur les consommateurs.\n\nLes dépenses courantes s’élèvent à 79,81 milliards MRU et l’investissement à 66,10 milliards, environ 11 % du PIB, contre 60,24 milliards estimés en 2026. Les intérêts de la dette atteignent 4,90 milliards. Le déficit primaire structurel non extractif est prévu à 21,03 milliards, soit 3,5 % du PIB. Un excédent global ne signifie donc pas que les finances publiques se sont affranchies des ressources extractives ; il faut pouvoir soutenir les services publics lorsque les cours baissent ou les recettes tardent.\n\nLe premier pilier est le secteur minier. Le fer fournit des exportations, des devises et des emplois. Il faudra suivre les volumes produits et exportés par la SNIM, le prix moyen de vente, les coûts de transport et d’énergie, les bénéfices, les impôts et les dividendes versés à l’État. Une hausse des volumes ne garantit aucunement une hausse des recettes si les prix mondiaux reculent. L’exploitation doit également profiter aux régions minières, à leurs services, à la formation et à l’emploi local.\n\nLe gaz constitue le deuxième pilier. Avec le développement de Grand Tortue Ahmeyim, projet partagé avec le Sénégal, la valeur brute des cargaisons ne saurait être confondue avec la part mauritanienne ou les recettes effectivement encaissées par le Trésor. Il faut documenter les volumes exportés, la part publique et les encaissements réels, ainsi que les coûts lorsque les données et contrats le permettent. Sur le plan local, les opportunités concernent l’énergie, les infrastructures, les compétences et les contrats attribués aux entreprises. Retards, baisse des cours ou décalage des recettes demeurent des risques.\n\nLa pêche est un troisième pilier : les recettes non fiscales de la pêche sont estimées à environ 10,10 milliards MRU. Son évaluation doit aussi inclure les débarquements, la transformation locale, la durabilité du stock, les revenus et les emplois des pêcheurs. L’élevage et l’agriculture sont essentiels à la diversification : comparer les productions, les importations alimentaires et les prix du fourrage, de la viande et des céréales ; suivre le froid, la transformation, l’eau et les marchés. Un projet financé n’est pas encore un projet productif.\n\nLes recettes extractives totales attendues atteignent 32,13 milliards MRU, près d’un cinquième des ressources publiques, contre 26,44 en 2026. Elles recoupent certaines catégories fiscales et non fiscales : il ne faut pas les additionner une seconde fois. Dans un exercice de sensibilité, si elles étaient inférieures de 10 % aux prévisions, toutes choses égales par ailleurs, l’excédent de 6,20 milliards tomberait à environ 2,99 milliards ; avec une baisse de 20 %, il deviendrait un déficit d’environ 230 millions. Ce n’est pas une prédiction, mais une mesure simple de l’exposition aux chocs.\n\nPour les ménages, le premier indicateur mensuel est l’indice des prix de l’agence statistique. Une inflation plus faible ne signifie pas nécessairement des prix alimentaires en baisse. Il faut comparer les coûts de l’alimentation, du transport et du logement suivant les données disponibles, et suivre le pouvoir d’achat, les revenus et les emplois nets. Pour les entreprises, suivre les créations et la pérennité, le crédit, l’électricité, l’accès aux marchés et les achats locaux. Les données de la Banque centrale sur les réserves et les échanges extérieurs éclairent les tensions sur les importations avant leur transmission aux consommateurs.\n\nInvestissements publics et projets : outre les 66,10 milliards MRU du tableau des opérations financières, l’annexe 12 du Budget consolidé d’investissement (BCI) programme 69,406 milliards en 2027 dans un périmètre plus large, incluant administrations, entreprises et établissements publics et collectivités : 52,906 milliards de financement national, 10,755 de prêts extérieurs et 5,745 de dons extérieurs. Ces agrégats de périmètres différents ne doivent pas être additionnés. Le BCI prévoit 7,258 milliards pour les routes, 5,232 pour l’hydraulique urbaine et l’assainissement, 10,428 pour l’énergie et 4,691 pour l’habitat, l’urbanisme et les transports. Nous suivrons également les investissements privés et étrangers en distinguant engagements, décaissements et mise en production.\n\nLe programme d’accès aux services de base 2025–2027 dispose d’une enveloppe pluriannuelle de 26,44 milliards MRU : 8,04 pour la santé, 7,50 pour l’éducation, 4,04 pour l’électricité, 2,59 pour l’eau, 1,59 pour le désenclavement, 1,51 pour l’agriculture, 960 millions pour la jeunesse et 210 millions pour l’élevage. Ses objectifs sur toute la période, non pour la seule année 2027, sont 6 115 salles de classe, 104 structures de santé, 939 forages et plus de 2 300 PME de jeunes financées. La phase II de Nouakchott prévoit 510 salles de classe, des urgences dans quatre hôpitaux, trois centres de dialyse, 70 km de routes, 330 km de lignes d’éclairage et cinq ponts. ALHIDAA suivra notamment le pont de Rosso, la route Atar–Chinguetti, l’hôpital Roi Salman et les projets hydrauliques et agricoles : coûts actualisés, financement, entreprise, avancement physique et mise en service.\n\nEmploi et chômage : le portail TECHGHIL consulté lors de la rédaction affiche 306 386 inscrits, 2 092 offres nationales, 375 offres de mauritanisation et 406 employeurs qui recrutent. Ces compteurs ne constituent ni un bilan annuel de placements ni un décompte des chômeurs. Le BCI prévoit 1,031 milliard MRU pour l’emploi, dont 759,7 millions de financement national, et le budget du ministère de la jeunesse, de l’emploi, des sports et du service civique présenté à la commission atteint 2,492 milliards. Nous demanderons les nouvelles inscriptions uniques, les contrats rémunérés effectivement commencés, les salaires, la durée, le maintien en emploi à 3 et 6 mois et la pérennité des projets financés, par sexe, wilaya et qualification. Les formations et stages ne seront pas confondus avec les emplois ; les enquêtes ANSADE serviront de référence au marché du travail.\n\nAgents publics : l’annexe 11 d’octobre 2026 dénombre 71 422 agents dans son périmètre, soit 70 293,25 équivalents temps plein à des fins de calcul du coût budgétaire 2027, non d’assiduité. Elle recense 31 947 agents de l’Éducation, 12 817 de la Santé, 1 771 de l’Enseignement supérieur, 1 121 de la Formation professionnelle, 3 377 de la Culture et communication, 813 de l’Agriculture et 908 de la Jeunesse et emploi. Les effectifs ministériels incluent les personnels administratifs ; ils ne représentent ni les seuls enseignants ou médecins ni des emplois nouvellement créés. Le plan de trésorerie prévoit 34,22 milliards MRU pour les rémunérations et 1,64 milliard pour le paiement des pensions. Diviser la masse salariale par cet effectif ne donnerait pas le salaire réel d’un agent, compte tenu des périmètres, grades et primes. Suivre les recrutements, départs, retraites, variation nette, affectations régionales et paiements.\n\nRevenus et éducation : les budgets présentés à la commission des finances en décembre 2026 atteignent 12,976 milliards MRU pour l’Éducation et 2,342 pour l’Enseignement supérieur ; le BCI programme 4,151 milliards pour l’éducation selon sa nomenclature. Le 2 octobre 2026, le ministère a annoncé le départ vers leurs postes de 1 151 nouveaux enseignants, dont 983 instituteurs et 168 professeurs du secondaire : une promotion, non l’effectif total. En 2026, le ministre de l’Enseignement supérieur annonçait 921 enseignants en exercice, une cible de 1 041 après recrutement, et 51 214 étudiants. À partir de janvier 2027, les annonces prévoient une hausse de 1 000 MRU du traitement et de 1 000 MRU de l’indemnité de craie des ayants droit. En juillet 2026, le gouvernement avait annoncé une indemnité nette de craie de 6 500 MRU pendant 12 mois pour les fonctionnaires éligibles et de 8 666 pendant 9 mois pour les contractuels remplissant les conditions. Vérifier les feuilles de paie de janvier et les textes applicables, les grilles de revenus nets par grade et ancienneté ; aucun salaire unique n’est attribuable à tous les enseignants. Mesurer également les élèves par enseignant, l’assiduité, les classes utilisées, la réussite et le décrochage.\n\nSanté : le budget ministériel présenté en décembre atteint 10,183 milliards MRU ; le BCI programme 5,621 milliards pour la santé et les affaires sociales, un périmètre distinct, non additionnable au budget ministériel. Mi-2026, le ministre de la Santé indiquait environ 11 000 agents publics, dont 649 spécialistes, 689 généralistes, 120 dentistes, 93 pharmaciens, 4 984 infirmiers et sages-femmes et 772 techniciens, photographie antérieure distincte de l’annexe des effectifs. Les hausses annoncées pour janvier comprennent 1 000 MRU de traitement et 500 MRU de prime de risque pour les paramédicaux éligibles. Demander les rémunérations, primes et gardes effectives selon le grade et le lieu ; suivre les consultations, la répartition des praticiens, les structures et équipements fonctionnels, les médicaments, évacuations sanitaires et coûts, l’attente et le reste à charge des ménages.\n\nRetraites : en décembre 2026, la ministre de la Fonction publique a annoncé environ 30 000 bénéficiaires civils et militaires des revalorisations. À compter de janvier 2027, les mesures annoncées prévoient 1 000 MRU de hausse mensuelle et un minimum de pension d’ancienneté de 5 000 MRU. Le projet de réforme porte le taux de cotisation de 18 à 22 % (8 % salarié, 14 % État) et le taux d’acquisition par année de 2 à 2,75 %, avec modification de l’assiette ; il faut vérifier le parcours législatif et l’application. Les 30 000 concernent l’annonce pour le régime public, pas tous les retraités ni nécessairement ceux de la CNSS. Suivre bénéficiaires effectifs, distribution, paiements, moyenne et médiane des pensions, statistiques distinctes de la sécurité sociale et pouvoir d’achat.\n\nAgriculture et souveraineté alimentaire : le budget ministériel présenté atteint 7,074 milliards MRU et le BCI programme 4,644 milliards pour l’agriculture, dont 3,277 milliards nationaux, 705 millions de prêts et 662 millions de dons ; l’élevage reçoit 939,47 millions d’investissement. Suivre le programme de transformation agricole, les filières et aménagements ruraux, les surfaces effectivement cultivées et irriguées, rendements, volumes vendus localement, eau, coûts et dépendance aux importations. Pour l’élevage : santé des troupeaux, fourrages, lait, viande, transformation, exportations et accès des petits producteurs au financement.\n\nCulture, arts et festivals : le budget du ministère de la Culture, des Arts, de la Communication et des Relations avec le Parlement présenté le 11 décembre 2026 atteint 1,790 milliard MRU. Le sous-secteur culturel étroit du BCI prévoit 16 millions : 13 pour les fouilles, 1 pour un orchestre national et 2 pour la commission nationale de l’UNESCO. Ce n’est ni la dépense culturelle totale ni le budget des festivals. Le titre ministériel plus large présente 212,9 millions de crédits de paiement d’investissement, communication et médias compris. Aucun tableau exhaustif et vérifié des coûts par festival 2027 n’a été trouvé dans les documents consultés. Suivre, notamment pour les Cités du patrimoine, organisation, production, hébergement, transport, publicité, financements publics régionaux et privés, marchés et paiements, rémunération des artistes, emplois et recettes locales ; distinguer les infrastructures pérennes du coût des journées festives. Suivre les financements des arts plastiques, du théâtre, du cinéma, du livre, de la musique et des bibliothèques.\n\nFlux extérieurs : selon le rapport annuel 2025 de la Banque centrale, les transferts courants nets étaient de 15,3 milliards MRU, contre 13,3 en 2024, dont 8,1 milliards de transferts privés et 7,3 officiels (arrondis). Selon la série de la Banque mondiale, les transferts personnels reçus en 2024 atteignaient 94,54 millions USD et ceux payés 69,30 millions, soit un écart de 25,24 millions ; cette mesure ne couvre ni tous les flux ni les recettes publiques. Pour 2027, le FMI (juin 2026) prévoit 5,569 milliards USD d’exportations de biens et 4,935 d’importations, un excédent commercial de 634 millions mais un déficit courant de 810 millions après services, revenus et transferts. Les IDE nets sont projetés à 439 millions USD, les transferts courants nets à 391 millions. Suivre séparément les biens, services, intérêts, bénéfices et salaires rapatriés, envois des diasporas, prêts et dons décaissés, IDE nets, amortissements et réserves, en demandant les flux bruts entrants et sortants disponibles et l’évolution du change. Tout flux entrant n’est pas un revenu et tout flux sortant n’est pas une perte.\n\nLe premier rendez-vous de redevabilité est en avril 2027, lorsque les résultats du premier trimestre seront disponibles : recettes fiscales, investissements, inflation, exportations. En juillet, la revue semestrielle doit examiner l’avancement et les délais des projets ; en octobre, le solde budgétaire et les risques d’écart aux objectifs. Entre janvier et mars 2028, analyser les résultats annuels préliminaires dès leur publication, puis les comptes définitifs et rapports de contrôle et de la Cour des comptes. Il ne faut ni attendre décembre pour signaler un écart majeur, ni conclure à une faute avant les échéances et l’existence d’éléments vérifiables.\n\nÀ titre de repères arithmétiques, sans valeur d’objectif trimestriel légal ni de prévision saisonnière, les quarts de l’objectif fiscal correspondent à 26,04 milliards fin mars, 52,09 fin juin, 78,13 fin septembre et 104,17 fin décembre. Pour l’investissement : 16,53, 33,05, 49,58 et 66,10 milliards. Interpréter ces repères selon la saisonnalité et les phases des marchés. Si la moitié des crédits est payée mais que l’avancement physique est inférieur, l’écart mérite une explication. Distinguer crédits, engagements, paiements et achèvement ; documenter le site, les coûts, les délais et les bénéficiaires des projets.\n\nALHIDAA retiendra cinq tests pour le bilan 2027 : la croissance réelle, l’équité fiscale, la résistance des finances publiques aux chocs du fer et du gaz, les services et travaux achevés grâce aux investissements, et leurs effets sur les prix, le travail et les conditions de vie. Les prévisions initiales resteront accessibles, et les éventuelles révisions seront datées et expliquées. La réussite ne se résumera pas à une nouvelle annonce : elle se mesurera à l’écart entre les engagements de janvier et ce que la population aura réellement obtenu en décembre.",
   "date": "1 يناير 2027",
   "dateISO": "2027-01-01",
   "publishedAt": "2027-01-01T17:11:12.327Z",
@@ -157,7 +157,7 @@ const alhidaaEconomy2027 = {
   "sourceUrl": "https://finances.gov.mr/sites/default/files/2026-11/Pr%C3%A9visions%20des%20Operations%20%20Financi%C3%A8res%20de%20l%27%C3%A9tat%20%20%28Annexe%20PLFI%202027%29.pdf",
   "credit": "Ben Kawam · قطار الحديد في شوم، 7 يوليو 2019 (صورة أرشيفية) · CC BY-SA 4.0",
   "creditFr": "Ben Kawam · Train minéralier à Choum, 7 juillet 2019 (archives) · CC BY-SA 4.0",
-  "detailMethod": "تقرير أصلي للحِداء، يستند إلى الملحق المالي لمشروع 2027 وتقرير صندوق النقد في يونيو 2026. المبالغ بالأوقية الجديدة، والتوقعات ليست نتائج. المقارنات والنسب واختبار الحساسية حسابات الحِداء. ستؤرخ أي مراجعة لاحقة.",
+  "detailMethod": "تقرير أصلي للحِداء، يستند إلى الملحق المالي لمشروع 2027 وتقرير صندوق النقد في يونيو 2026. المبالغ بالأوقية الجديدة، والتوقعات ليست نتائج. المقارنات والنسب واختبار الحساسية حسابات الحِداء. ستؤرخ أي مراجعة لاحقة. تحديث موسّع في 1 يناير 2027: ملحقا العمال والاستثمار، خطة الخزينة، عروض الميزانيات أمام لجنة المالية، بيانات التشغيل والصحة والتعليم والتقاعد وميزان المدفوعات. الأرقام حسب تاريخها ونطاقها؛ لم نقدر رواتب الفئات أو تكاليف المهرجانات من دون وثائق.",
   "detailSources": [
     {
       "label": "وزارة المالية — توقعات عمليات الدولة 2027",
@@ -182,6 +182,90 @@ const alhidaaEconomy2027 = {
     {
       "label": "رخصة الصورة CC BY-SA 4.0",
       "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    {
+      "label": "وزارة المالية — ملحق 11: أعداد العمال حسب الوزارات",
+      "url": "https://www.finances.gov.mr/sites/default/files/2026-11/%D9%82%D8%A7%D8%A6%D9%85%D8%A9%20%D8%A7%D9%84%D8%B9%D9%85%D8%A7%D9%84%20%D8%AD%D8%B3%D8%A8%20%D8%A7%D9%84%D9%88%D8%B2%D8%A7%D8%B1%D8%A7%D8%AA%20-%20%D9%85%D9%84%D8%AD%D9%82%2011.pdf"
+    },
+    {
+      "label": "وزارة المالية — ملحق 12: الميزانية الموحدة للاستثمار",
+      "url": "https://www.finances.gov.mr/sites/default/files/2026-11/BUDGET%20CONSOLIDE%20D%27INVESTISSEMENT%202027%20-%20ANNEXE%2012.pdf"
+    },
+    {
+      "label": "وزارة المالية — التقرير الاقتصادي والمالي (ملحق 19)",
+      "url": "https://www.finances.gov.mr/sites/default/files/2026-11/RAPPORT%20%C3%89CONOMIQUE%20ET%20FINANCIER%20-%20ANNEXE%2019.pdf"
+    },
+    {
+      "label": "الخزينة — خطة التدفقات النقدية التقديرية 2027",
+      "url": "https://finances.gov.mr/sites/default/files/2026-11/PLAN%20DE%20Tr%C3%A9sorerie%20Pr%C3%A9visionnel%20-%20ANNEXE%203.pdf"
+    },
+    {
+      "label": "الوكالة الوطنية للتشغيل — عدادات البوابة",
+      "url": "https://www.techghil.com/"
+    },
+    {
+      "label": "الحكومة — زيادات أجور ومعاشات يناير 2027",
+      "url": "https://primature.gov.mr/ar/node/2418"
+    },
+    {
+      "label": "خطاب الاستقلال 27 نوفمبر 2026 — تدابير الدخل",
+      "url": "https://primature.gov.mr/ar/node/2397"
+    },
+    {
+      "label": "الرئاسة — علاوة الطبشور 2026",
+      "url": "https://presidence.mr/fr/node/3591"
+    },
+    {
+      "label": "الوكالة الموريتانية للأنباء — دفعة المدرسين الجدد، أكتوبر 2026",
+      "url": "https://www.ami.mr/archives/269683"
+    },
+    {
+      "label": "الوكالة الموريتانية للأنباء — حصيلة التعليم العالي 2026",
+      "url": "https://ami.mr/fr/archives/303635"
+    },
+    {
+      "label": "الوكالة الموريتانية للأنباء — أعداد مهنيي الصحة",
+      "url": "https://ami.mr/category/Divers/article/199211-Ministre-de-la-Sant%C3%A9-%3A-Le-secteur-a-connu-un-bond-qualitatif-en-mati%C3%A8re-d%E2%80%99infras"
+    },
+    {
+      "label": "الوكالة الموريتانية للأنباء — تصريحات بشأن المتقاعدين",
+      "url": "https://ami.mr/category/%D8%A3%D9%86%D8%B4%D8%B7%D8%A9-%D8%AD%D9%83%D9%88%D9%85%D9%8A%D8%A9/article/208897-%D9%81%D9%8A-%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC-%D8%AD%D8%AF%D9%8A%D8%AB-%D8%A7%D9%84%D8%B3%D8%A7%D8%B9%D8%A9..-%D9%88%D8%B2%D8%B1%D8%A7%D8%A1-%D9%8A%D9%86%D8%A7%D9%82%D8%B4%D9%88%D9%86-%D9%85%D8%B6%D8%A7%D9%85%D9%8A%D9%86-%D8%AE%D8%B7%D8%A7%D8%A8-%D8%B1%D8%A6%D9%8A%D8%B3-%D8%A7%D9%84%D8%AC%D9%85%D9%87%D9%88%D8%B1%D9%8A%D8%A9-%D8%A8%D9%85%D9%86%D8%A7%D8%B3%D8%A8%D8%A9-%D8%A7%D9%84%D8%B0%D9%83%D8%B1%D9%89"
+    },
+    {
+      "label": "الوكالة الموريتانية للأنباء — ميزانية الثقافة",
+      "url": "https://ami.mr/category/أنشطة-برلمانية/article/209133-لجنة-المالية-بالجمعية-الوطنية-تناقش-ميزانية-وزارة-الثقافة-والفنون-والاتصال-والعل"
+    },
+    {
+      "label": "الوكالة الموريتانية للأنباء — ميزانية التربية",
+      "url": "https://ami.mr/category/أنشطة-برلمانية/article/209300-لجنة-المالية-بالجمعية-الوطنية-تناقش-ميزانية-وزارة-التربية-لسنة-2027"
+    },
+    {
+      "label": "الوكالة الموريتانية للأنباء — ميزانية الزراعة",
+      "url": "https://ami.mr/category/أنشطة-برلمانية/article/208997-لجنة-المالية-بالجمعية-الوطنية-تناقش-ميزانية-وزارة-الزراعة"
+    },
+    {
+      "label": "الوكالة الموريتانية للأنباء — ميزانية الصحة",
+      "url": "https://ami.mr/category/أنشطة-برلمانية/article/209203-لجنة-المالية-بالجمعية-الوطنية-تناقش-ميزانية-وزارة-الصحة"
+    },
+    {
+      "label": "الوكالة الموريتانية للأنباء — ميزانية التعليم العالي",
+      "url": "https://ami.mr/category/أنشطة-برلمانية/article/209109-لجنة-المالية-بالجمعية-الوطنية-تناقش-ميزانية-وزارة-التعليم-العالي"
+    },
+    {
+      "label": "الوكالة الموريتانية للأنباء — ميزانية الشباب والتشغيل",
+      "url": "https://ami.mr/category/أنشطة-برلمانية/article/208510-لجنة-المالية-بالجمعية-الوطنية-تناقش-ميزانية-وزارة-تمكين-الشباب"
+    },
+    {
+      "label": "البنك المركزي — التقرير السنوي 2025",
+      "url": "https://bo.bcm.mr/sites/default/files/2026-07/Rapport%20annuel%202025-BCM.pdf"
+    },
+    {
+      "label": "البنك الدولي — التحويلات الشخصية الواردة",
+      "url": "https://data.worldbank.org/indicator/BX.TRF.PWKR.CD.DT?locations=ZG"
+    },
+    {
+      "label": "البنك الدولي — التحويلات الشخصية المدفوعة",
+      "url": "https://data.worldbank.org/indicator/BM.TRF.PWKR.CD.DT?locations=ZG"
     }
   ],
   "detailCharts": [
@@ -321,12 +405,374 @@ const alhidaaEconomy2027 = {
       "captionFr": "Simulation à autres postes constants, non prévision."
     },
     {
+      "type": "bars",
+      "title": "تمويل الاستثمار الموحد 2027",
+      "titleFr": "Financement du BCI 2027",
+      "unit": "مليار MRU",
+      "unitFr": "Md MRU",
+      "after": 11,
+      "rows": [
+        {
+          "label": "تمويل وطني",
+          "labelFr": "National",
+          "value": 52.906
+        },
+        {
+          "label": "قروض خارجية",
+          "labelFr": "Prêts extérieurs",
+          "value": 10.755
+        },
+        {
+          "label": "منح خارجية",
+          "labelFr": "Dons extérieurs",
+          "value": 5.745
+        }
+      ],
+      "caption": "نطاق الملحق 12، وليس مجموع الإنفاق الاستثماري في جدول عمليات الدولة.",
+      "captionFr": "Périmètre annexe 12, distinct du TOFE."
+    },
+    {
+      "type": "bars",
+      "title": "المشاريع ذات الأولوية 2025–2027",
+      "titleFr": "Programme prioritaire 2025–2027",
+      "unit": "مليار MRU",
+      "unitFr": "Md MRU",
+      "after": 12,
+      "rows": [
+        {
+          "label": "الصحة",
+          "labelFr": "Santé",
+          "value": 8.04
+        },
+        {
+          "label": "التعليم",
+          "labelFr": "Éducation",
+          "value": 7.5
+        },
+        {
+          "label": "الكهرباء",
+          "labelFr": "Électricité",
+          "value": 4.04
+        },
+        {
+          "label": "المياه",
+          "labelFr": "Eau",
+          "value": 2.59
+        },
+        {
+          "label": "فك العزلة",
+          "labelFr": "Désenclavement",
+          "value": 1.59
+        },
+        {
+          "label": "الزراعة",
+          "labelFr": "Agriculture",
+          "value": 1.51
+        }
+      ],
+      "caption": "مخصصات متعددة السنوات؛ ليست اعتمادات 2027 وحدها.",
+      "captionFr": "Enveloppes pluriannuelles, non crédits 2027 seuls."
+    },
+    {
+      "type": "bars",
+      "title": "مؤشرات منصة التشغيل",
+      "titleFr": "Compteurs TECHGHIL",
+      "unit": "عرض / مشغل",
+      "unitFr": "offres / employeurs",
+      "after": 13,
+      "rows": [
+        {
+          "label": "عروض وطنية",
+          "labelFr": "Offres nationales",
+          "value": 2092
+        },
+        {
+          "label": "عروض الموريتنة",
+          "labelFr": "Mauritanisation",
+          "value": 375
+        },
+        {
+          "label": "مشغلون",
+          "labelFr": "Employeurs",
+          "value": 406
+        }
+      ],
+      "caption": "لقطة المنصة؛ لا تعني التوظيف الفعلي. المسجلون 306,386.",
+      "captionFr": "Compteurs du portail, non placements effectifs. 306 386 inscrits."
+    },
+    {
+      "type": "bars",
+      "title": "العاملون حسب الوزارة — ملحق 11",
+      "titleFr": "Agents par ministère — annexe 11",
+      "unit": "موظف",
+      "unitFr": "agents",
+      "after": 14,
+      "rows": [
+        {
+          "label": "التربية",
+          "labelFr": "Éducation",
+          "value": 31947
+        },
+        {
+          "label": "الصحة",
+          "labelFr": "Santé",
+          "value": 12817
+        },
+        {
+          "label": "الثقافة والاتصال",
+          "labelFr": "Culture et communication",
+          "value": 3377
+        },
+        {
+          "label": "التعليم العالي",
+          "labelFr": "Supérieur",
+          "value": 1771
+        },
+        {
+          "label": "التكوين المهني",
+          "labelFr": "Formation",
+          "value": 1121
+        },
+        {
+          "label": "الشباب والتشغيل",
+          "labelFr": "Jeunesse et emploi",
+          "value": 908
+        },
+        {
+          "label": "الزراعة",
+          "labelFr": "Agriculture",
+          "value": 813
+        }
+      ],
+      "caption": "يشمل جميع العاملين حسب الباب الوزاري لا مهنة بعينها؛ الإجمالي 71,422.",
+      "captionFr": "Tous agents du titre, non une profession. Total : 71 422."
+    },
+    {
+      "type": "bars",
+      "title": "ميزانيات وزارية معروضة أمام لجنة المالية",
+      "titleFr": "Budgets ministériels présentés en commission",
+      "unit": "مليار MRU",
+      "unitFr": "Md MRU",
+      "after": 15,
+      "rows": [
+        {
+          "label": "التربية",
+          "labelFr": "Éducation",
+          "value": 12.976
+        },
+        {
+          "label": "الصحة",
+          "labelFr": "Santé",
+          "value": 10.183
+        },
+        {
+          "label": "الزراعة",
+          "labelFr": "Agriculture",
+          "value": 7.074
+        },
+        {
+          "label": "الشباب والتشغيل والرياضة",
+          "labelFr": "Jeunesse, emploi et sports",
+          "value": 2.492
+        },
+        {
+          "label": "التعليم العالي",
+          "labelFr": "Supérieur",
+          "value": 2.342
+        },
+        {
+          "label": "الثقافة والاتصال",
+          "labelFr": "Culture et communication",
+          "value": 1.79
+        }
+      ],
+      "caption": "مشروع قانون المالية 2027 كما عرض أمام لجنة المالية؛ ليست مصروفات فعلية.",
+      "captionFr": "PLFI 2027 présenté en commission, non dépenses exécutées."
+    },
+    {
+      "type": "bars",
+      "title": "المهن الصحية — تصريح منتصف 2026",
+      "titleFr": "Professions de santé — mi-2026",
+      "unit": "عامل",
+      "unitFr": "agents",
+      "after": 16,
+      "rows": [
+        {
+          "label": "ممرضون وقابلات",
+          "labelFr": "Infirmiers et sages-femmes",
+          "value": 4984
+        },
+        {
+          "label": "فنيون",
+          "labelFr": "Techniciens",
+          "value": 772
+        },
+        {
+          "label": "أطباء عامون",
+          "labelFr": "Généralistes",
+          "value": 689
+        },
+        {
+          "label": "أطباء اختصاصيون",
+          "labelFr": "Spécialistes",
+          "value": 649
+        },
+        {
+          "label": "أطباء أسنان",
+          "labelFr": "Dentistes",
+          "value": 120
+        },
+        {
+          "label": "صيادلة",
+          "labelFr": "Pharmaciens",
+          "value": 93
+        }
+      ],
+      "caption": "فئات مختارة من القطاع العمومي بحسب تصريح الوزير، لا مجموع 2027.",
+      "captionFr": "Catégories choisies du public, déclaration ministérielle de 2026."
+    },
+    {
+      "type": "bars",
+      "title": "الزيادة المعلنة في يناير 2027",
+      "titleFr": "Revalorisations annoncées en janvier 2027",
+      "unit": "MRU",
+      "unitFr": "MRU",
+      "after": 17,
+      "rows": [
+        {
+          "label": "الراتب الأساسي للفئات المشمولة",
+          "labelFr": "Traitement des catégories visées",
+          "value": 1000
+        },
+        {
+          "label": "علاوة الطبشور للمستحقين",
+          "labelFr": "Prime de craie éligible",
+          "value": 1000
+        },
+        {
+          "label": "علاوة الخطر لشبه الطبيين",
+          "labelFr": "Prime de risque paramédicale",
+          "value": 500
+        },
+        {
+          "label": "المعاش العمومي",
+          "labelFr": "Pension publique",
+          "value": 1000
+        },
+        {
+          "label": "الحد الأدنى لمعاش الأقدمية (ليس زيادة)",
+          "labelFr": "Minimum de pension (pas une hausse)",
+          "value": 5000
+        }
+      ],
+      "caption": "زيادات معلنة وحد أدنى؛ تحقق لاحق من التنفيذ الفعلي.",
+      "captionFr": "Hausses annoncées et minimum ; mise en œuvre à vérifier."
+    },
+    {
+      "type": "bars",
+      "title": "الاستثمار الزراعي — مصادر التمويل",
+      "titleFr": "Investissement agricole — financement",
+      "unit": "مليون MRU",
+      "unitFr": "M MRU",
+      "after": 18,
+      "rows": [
+        {
+          "label": "وطني",
+          "labelFr": "National",
+          "value": 3276.77
+        },
+        {
+          "label": "قروض",
+          "labelFr": "Prêts",
+          "value": 705
+        },
+        {
+          "label": "منح",
+          "labelFr": "Dons",
+          "value": 662
+        }
+      ],
+      "caption": "ملحق الاستثمار 12؛ برمجة وليست إنفاقاً محققاً.",
+      "captionFr": "Annexe 12, programmation et non exécution."
+    },
+    {
+      "type": "bars",
+      "title": "استثمارات بند الثقافة الضيق",
+      "titleFr": "Investissements du sous-secteur culture",
+      "unit": "مليون MRU",
+      "unitFr": "M MRU",
+      "after": 19,
+      "rows": [
+        {
+          "label": "حفريات أثرية",
+          "labelFr": "Fouilles",
+          "value": 13
+        },
+        {
+          "label": "لجنة اليونسكو",
+          "labelFr": "Commission UNESCO",
+          "value": 2
+        },
+        {
+          "label": "أوركسترا وطنية",
+          "labelFr": "Orchestre national",
+          "value": 1
+        }
+      ],
+      "caption": "16 مليوناً؛ لا تشمل إجمالي الثقافة أو المهرجانات.",
+      "captionFr": "16 millions ; hors total culturel et coût des festivals."
+    },
+    {
+      "type": "bars",
+      "title": "التحويلات الشخصية إلى موريتانيا ومنها 2024",
+      "titleFr": "Transferts personnels reçus et payés en 2024",
+      "unit": "مليون USD",
+      "unitFr": "M USD",
+      "after": 20,
+      "rows": [
+        {
+          "label": "واردة",
+          "labelFr": "Reçus",
+          "value": 94.54
+        },
+        {
+          "label": "صادرة",
+          "labelFr": "Payés",
+          "value": 69.3
+        }
+      ],
+      "caption": "البنك الدولي؛ بيانات 2024 وليست إجمالي التدفقات ولا أهداف 2027.",
+      "captionFr": "Banque mondiale, données 2024, non ensemble des flux ni objectifs 2027."
+    },
+    {
+      "type": "bars",
+      "title": "توقعات التجارة الخارجية لعام 2027",
+      "titleFr": "Prévisions du commerce extérieur 2027",
+      "unit": "مليون USD",
+      "unitFr": "M USD",
+      "after": 20,
+      "rows": [
+        {
+          "label": "الصادرات السلعية",
+          "labelFr": "Exportations de biens",
+          "value": 5569
+        },
+        {
+          "label": "الواردات السلعية",
+          "labelFr": "Importations de biens",
+          "value": 4935
+        }
+      ],
+      "caption": "صندوق النقد، يونيو 2026؛ توقعات لا حصيلة.",
+      "captionFr": "FMI juin 2026 ; projections, non résultats."
+    },
+    {
       "type": "columns",
       "title": "مرجع المتابعة التراكمي للضرائب",
       "titleFr": "Repères cumulés de recettes fiscales",
       "unit": "مليار MRU",
       "unitFr": "Md MRU",
-      "after": 12,
+      "after": 22,
       "rows": [
         {
           "label": "مارس",
@@ -358,7 +804,7 @@ const alhidaaEconomy2027 = {
       "titleFr": "Repères cumulés d’investissement",
       "unit": "مليار MRU",
       "unitFr": "Md MRU",
-      "after": 12,
+      "after": 22,
       "rows": [
         {
           "label": "مارس",
@@ -385,6 +831,6 @@ const alhidaaEconomy2027 = {
       "captionFr": "Le paiement ne prouve pas l’achèvement."
     }
   ],
-  "detailMethodFr": "Dossier original d’ALHIDAA, fondé sur l’annexe financière du PLFI 2027 et le rapport du FMI de juin 2026. Montants en nouvelles ouguiyas, projections et non réalisations. Ratios et simulation calculés par ALHIDAA. Les révisions seront datées."
+  "detailMethodFr": "Dossier original d’ALHIDAA, fondé sur l’annexe financière du PLFI 2027 et le rapport du FMI de juin 2026. Montants en nouvelles ouguiyas, projections et non réalisations. Ratios et simulation calculés par ALHIDAA. Les révisions seront datées. Mise à jour du 1er janvier 2027 : effectifs, BCI, trésorerie, budgets en commission, emploi, santé, éducation, retraites et balance des paiements. Aucun montant individuel ni coût de festival non documenté."
 };
 if(!stories.some(s=>s.id===alhidaaEconomy2027.id)) stories.unshift(alhidaaEconomy2027);
