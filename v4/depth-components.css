@@ -1,0 +1,34 @@
+/* ALHIDAA V4: wide, slow light ribbons + consistent existing controls. */
+html:is([data-alhidaa-layout="home"],[data-alhidaa-layout="article"]) body{--ah-ui-ink:#f5f3ff;--ah-ui-focus:#beb0ff;--ah-ui-rim:#b5b4ef65;--ah-ui-hover:#b7a9ff26;--ah-ui-selected:#a58cf83b}
+html:is([data-alhidaa-layout="home"],[data-alhidaa-layout="article"]) body.day{--ah-ui-ink:#242044;--ah-ui-focus:#6952c2;--ah-ui-rim:#8575c766;--ah-ui-hover:#ffffff9c;--ah-ui-selected:#d3c7f5b0}
+body.ah-depth-ready{isolation:isolate;background-color:#0c1027!important;background-image:none!important}
+body.ah-depth-ready.day{background-color:#e8e7fa!important}
+body.ah-depth-ready::before,body.ah-depth-ready::after{content:none!important;animation:none!important}
+.ah-depth-layer{position:fixed;inset:-15%;width:130%;height:130%;display:block;max-width:none!important;max-height:none!important;pointer-events:none;user-select:none;z-index:-1;opacity:.87;transform-origin:center;animation:ahDepthRibbon 42s ease-in-out infinite alternate;animation-delay:var(--ah-depth-phase,0s);will-change:transform}
+body.day .ah-depth-layer{opacity:.93}
+html[data-alhidaa-layout="article"] .ah-depth-layer{opacity:.55;animation-duration:42s}
+html[data-alhidaa-layout="article"] body.day .ah-depth-layer{opacity:.64}
+@keyframes ahDepthRibbon{0%{transform:translate3d(-3%,1%,0) rotate(-3deg) scale(1.015)}100%{transform:translate3d(4%,-3%,0) rotate(4deg) scale(1.075)}}
+body:is(.is-gallery-moving,.ah-depth-busy) .ah-depth-layer,html[data-ah-depth-hidden] .ah-depth-layer{animation-play-state:paused}
+body.reduce-motion .ah-depth-layer,html[data-ah-reduced-motion="true"] .ah-depth-layer{animation:none!important;will-change:auto}
+body.high-contrast .ah-depth-layer{display:none!important}
+@media(prefers-reduced-motion:reduce){.ah-depth-layer{animation:none!important;will-change:auto}}
+@media(prefers-reduced-transparency:reduce),(prefers-contrast:more),(forced-colors:active){.ah-depth-layer{display:none!important}}
+/* Keep the existing navigation/gesture physics, and enhance clarity and focus. */
+html[data-alhidaa-layout="home"] body .carousel-controls .arrow{min-width:44px;min-height:44px;color:var(--ah-ui-ink)!important}
+html[data-alhidaa-layout="home"] body .carousel-controls :is(.arrow,#carouselProgress):focus-visible,
+html[data-alhidaa-layout="home"] body #stage>.card:focus-visible,
+html[data-alhidaa-layout="home"] body #hubPanel :is(button,summary,a,select,input):focus-visible,
+html[data-alhidaa-layout="article"] body :is(.article-back,.article-toolbar button,.ah-reader-buttons button,#readerFeedback button):focus-visible{outline:2px solid var(--ah-ui-focus)!important;outline-offset:3px}
+html[data-alhidaa-layout="home"] body #hubPanel{border-color:var(--ah-ui-rim);color:var(--ah-ui-ink)}
+html[data-alhidaa-layout="home"] body #hubPanel .settings-group{border-color:var(--ah-ui-rim)}
+html[data-alhidaa-layout="home"] body #hubPanel .settings-group summary{min-height:48px;color:var(--ah-ui-ink)!important;-webkit-tap-highlight-color:transparent}
+html[data-alhidaa-layout="home"] body #hubPanel .settings-group[open] summary{background:var(--ah-ui-selected)!important}
+html[data-alhidaa-layout="article"] body :is(.article-back,.article-toolbar .ah-share-icon,.ah-reader-buttons button),html:is([data-alhidaa-layout="article"],[data-alhidaa-layout="home"]) body header.masthead .tag{color:var(--ah-ui-ink)!important}
+html[data-alhidaa-layout="article"] body .ah-reader-buttons button[aria-expanded="true"]{background:var(--ah-ui-selected)!important;border-color:var(--ah-ui-focus)!important}
+html[data-alhidaa-layout="article"] body #readerFeedback .reader-glass button[aria-pressed="true"]{background:var(--ah-ui-selected)!important;border-color:var(--ah-ui-focus)!important;color:var(--ah-ui-ink)!important}
+html[data-alhidaa-layout="article"] body #readerFeedback .reader-glass button{min-height:65px}
+html[data-alhidaa-layout="article"] body .article-shell{background:linear-gradient(150deg,rgba(17,21,49,.82),rgba(16,20,42,.91))!important}
+html[data-alhidaa-layout="article"] body.day .article-shell{background:linear-gradient(145deg,rgba(255,255,255,.93),rgba(247,245,255,.96))!important}
+@media(hover:hover) and (pointer:fine){html[data-alhidaa-layout="home"] body #hubPanel .settings-group:not([open]) summary:hover,html[data-alhidaa-layout="article"] body #readerFeedback button:not([aria-pressed="true"]):hover{background:var(--ah-ui-hover)!important}}
+@media(forced-colors:active){html[data-alhidaa-layout="article"] body .article-shell{background:Canvas!important;color:CanvasText!important}html[data-alhidaa-layout="article"] body :is(.article-back,.article-toolbar .ah-share-icon,.ah-reader-buttons button),html:is([data-alhidaa-layout="article"],[data-alhidaa-layout="home"]) body header.masthead .tag{color:ButtonText!important}}
