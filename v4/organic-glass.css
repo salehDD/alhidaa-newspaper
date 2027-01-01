@@ -1,0 +1,91 @@
+/* ALHIDAA — original organic glass surfaces. Geometry, type and icons stay intact. */
+:root{
+ --ag-top:rgba(250,249,255,.40);--ag-glint:rgba(236,243,255,.34);
+ --ag-base:rgba(129,142,225,.12);--ag-mid:rgba(100,116,166,.16);
+ --ag-rim:rgba(217,222,255,.40);--ag-low:rgba(157,166,240,.22);
+ --ag-shadow:rgba(10,12,35,.17);--ag-accent:rgba(167,151,255,.29);
+ --ag-surface-radius:18px 23px 19px 25px / 47% 54% 46% 53%;
+ --ag-round-radius:46% 54% 49% 51% / 50% 45% 55% 50%;
+ --ag-surface:radial-gradient(ellipse at var(--ag-x,28%) var(--ag-y,12%),var(--ag-top),transparent 59%),radial-gradient(ellipse at 83% 96%,var(--ag-accent),transparent 57%),linear-gradient(144deg,var(--ag-glint),var(--ag-mid) 53%,var(--ag-base));
+ --ag-shadow-in:inset 0 1px 1px var(--ag-top),inset 0 -2px 4px var(--ag-low),0 4px 10px var(--ag-shadow);
+}
+body.day{
+ --ag-top:rgba(255,255,255,.98);--ag-glint:rgba(255,255,255,.72);
+ --ag-base:rgba(191,206,249,.32);--ag-mid:rgba(239,239,255,.46);
+ --ag-rim:rgba(255,255,255,.88);--ag-low:rgba(126,139,216,.22);
+ --ag-shadow:rgba(64,51,123,.12);--ag-accent:rgba(169,154,244,.26);
+}
+/* Keep the short headlines readable. No movement on noninteractive labels. */
+html body #introLine.glass{
+ background:var(--ag-surface)!important;border-color:var(--ag-rim)!important;
+ border-radius:29px 38px 30px 41px / 51% 43% 57% 49%!important;
+ box-shadow:var(--ag-shadow-in)!important;
+}
+html body .masthead .tag{
+ border-radius:18px 24px 16px 21px / 50% 47% 53% 50%;
+ background:var(--ag-surface);box-shadow:inset 0 1px 1px var(--ag-top);
+ padding-inline:.38em;box-decoration-break:clone;-webkit-box-decoration-break:clone;
+}
+/* Wordmark: optical underlay only; never deform the typography or signature path. */
+html body [data-ah-blob="wordmark"]{position:relative;isolation:isolate}
+html body [data-ah-blob="wordmark"]::before{
+ content:"";position:absolute;z-index:-1;pointer-events:none;
+ inset:3% 8% 9%;border-radius:36% 49% 38% 43% / 48% 53% 47% 52%;
+ background:radial-gradient(ellipse at var(--ag-x,29%) var(--ag-y,15%),var(--ag-top),transparent 68%),radial-gradient(ellipse at 79% 85%,var(--ag-accent),transparent 72%);
+ opacity:.53;transition:opacity 180ms ease,border-radius 360ms var(--ah-ease,ease);
+}
+html body [data-ah-blob="wordmark"][data-ah-blob-pressed]::before{opacity:.91;border-radius:45% 36% 49% 40% / 55% 40% 60% 45%}
+/* All compact actions use a shared optical treatment, preserving active-state colors. */
+html body [data-ah-blob="control"],html body [data-ah-blob="symbol"]{
+ border-radius:var(--ag-surface-radius)!important;
+ border-color:var(--ag-rim)!important;
+ transition-property:border-radius,box-shadow,scale,opacity!important;
+ transition-duration:320ms,180ms,150ms,150ms!important;
+ transition-timing-function:cubic-bezier(.2,.8,.22,1.14),ease,var(--ah-ease,ease),ease!important;
+}
+html body [data-ah-blob="control"]:not(:is(.active,.selected,[aria-pressed="true"],[aria-selected="true"],[aria-expanded="true"])),
+html body [data-ah-blob="symbol"]{
+ background:var(--ag-surface)!important;box-shadow:var(--ag-shadow-in)!important;
+}
+html body [data-ah-blob="symbol"],html body .editorial-signature{
+ border-radius:var(--ag-round-radius)!important;
+ background:radial-gradient(ellipse at var(--ag-x,24%) var(--ag-y,14%),#fff 0%,rgba(247,244,255,.92) 36%,rgba(193,202,243,.75) 78%,rgba(177,168,233,.88) 100%)!important;
+ box-shadow:inset 0 1px 2px #fff,inset 0 -2px 3px #a9a8e455,0 3px 8px #17153522!important;
+}
+html body [data-ah-blob="control"][data-ah-blob-round]{border-radius:var(--ag-round-radius)!important}
+html body :is([data-ah-blob="control"],[data-ah-blob="symbol"]):not(:disabled):is([data-ah-blob-pressed],:active){
+ border-radius:27px 15px 28px 16px / 58% 37% 63% 42%!important;
+ scale:.965;
+}
+html body :is([data-ah-blob="symbol"],[data-ah-blob-round]):not(:disabled):is([data-ah-blob-pressed],:active){
+ border-radius:57% 43% 42% 58% / 39% 60% 40% 61%!important;
+}
+html body .carousel-controls .arrow[data-ah-blob]::before{
+ border-radius:var(--ag-round-radius)!important;background:var(--ag-surface)!important;
+ border-color:var(--ag-rim)!important;box-shadow:var(--ag-shadow-in)!important;
+ transition:border-radius 320ms cubic-bezier(.2,.8,.22,1.14),transform 180ms var(--ah-ease,ease)!important;
+}
+html body .carousel-controls .arrow[data-ah-blob-pressed]::before{
+ border-radius:57% 43% 42% 58% / 39% 60% 40% 61%!important;
+}
+html body [data-ah-blob]:focus-visible{outline:2px solid #9786f0;outline-offset:3px}
+html body [data-ah-blob]:disabled{cursor:not-allowed}
+@media(prefers-reduced-motion:reduce){
+ html body [data-ah-blob],html body [data-ah-blob]::before{transition:none!important;animation:none!important;scale:1!important}
+}
+html[data-ah-reduced-motion="true"] body [data-ah-blob],html[data-ah-reduced-motion="true"] body [data-ah-blob]::before,body.reduce-motion [data-ah-blob],body.reduce-motion [data-ah-blob]::before{transition:none!important;scale:1!important}
+@media(prefers-reduced-transparency:reduce), (prefers-contrast:more){
+ html body [data-ah-blob="control"]:not(:is(.active,.selected,[aria-pressed="true"],[aria-selected="true"],[aria-expanded="true"])),html body #introLine.glass,html body .carousel-controls .arrow[data-ah-blob]::before{background:#30364d!important;box-shadow:none!important;border-color:#a6afcc!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important}
+ html body.day [data-ah-blob="control"]:not(:is(.active,.selected,[aria-pressed="true"],[aria-selected="true"],[aria-expanded="true"])),html body.day #introLine.glass,html body.day .carousel-controls .arrow[data-ah-blob]::before{background:#f4f2ff!important;border-color:#78708f!important}
+ html body [data-ah-blob="wordmark"]::before{display:none}
+}
+html body.high-contrast [data-ah-blob="control"]:not(:is(.active,.selected,[aria-pressed="true"],[aria-selected="true"],[aria-expanded="true"])),html body.high-contrast #introLine.glass{background:#30364d!important;box-shadow:none!important;border-color:#a6afcc!important}
+html body.day.high-contrast [data-ah-blob="control"]:not(:is(.active,.selected,[aria-pressed="true"],[aria-selected="true"],[aria-expanded="true"])),html body.day.high-contrast #introLine.glass{background:#f4f2ff!important;border-color:#78708f!important}
+@media(forced-colors:active){
+ html body [data-ah-blob="control"],html body [data-ah-blob="symbol"],html body #introLine.glass,html body .carousel-controls .arrow[data-ah-blob]::before,html body .editorial-signature{background:ButtonFace!important;border-color:ButtonText!important;box-shadow:none!important;color:ButtonText!important}
+ html body [data-ah-blob="wordmark"]::before{display:none}
+}
+
+/* Preserve the geometry of the home icon and all existing selected colors. */
+html body #categoryNav button[data-ah-blob-round]{border-radius:var(--ag-round-radius)!important}
+html body #categoryNav button[data-ah-blob-pressed]{border-radius:57% 43% 42% 58% / 39% 60% 40% 61%!important}
