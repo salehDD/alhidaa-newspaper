@@ -1616,23 +1616,68 @@ body.is-gallery-moving #stage>.card.is-near{will-change:transform,opacity}
 @media(prefers-reduced-motion:reduce){html body [data-ah-blob],html body [data-ah-blob]::before,html body #introLine.glass{transition:none!important}}
 </style>
 <style id="ah-w3c-carousel-controls">
-/* Original Alhidaa glass control, informed by semantic carousel practices. */
-body .controls.carousel-controls,body.day .controls.carousel-controls{direction:ltr;gap:clamp(8px,3vw,16px);align-items:center;margin-top:3px}
-body .carousel-controls .carousel-position{width:clamp(140px,46vw,252px);gap:0;min-width:0}
-body .carousel-controls .count{font-size:12px;letter-spacing:.7px}
-body .carousel-controls .carousel-progress{display:none}
+/* ALHIDAA: one transparent navigation capsule with a wide optical lens. */
+html body .controls.carousel-controls,html body.day .controls.carousel-controls{
+ --ah-capsule:rgba(25,29,56,.48);--ah-capsule-edge:rgba(224,220,255,.25);
+ --ah-ink:#ede9ff;--ah-track:rgba(207,200,248,.23);--ah-fill:#a89af8;
+ --ah-lens-top:rgba(246,241,255,.26);--ah-lens-bottom:rgba(170,162,231,.13);
+ direction:ltr;display:grid;grid-template-columns:44px minmax(0,1fr) 44px;
+ align-items:center;gap:7px;width:min(420px,calc(100% - 24px));max-width:100%;
+ min-height:67px;margin:8px auto 0;padding:5px 12px 5px;
+ border:1px solid var(--ah-capsule-edge)!important;border-radius:38px!important;
+ background:linear-gradient(155deg,rgba(255,255,255,.075),transparent 60%),var(--ah-capsule)!important;
+ box-shadow:inset 0 1px 0 rgba(255,255,255,.17),0 6px 20px rgba(20,16,53,.12)!important;
+ -webkit-backdrop-filter:blur(12px) saturate(125%)!important;backdrop-filter:blur(12px) saturate(125%)!important;
+}
+html body.day .controls.carousel-controls{
+ --ah-capsule:rgba(234,231,255,.44);--ah-capsule-edge:rgba(255,255,255,.78);
+ --ah-ink:#39375e;--ah-track:rgba(81,73,146,.19);--ah-fill:#7260db;
+ --ah-lens-top:rgba(255,255,255,.63);--ah-lens-bottom:rgba(226,224,250,.23);
+ box-shadow:inset 0 1px 1px rgba(255,255,255,.86),0 6px 18px rgba(57,49,123,.11)!important
+}
+html body .controls.carousel-controls .arrow,html body.day .controls.carousel-controls .arrow{width:44px;height:48px;min-width:44px;min-height:44px;margin:0;color:var(--ah-ink)!important;justify-self:center}
+html body .controls.carousel-controls .arrow::before,html body .controls.carousel-controls .arrow[data-ah-blob]::before{
+ inset:5px!important;border:0!important;background:transparent!important;box-shadow:none!important;
+ -webkit-backdrop-filter:none!important;backdrop-filter:none!important;
+}
+html body .controls.carousel-controls .arrow:focus-visible{outline:2px solid var(--ah-fill);outline-offset:1px}
+@media(hover:hover){html body .controls.carousel-controls .arrow:not(:disabled):hover::before{background:rgba(170,159,226,.14)!important}}
+html body .controls.carousel-controls .arrow:not(:disabled):active::before{background:rgba(170,159,226,.26)!important}
+html body .controls.carousel-controls .arrow svg{width:20px;height:20px;stroke-width:1.9}
+html body .controls.carousel-controls .carousel-position{width:100%;min-width:0;display:grid;align-content:center;justify-items:center;gap:0}
+html body .controls.carousel-controls .count,html body.day .controls.carousel-controls .count{font-size:11px;line-height:1.15;letter-spacing:.75px;font-weight:600;margin:2px 0 -1px;color:var(--ah-ink)}
+html body .controls.carousel-controls .carousel-progress{display:none}
 .ah-carousel-status{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
-body #carouselSeek{--ah-seek:0%;--ah-track:rgba(187,183,241,.28);--ah-fill:#b9adff;--ah-thumb:#eae6ff;appearance:none;-webkit-appearance:none;display:block;width:100%;height:34px;margin:0;background:transparent;cursor:ew-resize;touch-action:pan-y;direction:ltr;outline:0}
-body.day #carouselSeek{--ah-track:rgba(98,83,175,.22);--ah-fill:#7960dd;--ah-thumb:#fff}
-#carouselSeek::-webkit-slider-runnable-track{height:5px;border-radius:99px;background:linear-gradient(to right,var(--ah-fill) 0 var(--ah-seek),var(--ah-track) var(--ah-seek) 100%);box-shadow:inset 0 1px 2px #14133320}
-#carouselSeek::-moz-range-track{height:5px;border-radius:99px;background:linear-gradient(to right,var(--ah-fill) 0 var(--ah-seek),var(--ah-track) var(--ah-seek) 100%)}
-#carouselSeek::-webkit-slider-thumb{-webkit-appearance:none;appearance:none;width:18px;height:18px;margin-top:-6.5px;border:1px solid #fff9;border-radius:50%;background:var(--ah-thumb);box-shadow:0 2px 8px #3f2b9e50,inset 0 1px 1px #fff;transition:transform .16s ease}
-#carouselSeek::-moz-range-thumb{width:17px;height:17px;border:1px solid #fff9;border-radius:50%;background:var(--ah-thumb);box-shadow:0 2px 8px #3f2b9e50}
-#carouselSeek:active::-webkit-slider-thumb{transform:scale(1.15)}
-#carouselSeek:focus-visible{outline:2px solid #9583f0;outline-offset:3px;border-radius:12px}
+html body #carouselSeek{
+ --ah-seek:0%;--ah-lens-width:clamp(46px,13vw,61px);--ah-lens-height:31px;
+ appearance:none;-webkit-appearance:none;display:block;width:100%;min-width:0;height:44px;
+ margin:0;padding:0;background:transparent;cursor:ew-resize;touch-action:pan-y;direction:ltr;outline:0
+}
+#carouselSeek::-webkit-slider-runnable-track{
+ height:6px;border-radius:99px;background:linear-gradient(to right,var(--ah-fill) 0 var(--ah-seek),var(--ah-track) var(--ah-seek) 100%);
+ box-shadow:inset 0 1px 2px rgba(33,24,75,.11)
+}
+#carouselSeek::-moz-range-track{height:6px;border-radius:99px;background:linear-gradient(to right,var(--ah-fill) 0 var(--ah-seek),var(--ah-track) var(--ah-seek) 100%);box-shadow:inset 0 1px 2px rgba(33,24,75,.11)}
+#carouselSeek::-webkit-slider-thumb{
+ -webkit-appearance:none;appearance:none;box-sizing:border-box;width:var(--ah-lens-width);height:var(--ah-lens-height);
+ margin-top:-12.5px;border:1px solid rgba(239,235,255,.53);border-radius:17px 22px 18px 23px / 18px 19px 17px 18px;
+ background:linear-gradient(155deg,var(--ah-lens-top),transparent 48%,var(--ah-lens-bottom));
+ box-shadow:inset 0 1px 1px rgba(255,255,255,.82),inset 0 -1px 2px rgba(146,127,215,.35),0 3px 8px rgba(43,28,91,.22);
+ -webkit-backdrop-filter:blur(1.5px);backdrop-filter:blur(1.5px);transition:transform .22s cubic-bezier(.2,1.3,.35,1)
+}
+#carouselSeek::-moz-range-thumb{
+ box-sizing:border-box;width:var(--ah-lens-width);height:var(--ah-lens-height);border:1px solid rgba(239,235,255,.53);
+ border-radius:17px 22px 18px 23px / 18px 19px 17px 18px;background:linear-gradient(155deg,var(--ah-lens-top),transparent 48%,var(--ah-lens-bottom));
+ box-shadow:inset 0 1px 1px rgba(255,255,255,.82),inset 0 -1px 2px rgba(146,127,215,.35),0 3px 8px rgba(43,28,91,.22)
+}
+#carouselSeek:active::-webkit-slider-thumb{transform:scaleX(1.10) scaleY(.96)}
+#carouselSeek:active::-moz-range-thumb{transform:scaleX(1.10) scaleY(.96)}
+#carouselSeek:focus-visible{outline:2px solid var(--ah-fill);outline-offset:0;border-radius:14px}
 #carouselSeek:disabled{opacity:.35;cursor:default}
-@media(prefers-reduced-motion:reduce){#carouselSeek::-webkit-slider-thumb{transition:none}}
-@media(forced-colors:active){#carouselSeek{appearance:auto;-webkit-appearance:auto}}
+@media(max-width:360px){html body .controls.carousel-controls,html body.day .controls.carousel-controls{padding-inline:7px;gap:4px;width:calc(100% - 14px)}}
+@media(prefers-reduced-motion:reduce){#carouselSeek::-webkit-slider-thumb{transition:none}#carouselSeek:active::-webkit-slider-thumb,#carouselSeek:active::-moz-range-thumb{transform:none}}
+@media(prefers-reduced-transparency:reduce){html body .controls.carousel-controls{background:#292944!important}html body.day .controls.carousel-controls{background:#f0edff!important}}
+@media(forced-colors:active){html body #carouselSeek{appearance:auto;-webkit-appearance:auto}html body .controls.carousel-controls{border:1px solid ButtonText!important}}
 </style>
 </head>
 <body class="day"><script src="./theme.js?v=20261222-1"></script>
