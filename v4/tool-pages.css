@@ -1,0 +1,25 @@
+/* Independent tool pages use the existing glass components, without the home feed. */
+#ahToolPage[hidden]{display:none!important}
+html[data-ah-tool] main.wrap>:not(.top):not(.masthead):not(#ahToolPage):not(.foot){display:none!important}
+html[data-ah-tool] body main.wrap{min-height:100dvh;display:flex;flex-direction:column}
+html[data-ah-tool] body header.masthead{min-height:0!important;padding:14px 18px!important;margin-block:4px 13px!important;gap:10px!important}
+html[data-ah-tool] body header.masthead .identity{gap:7px}
+html[data-ah-tool] body header.masthead .brand-top{width:min(100%,300px)!important;margin-inline:auto;grid-template-columns:minmax(0,1fr) 34px!important;gap:10px!important}
+html[data-ah-tool] body header.masthead .brand-copy .brand-motto{display:none!important}
+html[data-ah-tool] body header.masthead .brand-copy .tag{font-size:13px!important}
+html[data-ah-tool] body header.masthead .actions{justify-content:center}
+html[data-ah-tool] body header.masthead #headerSettings{display:none!important}
+html[data-ah-tool] body #ahToolPage{box-sizing:border-box;width:min(100%,980px);margin:0 auto 28px;flex:1;min-width:0}
+html[data-ah-tool] body #ahToolPage .ah-tool-toolbar{display:flex;align-items:center;gap:14px;justify-content:space-between;flex-wrap:wrap;margin:4px 0 15px}
+html[data-ah-tool] body #ahToolPage .ah-tool-back{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:8px 16px;border-radius:999px;color:var(--ah-ui-ink,var(--fg));border:1px solid var(--ah-ui-rim,#ffffff66);text-decoration:none;touch-action:manipulation;font-size:14px}
+html[lang="fr"][data-ah-tool] .ah-tool-back>span:first-child{transform:scaleX(-1)}
+html[data-ah-tool] body #ahToolTitle{font-size:clamp(24px,5vw,34px);font-weight:750;letter-spacing:0;line-height:1.35;margin:0;color:var(--ah-ui-ink,var(--fg))}
+html[data-ah-tool] body #ahToolPage #hubPanel:not([hidden]){box-sizing:border-box;max-height:none!important;height:auto!important;overflow:visible!important;overscroll-behavior:auto!important;margin:0!important;width:100%!important;animation:none!important;transform:none!important;padding:clamp(13px,3vw,24px)!important}
+html[data-ah-tool] body #ahToolPage #hubPanel .settings-head{display:none!important}
+html[data-ah-tool] body #ahToolPage #hubPanel .settings-intro{margin-top:0}
+html[data-ah-tool] body #ahToolPage #hubPanel .settings-group{max-height:none!important}
+html[data-ah-tool] body #ahToolPage .settings-group summary{min-height:48px}
+html[data-ah-tool] body #ahToolPage .research-entry{min-height:64px}
+html[data-ah-tool] body .foot{margin-top:auto!important}
+html[data-ah-tool] body #ahToolPage :is(a,button,summary,input,select):focus-visible{outline:2px solid var(--ah-ui-focus,#a493ff);outline-offset:3px}
+@media(max-width:680px){html[data-ah-tool] body header.masthead{padding:10px 12px!important}html[data-ah-tool] body header.masthead .brand-top{width:min(100%,240px)!important;grid-template-columns:minmax(0,1fr) 27px!important}html[data-ah-tool] body #ahToolPage .ah-tool-toolbar{gap:8px}html[data-ah-tool] body #ahToolTitle{font-size:23px}}

@@ -15,7 +15,7 @@
       return path + u.search;
     } catch { return ""; }
   };
-  const pages = /(?:\/|\/(?:index|article|space|research|about|essay-1956|privacy|opinion|saved)(?:\.html)?)$/i;
+  const pages = /(?:\/|\/(?:index|article|space|research|tools|about|essay-1956|privacy|opinion|saved)(?:\.html)?)$/i;
   const validPage = value => {
     try { const u = new URL(value, location.href); return u.origin === location.origin && pages.test(u.pathname); }
     catch { return false; }
