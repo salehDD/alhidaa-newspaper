@@ -135,3 +135,256 @@ const alhidaaMounirMemorial={
  detailMethod:"إعداد موسع لقسم الثقافة والفنون في صحيفة الحِداء. جرى الفصل بين الوقائع السيرية والشهادات المنقولة والتقدير التحريري. أُسند تأكيد الوفاة إلى بيان وزارة الثقافة كما نقلته رويترز وأسوشيتد برس؛ ونُسبت الشهادات إلى أصحابها ومصادر نقلها. لم يُذكر سبب طبي للوفاة لعدم إعلانه في المصادر المعتمدة.",
  detailMethodFr:"Dossier développé par la rubrique Culture et arts d’Alhidaa. Les faits biographiques, les témoignages rapportés et l’analyse éditoriale sont distingués. Le décès est confirmé par le communiqué du ministère relayé par Reuters et Associated Press. Aucun motif médical n’est avancé faute d’annonce vérifiée."
 };
+
+
+// ALHIDAA — reporting baseline for the 2027 economy dossier.
+const alhidaaEconomy2027 = {
+  "id": "alhidaa-report-economy-2027-20270101",
+  "section": "mauritania",
+  "cat": "تقارير صحيفة الحِداء · اقتصاد",
+  "catFr": "Rapports ALHIDAA · Économie",
+  "title": "اقتصاد موريتانيا في 2027.. من وعود النمو إلى اختبار النتائج",
+  "titleFr": "Mauritanie, économie 2027 : des promesses de croissance à l’épreuve des résultats",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Iron_Ore_Train_-_Choum%2C_Mauritania.jpg/1280px-Iron_Ore_Train_-_Choum%2C_Mauritania.jpg",
+  "desc": "ملف الحِداء الرقابي لعام 2027: الناتج والضرائب والحديد والغاز والاستثمار، ومواعيد قياس الأداء الفعلي.",
+  "descFr": "Le dossier de suivi d’ALHIDAA : PIB, fiscalité, fer, gaz, investissement et échéances de redevabilité.",
+  "full": "تدخل موريتانيا عام 2027 أمام اختبار يتجاوز قدرة الاقتصاد على تسجيل نسبة نمو إيجابية: هل تتحول عائدات الحديد والغاز والثروة السمكية والجباية إلى استثمارات مكتملة، وخدمات أفضل، وفرص عمل، واستقرار في أسعار ما تشتريه الأسر؟ لا يكفي أن يرتفع الناتج المحلي أو أن تتحسن خزينة الدولة؛ فالمقياس النهائي هو قدرة المواطن على رؤية أثر ذلك في مكان عيشه وعمله. ولهذا تضع الحِداء منذ بداية السنة خطاً أساسياً للمتابعة، بحيث يمكن العودة إليه عند كل إعلان رسمي ومقارنة الوعود بالنتائج.\n\nتتوقع الحكومة نمواً حقيقياً قدره 5% في 2027، مع ناتج محلي اسمي يبلغ 600.9 مليار أوقية جديدة، مقابل تقدير 552.9 ملياراً في 2026 وفق السلسلة نفسها في ملحق عمليات الدولة المالية. وتعادل هذه الزيادة الاسمية نحو 8.7%، لكنها ليست زيادة حقيقية في الإنتاج بالمقدار نفسه، لأنها تشمل تغير الأسعار. ويبلغ الناتج المتوقع 6.009 تريليونات بالأوقية القديمة. كما تستهدف فرضيات الميزانية متوسط تضخم قدره 3.3% ونمواً في القطاع الاستخراجي يبلغ 12.8%. وهذه تقديرات وليست نتائج محققة.\n\nفي المقابل، رسم صندوق النقد الدولي في تقريره الصادر في يونيو 2026 مساراً أكثر تحفظاً: نمو حقيقي قدره 4.7% في 2027، ونمو في الأنشطة غير الاستخراجية بنسبة 4.3% مقابل 6.3% للاستخراجية. وتوقع تضخماً يبلغ 4.5% في نهاية الفترة، خلافاً لمتوسط التضخم السنوي في فرضيات الحكومة، ولذلك لا يصح طرح الرقمين مباشرة باعتبارهما قياساً واحداً. ويتوقع التقرير عجز الحساب الجاري بنحو 5.8% من الناتج، واحتياطيات خارجية تقارب 1.869 مليار دولار، تغطي 5.5 أشهر من الواردات غير الاستخراجية، وديناً عاماً خارجياً في حدود 30.4% من الناتج. اختلاف تاريخ التوقعات وفرضياتها يجعل المقارنة أداة لاختبار المخاطر لا حكماً مسبقاً على نجاح الحكومة.\n\nتبلغ إيرادات الدولة المتوقعة في ملحق قانون المالية 152.11 مليار أوقية جديدة، مقابل 139.52 ملياراً في تقديرات السنة السابقة، فيما يبلغ الإنفاق وصافي الإقراض 145.91 ملياراً، مقابل 140.34 ملياراً. والفارق المتوقع فائض إجمالي يبلغ 6.20 مليارات، بعد عجز مقدر بنحو 820 مليون أوقية في 2026. ومن الضروري التمييز بين الناتج المحلي، الذي يقيس النشاط الاقتصادي الوطني، وإيرادات الخزينة التي تمثل موارد الدولة، وبين الأوقية الجديدة والقديمة؛ فكل أوقية جديدة تعادل عشر أواقٍ قديمة.\n\nوتمثل الضرائب والرسوم مركز تمويل هذه الميزانية: 104.17 مليارات أوقية، مقابل 93.72 ملياراً في 2026، أي زيادة متوقعة بنحو 11.2%. وتساوي هذه الحصيلة نحو 68.5% من الإيرادات و17.3% من الناتج الاسمي المتوقع؛ والنسبة الأخيرة مؤشر على حجم الحصيلة، لا معدل ضريبة يدفعه كل مواطن. وتتوزع التقديرات بين 36.97 ملياراً على الدخل والأرباح، و44.82 ملياراً على السلع والخدمات، و18.30 ملياراً على التجارة الدولية، و4.08 مليارات من الضرائب الأخرى. نجاح هذا المسار لا يقاس بزيادة التحصيل وحدها، وإنما بتوسيع القاعدة الضريبية بعدالة وتقليل التهرب وتبسيط إجراءات الشركات الصغيرة، دون تحميل المستهلك وحده عبء الزيادة.\n\nأما على جانب الإنفاق، فتصل النفقات الجارية إلى 79.81 مليار أوقية، والاستثمار إلى 66.10 ملياراً، أي نحو 11% من الناتج، مقابل 60.24 ملياراً في تقديرات 2026. وتبلغ فوائد الدين 4.90 مليارات. وترصد الميزانية كذلك عجزاً أولياً هيكلياً غير استخراجي قدره 21.03 مليار أوقية، أو 3.5% من الناتج. وهذا المؤشر يلفت إلى أن فائض الحساب الإجمالي لا يعني استقلال المالية العامة عن الموارد الاستخراجية؛ فالاختبار الأصعب هو تمويل سياسة عامة مستدامة عندما تتراجع أسعار المواد الأولية أو تتأخر الإيرادات.\n\nترتكز آفاق 2027 أولاً على التعدين. فالحديد يظل مصدر صادرات وعملة صعبة وفرص عمل، لكن ارتفاع الإنتاج وحده لا يكفي. ينبغي تتبع كميات الإنتاج والتصدير لدى الشركة الوطنية للصناعة والمناجم، ومتوسط سعر البيع، وتكاليف الشحن والطاقة، والأرباح والضرائب والأرباح المحولة للدولة. وإذا ارتفعت الكميات بينما تراجع السعر العالمي، فقد لا يتحقق العائد المالي المنتظر. ويجب أن تتصل زيادة الإنتاج بتنمية المناطق التعدينية، من الخدمات الأساسية إلى التدريب والتشغيل المحلي، لا أن تبقى محصورة في أرقام الصادرات.\n\nالغاز هو الركيزة الثانية. مع تطور حقل السلحفاة آحميم الكبير المشترك مع السنغال، لا يجوز مساواة قيمة الشحنات الإجمالية بحصة موريتانيا أو ما دخل خزنتها. المطلوب نشر أحجام الغاز المسال المصدرة، وحصة الدولة الفعلية، والمبالغ المحصلة وتكاليف المشروع كما تسمح العقود والبيانات العامة، والفصل بين عائدات المشروع والتدفقات النقدية للخزينة. أما محلياً، فتتمثل الفرصة في البنية التحتية والطاقة والتكوين المهني والمقاولات التي تحصل على عقود حقيقية. وتبقى المخاطر قائمة إذا تأخر الإنتاج أو تراجعت الأسعار أو اختلف توقيت تحصيل العائدات عما افترضته الميزانية.\n\nالصيد البحري ركيزة ثالثة؛ تشير تقديرات الدولة إلى موارد غير ضريبية من الصيد تبلغ نحو 10.10 مليارات أوقية. غير أن نجاح القطاع يقاس كذلك بأطنان الأسماك المفرغة محلياً، ونسبة التصنيع داخل البلاد، واستدامة المخزون البحري، والدخل وفرص العمل للصيادين. وتدخل تربية المواشي والزراعة في صلب التنويع أيضاً: يقتضي تقييمهما مقارنة الإنتاج المحلي والواردات الغذائية وأسعار الأعلاف واللحوم والحبوب، ورصد سلاسل التبريد والتصنيع والأسواق والبنية المائية. لا يصح اعتبار كل مشروع ممول مشروعاً منتجاً قبل أن تظهر نتائج تشغيله.\n\nتقدر الإيرادات الاستخراجية الإجمالية في جدول المالية بـ32.13 مليار أوقية، أي ما يقارب خمس موارد الدولة، مقابل 26.44 ملياراً في 2026. وهي تشمل بنوداً قد تتداخل مع التصنيفات الضريبية وغير الضريبية، فلا تضاف مجدداً إلى مجموع الإيرادات. وفي اختبار حساسية مبسط، إذا جاءت هذه الإيرادات أقل من التقدير بعشرة في المئة، مع ثبات بقية البنود، فإن الفائض المتوقع ينخفض من 6.20 إلى نحو 2.99 مليار أوقية؛ وإذا كان النقص عشرين في المئة، يتحول إلى عجز يقارب 230 مليوناً. ليس هذا توقعاً بوقوع العجز، بل توضيح لمقدار تعرض الميزانية لصدمات الموارد.\n\nعلى صعيد المواطن، أول مؤشر ينبغي مراقبته شهرياً هو مؤشر الأسعار لدى وكالة الإحصاء؛ فتباطؤ التضخم لا يعني انخفاض أسعار الغذاء تلقائياً، بل تباطؤ ارتفاعها. ويجب مقارنة تكاليف الغذاء والنقل والسكن بين العاصمة والولايات وفق ما تسمح البيانات، ومتابعة القدرة الشرائية والأجور والوظائف الجديدة الصافية لا مجرد إعلانات التوظيف. وعلى صعيد الأعمال ينبغي تتبع تأسيس الشركات واستمرارها، وقدرتها على الوصول إلى التمويل والكهرباء والأسواق، ومقدار المشتريات المحلية من المشاريع الكبرى. أما بيانات البنك المركزي حول الاحتياطيات والقطاع الخارجي فتساعد على اكتشاف ضغوط الواردات والعملات قبل انتقالها إلى أسعار المستهلك.\n\nتبدأ المحاسبة في أبريل 2027، عند توفر حصيلة الأشهر الثلاثة الأولى: نبحث عن تحصيل الضرائب والتنفيذ الفعلي للاستثمار، والتضخم، وتطور الصادرات. وفي يوليو، بعد النصف الأول، تصبح مقارنة البرامج والمشاريع وآجالها أكثر جدية؛ وفي أكتوبر نراجع رصيد الميزانية ومخاطر بلوغ أهداف السنة. ثم في يناير إلى مارس 2028 نحلل النتائج الأولية للسنة كاملة عند توفرها، ونستكمل المحاسبة بعد نشر الحسابات النهائية وتقارير الرقابة ومحكمة الحسابات. لا ينبغي انتظار نهاية السنة للتعامل مع تعطل مشروع أو نقص موارد جوهري، ولا ينبغي اتهام جهة بالتقصير قبل حلول أجل الالتزام وظهور بيانات قابلة للتحقق.\n\nللمتابعة العملية، يمكن استخدام أرباع الهدف السنوي كمرجع حسابي استرشادي، لا التزام قانوني أو توقع موسمي: الضرائب 26.04 ملياراً نهاية مارس، و52.09 نهاية يونيو، و78.13 نهاية سبتمبر، و104.17 نهاية ديسمبر؛ والاستثمار 16.53، ثم 33.05، ثم 49.58، ثم 66.10 ملياراً على التوالي. يجب تعديل التفسير وفق موسمية الإيرادات ومراحل الصفقات. ولا يكفي إنفاق الاعتماد؛ إذا دفعت الدولة نصف مخصصات مشروع وتأخر إنجاز نصفه الميداني، فهذه فجوة تستوجب تفسيراً. لذلك سنفرق بين الاعتمادات والالتزام والصرف والإتمام الفعلي، ونطالب بتوثيق موقع المشروع وآجاله وكلفته ومؤشرات استفادة السكان.\n\nفي نهاية المطاف، ستبنى حصيلة 2027 لدى الحِداء على خمسة اختبارات مترابطة: مدى تحقق النمو الحقيقي، وعدالة الجباية، ومتانة المالية العامة أمام صدمات الحديد والغاز، وقدرة الاستثمار على إنتاج خدمات وأعمال مكتملة، وأثر ذلك في الأسعار والعمل والمعيشة. وستظل أرقام البداية منشورة كما هي مع أي مراجعة واضحة وتاريخها، حتى لا تختلط التوقعات الأصلية بالأرقام المعدلة. النجاح ليس أن تنتهي السنة بإعلان طموح جديد؛ بل أن نتمكن من قياس الفرق بين ما وعدت به الدولة في يناير وما حصل عليه المواطن فعلاً في ديسمبر.",
+  "fullFr": "En 2027, la Mauritanie sera confrontée à un test qui dépasse la seule croissance du PIB : les recettes du fer, du gaz, de la pêche et de la fiscalité se traduiront-elles par des investissements achevés, des services meilleurs, des emplois et une plus grande stabilité du coût de la vie ? ALHIDAA fixe dès le début de l’année une référence chiffrée pour confronter les annonces aux réalisations.\n\nLe gouvernement prévoit une croissance réelle de 5 %, un PIB nominal de 600,9 milliards MRU, contre 552,9 milliards estimés pour 2026 dans la même série du tableau des opérations financières de l’État. La hausse nominale, d’environ 8,7 %, ne représente pas une hausse équivalente du volume de production. Le PIB prévu équivaut à 6 009 milliards d’anciennes ouguiyas. Les hypothèses budgétaires retiennent une inflation moyenne de 3,3 % et une croissance extractive de 12,8 %. Ce sont des prévisions, non des résultats.\n\nDans son rapport de juin 2026, le FMI retient un scénario plus prudent pour 2027 : croissance réelle de 4,7 %, secteur non extractif de 4,3 %, extractif de 6,3 %. Il prévoit une inflation de fin de période de 4,5 %, indicateur distinct de l’inflation moyenne annuelle du gouvernement. Il anticipe aussi un déficit courant de 5,8 % du PIB, des réserves de 1,869 milliard USD couvrant 5,5 mois d’importations non extractives et une dette publique extérieure de 30,4 % du PIB. Les hypothèses et dates de ces projections diffèrent ; leur comparaison éclaire les risques sans préjuger des résultats.\n\nLes recettes publiques prévues dans l’annexe financière atteignent 152,11 milliards MRU, contre 139,52 milliards estimés en 2026. Les dépenses et prêts nets s’élèvent à 145,91 milliards, contre 140,34 milliards. L’excédent global attendu atteint 6,20 milliards, après un déficit estimé à 820 millions en 2026. Il faut distinguer le PIB, qui mesure l’activité nationale, des recettes de l’État, et l’ouguiya actuelle de l’ancienne, dix fois plus petite.\n\nLes recettes fiscales sont au cœur du financement : 104,17 milliards MRU contre 93,72 en 2026, soit une hausse attendue de 11,2 %. Elles représentent environ 68,5 % des recettes et 17,3 % du PIB nominal prévu ; ce dernier ratio n’est pas le taux d’imposition individuel. Sont prévus 36,97 milliards sur les revenus et bénéfices, 44,82 sur les biens et services, 18,30 sur le commerce international et 4,08 pour les autres impôts. La réussite suppose une assiette plus équitable, moins de fraude et des formalités simplifiées pour les petites entreprises, sans reporter la totalité de l’effort sur les consommateurs.\n\nLes dépenses courantes s’élèvent à 79,81 milliards MRU et l’investissement à 66,10 milliards, environ 11 % du PIB, contre 60,24 milliards estimés en 2026. Les intérêts de la dette atteignent 4,90 milliards. Le déficit primaire structurel non extractif est prévu à 21,03 milliards, soit 3,5 % du PIB. Un excédent global ne signifie donc pas que les finances publiques se sont affranchies des ressources extractives ; il faut pouvoir soutenir les services publics lorsque les cours baissent ou les recettes tardent.\n\nLe premier pilier est le secteur minier. Le fer fournit des exportations, des devises et des emplois. Il faudra suivre les volumes produits et exportés par la SNIM, le prix moyen de vente, les coûts de transport et d’énergie, les bénéfices, les impôts et les dividendes versés à l’État. Une hausse des volumes ne garantit aucunement une hausse des recettes si les prix mondiaux reculent. L’exploitation doit également profiter aux régions minières, à leurs services, à la formation et à l’emploi local.\n\nLe gaz constitue le deuxième pilier. Avec le développement de Grand Tortue Ahmeyim, projet partagé avec le Sénégal, la valeur brute des cargaisons ne saurait être confondue avec la part mauritanienne ou les recettes effectivement encaissées par le Trésor. Il faut documenter les volumes exportés, la part publique et les encaissements réels, ainsi que les coûts lorsque les données et contrats le permettent. Sur le plan local, les opportunités concernent l’énergie, les infrastructures, les compétences et les contrats attribués aux entreprises. Retards, baisse des cours ou décalage des recettes demeurent des risques.\n\nLa pêche est un troisième pilier : les recettes non fiscales de la pêche sont estimées à environ 10,10 milliards MRU. Son évaluation doit aussi inclure les débarquements, la transformation locale, la durabilité du stock, les revenus et les emplois des pêcheurs. L’élevage et l’agriculture sont essentiels à la diversification : comparer les productions, les importations alimentaires et les prix du fourrage, de la viande et des céréales ; suivre le froid, la transformation, l’eau et les marchés. Un projet financé n’est pas encore un projet productif.\n\nLes recettes extractives totales attendues atteignent 32,13 milliards MRU, près d’un cinquième des ressources publiques, contre 26,44 en 2026. Elles recoupent certaines catégories fiscales et non fiscales : il ne faut pas les additionner une seconde fois. Dans un exercice de sensibilité, si elles étaient inférieures de 10 % aux prévisions, toutes choses égales par ailleurs, l’excédent de 6,20 milliards tomberait à environ 2,99 milliards ; avec une baisse de 20 %, il deviendrait un déficit d’environ 230 millions. Ce n’est pas une prédiction, mais une mesure simple de l’exposition aux chocs.\n\nPour les ménages, le premier indicateur mensuel est l’indice des prix de l’agence statistique. Une inflation plus faible ne signifie pas nécessairement des prix alimentaires en baisse. Il faut comparer les coûts de l’alimentation, du transport et du logement suivant les données disponibles, et suivre le pouvoir d’achat, les revenus et les emplois nets. Pour les entreprises, suivre les créations et la pérennité, le crédit, l’électricité, l’accès aux marchés et les achats locaux. Les données de la Banque centrale sur les réserves et les échanges extérieurs éclairent les tensions sur les importations avant leur transmission aux consommateurs.\n\nLe premier rendez-vous de redevabilité est en avril 2027, lorsque les résultats du premier trimestre seront disponibles : recettes fiscales, investissements, inflation, exportations. En juillet, la revue semestrielle doit examiner l’avancement et les délais des projets ; en octobre, le solde budgétaire et les risques d’écart aux objectifs. Entre janvier et mars 2028, analyser les résultats annuels préliminaires dès leur publication, puis les comptes définitifs et rapports de contrôle et de la Cour des comptes. Il ne faut ni attendre décembre pour signaler un écart majeur, ni conclure à une faute avant les échéances et l’existence d’éléments vérifiables.\n\nÀ titre de repères arithmétiques, sans valeur d’objectif trimestriel légal ni de prévision saisonnière, les quarts de l’objectif fiscal correspondent à 26,04 milliards fin mars, 52,09 fin juin, 78,13 fin septembre et 104,17 fin décembre. Pour l’investissement : 16,53, 33,05, 49,58 et 66,10 milliards. Interpréter ces repères selon la saisonnalité et les phases des marchés. Si la moitié des crédits est payée mais que l’avancement physique est inférieur, l’écart mérite une explication. Distinguer crédits, engagements, paiements et achèvement ; documenter le site, les coûts, les délais et les bénéficiaires des projets.\n\nALHIDAA retiendra cinq tests pour le bilan 2027 : la croissance réelle, l’équité fiscale, la résistance des finances publiques aux chocs du fer et du gaz, les services et travaux achevés grâce aux investissements, et leurs effets sur les prix, le travail et les conditions de vie. Les prévisions initiales resteront accessibles, et les éventuelles révisions seront datées et expliquées. La réussite ne se résumera pas à une nouvelle annonce : elle se mesurera à l’écart entre les engagements de janvier et ce que la population aura réellement obtenu en décembre.",
+  "date": "1 يناير 2027",
+  "dateISO": "2027-01-01",
+  "publishedAt": "2027-01-01T17:11:12.327Z",
+  "source": "تقارير صحيفة الحِداء · وثائق وزارة المالية وصندوق النقد الدولي",
+  "sourceUrl": "https://finances.gov.mr/sites/default/files/2026-11/Pr%C3%A9visions%20des%20Operations%20%20Financi%C3%A8res%20de%20l%27%C3%A9tat%20%20%28Annexe%20PLFI%202027%29.pdf",
+  "credit": "Ben Kawam · قطار الحديد في شوم، 7 يوليو 2019 (صورة أرشيفية) · CC BY-SA 4.0",
+  "creditFr": "Ben Kawam · Train minéralier à Choum, 7 juillet 2019 (archives) · CC BY-SA 4.0",
+  "detailMethod": "تقرير أصلي للحِداء، يستند إلى الملحق المالي لمشروع 2027 وتقرير صندوق النقد في يونيو 2026. المبالغ بالأوقية الجديدة، والتوقعات ليست نتائج. المقارنات والنسب واختبار الحساسية حسابات الحِداء. ستؤرخ أي مراجعة لاحقة.",
+  "detailSources": [
+    {
+      "label": "وزارة المالية — توقعات عمليات الدولة 2027",
+      "url": "https://finances.gov.mr/sites/default/files/2026-11/Pr%C3%A9visions%20des%20Operations%20%20Financi%C3%A8res%20de%20l%27%C3%A9tat%20%20%28Annexe%20PLFI%202027%29.pdf"
+    },
+    {
+      "label": "وزارة المالية — ميزانية المواطن",
+      "url": "https://finances.gov.mr/sites/default/files/2026-12/Budget%20complet%20.pdf"
+    },
+    {
+      "label": "الوكالة الموريتانية للأنباء — اعتماد مشروع الميزانية",
+      "url": "https://ami.mr/category/Activit%C3%A9s-parlementaires/article/209847-L%E2%80%99Assembl%C3%A9e-nationale-adopte-le-projet-de-loi-de-finances-initiale-pour-l%E2%80%99ann%C3%A9e"
+    },
+    {
+      "label": "صندوق النقد الدولي — تقرير يونيو 2026",
+      "url": "https://www.elibrary.imf.org/view/journals/002/2026/158/article-A001-en.pdf"
+    },
+    {
+      "label": "حقوق صورة الغلاف — Ben Kawam، CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Iron_Ore_Train_-_Choum,_Mauritania.jpg"
+    },
+    {
+      "label": "رخصة الصورة CC BY-SA 4.0",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    }
+  ],
+  "detailCharts": [
+    {
+      "type": "columns",
+      "title": "النمو الحقيقي المتوقع",
+      "titleFr": "Croissance réelle prévue",
+      "unit": "%",
+      "unitFr": "%",
+      "after": 2,
+      "rows": [
+        {
+          "label": "الحكومة",
+          "labelFr": "Gouvernement",
+          "value": 5
+        },
+        {
+          "label": "صندوق النقد",
+          "labelFr": "FMI",
+          "value": 4.7
+        }
+      ],
+      "caption": "توقعات مختلفة التاريخ والفرضيات، وليست نتائج نهائية.",
+      "captionFr": "Projections de dates et hypothèses distinctes, non résultats."
+    },
+    {
+      "type": "bars",
+      "title": "موارد الدولة وإنفاقها في 2027",
+      "titleFr": "Recettes et dépenses prévues",
+      "unit": "مليار MRU",
+      "unitFr": "Md MRU",
+      "after": 3,
+      "rows": [
+        {
+          "label": "الإيرادات",
+          "labelFr": "Recettes",
+          "value": 152.11
+        },
+        {
+          "label": "النفقات وصافي الإقراض",
+          "labelFr": "Dépenses et prêts nets",
+          "value": 145.91
+        },
+        {
+          "label": "الفائض",
+          "labelFr": "Excédent",
+          "value": 6.2
+        }
+      ],
+      "caption": "ملحق توقعات عمليات الدولة، 2027.",
+      "captionFr": "Annexe TOFE 2027."
+    },
+    {
+      "type": "bars",
+      "title": "الحصيلة الضريبية بحسب النوع",
+      "titleFr": "Recettes fiscales par catégorie",
+      "unit": "مليار MRU",
+      "unitFr": "Md MRU",
+      "after": 4,
+      "rows": [
+        {
+          "label": "الدخل والأرباح",
+          "labelFr": "Revenus et bénéfices",
+          "value": 36.97
+        },
+        {
+          "label": "السلع والخدمات",
+          "labelFr": "Biens et services",
+          "value": 44.82
+        },
+        {
+          "label": "التجارة الدولية",
+          "labelFr": "Commerce international",
+          "value": 18.3
+        },
+        {
+          "label": "أخرى",
+          "labelFr": "Autres impôts",
+          "value": 4.08
+        }
+      ],
+      "caption": "إجمالي متوقع 104.17 مليارات أوقية جديدة.",
+      "captionFr": "Total prévu : 104,17 milliards MRU."
+    },
+    {
+      "type": "bars",
+      "title": "أهداف الإنفاق الرئيسية",
+      "titleFr": "Principaux agrégats de dépenses",
+      "unit": "مليار MRU",
+      "unitFr": "Md MRU",
+      "after": 5,
+      "rows": [
+        {
+          "label": "جاري",
+          "labelFr": "Courant",
+          "value": 79.81
+        },
+        {
+          "label": "استثمار",
+          "labelFr": "Investissement",
+          "value": 66.1
+        },
+        {
+          "label": "فوائد الدين (ضمن الجاري)",
+          "labelFr": "Intérêts (inclus dans le courant)",
+          "value": 4.9
+        }
+      ],
+      "caption": "الفوائد جزء من الإنفاق الجاري، وليست بنداً يضاف إليه.",
+      "captionFr": "Les intérêts sont inclus dans les dépenses courantes."
+    },
+    {
+      "type": "diverging",
+      "title": "اختبار حساسية الفائض",
+      "titleFr": "Sensibilité du solde",
+      "unit": "مليار MRU",
+      "unitFr": "Md MRU",
+      "after": 9,
+      "rows": [
+        {
+          "label": "خط الأساس",
+          "labelFr": "Référence",
+          "value": 6.2
+        },
+        {
+          "label": "نقص 10%",
+          "labelFr": "Baisse de 10 %",
+          "value": 2.99
+        },
+        {
+          "label": "نقص 20%",
+          "labelFr": "Baisse de 20 %",
+          "value": -0.23
+        }
+      ],
+      "caption": "محاكاة حسابية مع ثبات البنود الأخرى، لا توقع.",
+      "captionFr": "Simulation à autres postes constants, non prévision."
+    },
+    {
+      "type": "columns",
+      "title": "مرجع المتابعة التراكمي للضرائب",
+      "titleFr": "Repères cumulés de recettes fiscales",
+      "unit": "مليار MRU",
+      "unitFr": "Md MRU",
+      "after": 12,
+      "rows": [
+        {
+          "label": "مارس",
+          "labelFr": "Mars",
+          "value": 26.04
+        },
+        {
+          "label": "يونيو",
+          "labelFr": "Juin",
+          "value": 52.09
+        },
+        {
+          "label": "سبتمبر",
+          "labelFr": "Septembre",
+          "value": 78.13
+        },
+        {
+          "label": "ديسمبر",
+          "labelFr": "Décembre",
+          "value": 104.17
+        }
+      ],
+      "caption": "أرباع حسابية وليست أهدافاً فصلية رسمية.",
+      "captionFr": "Quarts arithmétiques, non objectifs trimestriels officiels."
+    },
+    {
+      "type": "columns",
+      "title": "مرجع المتابعة التراكمي للاستثمار",
+      "titleFr": "Repères cumulés d’investissement",
+      "unit": "مليار MRU",
+      "unitFr": "Md MRU",
+      "after": 12,
+      "rows": [
+        {
+          "label": "مارس",
+          "labelFr": "Mars",
+          "value": 16.53
+        },
+        {
+          "label": "يونيو",
+          "labelFr": "Juin",
+          "value": 33.05
+        },
+        {
+          "label": "سبتمبر",
+          "labelFr": "Septembre",
+          "value": 49.58
+        },
+        {
+          "label": "ديسمبر",
+          "labelFr": "Décembre",
+          "value": 66.1
+        }
+      ],
+      "caption": "الصرف لا يعني بالضرورة اكتمال المشروع.",
+      "captionFr": "Le paiement ne prouve pas l’achèvement."
+    }
+  ],
+  "detailMethodFr": "Dossier original d’ALHIDAA, fondé sur l’annexe financière du PLFI 2027 et le rapport du FMI de juin 2026. Montants en nouvelles ouguiyas, projections et non réalisations. Ratios et simulation calculés par ALHIDAA. Les révisions seront datées."
+};
+if(!stories.some(s=>s.id===alhidaaEconomy2027.id)) stories.unshift(alhidaaEconomy2027);
