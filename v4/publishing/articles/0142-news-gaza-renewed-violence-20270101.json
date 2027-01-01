@@ -1,0 +1,37 @@
+{
+  "id": "news-gaza-renewed-violence-20270101",
+  "section": "middleeast",
+  "cat": "الشرق الأوسط",
+  "catFr": "Moyen-Orient",
+  "title": "مقتل فلسطينيين بينهم أطفال مع تجدد العنف في غزة",
+  "titleFr": "Des Palestiniens, dont des enfants, tués dans de nouvelles violences à Gaza",
+  "desc": "مصادر صحية فلسطينية تبلغ عن ضحايا جدد رغم وقف إطلاق النار المعلن في أكتوبر 2025.",
+  "descFr": "Des sources sanitaires palestiniennes signalent de nouvelles victimes malgré le cessez-le-feu annoncé en octobre 2025.",
+  "full": "أفادت وكالتا رويترز وأسوشيتد برس، نقلًا عن مصادر صحية فلسطينية، بمقتل فلسطينيين بينهم أطفال في قطاع غزة جراء عمليات لجيش الاحتلال الإسرائيلي في اليوم الأول من العام الجديد.\n\nوتأتي التطورات على الرغم من وقف إطلاق النار المعلن في أكتوبر 2025، وسط استمرار الأوضاع الإنسانية الصعبة. وتباينت الحصائل الأولية التي نقلتها الوكالتان، ولذلك لا تقدم الحِداء رقمًا نهائيًا للضحايا.",
+  "fullFr": "Reuters et Associated Press rapportent, citant des sources sanitaires palestiniennes, que des Palestiniens, dont des enfants, ont été tués dans la bande de Gaza lors d’opérations de l’armée israélienne au premier jour de la nouvelle année.\n\nCes événements surviennent malgré le cessez-le-feu annoncé en octobre 2025, alors que la situation humanitaire demeure difficile. Les bilans préliminaires rapportés par les deux agences diffèrent ; Alhidaa ne présente donc pas de bilan définitif.",
+  "source": "رويترز",
+  "sourceFr": "Reuters",
+  "sourceUrl": "https://www.reuters.com/world/middle-east/israeli-strikes-kill-nine-gaza-palestinian-health-officials-say-2027-01-01/",
+  "detailSources": [
+    {
+      "label": "رويترز",
+      "labelFr": "Reuters",
+      "url": "https://www.reuters.com/world/middle-east/israeli-strikes-kill-nine-gaza-palestinian-health-officials-say-2027-01-01/"
+    },
+    {
+      "label": "أسوشيتد برس",
+      "labelFr": "Associated Press",
+      "url": "https://apnews.com/article/3146a7e926615db6aff7d5af380fd843"
+    }
+  ],
+  "detailMethod": "تحرير الحِداء استنادًا إلى المصادر المدرجة. الصورة أرشيفية أو توضيحية مرخصة؛ لا توثق الحدث الحالي مباشرةً.",
+  "detailMethodFr": "Rédaction d’Alhidaa à partir des sources listées. Photographie d’archive ou d’illustration sous licence ; elle ne documente pas directement l’événement actuel.",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Destroyed_infrastructure_in_the_Gaza_Strip.jpg/1280px-Destroyed_infrastructure_in_the_Gaza_Strip.jpg",
+  "credit": "دمار البنية التحتية في غزة، 1 يناير 2026 · Yousef Alnono · CC BY 4.0",
+  "creditFr": "Infrastructures détruites à Gaza, 1er janvier 2026 · Yousef Alnono · CC BY 4.0",
+  "imageCreditUrl": "https://commons.wikimedia.org/wiki/File%3ADestroyed_infrastructure_in_the_Gaza_Strip.jpg",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "publishedAt": "2027-01-01T13:08:08.056Z",
+  "dateISO": "2027-01-01",
+  "date": "1 يناير 2027"
+}

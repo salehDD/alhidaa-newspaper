@@ -1,0 +1,37 @@
+{
+  "id": "news-mauritania-imf-fuel-fiscal-risks-20270101",
+  "section": "mauritania",
+  "cat": "موريتانيا · اقتصاد",
+  "catFr": "Mauritanie · Économie",
+  "title": "تحذيرات من أثر تعليق آلية تسعير الوقود على المالية العامة",
+  "titleFr": "Des alertes sur l’impact budgétaire de la suspension du mécanisme de prix des carburants",
+  "desc": "تغطية موريتانية لمذكرة بعثة صندوق النقد تشير إلى مخاطر مرتبطة بالإيرادات والتوازن المالي.",
+  "descFr": "La presse mauritanienne rapporte des risques pour les recettes et l’équilibre budgétaire dans une note de mission du FMI.",
+  "full": "نشرت وكالة الأخبار الموريتانية في 30 ديسمبر مضمون مذكرة منسوبة لبعثة صندوق النقد الدولي، تناولت فيها مخاطر تعليق آلية تسعير الوقود على التوازنات المالية، إلى جانب ضعف بعض الإيرادات غير الضريبية.\n\nوتضع هذه التحذيرات، وفق التغطية، آلية تسعير المحروقات ضمن التحديات المؤثرة في تحقيق الأهداف المالية. ولم تطلع الحِداء على نسخة رسمية منشورة من المذكرة المذكورة، لذا تنسب التفاصيل إلى التغطية الصحفية ولا تقدمها باعتبارها إعلانًا جديدًا مؤكدًا من الصندوق.",
+  "fullFr": "L’agence mauritanienne Alakhbar a relayé le 30 décembre le contenu d’une note attribuée à une mission du Fonds monétaire international. Celle-ci évoquerait les risques que la suspension du mécanisme de fixation des prix des carburants fait peser sur les équilibres budgétaires, ainsi que la faiblesse de certaines recettes non fiscales.\n\nSelon cette couverture, le mécanisme des prix des carburants figure donc parmi les difficultés susceptibles d’affecter les objectifs budgétaires. Alhidaa n’a pas consulté de version officielle publiée de cette note : les détails restent attribués à la presse et ne sont pas présentés comme une nouvelle annonce confirmée du FMI.",
+  "source": "الأخبار",
+  "sourceFr": "Alakhbar",
+  "sourceUrl": "https://www.alakhbar.info/6b34ff70efe5970001b0f739/",
+  "detailSources": [
+    {
+      "label": "الأخبار",
+      "labelFr": "Alakhbar",
+      "url": "https://www.alakhbar.info/6b34ff70efe5970001b0f739/"
+    },
+    {
+      "label": "إعادة نقل التغطية",
+      "labelFr": "Reprise de la couverture",
+      "url": "https://tig.mr/contents/article/65683"
+    }
+  ],
+  "detailMethod": "تحرير الحِداء استنادًا إلى المصادر المدرجة. الصورة أرشيفية أو توضيحية مرخصة؛ لا توثق الحدث الحالي مباشرةً.",
+  "detailMethodFr": "Rédaction d’Alhidaa à partir des sources listées. Photographie d’archive ou d’illustration sous licence ; elle ne documente pas directement l’événement actuel.",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/International_Monetary_Fund_headquarters.jpg/1280px-International_Monetary_Fund_headquarters.jpg",
+  "credit": "مقر صندوق النقد الدولي، واشنطن، 2026 · APK · CC BY 4.0",
+  "creditFr": "Siège du FMI, Washington, 2026 · APK · CC BY 4.0",
+  "imageCreditUrl": "https://commons.wikimedia.org/wiki/File%3AInternational_Monetary_Fund_headquarters.jpg",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "publishedAt": "2027-01-01T13:08:09.056Z",
+  "dateISO": "2027-01-01",
+  "date": "1 يناير 2027"
+}

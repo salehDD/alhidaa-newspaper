@@ -1,0 +1,37 @@
+{
+  "id": "news-mauritania-hospital-solar-intensive-care-20270101",
+  "section": "mauritania",
+  "cat": "موريتانيا · صحة",
+  "catFr": "Mauritanie · Santé",
+  "title": "طاقة شمسية احتياطية لحماية العناية المركزة بالمستشفى الوطني",
+  "titleFr": "Une alimentation solaire de secours pour les soins intensifs de l’hôpital national",
+  "desc": "المستشفى يعلن نظامًا احتياطيًا للكهرباء وخطة لتوسيع الاستفادة منه تدريجيًا.",
+  "descFr": "L’hôpital annonce un système électrique de secours et prévoit son extension progressive.",
+  "full": "أعلن المستشفى الوطني في نواكشوط نهاية ديسمبر تشغيل منظومة طاقة شمسية احتياطية لتأمين استمرارية الكهرباء في قسم العناية المركزة عند انقطاع التيار، بحسب بيان نشرته وسائل إعلام محلية.\n\nويأتي المشروع بعد اعتماد الطاقة الشمسية في إنتاج الأكسجين بالمؤسسة قبل نحو ثلاثة أشهر، بحسب الإعلان، مع توجه لتوسيع الحل تدريجيًا إلى قسم العمليات الجراحية. وتكتسب الخطوة أهمية لارتباط استمرارية الكهرباء بالأجهزة الحيوية، ولم تُنشر بعد نتائج تقييم مستقل لأداء المنظومة.",
+  "fullFr": "L’hôpital national de Nouakchott a annoncé fin décembre la mise en service d’un système solaire de secours destiné à maintenir l’alimentation électrique des soins intensifs en cas de coupure, selon un communiqué relayé par les médias locaux.\n\nSelon l’annonce, ce projet intervient environ trois mois après l’adoption de l’énergie solaire pour la production d’oxygène dans l’établissement. Une extension progressive au bloc opératoire est envisagée. La continuité électrique est cruciale pour les équipements vitaux ; aucune évaluation indépendante des performances du système n’a encore été publiée.",
+  "source": "صحراء ميديا",
+  "sourceFr": "Sahara Médias",
+  "sourceUrl": "https://saharamedias.net/272537/",
+  "detailSources": [
+    {
+      "label": "صحراء ميديا",
+      "labelFr": "Sahara Médias",
+      "url": "https://saharamedias.net/272537/"
+    },
+    {
+      "label": "تغطية محلية",
+      "labelFr": "Tig",
+      "url": "https://tig.mr/contents/article/65720"
+    }
+  ],
+  "detailMethod": "تحرير الحِداء استنادًا إلى المصادر المدرجة. الصورة أرشيفية أو توضيحية مرخصة؛ لا توثق الحدث الحالي مباشرةً.",
+  "detailMethodFr": "Rédaction d’Alhidaa à partir des sources listées. Photographie d’archive ou d’illustration sous licence ; elle ne documente pas directement l’événement actuel.",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Solar_panels_of_a_health_center.jpg/1280px-Solar_panels_of_a_health_center.jpg",
+  "credit": "ألواح شمسية بمركز صحي في بنين، 2017 · Kulttuurinavigaattori / Heikki Kastemaa · CC BY-SA 4.0",
+  "creditFr": "Panneaux solaires d’un centre de santé au Bénin, 2017 · Kulttuurinavigaattori / Heikki Kastemaa · CC BY-SA 4.0",
+  "imageCreditUrl": "https://commons.wikimedia.org/wiki/File%3ASolar_panels_of_a_health_center.jpg",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "publishedAt": "2027-01-01T13:08:10.056Z",
+  "dateISO": "2027-01-01",
+  "date": "1 يناير 2027"
+}

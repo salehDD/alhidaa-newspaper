@@ -1,0 +1,37 @@
+{
+  "id": "news-vienna-new-year-concert-20270101",
+  "section": "culture",
+  "cat": "فنون",
+  "catFr": "Arts",
+  "title": "توغان سوخييف يقود حفل رأس السنة في فيينا للمرة الأولى",
+  "titleFr": "Tugan Sokhiev dirige pour la première fois le Concert du Nouvel An à Vienne",
+  "desc": "برنامج أوركسترا فيينا الفيلهارمونية يجمع أعمال عائلة شتراوس وشاميناد وتشايكوفسكي.",
+  "descFr": "Le programme du Philharmonique de Vienne réunit des œuvres de la famille Strauss, de Chaminade et de Tchaïkovski.",
+  "full": "تقدم أوركسترا فيينا الفيلهارمونية حفلها التقليدي لرأس السنة في الأول من يناير 2027، في القاعة الذهبية بمبنى الموسيكفيراين، وفق البرنامج الرسمي المنشور للمناسبة.\n\nويتولى قائد الأوركسترا توغان سوخييف قيادة هذا الحفل للمرة الأولى، بينما يضم البرنامج أعمالًا من تراث عائلة شتراوس إلى جانب مؤلفات لسيسيل شاميناد وبيوتر تشايكوفسكي. ويظل الخبر مستندًا إلى البرنامج المعلن، دون تقديم مراجعة لأداء الحفل أو تأكيد مستقل لاكتماله.",
+  "fullFr": "Le Philharmonique de Vienne présente son traditionnel Concert du Nouvel An le 1er janvier 2027, dans la Salle dorée du Musikverein, selon le programme officiel publié pour l’occasion.\n\nLe chef d’orchestre Tugan Sokhiev dirige ce concert pour la première fois. Le programme associe le répertoire de la famille Strauss à des œuvres de Cécile Chaminade et de Piotr Tchaïkovski. Cet article s’appuie sur le programme annoncé, sans présenter de critique du concert ni de confirmation indépendante de son achèvement.",
+  "source": "أوركسترا فيينا الفيلهارمونية",
+  "sourceFr": "Philharmonique de Vienne",
+  "sourceUrl": "https://www.wienerphilharmoniker.at/en/newyearsconcert/newyearsconcert2027",
+  "detailSources": [
+    {
+      "label": "أوركسترا فيينا الفيلهارمونية",
+      "labelFr": "Philharmonique de Vienne",
+      "url": "https://www.wienerphilharmoniker.at/en/newyearsconcert/newyearsconcert2027"
+    },
+    {
+      "label": "البرنامج الرسمي",
+      "labelFr": "Programme officiel",
+      "url": "https://www.wienerphilharmoniker.at/en/konzerte/new-years-concert/10876/"
+    }
+  ],
+  "detailMethod": "تحرير الحِداء استنادًا إلى المصادر المدرجة. الصورة أرشيفية أو توضيحية مرخصة؛ لا توثق الحدث الحالي مباشرةً.",
+  "detailMethodFr": "Rédaction d’Alhidaa à partir des sources listées. Photographie d’archive ou d’illustration sous licence ; elle ne documente pas directement l’événement actuel.",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Musikverein_Goldener_Saal.jpg/1280px-Musikverein_Goldener_Saal.jpg",
+  "credit": "القاعة الذهبية بالموسيكفيراين، 2004 · Clemens PFEIFFER, A-1190 Wien · CC BY-SA 3.0",
+  "creditFr": "Salle dorée du Musikverein, 2004 · Clemens PFEIFFER, A-1190 Wien · CC BY-SA 3.0",
+  "imageCreditUrl": "https://commons.wikimedia.org/wiki/File%3AMusikverein_Goldener_Saal.jpg",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "publishedAt": "2027-01-01T13:08:00.056Z",
+  "dateISO": "2027-01-01",
+  "date": "1 يناير 2027"
+}

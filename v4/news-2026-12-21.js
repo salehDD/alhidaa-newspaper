@@ -6667,5 +6667,530 @@ const alhidaaDec21Cards = [
     "publishedAt": "2026-12-31T18:37:42Z",
     "dateISO": "2026-12-31",
     "date": "31 ديسمبر 2026"
+  },
+  {
+    "id": "news-mauritania-rescue-196-migrants-20270101",
+    "section": "mauritania",
+    "cat": "موريتانيا · مجتمع",
+    "catFr": "Mauritanie · Société",
+    "title": "إنقاذ 196 شخصًا بعد رحلة بحرية استمرت 13 يومًا",
+    "titleFr": "196 personnes secourues après treize jours en mer",
+    "desc": "خفر السواحل الموريتاني يتولى استقبال الناجين في منطقة مامغار، بينهم نساء وأطفال.",
+    "descFr": "Les garde-côtes mauritaniens ont pris en charge les rescapés à Mamghar, dont des femmes et des enfants.",
+    "full": "أعلن خفر السواحل الموريتاني استقبال 196 شخصًا في منطقة مامغار يوم 31 ديسمبر، بعد رحلة بحرية استمرت نحو 13 يومًا انطلقت من غامبيا، وفق بيان نقلته وسائل إعلام موريتانية.\n\nوضمت المجموعة 125 رجلًا و65 امرأة وستة رضع، ينحدرون من خمس دول غرب إفريقية، في مقدمتها غينيا وغامبيا والسنغال. ويعيد الحادث تسليط الضوء على المخاطر الإنسانية للرحلات البحرية غير النظامية على الساحل الأطلسي.",
+    "fullFr": "Les garde-côtes mauritaniens ont annoncé avoir pris en charge 196 personnes à Mamghar le 31 décembre, après environ treize jours de navigation depuis la Gambie, selon un communiqué relayé par la presse mauritanienne.\n\nLe groupe comprenait 125 hommes, 65 femmes et six nourrissons, originaires de cinq pays d’Afrique de l’Ouest, principalement de Guinée, de Gambie et du Sénégal. Cet événement rappelle les risques humains des traversées maritimes irrégulières sur la façade atlantique.",
+    "source": "الأخبار",
+    "sourceFr": "Alakhbar",
+    "sourceUrl": "https://www.alakhbar.info/6b3648feefe5970001b0f83e/",
+    "detailSources": [
+      {
+        "label": "الأخبار",
+        "labelFr": "Alakhbar",
+        "url": "https://www.alakhbar.info/6b3648feefe5970001b0f83e/"
+      },
+      {
+        "label": "تغطية محلية",
+        "labelFr": "Tig",
+        "url": "https://tig.mr/contents/article/65709"
+      }
+    ],
+    "detailMethod": "تحرير الحِداء استنادًا إلى المصادر المدرجة. الصورة أرشيفية أو توضيحية مرخصة؛ لا توثق الحدث الحالي مباشرةً.",
+    "detailMethodFr": "Rédaction d’Alhidaa à partir des sources listées. Photographie d’archive ou d’illustration sous licence ; elle ne documente pas directement l’événement actuel.",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Liberian_sailors_board_the_Mauritanian_navy_patrol_boat_Limam_Elhadrami_%28P601%29_March_11%2C_2013%2C_in_Dakar%2C_Senegal%2C_during_exercise_Saharan_Express_2013_130311-N-IY142-423.jpg/1280px-thumbnail.jpg",
+    "credit": "زورق دورية موريتاني في تدريب بدكار، 2013 · MC2 John Herman / U.S. Navy · ملكية عامة",
+    "creditFr": "Patrouilleur mauritanien en exercice à Dakar, 2013 · MC2 John Herman / U.S. Navy · domaine public",
+    "imageCreditUrl": "https://commons.wikimedia.org/wiki/File%3ALiberian_sailors_board_the_Mauritanian_navy_patrol_boat_Limam_Elhadrami_%28P601%29_March_11%2C_2013%2C_in_Dakar%2C_Senegal%2C_during_exercise_Saharan_Express_2013_130311-N-IY142-423.jpg",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "publishedAt": "2027-01-01T13:08:14.056Z",
+    "dateISO": "2027-01-01",
+    "date": "1 يناير 2027"
+  },
+  {
+    "id": "news-mauritania-snim-iron-ore-sales-20270101",
+    "section": "mauritania",
+    "cat": "موريتانيا · اقتصاد",
+    "catFr": "Mauritanie · Économie",
+    "title": "سنيم تتجاوز هدف مبيعات الحديد لعام 2026",
+    "titleFr": "La SNIM dépasse son objectif de ventes de minerai de fer pour 2026",
+    "desc": "تقارير محلية تضع المبيعات عند 15.53 مليون طن، مقابل هدف قدره 15.5 مليون طن.",
+    "descFr": "Selon la presse locale, les ventes atteignent 15,53 millions de tonnes, contre un objectif de 15,5 millions.",
+    "full": "أفادت وسائل إعلام موريتانية بأن الشركة الوطنية للصناعة والمناجم «سنيم» أنهت عام 2026 بمبيعات من خام الحديد بلغت نحو 15.53 مليون طن، متجاوزة هدفها السنوي بنحو 30 ألف طن.\n\nوتكتسب النتيجة أهمية باعتبار قطاع الحديد أحد أعمدة الصادرات الموريتانية ومصدرًا مهمًا للعملة الصعبة. وتظل الحصيلة الواردة في التغطية الإعلامية في انتظار تأكيدها ضمن البيانات السنوية الرسمية للشركة، ولا تكفي وحدها لتقدير إيراداتها أو أرباحها.",
+    "fullFr": "La presse mauritanienne rapporte que la Société nationale industrielle et minière (SNIM) a terminé 2026 avec quelque 15,53 millions de tonnes de minerai de fer vendues, soit environ 30 000 tonnes au-dessus de l’objectif annuel.\n\nLe résultat est important pour un secteur qui constitue un pilier des exportations mauritaniennes et une source majeure de devises. Ce bilan relayé par les médias reste à confirmer dans les données annuelles officielles de la société et ne permet pas, à lui seul, d’évaluer ses recettes ou ses bénéfices.",
+    "source": "مدار",
+    "sourceFr": "Madar",
+    "sourceUrl": "https://madar.mr/mauritanie/mauritania-snim-2026-iron-ore-sales-15-53-million-tonnes-above-target-ninth-ore-carrier-nouadhibou-20261231",
+    "detailSources": [
+      {
+        "label": "مدار",
+        "labelFr": "Madar",
+        "url": "https://madar.mr/mauritanie/mauritania-snim-2026-iron-ore-sales-15-53-million-tonnes-above-target-ninth-ore-carrier-nouadhibou-20261231"
+      }
+    ],
+    "detailMethod": "تحرير الحِداء استنادًا إلى المصادر المدرجة. الصورة أرشيفية أو توضيحية مرخصة؛ لا توثق الحدث الحالي مباشرةً.",
+    "detailMethodFr": "Rédaction d’Alhidaa à partir des sources listées. Photographie d’archive ou d’illustration sous licence ; elle ne documente pas directement l’événement actuel.",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Iron_Ore_Train_-_Choum%2C_Mauritania.jpg/1280px-Iron_Ore_Train_-_Choum%2C_Mauritania.jpg",
+    "credit": "قطار خام الحديد بشوم، 2019 · Ben Kawam · CC BY-SA 4.0",
+    "creditFr": "Train de minerai à Choum, 2019 · Ben Kawam · CC BY-SA 4.0",
+    "imageCreditUrl": "https://commons.wikimedia.org/wiki/File%3AIron_Ore_Train_-_Choum%2C_Mauritania.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "publishedAt": "2027-01-01T13:08:13.056Z",
+    "dateISO": "2027-01-01",
+    "date": "1 يناير 2027"
+  },
+  {
+    "id": "news-mauritania-pension-increase-20270101",
+    "section": "mauritania",
+    "cat": "موريتانيا · مجتمع",
+    "catFr": "Mauritanie · Société",
+    "title": "زيادة معاشات المتقاعدين تدخل حيز التطبيق مطلع 2027",
+    "titleFr": "La hausse des pensions de retraite entre en vigueur début 2027",
+    "desc": "الجدول الحكومي يحدد زيادة شهرية قدرها ألف أوقية جديدة ورفع الحد الأدنى إلى خمسة آلاف.",
+    "descFr": "Le calendrier gouvernemental prévoit une hausse mensuelle de mille ouguiyas et un minimum porté à cinq mille.",
+    "full": "يوافق اليوم الأول من يناير الموعد الذي حددته الحكومة الموريتانية لبدء العمل بزيادة معاشات المتقاعدين المدنيين والعسكريين، وفق الإجراءات المعلنة في ديسمبر.\n\nوتتمثل الزيادة المقررة في ألف أوقية جديدة شهريًا، مع رفع الحد الأدنى للمعاش إلى خمسة آلاف أوقية جديدة. ويتعلق الخبر بدخول الإجراء حيز التطبيق وفق الموعد المعلن، دون تأكيد مستقل حتى الآن لبدء صرف المبالغ لجميع المستفيدين.",
+    "fullFr": "Le 1er janvier correspond à la date fixée par le gouvernement mauritanien pour l’entrée en vigueur de la revalorisation des pensions des retraités civils et militaires, conformément aux mesures annoncées en décembre.\n\nLa hausse prévue est de mille nouvelles ouguiyas par mois, avec un minimum de pension porté à cinq mille nouvelles ouguiyas. Il s’agit de l’échéance annoncée pour l’application de la mesure ; le versement effectif à l’ensemble des bénéficiaires n’a pas encore été confirmé indépendamment.",
+    "source": "الوزارة الأولى",
+    "sourceFr": "Primature",
+    "sourceUrl": "https://primature.gov.mr/index.php/ar/node/2397",
+    "detailSources": [
+      {
+        "label": "الوزارة الأولى",
+        "labelFr": "Primature",
+        "url": "https://primature.gov.mr/index.php/ar/node/2397"
+      },
+      {
+        "label": "وزارة الوظيفة العمومية",
+        "labelFr": "Ministère de la Fonction publique",
+        "url": "https://www.fonctionpublique.gov.mr/index.php/ar/node/1496"
+      }
+    ],
+    "detailMethod": "تحرير الحِداء استنادًا إلى المصادر المدرجة. الصورة أرشيفية أو توضيحية مرخصة؛ لا توثق الحدث الحالي مباشرةً.",
+    "detailMethodFr": "Rédaction d’Alhidaa à partir des sources listées. Photographie d’archive ou d’illustration sous licence ; elle ne documente pas directement l’événement actuel.",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Mohamed_Ould_Ghazouani_2025_%28alt_crop%29.jpg",
+    "credit": "الرئيس الغزواني، 2025 · Daniel Torok / The White House · ملكية عامة",
+    "creditFr": "Président Ghazouani, 2025 · Daniel Torok / The White House · domaine public",
+    "imageCreditUrl": "https://commons.wikimedia.org/wiki/File%3AMohamed_Ould_Ghazouani_2025_%28alt_crop%29.jpg",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "publishedAt": "2027-01-01T13:08:12.056Z",
+    "dateISO": "2027-01-01",
+    "date": "1 يناير 2027"
+  },
+  {
+    "id": "news-mauritania-ramadan-supply-preparations-20270101",
+    "section": "mauritania",
+    "cat": "موريتانيا · اقتصاد",
+    "catFr": "Mauritanie · Économie",
+    "title": "الحكومة تبدأ ترتيبات تموين الأسواق قبل رمضان",
+    "titleFr": "Le gouvernement prépare l’approvisionnement des marchés avant le Ramadan",
+    "desc": "لجنة وزارية تبحث مخزون المواد الأساسية وتنظيم نقاط بيع للحوم والخضروات والأسماك.",
+    "descFr": "Une commission ministérielle examine les stocks de produits essentiels et l’organisation de points de vente de viande, légumes et poisson.",
+    "full": "ترأس الوزير الأول المختار ولد اجاي في 30 ديسمبر اجتماعًا للجنة الوزارية المكلفة بالتحضير لشهر رمضان، بحثت خلاله تدابير ضمان توفر المواد الغذائية الأساسية وتنظيم الأسواق.\n\nوشملت الترتيبات بحث تنظيم معارض ونقاط بيع للمنتجات الغذائية، بما فيها اللحوم والخضروات والأسماك. ولم يحدد الإعلان المنشور أسعار البيع النهائية أو تفاصيل الاستفادة، فيما تظل القدرة على ضبط العرض والأسعار محل متابعة خلال الأسابيع المقبلة.",
+    "fullFr": "Le Premier ministre Mokhtar Ould Diay a présidé le 30 décembre une réunion de la commission ministérielle chargée des préparatifs du Ramadan, consacrée à la disponibilité des produits alimentaires essentiels et à l’organisation des marchés.\n\nLes préparatifs portent notamment sur des foires et des points de vente de produits alimentaires, dont la viande, les légumes et le poisson. L’annonce publiée ne précise pas encore les prix définitifs ni les modalités d’accès. L’évolution de l’approvisionnement et des prix restera à suivre dans les prochaines semaines.",
+    "source": "الوزارة الأولى",
+    "sourceFr": "Primature",
+    "sourceUrl": "https://primature.gov.mr/index.php/ar/node/2499",
+    "detailSources": [
+      {
+        "label": "الوزارة الأولى",
+        "labelFr": "Primature",
+        "url": "https://primature.gov.mr/index.php/ar/node/2499"
+      },
+      {
+        "label": "الأخبار",
+        "labelFr": "Alakhbar",
+        "url": "https://www.alakhbar.info/6b358719efe5970001b0f7ce/"
+      }
+    ],
+    "detailMethod": "تحرير الحِداء استنادًا إلى المصادر المدرجة. الصورة أرشيفية أو توضيحية مرخصة؛ لا توثق الحدث الحالي مباشرةً.",
+    "detailMethodFr": "Rédaction d’Alhidaa à partir des sources listées. Photographie d’archive ou d’illustration sous licence ; elle ne documente pas directement l’événement actuel.",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Nouakchott_fish_market_1.jpg",
+    "credit": "سوق السمك في نواكشوط، 2024 · Mooonswimmer · CC BY-SA 4.0",
+    "creditFr": "Marché aux poissons de Nouakchott, 2024 · Mooonswimmer · CC BY-SA 4.0",
+    "imageCreditUrl": "https://commons.wikimedia.org/wiki/File%3ANouakchott_fish_market_1.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "publishedAt": "2027-01-01T13:08:11.056Z",
+    "dateISO": "2027-01-01",
+    "date": "1 يناير 2027"
+  },
+  {
+    "id": "news-mauritania-hospital-solar-intensive-care-20270101",
+    "section": "mauritania",
+    "cat": "موريتانيا · صحة",
+    "catFr": "Mauritanie · Santé",
+    "title": "طاقة شمسية احتياطية لحماية العناية المركزة بالمستشفى الوطني",
+    "titleFr": "Une alimentation solaire de secours pour les soins intensifs de l’hôpital national",
+    "desc": "المستشفى يعلن نظامًا احتياطيًا للكهرباء وخطة لتوسيع الاستفادة منه تدريجيًا.",
+    "descFr": "L’hôpital annonce un système électrique de secours et prévoit son extension progressive.",
+    "full": "أعلن المستشفى الوطني في نواكشوط نهاية ديسمبر تشغيل منظومة طاقة شمسية احتياطية لتأمين استمرارية الكهرباء في قسم العناية المركزة عند انقطاع التيار، بحسب بيان نشرته وسائل إعلام محلية.\n\nويأتي المشروع بعد اعتماد الطاقة الشمسية في إنتاج الأكسجين بالمؤسسة قبل نحو ثلاثة أشهر، بحسب الإعلان، مع توجه لتوسيع الحل تدريجيًا إلى قسم العمليات الجراحية. وتكتسب الخطوة أهمية لارتباط استمرارية الكهرباء بالأجهزة الحيوية، ولم تُنشر بعد نتائج تقييم مستقل لأداء المنظومة.",
+    "fullFr": "L’hôpital national de Nouakchott a annoncé fin décembre la mise en service d’un système solaire de secours destiné à maintenir l’alimentation électrique des soins intensifs en cas de coupure, selon un communiqué relayé par les médias locaux.\n\nSelon l’annonce, ce projet intervient environ trois mois après l’adoption de l’énergie solaire pour la production d’oxygène dans l’établissement. Une extension progressive au bloc opératoire est envisagée. La continuité électrique est cruciale pour les équipements vitaux ; aucune évaluation indépendante des performances du système n’a encore été publiée.",
+    "source": "صحراء ميديا",
+    "sourceFr": "Sahara Médias",
+    "sourceUrl": "https://saharamedias.net/272537/",
+    "detailSources": [
+      {
+        "label": "صحراء ميديا",
+        "labelFr": "Sahara Médias",
+        "url": "https://saharamedias.net/272537/"
+      },
+      {
+        "label": "تغطية محلية",
+        "labelFr": "Tig",
+        "url": "https://tig.mr/contents/article/65720"
+      }
+    ],
+    "detailMethod": "تحرير الحِداء استنادًا إلى المصادر المدرجة. الصورة أرشيفية أو توضيحية مرخصة؛ لا توثق الحدث الحالي مباشرةً.",
+    "detailMethodFr": "Rédaction d’Alhidaa à partir des sources listées. Photographie d’archive ou d’illustration sous licence ; elle ne documente pas directement l’événement actuel.",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Solar_panels_of_a_health_center.jpg/1280px-Solar_panels_of_a_health_center.jpg",
+    "credit": "ألواح شمسية بمركز صحي في بنين، 2017 · Kulttuurinavigaattori / Heikki Kastemaa · CC BY-SA 4.0",
+    "creditFr": "Panneaux solaires d’un centre de santé au Bénin, 2017 · Kulttuurinavigaattori / Heikki Kastemaa · CC BY-SA 4.0",
+    "imageCreditUrl": "https://commons.wikimedia.org/wiki/File%3ASolar_panels_of_a_health_center.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "publishedAt": "2027-01-01T13:08:10.056Z",
+    "dateISO": "2027-01-01",
+    "date": "1 يناير 2027"
+  },
+  {
+    "id": "news-mauritania-imf-fuel-fiscal-risks-20270101",
+    "section": "mauritania",
+    "cat": "موريتانيا · اقتصاد",
+    "catFr": "Mauritanie · Économie",
+    "title": "تحذيرات من أثر تعليق آلية تسعير الوقود على المالية العامة",
+    "titleFr": "Des alertes sur l’impact budgétaire de la suspension du mécanisme de prix des carburants",
+    "desc": "تغطية موريتانية لمذكرة بعثة صندوق النقد تشير إلى مخاطر مرتبطة بالإيرادات والتوازن المالي.",
+    "descFr": "La presse mauritanienne rapporte des risques pour les recettes et l’équilibre budgétaire dans une note de mission du FMI.",
+    "full": "نشرت وكالة الأخبار الموريتانية في 30 ديسمبر مضمون مذكرة منسوبة لبعثة صندوق النقد الدولي، تناولت فيها مخاطر تعليق آلية تسعير الوقود على التوازنات المالية، إلى جانب ضعف بعض الإيرادات غير الضريبية.\n\nوتضع هذه التحذيرات، وفق التغطية، آلية تسعير المحروقات ضمن التحديات المؤثرة في تحقيق الأهداف المالية. ولم تطلع الحِداء على نسخة رسمية منشورة من المذكرة المذكورة، لذا تنسب التفاصيل إلى التغطية الصحفية ولا تقدمها باعتبارها إعلانًا جديدًا مؤكدًا من الصندوق.",
+    "fullFr": "L’agence mauritanienne Alakhbar a relayé le 30 décembre le contenu d’une note attribuée à une mission du Fonds monétaire international. Celle-ci évoquerait les risques que la suspension du mécanisme de fixation des prix des carburants fait peser sur les équilibres budgétaires, ainsi que la faiblesse de certaines recettes non fiscales.\n\nSelon cette couverture, le mécanisme des prix des carburants figure donc parmi les difficultés susceptibles d’affecter les objectifs budgétaires. Alhidaa n’a pas consulté de version officielle publiée de cette note : les détails restent attribués à la presse et ne sont pas présentés comme une nouvelle annonce confirmée du FMI.",
+    "source": "الأخبار",
+    "sourceFr": "Alakhbar",
+    "sourceUrl": "https://www.alakhbar.info/6b34ff70efe5970001b0f739/",
+    "detailSources": [
+      {
+        "label": "الأخبار",
+        "labelFr": "Alakhbar",
+        "url": "https://www.alakhbar.info/6b34ff70efe5970001b0f739/"
+      },
+      {
+        "label": "إعادة نقل التغطية",
+        "labelFr": "Reprise de la couverture",
+        "url": "https://tig.mr/contents/article/65683"
+      }
+    ],
+    "detailMethod": "تحرير الحِداء استنادًا إلى المصادر المدرجة. الصورة أرشيفية أو توضيحية مرخصة؛ لا توثق الحدث الحالي مباشرةً.",
+    "detailMethodFr": "Rédaction d’Alhidaa à partir des sources listées. Photographie d’archive ou d’illustration sous licence ; elle ne documente pas directement l’événement actuel.",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/International_Monetary_Fund_headquarters.jpg/1280px-International_Monetary_Fund_headquarters.jpg",
+    "credit": "مقر صندوق النقد الدولي، واشنطن، 2026 · APK · CC BY 4.0",
+    "creditFr": "Siège du FMI, Washington, 2026 · APK · CC BY 4.0",
+    "imageCreditUrl": "https://commons.wikimedia.org/wiki/File%3AInternational_Monetary_Fund_headquarters.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "publishedAt": "2027-01-01T13:08:09.056Z",
+    "dateISO": "2027-01-01",
+    "date": "1 يناير 2027"
+  },
+  {
+    "id": "news-gaza-renewed-violence-20270101",
+    "section": "middleeast",
+    "cat": "الشرق الأوسط",
+    "catFr": "Moyen-Orient",
+    "title": "مقتل فلسطينيين بينهم أطفال مع تجدد العنف في غزة",
+    "titleFr": "Des Palestiniens, dont des enfants, tués dans de nouvelles violences à Gaza",
+    "desc": "مصادر صحية فلسطينية تبلغ عن ضحايا جدد رغم وقف إطلاق النار المعلن في أكتوبر 2025.",
+    "descFr": "Des sources sanitaires palestiniennes signalent de nouvelles victimes malgré le cessez-le-feu annoncé en octobre 2025.",
+    "full": "أفادت وكالتا رويترز وأسوشيتد برس، نقلًا عن مصادر صحية فلسطينية، بمقتل فلسطينيين بينهم أطفال في قطاع غزة جراء عمليات لجيش الاحتلال الإسرائيلي في اليوم الأول من العام الجديد.\n\nوتأتي التطورات على الرغم من وقف إطلاق النار المعلن في أكتوبر 2025، وسط استمرار الأوضاع الإنسانية الصعبة. وتباينت الحصائل الأولية التي نقلتها الوكالتان، ولذلك لا تقدم الحِداء رقمًا نهائيًا للضحايا.",
+    "fullFr": "Reuters et Associated Press rapportent, citant des sources sanitaires palestiniennes, que des Palestiniens, dont des enfants, ont été tués dans la bande de Gaza lors d’opérations de l’armée israélienne au premier jour de la nouvelle année.\n\nCes événements surviennent malgré le cessez-le-feu annoncé en octobre 2025, alors que la situation humanitaire demeure difficile. Les bilans préliminaires rapportés par les deux agences diffèrent ; Alhidaa ne présente donc pas de bilan définitif.",
+    "source": "رويترز",
+    "sourceFr": "Reuters",
+    "sourceUrl": "https://www.reuters.com/world/middle-east/israeli-strikes-kill-nine-gaza-palestinian-health-officials-say-2027-01-01/",
+    "detailSources": [
+      {
+        "label": "رويترز",
+        "labelFr": "Reuters",
+        "url": "https://www.reuters.com/world/middle-east/israeli-strikes-kill-nine-gaza-palestinian-health-officials-say-2027-01-01/"
+      },
+      {
+        "label": "أسوشيتد برس",
+        "labelFr": "Associated Press",
+        "url": "https://apnews.com/article/3146a7e926615db6aff7d5af380fd843"
+      }
+    ],
+    "detailMethod": "تحرير الحِداء استنادًا إلى المصادر المدرجة. الصورة أرشيفية أو توضيحية مرخصة؛ لا توثق الحدث الحالي مباشرةً.",
+    "detailMethodFr": "Rédaction d’Alhidaa à partir des sources listées. Photographie d’archive ou d’illustration sous licence ; elle ne documente pas directement l’événement actuel.",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Destroyed_infrastructure_in_the_Gaza_Strip.jpg/1280px-Destroyed_infrastructure_in_the_Gaza_Strip.jpg",
+    "credit": "دمار البنية التحتية في غزة، 1 يناير 2026 · Yousef Alnono · CC BY 4.0",
+    "creditFr": "Infrastructures détruites à Gaza, 1er janvier 2026 · Yousef Alnono · CC BY 4.0",
+    "imageCreditUrl": "https://commons.wikimedia.org/wiki/File%3ADestroyed_infrastructure_in_the_Gaza_Strip.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "publishedAt": "2027-01-01T13:08:08.056Z",
+    "dateISO": "2027-01-01",
+    "date": "1 يناير 2027"
+  },
+  {
+    "id": "news-iran-six-country-regional-meeting-20270101",
+    "section": "middleeast",
+    "cat": "الشرق الأوسط · دبلوماسية",
+    "catFr": "Moyen-Orient · Diplomatie",
+    "title": "طهران تعلن التحضير لاجتماع وزاري إقليمي لست دول",
+    "titleFr": "Téhéran annonce la préparation d’une réunion ministérielle de six pays",
+    "desc": "إيران تقول إن الاجتماع المنتظر سيناقش الأمن الإقليمي، دون انعقاده حتى الآن.",
+    "descFr": "L’Iran annonce une rencontre consacrée à la sécurité régionale, qui n’a pas encore eu lieu.",
+    "full": "أعلنت إيران التحضير لاستضافة اجتماع لوزراء خارجية ست دول خلال الأيام المقبلة، في إطار مشاورات تتعلق بالأمن الإقليمي. وتشمل الدول المذكورة إيران وتركيا وباكستان ومصر والسعودية وقطر، وفق التغطية المنشورة في الأول من يناير.\n\nويأتي الإعلان في ظل توترات متواصلة بالمنطقة، ويظل الاجتماع في مرحلة التحضير. ولم يتأكد بعد حضور جميع الوفود أو صدور جدول أعمال نهائي متفق عليه.",
+    "fullFr": "L’Iran a annoncé préparer une réunion des ministres des Affaires étrangères de six pays dans les prochains jours, dans le cadre de consultations sur la sécurité régionale. Les pays cités sont l’Iran, la Turquie, le Pakistan, l’Égypte, l’Arabie saoudite et le Qatar, selon la couverture publiée le 1er janvier.\n\nCette annonce intervient dans un contexte de tensions persistantes dans la région. La réunion reste au stade préparatoire ; la participation de toutes les délégations et un ordre du jour définitif commun ne sont pas encore confirmés.",
+    "source": "تسنيم",
+    "sourceFr": "Tasnim",
+    "sourceUrl": "https://www.tasnimnews.ir/en/news/2027/01/01/3786085/tehran-to-host-ministerial-meeting-of-six-regional-states",
+    "detailSources": [
+      {
+        "label": "تسنيم",
+        "labelFr": "Tasnim",
+        "url": "https://www.tasnimnews.ir/en/news/2027/01/01/3786085/tehran-to-host-ministerial-meeting-of-six-regional-states"
+      },
+      {
+        "label": "الأناضول",
+        "labelFr": "Anadolu",
+        "url": "https://u.aa.com.tr/en/middle-east/iran-to-host-6-nation-meeting-of-foreign-ministers-on-regional-security/4177635"
+      }
+    ],
+    "detailMethod": "تحرير الحِداء استنادًا إلى المصادر المدرجة. الصورة أرشيفية أو توضيحية مرخصة؛ لا توثق الحدث الحالي مباشرةً.",
+    "detailMethodFr": "Rédaction d’Alhidaa à partir des sources listées. Photographie d’archive ou d’illustration sous licence ; elle ne documente pas directement l’événement actuel.",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Tehran_-_Azadi_Tower.jpg/1280px-Tehran_-_Azadi_Tower.jpg",
+    "credit": "برج آزادي بطهران، 2011 · Alireza Javaheri · CC BY 3.0",
+    "creditFr": "Tour Azadi à Téhéran, 2011 · Alireza Javaheri · CC BY 3.0",
+    "imageCreditUrl": "https://commons.wikimedia.org/wiki/File%3ATehran_-_Azadi_Tower.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "publishedAt": "2027-01-01T13:08:07.056Z",
+    "dateISO": "2027-01-01",
+    "date": "1 يناير 2027"
+  },
+  {
+    "id": "news-ukraine-russia-truce-claims-20270101",
+    "section": "world",
+    "cat": "دولي",
+    "catFr": "International",
+    "title": "روسيا وأوكرانيا تتبادلان اتهامات بخرق هدنة رأس السنة",
+    "titleFr": "Russie et Ukraine s’accusent de violer la trêve du Nouvel An",
+    "desc": "اتهامات متبادلة بشأن الالتزام بالهدنة وسط استمرار تعثر جهود خفض التصعيد.",
+    "descFr": "Des accusations réciproques sur le respect de la trêve illustrent les difficultés de la désescalade.",
+    "full": "تبادلت روسيا وأوكرانيا اتهامات بخرق الهدنة المرتبطة برأس السنة، حسبما أفادت وكالة رويترز في الأول من يناير. وأعلنت كل جهة رصد انتهاكات من الطرف الآخر، فيما تعذر على الوكالة التحقق المستقل من جميع الادعاءات.\n\nوتبرز هذه التطورات هشاشة مساعي وقف القتال، في ظل استمرار الخلاف بشأن شروط التسوية. ولم يصدر ما يؤكد التوصل إلى اتفاق دائم لوقف الحرب.",
+    "fullFr": "La Russie et l’Ukraine se sont mutuellement accusées de violer la trêve du Nouvel An, a rapporté Reuters le 1er janvier. Chaque partie affirme avoir constaté des violations de l’autre camp, sans que l’agence puisse vérifier indépendamment l’ensemble de ces allégations.\n\nCes développements illustrent la fragilité des efforts de cessation des combats, alors que les divergences sur les conditions d’un règlement persistent. Aucun accord permanent mettant fin à la guerre n’est confirmé.",
+    "source": "رويترز",
+    "sourceFr": "Reuters",
+    "sourceUrl": "https://www.reuters.com/world/europe/russia-kills-six-violation-ceasefire-ukraine-says-2027-01-01/",
+    "detailSources": [
+      {
+        "label": "رويترز",
+        "labelFr": "Reuters",
+        "url": "https://www.reuters.com/world/europe/russia-kills-six-violation-ceasefire-ukraine-says-2027-01-01/"
+      }
+    ],
+    "detailMethod": "تحرير الحِداء استنادًا إلى المصادر المدرجة. الصورة أرشيفية أو توضيحية مرخصة؛ لا توثق الحدث الحالي مباشرةً.",
+    "detailMethodFr": "Rédaction d’Alhidaa à partir des sources listées. Photographie d’archive ou d’illustration sous licence ; elle ne documente pas directement l’événement actuel.",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/2/21/Spot_of_light_-_Blackout_in_Kyiv.jpg",
+    "credit": "كييف خلال انقطاع الكهرباء، فبراير 2026 · spoilt.exile · CC BY-SA 4.0",
+    "creditFr": "Kyiv pendant une coupure électrique, février 2026 · spoilt.exile · CC BY-SA 4.0",
+    "imageCreditUrl": "https://commons.wikimedia.org/wiki/File%3ASpot_of_light_-_Blackout_in_Kyiv.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "publishedAt": "2027-01-01T13:08:06.056Z",
+    "dateISO": "2027-01-01",
+    "date": "1 يناير 2027"
+  },
+  {
+    "id": "news-britain-generational-tobacco-ban-20270101",
+    "section": "world",
+    "cat": "دولي · صحة",
+    "catFr": "International · Santé",
+    "title": "بريطانيا تبدأ تطبيق الحظر التدريجي لبيع التبغ للأجيال الجديدة",
+    "titleFr": "Le Royaume-Uni applique l’interdiction générationnelle de vente de tabac",
+    "desc": "الإجراء يستهدف منع بيع التبغ لمن ولدوا بدءًا من الأول من يناير 2009.",
+    "descFr": "La mesure vise à interdire la vente de tabac aux personnes nées à partir du 1er janvier 2009.",
+    "full": "بدأت بريطانيا في الأول من يناير تطبيق حظر بيع التبغ لمن ولدوا في الأول من يناير 2009 أو بعده، بحسب وكالة رويترز، في خطوة تستهدف خفض استهلاك التبغ تدريجيًا لدى الأجيال المقبلة.\n\nويعتمد الإجراء على تاريخ الميلاد، بحيث يستمر منع بيع منتجات التبغ للفئة المعنية مع تقدمها في العمر. وتركز القاعدة على البيع، ضمن سياسة صحية طويلة المدى للحد من التدخين.",
+    "fullFr": "Le Royaume-Uni a commencé le 1er janvier à appliquer l’interdiction de vente de tabac aux personnes nées le 1er janvier 2009 ou après cette date, selon Reuters. La mesure vise à réduire progressivement la consommation de tabac dans les générations futures.\n\nLe dispositif repose sur la date de naissance : l’interdiction de vente demeure applicable à la génération concernée à mesure qu’elle avance en âge. La règle porte sur la vente, dans le cadre d’une politique de santé publique à long terme.",
+    "source": "رويترز",
+    "sourceFr": "Reuters",
+    "sourceUrl": "https://www.reuters.com/business/healthcare-pharmaceuticals/britain-becomes-first-europe-enforce-generational-tobacco-sales-ban-2027-01-01/",
+    "detailSources": [
+      {
+        "label": "رويترز",
+        "labelFr": "Reuters",
+        "url": "https://www.reuters.com/business/healthcare-pharmaceuticals/britain-becomes-first-europe-enforce-generational-tobacco-sales-ban-2027-01-01/"
+      }
+    ],
+    "detailMethod": "تحرير الحِداء استنادًا إلى المصادر المدرجة. الصورة أرشيفية أو توضيحية مرخصة؛ لا توثق الحدث الحالي مباشرةً.",
+    "detailMethodFr": "Rédaction d’Alhidaa à partir des sources listées. Photographie d’archive ou d’illustration sous licence ; elle ne documente pas directement l’événement actuel.",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Palace_of_Westminster_seen_from_the_north_bank_of_the_Thames%2C_London.jpg/1280px-Palace_of_Westminster_seen_from_the_north_bank_of_the_Thames%2C_London.jpg",
+    "credit": "قصر وستمنستر، 2026 · Christian David · CC BY-SA 4.0",
+    "creditFr": "Palais de Westminster, 2026 · Christian David · CC BY-SA 4.0",
+    "imageCreditUrl": "https://commons.wikimedia.org/wiki/File%3APalace_of_Westminster_seen_from_the_north_bank_of_the_Thames%2C_London.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "publishedAt": "2027-01-01T13:08:05.056Z",
+    "dateISO": "2027-01-01",
+    "date": "1 يناير 2027"
+  },
+  {
+    "id": "news-kashmir-avalanche-rescue-20270101",
+    "section": "world",
+    "cat": "دولي · كوارث",
+    "catFr": "International · Catastrophes",
+    "title": "الثلوج تعرقل أعمال الإنقاذ بعد انهيار جليدي في كشمير",
+    "titleFr": "La neige entrave les secours après une avalanche au Cachemire",
+    "desc": "فرق الإنقاذ تواجه ظروفًا جوية قاسية في وادي غورز شمالي كشمير الخاضعة للإدارة الهندية.",
+    "descFr": "Les secours affrontent des conditions météorologiques difficiles dans la vallée de Gurez, au Cachemire administré par l’Inde.",
+    "full": "تواجه فرق الإنقاذ صعوبات في الوصول إلى المتضررين من انهيار جليدي في وادي غورز بكشمير الخاضعة للإدارة الهندية، بسبب كثافة الثلوج والبرد الشديد، بحسب وكالة رويترز.\n\nوأفاد مسؤولون بمقتل عشرات الأشخاص، فيما تتواصل جهود البحث والإنقاذ وسط تحديات تتعلق بالطقس والوصول إلى المنطقة. وتبقى الحصيلة قابلة للتغير مع تقدم العمليات.",
+    "fullFr": "Les équipes de secours éprouvent des difficultés à accéder aux victimes d’une avalanche dans la vallée de Gurez, au Cachemire administré par l’Inde, en raison de l’épaisseur de la neige et du froid intense, rapporte Reuters.\n\nDes responsables ont fait état de dizaines de décès. Les recherches et les opérations de secours se poursuivent malgré les difficultés météorologiques et d’accès à la zone. Le bilan reste susceptible d’évoluer.",
+    "source": "رويترز",
+    "sourceFr": "Reuters",
+    "sourceUrl": "https://www.reuters.com/business/environment/deep-snow-bad-weather-hamper-rescue-efforts-indian-kashmir-avalanche-site-2027-01-01/",
+    "detailSources": [
+      {
+        "label": "رويترز",
+        "labelFr": "Reuters",
+        "url": "https://www.reuters.com/business/environment/deep-snow-bad-weather-hamper-rescue-efforts-indian-kashmir-avalanche-site-2027-01-01/"
+      }
+    ],
+    "detailMethod": "تحرير الحِداء استنادًا إلى المصادر المدرجة. الصورة أرشيفية أو توضيحية مرخصة؛ لا توثق الحدث الحالي مباشرةً.",
+    "detailMethodFr": "Rédaction d’Alhidaa à partir des sources listées. Photographie d’archive ou d’illustration sous licence ; elle ne documente pas directement l’événement actuel.",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Gurez_Valley_01.jpg/1280px-Gurez_Valley_01.jpg",
+    "credit": "وادي غورز بكشمير، أغسطس 2022 · Journo Mohsin · CC BY-SA 4.0",
+    "creditFr": "Vallée de Gurez au Cachemire, août 2022 · Journo Mohsin · CC BY-SA 4.0",
+    "imageCreditUrl": "https://commons.wikimedia.org/wiki/File%3AGurez_Valley_01.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "publishedAt": "2027-01-01T13:08:04.056Z",
+    "dateISO": "2027-01-01",
+    "date": "1 يناير 2027"
+  },
+  {
+    "id": "news-manchester-united-year-end-recovery-20270101",
+    "section": "sports",
+    "cat": "رياضة",
+    "catFr": "Sport",
+    "title": "مانشستر يونايتد ينهي 2026 بانتصارين متتاليين",
+    "titleFr": "Manchester United termine 2026 par deux victoires consécutives",
+    "desc": "الفريق يحقق أول انتصارين متتاليين في الدوري هذا الموسم ويبتعد نسبيًا عن منطقة الهبوط.",
+    "descFr": "Le club enchaîne pour la première fois deux victoires en championnat cette saison et s’éloigne relativement de la zone de relégation.",
+    "full": "أنهى مانشستر يونايتد عام 2026 بفوزين متتاليين بنتيجة هدفين دون مقابل أمام نوتنغهام فورست وسندرلاند، وفق تقرير نشرته رويترز في 30 ديسمبر.\n\nويمثل ذلك أول سلسلة من انتصارين متتاليين للفريق في الدوري خلال الموسم، بعد بداية صعبة. وبلغ رصيده 17 نقطة في المركز الخامس عشر وفق الترتيب وقت التقرير، بفارق أربع نقاط عن منطقة الهبوط، ما يمنحه دفعة معنوية دون أن يحسم عودته إلى المنافسة.",
+    "fullFr": "Manchester United a terminé 2026 par deux victoires consécutives sur le score de 2-0 contre Nottingham Forest et Sunderland, selon un article de Reuters publié le 30 décembre.\n\nLe club enchaîne ainsi pour la première fois deux succès en championnat cette saison, après un début difficile. Il comptait 17 points et occupait la quinzième place au moment de la publication, à quatre points de la zone de relégation. Ces résultats constituent un regain de confiance sans garantir un redressement durable.",
+    "source": "رويترز",
+    "sourceFr": "Reuters",
+    "sourceUrl": "https://www.reuters.com/sports/soccer/confidence-returns-manchester-united-end-year-high-2026-12-30/",
+    "detailSources": [
+      {
+        "label": "رويترز",
+        "labelFr": "Reuters",
+        "url": "https://www.reuters.com/sports/soccer/confidence-returns-manchester-united-end-year-high-2026-12-30/"
+      }
+    ],
+    "detailMethod": "تحرير الحِداء استنادًا إلى المصادر المدرجة. الصورة أرشيفية أو توضيحية مرخصة؛ لا توثق الحدث الحالي مباشرةً.",
+    "detailMethodFr": "Rédaction d’Alhidaa à partir des sources listées. Photographie d’archive ou d’illustration sous licence ; elle ne documente pas directement l’événement actuel.",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Manchester_United_Old_Trafford.jpg/1280px-Manchester_United_Old_Trafford.jpg",
+    "credit": "ملعب أولد ترافورد، 2023 · Arne Müseler / www.arne-mueseler.com · CC BY-SA 3.0 DE",
+    "creditFr": "Old Trafford, 2023 · Arne Müseler / www.arne-mueseler.com · CC BY-SA 3.0 DE",
+    "imageCreditUrl": "https://commons.wikimedia.org/wiki/File%3AManchester_United_Old_Trafford.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/",
+    "publishedAt": "2027-01-01T13:08:03.056Z",
+    "dateISO": "2027-01-01",
+    "date": "1 يناير 2027"
+  },
+  {
+    "id": "news-afc-asian-cup-postponement-20270101",
+    "section": "sports",
+    "cat": "رياضة",
+    "catFr": "Sport",
+    "title": "تأجيل كأس آسيا في السعودية إلى نهاية 2027",
+    "titleFr": "La Coupe d’Asie en Arabie saoudite reportée à fin 2027",
+    "desc": "الاتحاد الآسيوي يعلن جدولًا جديدًا من 23 ديسمبر 2027 إلى 21 يناير 2028، رهن موافقة فيفا.",
+    "descFr": "La confédération annonce de nouvelles dates, du 23 décembre 2027 au 21 janvier 2028, sous réserve de l’approbation de la FIFA.",
+    "full": "أعلن الاتحاد الآسيوي لكرة القدم تأجيل كأس آسيا المقررة في السعودية، والتي كانت ستنطلق في يناير 2027، إلى الفترة من 23 ديسمبر 2027 حتى 21 يناير 2028.\n\nوعزا الاتحاد القرار إلى تطورات إقليمية أفرزت صعوبات لوجستية واضطرابات في السفر، بعد مشاورات مع اللجنة المنظمة والاتحاد السعودي. وأشار إلى أن الموعد الجديد سيعرض على الاتحاد الدولي لكرة القدم للموافقة، مع استمرار التحضيرات لاستضافة البطولة.",
+    "fullFr": "La Confédération asiatique de football a annoncé le report de la Coupe d’Asie prévue en Arabie saoudite, initialement programmée à partir de janvier 2027, à la période allant du 23 décembre 2027 au 21 janvier 2028.\n\nL’AFC invoque des développements régionaux entraînant des difficultés logistiques et des perturbations des déplacements, après concertation avec le comité d’organisation et la fédération saoudienne. Les nouvelles dates seront soumises à la FIFA pour approbation, tandis que les préparatifs de la compétition se poursuivent.",
+    "source": "الاتحاد الآسيوي لكرة القدم",
+    "sourceFr": "Confédération asiatique de football",
+    "sourceUrl": "https://www.the-afc.com/en/national/afc_asian_cup.html/news/important-update-afc-asian-cup-saudi-arabia-2027%E2%84%A2%EF%B8%8F",
+    "detailSources": [
+      {
+        "label": "الاتحاد الآسيوي لكرة القدم",
+        "labelFr": "Confédération asiatique de football",
+        "url": "https://www.the-afc.com/en/national/afc_asian_cup.html/news/important-update-afc-asian-cup-saudi-arabia-2027%E2%84%A2%EF%B8%8F"
+      }
+    ],
+    "detailMethod": "تحرير الحِداء استنادًا إلى المصادر المدرجة. الصورة أرشيفية أو توضيحية مرخصة؛ لا توثق الحدث الحالي مباشرةً.",
+    "detailMethodFr": "Rédaction d’Alhidaa à partir des sources listées. Photographie d’archive ou d’illustration sous licence ; elle ne documente pas directement l’événement actuel.",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/King_Abdullah_Stadium_Jeddah_Saudi_Arabia_054.jpg/1280px-King_Abdullah_Stadium_Jeddah_Saudi_Arabia_054.jpg",
+    "credit": "ملعب الملك عبدالله بجدة، 2026 · Kolaiel · CC0",
+    "creditFr": "Stade du roi Abdallah à Djeddah, 2026 · Kolaiel · CC0",
+    "imageCreditUrl": "https://commons.wikimedia.org/wiki/File%3AKing_Abdullah_Stadium_Jeddah_Saudi_Arabia_054.jpg",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "publishedAt": "2027-01-01T13:08:02.056Z",
+    "dateISO": "2027-01-01",
+    "date": "1 يناير 2027"
+  },
+  {
+    "id": "news-benin-ouidah-cultural-festival-20270101",
+    "section": "culture",
+    "cat": "ثقافة",
+    "catFr": "Culture",
+    "title": "بنين تستعد لمهرجان تراثي يمتد ثمانية أيام في ويدا",
+    "titleFr": "Le Bénin prépare huit jours de célébration patrimoniale à Ouidah",
+    "desc": "الدورة الرابعة من أيام الفودون تنطلق وفق البرنامج الرسمي في 2 يناير وتستمر حتى 9 يناير.",
+    "descFr": "La quatrième édition des Vodun Days est programmée du 2 au 9 janvier.",
+    "full": "تستعد مدينة ويدا في بنين لاستضافة الدورة الرابعة من أيام الفودون في الفترة من الثاني إلى التاسع من يناير، بحسب البرنامج الذي نشرته الحكومة البنينية والجهة المنظمة.\n\nووسعت الدورة الجديدة مدتها إلى ثمانية أيام، مع فعاليات مرتبطة بالفنون والتقاليد والتراث المحلي. ويمثل الحدث فرصة للتعريف بالموروث الثقافي للمدينة وتسليط الضوء على تنوع الممارسات والتعبيرات الثقافية في غرب إفريقيا.",
+    "fullFr": "La ville béninoise de Ouidah se prépare à accueillir la quatrième édition des Vodun Days du 2 au 9 janvier, selon le programme publié par le gouvernement béninois et les organisateurs.\n\nCette édition étend sa durée à huit jours, avec des activités autour des arts, des traditions et du patrimoine local. L’événement constitue une occasion de mieux faire connaître le patrimoine culturel de la ville et la diversité des expressions culturelles en Afrique de l’Ouest.",
+    "source": "حكومة بنين",
+    "sourceFr": "Gouvernement du Bénin",
+    "sourceUrl": "https://www.gouv.bj/article/3788/vodun-days-2027-semaine-celebration-transmission-rayonnement-patrimoine-vodun-ouidah/",
+    "detailSources": [
+      {
+        "label": "حكومة بنين",
+        "labelFr": "Gouvernement du Bénin",
+        "url": "https://www.gouv.bj/article/3788/vodun-days-2027-semaine-celebration-transmission-rayonnement-patrimoine-vodun-ouidah/"
+      },
+      {
+        "label": "المهرجان",
+        "labelFr": "Festival",
+        "url": "https://vodundays.bj/en/"
+      }
+    ],
+    "detailMethod": "تحرير الحِداء استنادًا إلى المصادر المدرجة. الصورة أرشيفية أو توضيحية مرخصة؛ لا توثق الحدث الحالي مباشرةً.",
+    "detailMethodFr": "Rédaction d’Alhidaa à partir des sources listées. Photographie d’archive ou d’illustration sous licence ; elle ne documente pas directement l’événement actuel.",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Festival_Vodoun_days_2025_29.jpg/1280px-Festival_Vodoun_days_2025_29.jpg",
+    "credit": "أيام الفودون في ويدا، 2025 · Romario COFFI · CC BY-SA 4.0",
+    "creditFr": "Vodun Days à Ouidah, 2025 · Romario COFFI · CC BY-SA 4.0",
+    "imageCreditUrl": "https://commons.wikimedia.org/wiki/File%3AFestival_Vodoun_days_2025_29.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "publishedAt": "2027-01-01T13:08:01.056Z",
+    "dateISO": "2027-01-01",
+    "date": "1 يناير 2027"
+  },
+  {
+    "id": "news-vienna-new-year-concert-20270101",
+    "section": "culture",
+    "cat": "فنون",
+    "catFr": "Arts",
+    "title": "توغان سوخييف يقود حفل رأس السنة في فيينا للمرة الأولى",
+    "titleFr": "Tugan Sokhiev dirige pour la première fois le Concert du Nouvel An à Vienne",
+    "desc": "برنامج أوركسترا فيينا الفيلهارمونية يجمع أعمال عائلة شتراوس وشاميناد وتشايكوفسكي.",
+    "descFr": "Le programme du Philharmonique de Vienne réunit des œuvres de la famille Strauss, de Chaminade et de Tchaïkovski.",
+    "full": "تقدم أوركسترا فيينا الفيلهارمونية حفلها التقليدي لرأس السنة في الأول من يناير 2027، في القاعة الذهبية بمبنى الموسيكفيراين، وفق البرنامج الرسمي المنشور للمناسبة.\n\nويتولى قائد الأوركسترا توغان سوخييف قيادة هذا الحفل للمرة الأولى، بينما يضم البرنامج أعمالًا من تراث عائلة شتراوس إلى جانب مؤلفات لسيسيل شاميناد وبيوتر تشايكوفسكي. ويظل الخبر مستندًا إلى البرنامج المعلن، دون تقديم مراجعة لأداء الحفل أو تأكيد مستقل لاكتماله.",
+    "fullFr": "Le Philharmonique de Vienne présente son traditionnel Concert du Nouvel An le 1er janvier 2027, dans la Salle dorée du Musikverein, selon le programme officiel publié pour l’occasion.\n\nLe chef d’orchestre Tugan Sokhiev dirige ce concert pour la première fois. Le programme associe le répertoire de la famille Strauss à des œuvres de Cécile Chaminade et de Piotr Tchaïkovski. Cet article s’appuie sur le programme annoncé, sans présenter de critique du concert ni de confirmation indépendante de son achèvement.",
+    "source": "أوركسترا فيينا الفيلهارمونية",
+    "sourceFr": "Philharmonique de Vienne",
+    "sourceUrl": "https://www.wienerphilharmoniker.at/en/newyearsconcert/newyearsconcert2027",
+    "detailSources": [
+      {
+        "label": "أوركسترا فيينا الفيلهارمونية",
+        "labelFr": "Philharmonique de Vienne",
+        "url": "https://www.wienerphilharmoniker.at/en/newyearsconcert/newyearsconcert2027"
+      },
+      {
+        "label": "البرنامج الرسمي",
+        "labelFr": "Programme officiel",
+        "url": "https://www.wienerphilharmoniker.at/en/konzerte/new-years-concert/10876/"
+      }
+    ],
+    "detailMethod": "تحرير الحِداء استنادًا إلى المصادر المدرجة. الصورة أرشيفية أو توضيحية مرخصة؛ لا توثق الحدث الحالي مباشرةً.",
+    "detailMethodFr": "Rédaction d’Alhidaa à partir des sources listées. Photographie d’archive ou d’illustration sous licence ; elle ne documente pas directement l’événement actuel.",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Musikverein_Goldener_Saal.jpg/1280px-Musikverein_Goldener_Saal.jpg",
+    "credit": "القاعة الذهبية بالموسيكفيراين، 2004 · Clemens PFEIFFER, A-1190 Wien · CC BY-SA 3.0",
+    "creditFr": "Salle dorée du Musikverein, 2004 · Clemens PFEIFFER, A-1190 Wien · CC BY-SA 3.0",
+    "imageCreditUrl": "https://commons.wikimedia.org/wiki/File%3AMusikverein_Goldener_Saal.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "publishedAt": "2027-01-01T13:08:00.056Z",
+    "dateISO": "2027-01-01",
+    "date": "1 يناير 2027"
   }
 ];
