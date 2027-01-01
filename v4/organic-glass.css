@@ -1,97 +1,83 @@
-/* ALHIDAA — original organic glass surfaces. Geometry, type and icons stay intact. */
+/* ALHIDAA clear glass — transparent optical surfaces and elastic pointer response. */
+@property --ag-x{syntax:"<percentage>";inherits:false;initial-value:24%}
+@property --ag-y{syntax:"<percentage>";inherits:false;initial-value:13%}
+@property --ag-heat{syntax:"<number>";inherits:false;initial-value:0}
 :root{
- --ag-top:rgba(250,249,255,.40);--ag-glint:rgba(236,243,255,.34);
- --ag-base:rgba(129,142,225,.12);--ag-mid:rgba(100,116,166,.16);
- --ag-rim:rgba(217,222,255,.40);--ag-low:rgba(157,166,240,.22);
- --ag-shadow:rgba(10,12,35,.17);--ag-accent:rgba(167,151,255,.29);
- --ag-surface-radius:18px 23px 19px 25px / 47% 54% 46% 53%;
- --ag-round-radius:46% 54% 49% 51% / 50% 45% 55% 50%;
- --ag-surface:radial-gradient(ellipse at var(--ag-x,28%) var(--ag-y,12%),var(--ag-top),transparent 59%),radial-gradient(ellipse at 83% 96%,var(--ag-accent),transparent 57%),linear-gradient(144deg,var(--ag-glint),var(--ag-mid) 53%,var(--ag-base));
- --ag-shadow-in:inset 0 1px 1px var(--ag-top),inset 0 -2px 4px var(--ag-low),0 4px 10px var(--ag-shadow);
+ --ag-edge:rgba(239,246,255,.54);--ag-depth:rgba(138,159,255,.23);
+ --ag-base:rgba(255,255,255,.035);--ag-ink-shadow:rgba(0,0,0,.24);
+ --ag-symbol-base:rgba(235,240,255,.61);--ag-symbol-depth:rgba(198,214,255,.56);
+ --ag-light:.44;--ag-rim-light:.64;
 }
 body.day{
- --ag-top:rgba(255,255,255,.98);--ag-glint:rgba(255,255,255,.72);
- --ag-base:rgba(191,206,249,.32);--ag-mid:rgba(239,239,255,.46);
- --ag-rim:rgba(255,255,255,.88);--ag-low:rgba(126,139,216,.22);
- --ag-shadow:rgba(64,51,123,.12);--ag-accent:rgba(169,154,244,.26);
+ --ag-edge:rgba(255,255,255,.9);--ag-depth:rgba(69,86,147,.21);
+ --ag-base:rgba(255,255,255,.075);--ag-ink-shadow:rgba(48,48,99,.12);
+ --ag-symbol-base:rgba(255,255,255,.13);--ag-symbol-depth:rgba(219,230,255,.28);
+ --ag-light:.79;--ag-rim-light:.98;
 }
-/* Keep the short headlines readable. No movement on noninteractive labels. */
-html body #introLine.glass{
- background:var(--ag-surface)!important;border-color:var(--ag-rim)!important;
- border-radius:29px 38px 30px 41px / 51% 43% 57% 49%!important;
- box-shadow:var(--ag-shadow-in)!important;
+html body :is([data-ah-blob],#introLine.glass,.masthead .tag,.editorial-signature){
+ --ag-pill:21px 28px 20px 27px / 48% 54% 46% 52%;
+ --ag-round:46% 54% 48% 52% / 50% 45% 55% 50%;
+ --ag-lens:radial-gradient(ellipse 53% 78% at var(--ag-x,24%) var(--ag-y,13%),rgba(255,255,255,calc(var(--ag-light)*.60 + var(--ag-heat,0)*.36)) 0%,rgba(255,255,255,calc(.07 + var(--ag-heat,0)*.12)) 35%,transparent 75%),linear-gradient(151deg,rgba(255,255,255,.10),transparent 48%,rgba(166,195,255,.055)),var(--ag-base);
+ --ag-lens-rim:inset 0 1.1px 1px rgba(255,255,255,var(--ag-rim-light)),inset 0 -1.4px 1.5px var(--ag-depth),inset 1px 0 1px rgba(255,255,255,.16),0 2px 7px var(--ag-ink-shadow);
 }
-html body .masthead .tag{
- border-radius:18px 24px 16px 21px / 50% 47% 53% 50%;
- background:var(--ag-surface);box-shadow:inset 0 1px 1px var(--ag-top);
- padding-inline:.38em;box-decoration-break:clone;-webkit-box-decoration-break:clone;
+html body :is([data-ah-blob="control"],[data-ah-blob="symbol"],[data-ah-blob="label"]),html body #introLine.glass{
+ border-radius:var(--ag-pill)!important;border-color:var(--ag-edge)!important;
+ transition:border-radius 420ms cubic-bezier(.19,1.38,.36,1),scale 380ms cubic-bezier(.2,1.45,.35,1),translate 380ms cubic-bezier(.25,1.35,.36,1),--ag-x 280ms ease-out,--ag-y 280ms ease-out,--ag-heat 380ms ease-out,box-shadow 220ms ease!important;
 }
-/* Wordmark: optical underlay only; never deform the typography or signature path. */
+html body :is([data-ah-blob="control"],[data-ah-blob="label"]):not(:is(.active,.selected,[aria-pressed="true"],[aria-selected="true"],[aria-expanded="true"])),html body #introLine.glass{
+ background:var(--ag-lens)!important;box-shadow:var(--ag-lens-rim)!important;
+ -webkit-backdrop-filter:blur(2.5px) saturate(128%)!important;backdrop-filter:blur(2.5px) saturate(128%)!important;
+}
+html body .masthead .tag[data-ah-blob="label"]{padding-inline:.38em;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+html body [data-ah-blob="symbol"],html body .editorial-signature{
+ border-radius:var(--ag-round)!important;
+ background:radial-gradient(ellipse 75% 85% at var(--ag-x,24%) var(--ag-y,13%),rgba(255,255,255,calc(.48 + var(--ag-heat,0)*.4)) 0%,rgba(255,255,255,.15) 36%,transparent 78%),linear-gradient(145deg,var(--ag-symbol-base),var(--ag-symbol-depth))!important;
+ box-shadow:var(--ag-lens-rim)!important;
+}
+html body [data-ah-blob="symbol"]{-webkit-backdrop-filter:blur(2px) saturate(124%)!important;backdrop-filter:blur(2px) saturate(124%)!important}
+html body [data-ah-blob="control"][data-ah-blob-round],html body #categoryNav button[data-ah-blob-round]{border-radius:var(--ag-round)!important}
+/* Selected actions keep their existing theme and contrast, but still flex. */
+html body [data-ah-blob="control"]:is(.active,.selected,[aria-pressed="true"],[aria-selected="true"],[aria-expanded="true"])[data-ah-blob-pressed]{box-shadow:var(--ag-lens-rim),inset 0 0 14px rgba(255,255,255,.23)!important}
 html body [data-ah-blob="wordmark"]{position:relative;isolation:isolate}
 html body [data-ah-blob="wordmark"]::before{
- content:"";position:absolute;z-index:-1;pointer-events:none;
- inset:3% 8% 9%;border-radius:36% 49% 38% 43% / 48% 53% 47% 52%;
- background:radial-gradient(ellipse at var(--ag-x,29%) var(--ag-y,15%),var(--ag-top),transparent 68%),radial-gradient(ellipse at 79% 85%,var(--ag-accent),transparent 72%);
- opacity:.53;transition:opacity 180ms ease,border-radius 360ms var(--ah-ease,ease);
+ content:"";position:absolute;z-index:-1;pointer-events:none;inset:4% 9% 10%;
+ border-radius:var(--ag-round);background:radial-gradient(ellipse 65% 75% at var(--ag-x,24%) var(--ag-y,13%),rgba(255,255,255,calc(.16 + var(--ag-heat,0)*.42)),transparent 74%);
+ box-shadow:inset 0 1px 1px rgba(255,255,255,.20),inset 0 -1px 2px rgba(139,160,230,.11);opacity:.75;
+ transition:border-radius 420ms cubic-bezier(.19,1.38,.36,1),scale 420ms cubic-bezier(.19,1.38,.36,1),translate 420ms cubic-bezier(.19,1.38,.36,1),opacity 250ms ease;
+ --ag-x:inherit;--ag-y:inherit;--ag-heat:inherit;
 }
-html body [data-ah-blob="wordmark"][data-ah-blob-pressed]::before{opacity:.91;border-radius:45% 36% 49% 40% / 55% 40% 60% 45%}
-/* All compact actions use a shared optical treatment, preserving active-state colors. */
-html body [data-ah-blob="control"],html body [data-ah-blob="symbol"]{
- border-radius:var(--ag-surface-radius)!important;
- border-color:var(--ag-rim)!important;
- transition-property:border-radius,box-shadow,scale,opacity!important;
- transition-duration:320ms,180ms,150ms,150ms!important;
- transition-timing-function:cubic-bezier(.2,.8,.22,1.14),ease,var(--ah-ease,ease),ease!important;
-}
-html body [data-ah-blob="control"]:not(:is(.active,.selected,[aria-pressed="true"],[aria-selected="true"],[aria-expanded="true"])),
-html body [data-ah-blob="symbol"]{
- background:var(--ag-surface)!important;box-shadow:var(--ag-shadow-in)!important;
-}
-html body [data-ah-blob="symbol"],html body .editorial-signature{
- border-radius:var(--ag-round-radius)!important;
- background:radial-gradient(ellipse at var(--ag-x,24%) var(--ag-y,14%),#fff 0%,rgba(247,244,255,.92) 36%,rgba(193,202,243,.75) 78%,rgba(177,168,233,.88) 100%)!important;
- box-shadow:inset 0 1px 2px #fff,inset 0 -2px 3px #a9a8e455,0 3px 8px #17153522!important;
-}
-html body [data-ah-blob="control"][data-ah-blob-round]{border-radius:var(--ag-round-radius)!important}
-html body :is([data-ah-blob="control"],[data-ah-blob="symbol"]):not(:disabled):is([data-ah-blob-pressed],:active){
- border-radius:27px 15px 28px 16px / 58% 37% 63% 42%!important;
- scale:.965;
-}
-html body :is([data-ah-blob="symbol"],[data-ah-blob-round]):not(:disabled):is([data-ah-blob-pressed],:active){
- border-radius:57% 43% 42% 58% / 39% 60% 40% 61%!important;
-}
+html body [data-ah-blob="wordmark"]{transition:--ag-x 280ms ease-out,--ag-y 280ms ease-out,--ag-heat 380ms ease-out!important}
+html body .carousel-controls .arrow[data-ah-blob]{transition:--ag-x 280ms ease-out,--ag-y 280ms ease-out,--ag-heat 380ms ease-out!important}
 html body .carousel-controls .arrow[data-ah-blob]::before{
- border-radius:var(--ag-round-radius)!important;background:var(--ag-surface)!important;
- border-color:var(--ag-rim)!important;box-shadow:var(--ag-shadow-in)!important;
- transition:border-radius 320ms cubic-bezier(.2,.8,.22,1.14),transform 180ms var(--ah-ease,ease)!important;
+ --ag-x:inherit;--ag-y:inherit;--ag-heat:inherit;
+ border-radius:var(--ag-round)!important;background:var(--ag-lens)!important;border-color:var(--ag-edge)!important;box-shadow:var(--ag-lens-rim)!important;
+ -webkit-backdrop-filter:blur(2px) saturate(125%)!important;backdrop-filter:blur(2px) saturate(125%)!important;
+ transition:border-radius 420ms cubic-bezier(.19,1.38,.36,1),scale 380ms cubic-bezier(.2,1.45,.35,1),translate 380ms cubic-bezier(.2,1.45,.35,1)!important;
 }
-html body .carousel-controls .arrow[data-ah-blob-pressed]::before{
- border-radius:57% 43% 42% 58% / 39% 60% 40% 61%!important;
+/* Direct contact: the lens follows the finger and its outline stretches toward it. */
+html body [data-ah-blob-hover]{--ag-heat:.24;transition-duration:180ms,180ms,180ms,50ms,50ms,150ms,180ms!important}
+html body [data-ah-blob-pressed]{--ag-heat:1}
+html body :is([data-ah-blob="control"],[data-ah-blob="symbol"],[data-ah-blob="label"])[data-ah-blob-pressed],html body #introLine.glass[data-ah-blob-pressed]{
+ scale:.94!important;translate:var(--ag-dx,0px) var(--ag-dy,0px)!important;
+ transition:border-radius 45ms linear,scale 90ms ease-out,translate 45ms linear,--ag-x 35ms linear,--ag-y 35ms linear,--ag-heat 80ms ease-out!important;
 }
+html body [data-ah-blob="label"][data-ah-blob-pressed]{scale:.98!important}
+html body [data-ah-blob="wordmark"][data-ah-blob-pressed]::before,html body .carousel-controls .arrow[data-ah-blob-pressed]::before{scale:.91!important;translate:var(--ag-dx,0px) var(--ag-dy,0px)!important;transition:border-radius 45ms linear,scale 80ms ease-out,translate 45ms linear!important}
+html body :is([data-ah-blob="wordmark"],[data-ah-blob="arrow"])[data-ah-blob-pressed]{transition:--ag-x 35ms linear,--ag-y 35ms linear,--ag-heat 80ms ease-out!important}
+@keyframes agClearRebound{0%{scale:.94}42%{scale:1.035}72%{scale:.992}100%{scale:1}}
+@keyframes agLabelRebound{0%{scale:.98}42%{scale:1.015}72%{scale:.998}100%{scale:1}}
+html body :is([data-ah-blob="control"],[data-ah-blob="symbol"])[data-ah-blob-rebound]:not([data-ah-blob-pressed]){animation:agClearRebound 420ms cubic-bezier(.2,.65,.28,1) both!important}
+html body [data-ah-blob="label"][data-ah-blob-rebound]:not([data-ah-blob-pressed]),html body [data-ah-blob="wordmark"][data-ah-blob-rebound]:not([data-ah-blob-pressed])::before{animation:agLabelRebound 420ms ease-out both!important}
+html body .carousel-controls .arrow[data-ah-blob-rebound]:not([data-ah-blob-pressed])::before{animation:agClearRebound 420ms cubic-bezier(.2,.65,.28,1) both!important}
 html body [data-ah-blob]:focus-visible{outline:2px solid #9786f0;outline-offset:3px}
 html body [data-ah-blob]:disabled{cursor:not-allowed}
-@media(prefers-reduced-motion:reduce){
- html body [data-ah-blob],html body [data-ah-blob]::before{transition:none!important;animation:none!important;scale:1!important}
-}
-html[data-ah-reduced-motion="true"] body [data-ah-blob],html[data-ah-reduced-motion="true"] body [data-ah-blob]::before,body.reduce-motion [data-ah-blob],body.reduce-motion [data-ah-blob]::before{transition:none!important;scale:1!important}
-@media(prefers-reduced-transparency:reduce), (prefers-contrast:more){
- html body [data-ah-blob="control"]:not(:is(.active,.selected,[aria-pressed="true"],[aria-selected="true"],[aria-expanded="true"])),html body #introLine.glass,html body .carousel-controls .arrow[data-ah-blob]::before{background:#30364d!important;box-shadow:none!important;border-color:#a6afcc!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important}
- html body.day [data-ah-blob="control"]:not(:is(.active,.selected,[aria-pressed="true"],[aria-selected="true"],[aria-expanded="true"])),html body.day #introLine.glass,html body.day .carousel-controls .arrow[data-ah-blob]::before{background:#f4f2ff!important;border-color:#78708f!important}
+html[data-ah-reduced-motion="true"] body [data-ah-blob],html[data-ah-reduced-motion="true"] body [data-ah-blob]::before,body.reduce-motion [data-ah-blob],body.reduce-motion [data-ah-blob]::before{transition:none!important;animation:none!important;scale:1!important;translate:none!important}
+@media(prefers-reduced-motion:reduce){html body [data-ah-blob],html body [data-ah-blob]::before{transition:none!important;animation:none!important;scale:1!important;translate:none!important}}
+@media(prefers-reduced-transparency:reduce),(prefers-contrast:more){
+ html body :is([data-ah-blob="control"],[data-ah-blob="label"]):not(:is(.active,.selected,[aria-pressed="true"],[aria-selected="true"],[aria-expanded="true"])),html body #introLine.glass,html body .carousel-controls .arrow[data-ah-blob]::before{background:#30364d!important;box-shadow:none!important;border-color:#a6afcc!important;-webkit-backdrop-filter:none!important;backdrop-filter:none!important}
+ html body.day :is([data-ah-blob="control"],[data-ah-blob="label"]):not(:is(.active,.selected,[aria-pressed="true"],[aria-selected="true"],[aria-expanded="true"])),html body.day #introLine.glass,html body.day .carousel-controls .arrow[data-ah-blob]::before{background:#f4f2ff!important;border-color:#78708f!important}
  html body [data-ah-blob="wordmark"]::before{display:none}
 }
-html body.high-contrast [data-ah-blob="control"]:not(:is(.active,.selected,[aria-pressed="true"],[aria-selected="true"],[aria-expanded="true"])),html body.high-contrast #introLine.glass{background:#30364d!important;box-shadow:none!important;border-color:#a6afcc!important}
-html body.day.high-contrast [data-ah-blob="control"]:not(:is(.active,.selected,[aria-pressed="true"],[aria-selected="true"],[aria-expanded="true"])),html body.day.high-contrast #introLine.glass{background:#f4f2ff!important;border-color:#78708f!important}
-@media(forced-colors:active){
- html body [data-ah-blob="control"],html body [data-ah-blob="symbol"],html body #introLine.glass,html body .carousel-controls .arrow[data-ah-blob]::before,html body .editorial-signature{background:ButtonFace!important;border-color:ButtonText!important;box-shadow:none!important;color:ButtonText!important}
- html body [data-ah-blob="wordmark"]::before{display:none}
-}
-
-/* Preserve the geometry of the home icon and all existing selected colors. */
-html body #categoryNav button[data-ah-blob-round]{border-radius:var(--ag-round-radius)!important}
-html body #categoryNav button[data-ah-blob-pressed]{border-radius:57% 43% 42% 58% / 39% 60% 40% 61%!important}
-
-/* Resolve layered optical variables at each surface, so theme and contact coordinates inherit locally. */
-html body :is([data-ah-blob],#introLine.glass,.masthead .tag){
- --ag-surface:radial-gradient(ellipse at var(--ag-x,28%) var(--ag-y,12%),var(--ag-top),transparent 59%),radial-gradient(ellipse at 83% 96%,var(--ag-accent),transparent 57%),linear-gradient(144deg,var(--ag-glint),var(--ag-mid) 53%,var(--ag-base));
- --ag-shadow-in:inset 0 1px 1px var(--ag-top),inset 0 -2px 4px var(--ag-low),0 4px 10px var(--ag-shadow);
-}
+html body.high-contrast :is([data-ah-blob="control"],[data-ah-blob="label"]):not(:is(.active,.selected,[aria-pressed="true"],[aria-selected="true"],[aria-expanded="true"])),html body.high-contrast #introLine.glass{background:#30364d!important;box-shadow:none!important;border-color:#a6afcc!important}
+html body.day.high-contrast :is([data-ah-blob="control"],[data-ah-blob="label"]):not(:is(.active,.selected,[aria-pressed="true"],[aria-selected="true"],[aria-expanded="true"])),html body.day.high-contrast #introLine.glass{background:#f4f2ff!important;border-color:#78708f!important}
+@media(forced-colors:active){html body :is([data-ah-blob="control"],[data-ah-blob="symbol"],[data-ah-blob="label"],#introLine.glass,.editorial-signature),html body .carousel-controls .arrow[data-ah-blob]::before{background:ButtonFace!important;border-color:ButtonText!important;box-shadow:none!important;color:ButtonText!important}html body [data-ah-blob="wordmark"]::before{display:none}}
