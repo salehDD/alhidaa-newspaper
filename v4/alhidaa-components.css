@@ -39,3 +39,42 @@ html[data-ah-tool="search"] body #hubPanel .ah-search-result strong{line-height:
 html[data-ah-tool="search"] body #hubPanel .ah-search-filter[aria-pressed=true]{box-shadow:inset 0 0 0 2px var(--ah-component-ring)!important;border-color:var(--ah-component-ring)!important}
 html[data-ah-tool="search"] body #ahToolPage .ah-search-input-group:focus-within{outline:2px solid var(--ah-component-ring);outline-offset:2px}
 html[data-ah-tool="search"] body #ahToolPage .ah-search-input-group input:focus-visible{outline:none!important}
+
+/* Settings only. Keep native details and keyboard behavior. */
+#hubPanel[data-ah-ui="settings"] {
+ --menu-pane:rgba(23,26,57,.82);--menu-edge:#d4dfff42;--menu-text:#f6f5ff;
+ --menu-glow:#a999ff29;--menu-icon:#d6caff;--menu-shadow:#03062436;
+}
+body.day #hubPanel[data-ah-ui="settings"] {
+ --menu-pane:rgba(255,255,255,.77);--menu-edge:#706bb232;--menu-text:#242046;
+ --menu-glow:#8972ed24;--menu-icon:#5940ab;--menu-shadow:#35438214;
+}
+#hubPanel[data-ah-ui="settings"] .settings-group {
+ background:linear-gradient(115deg,#fff1,transparent 55%,var(--menu-glow)),var(--menu-pane);
+ border:1px solid var(--menu-edge);border-radius:20px;color:var(--menu-text);
+ box-shadow:inset 0 1px 0 #ffffff64,0 5px 15px var(--menu-shadow);
+}
+#hubPanel[data-ah-ui="settings"] .settings-group[open] {border-color:var(--ah-component-ring)}
+#hubPanel[data-ah-ui="settings"] .settings-group summary {
+ min-height:54px;touch-action:manipulation;color:var(--menu-text);outline-offset:-4px;
+}
+#hubPanel[data-ah-ui="settings"] .settings-group summary span {
+ display:grid;place-items:center;width:28px;height:28px;flex:none;border-radius:50%;
+ background:var(--menu-glow);color:var(--menu-icon);font-size:0;
+}
+#hubPanel[data-ah-ui="settings"] .settings-group summary span::after {
+ content:"";width:7px;height:7px;border:solid currentColor;border-width:0 2px 2px 0;transform:translateY(-2px) rotate(45deg)
+}
+#hubPanel[data-ah-ui="settings"] .settings-group:is([open],:active) summary,
+#hubPanel[data-ah-ui="settings"] .pref-row:active {background-color:var(--menu-glow)}
+#hubPanel[data-ah-ui="settings"] .pref-row {border-color:var(--menu-edge);border-radius:10px;padding-inline:6px}
+#hubPanel[data-ah-ui="settings"] .pref-row select {color:var(--menu-text);background-color:var(--menu-pane);max-width:52%}
+@media (prefers-reduced-motion:no-preference) {
+ body:not(.reduce-motion) #hubPanel[data-ah-ui="settings"] summary {transition:background-color .16s,transform .16s}
+ body:not(.reduce-motion) #hubPanel[data-ah-ui="settings"] summary:active {transform:scale(.985)}
+ body:not(.reduce-motion) #hubPanel[data-ah-ui="settings"] details[open] .settings-options {animation:ahSettingsIn .18s ease-out}
+}
+@keyframes ahSettingsIn {from{opacity:.6;transform:translateY(-4px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-transparency:reduce),(prefers-contrast:more) {
+ #hubPanel[data-ah-ui="settings"] .settings-group {background:Canvas;color:CanvasText;--menu-text:CanvasText;--menu-icon:CanvasText;--menu-pane:Canvas}
+}
