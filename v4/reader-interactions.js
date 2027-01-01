@@ -24,6 +24,41 @@ function migrate(s,state){
  if(old){item.vote=old.vote||null;item.value=old.value||null}
  return item;
 }
+/* Short, cancellable kinetic feedback: only committed choices get a confirmation pulse. */
+const motions=new WeakMap();
+const motionAllowed=()=>!document.body?.classList.contains("reduce-motion")&&!window.matchMedia?.("(prefers-reduced-motion: reduce)")?.matches;
+function motionGlyph(button,kind,selected){
+ if(!button||!motionAllowed())return;
+ motions.get(button)?.forEach(a=>a.cancel());
+ const glyph=button.querySelector("svg")||button;
+ if(typeof glyph.animate!=="function")return;
+ const frames=kind==="share"?["translateY(0)","translateY(-3px) scale(1.06)","translateY(0)"]:
+ !selected?["scale(1)","scale(.88)","scale(1)"]:
+ kind==="save"?["translateY(0) scale(.94)","translateY(-4px) scale(1.14)","translateY(1px) scale(.98)","translateY(0) scale(1)"]:
+ kind==="helpful"?["scale(.94) rotate(0deg)","scale(1.16) rotate(-8deg)","scale(.99) rotate(2deg)","scale(1) rotate(0deg)"]:
+ kind==="clarification"?["scale(.96)","scale(1.10) translateX(1px)","scale(1)"]:
+ kind==="more_details"?["scale(.93)","scale(1.13) translate(-1px,-1px)","scale(1)"]:
+ ["scale(.94)","scale(1.13) translateY(-2px)","scale(.99)","scale(1)"];
+ const animations=[];
+ try{
+  animations.push(glyph.animate(frames.map(transform=>({transform})),{duration:selected?360:220,easing:"cubic-bezier(.2,.76,.25,1)"}));
+  const pulse=button.querySelector(".reader-pulse");
+  if(selected&&kind!=="share"&&pulse?.animate)animations.push(pulse.animate([{opacity:.8,transform:"scale(.72)"},{opacity:.42,transform:"scale(1.02)"},{opacity:0,transform:"scale(1.19)"}],{duration:420,easing:"cubic-bezier(.12,.76,.24,1)"}));
+ }catch{}
+ motions.set(button,animations);
+}
+function initReaderMotion(root,buttons){
+ for(const b of buttons){
+  if(b.querySelector(".reader-pulse"))continue;
+  const pulse=document.createElement("i");pulse.className="reader-pulse";pulse.setAttribute("aria-hidden","true");b.append(pulse)
+ }
+ root.classList.add("reader-motion-ready");
+ for(const b of [$("share"),$("articleShareTop"),$("articleStory")].filter(Boolean))b.addEventListener("click",()=>motionGlyph(b,"share",false));
+ const copy=$("copy");
+ if(copy&&typeof MutationObserver==="function")new MutationObserver(()=>{
+  if(["تم نسخ رابط الخبر.","Lien de l’article copié."].includes(copy.textContent.trim()))motionGlyph(copy,"copy",true)
+ }).observe(copy,{subtree:true,childList:true,characterData:true});
+}
 function mount(story,lang){
  const fr=lang==="fr", t=(ar,en)=>fr?en:ar;
  const root=$("readerFeedback"),bar=$("readerReactions"),status=$("readerStatus");if(!root)return;
@@ -38,7 +73,7 @@ function mount(story,lang){
  $("shareText").textContent=t(...choices.share);
  $("readerLibraryText").textContent=t("المحفوظات","Articles enregistrés");
  $("readerLibrary").href="./saved.html?lang="+lang;
- const buttons=[...root.querySelectorAll("[data-reader-choice]")];
+ const buttons=[...root.querySelectorAll("[data-reader-choice]")];initReaderMotion(root,buttons);
  const paint=()=>{
   for(const b of buttons){
    const c=b.dataset.readerChoice;
@@ -51,16 +86,18 @@ function mount(story,lang){
  for(const b of buttons)b.addEventListener("click",()=>{
   state=parse(KEY);
   item={...migrate(story,state),...info(story)};
-  const c=b.dataset.readerChoice;
+  const c=b.dataset.readerChoice,before={...item};
   if(c==="save"){item.saved=!item.saved;item.savedAt=item.saved?Date.now():0}
   else if(c==="helpful"||c==="clarification")item.vote=item.vote===c?null:c;
   else item.value=item.value===c?null:c;
   state[k]=item;
   if(k!==fallback(story.title)&&state[fallback(story.title)])delete state[fallback(story.title)];
   const persisted=save(state);
+  if(!persisted)item=before;
   paint();
   const selected=b.getAttribute("aria-pressed")==="true";
   status.textContent=!persisted?t("تعذر الحفظ على هذا الجهاز.","Enregistrement impossible sur cet appareil."):c==="save"?(selected?t("أضيفت المادة إلى محفوظاتك.","Article ajouté à votre liste."):t("أزيلت المادة من المحفوظات.","Article retiré de votre liste.")):(selected?t("شكرًا على ملاحظتك.","Merci pour votre retour."):t("أُلغي اختيارك.","Choix annulé."));
+  if(persisted)motionGlyph(b,c,selected);
   if(persisted&&selected)document.dispatchEvent(new CustomEvent("alhidaa-reader-choice",{detail:{kind:c,article:item.id}}));
  });
  window.addEventListener("pageshow",()=>{state=parse(KEY);item={...migrate(story,state),...info(story)};paint()});

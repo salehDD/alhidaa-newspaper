@@ -24,3 +24,21 @@ body.day #readerFeedback{--rg-ink:#30294a;--rg-accent:#5e46b5;--rg-rim:#a498cf49
 @media(prefers-reduced-motion:reduce){#readerFeedback .reader-glass button{transition:none!important;scale:1!important}}
 @media(prefers-contrast:more){#readerFeedback .reader-glass,#readerFeedback .reader-glass button[aria-pressed="true"]{border-color:currentColor}}
 @media(prefers-reduced-transparency:reduce){#readerFeedback .reader-glass{-webkit-backdrop-filter:none;backdrop-filter:none;background:#28233e}body.day #readerFeedback .reader-glass{background:#f5f1fc}}
+
+/* ALHIDAA — translucent, tactile feedback using the existing reader symbols. */
+#readerFeedback{--rg-flash:#c8b6ff85;--rg-pulse:#c8bcff9c;--rg-active-top:#c4b6ff35;--rg-active-bottom:#9a83fb13}
+body.day #readerFeedback{--rg-flash:#ffffffdc;--rg-pulse:#8b73d974;--rg-active-top:#ffffffb5;--rg-active-bottom:#baadf440}
+#readerFeedback .reader-glass button{position:relative;isolation:isolate;overflow:hidden;transition:background 220ms ease,border-color 220ms ease,color 160ms ease,scale 190ms cubic-bezier(.18,.84,.28,1)}
+#readerFeedback .reader-glass button::before{content:"";position:absolute;inset:0;z-index:-1;border-radius:inherit;pointer-events:none;opacity:0;background:radial-gradient(ellipse at 50% 8%,var(--rg-flash),transparent 66%);transition:opacity 180ms ease}
+#readerFeedback .reader-glass button:is(:active,[aria-pressed="true"])::before{opacity:.72}
+#readerFeedback .reader-glass button[aria-pressed="true"]{background:linear-gradient(145deg,var(--rg-active-top),var(--rg-active-bottom));box-shadow:inset 0 1px 0 var(--rg-flash),inset 0 -1px 0 var(--rg-rim);border-color:var(--rg-rim)}
+#readerFeedback .reader-glass button svg{position:relative;transform-origin:50% 55%;transition:fill 170ms ease,stroke-width 170ms ease}
+#readerFeedback #reactSave[aria-pressed="true"] svg{fill:var(--rg-accent);stroke:var(--rg-accent)}
+#readerFeedback .reader-pulse{position:absolute;inset:3px;z-index:2;border:1px solid var(--rg-pulse);border-radius:inherit;opacity:0;pointer-events:none;transform-origin:center}
+#readerFeedback .reader-glass button:active{scale:.95}
+#readerFeedback .reader-utility :is(a,button){transition:opacity .18s ease,scale .18s cubic-bezier(.18,.84,.28,1)}
+#readerFeedback .reader-utility :is(a,button):active{scale:.95;opacity:1}
+body.reduce-motion #readerFeedback .reader-glass button,body.reduce-motion #readerFeedback .reader-glass button svg,body.reduce-motion #readerFeedback .reader-glass button::before,body.reduce-motion #readerFeedback .reader-utility :is(a,button){transition:none!important;animation:none!important;transform:none!important;scale:1!important}
+@media(prefers-reduced-motion:reduce){#readerFeedback .reader-glass button,#readerFeedback .reader-glass button svg,#readerFeedback .reader-glass button::before,#readerFeedback .reader-utility :is(a,button){transition:none!important;animation:none!important;transform:none!important;scale:1!important}}
+@media(prefers-contrast:more){#readerFeedback .reader-glass button[aria-pressed="true"]{border:1px solid currentColor}}
+@media(forced-colors:active){#readerFeedback .reader-glass button[aria-pressed="true"]{border-color:Highlight;color:Highlight}#readerFeedback .reader-pulse,#readerFeedback .reader-glass button::before{display:none}}
