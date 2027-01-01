@@ -1,7 +1,7 @@
 <!doctype html>
 <html data-alhidaa-layout="home" lang="ar" dir="rtl">
 <head>
-<script id="ah-tool-route">(()=>{const u=new URL(location.href),valid=["settings","research","articles","podcast","voice"],p=u.searchParams.get("panel");if(/\/tools(?:\.html)?\/?$/.test(u.pathname)&&valid.includes(p))document.documentElement.dataset.ahTool=p;else if(/\/tools(?:\.html)?\/?$/.test(u.pathname))document.documentElement.dataset.ahTool="settings"})();</script>
+<script id="ah-tool-route">(()=>{const u=new URL(location.href),valid=["settings","research","articles","podcast","voice"],p=u.searchParams.get("panel");if(/(?:^\/$|\/index(?:\.html)?$|\/tools(?:\.html)?\/?$)/.test(u.pathname)&&valid.includes(p))document.documentElement.dataset.ahTool=p;else if(/\/tools(?:\.html)?\/?$/.test(u.pathname))document.documentElement.dataset.ahTool="settings"})();</script>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
 <meta name="theme-color" content="#e2e4ff"><meta name="description" content="صحيفة الحِداء (الحداء / ALHIDAA)، صحيفة رقمية مستقلة في موريتانيا، تقدم الأخبار والتقارير والتحليلات والصحافة الموثوقة بالعربية والفرنسية.">
 <meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="apple-mobile-web-app-title" content="الحِداء">
@@ -2364,7 +2364,7 @@ document.getElementById("stopNews").onclick=()=>{bulletinController?.stop();synt
 document.querySelectorAll(".hub-tile[data-panel],#headerSettings[data-panel]").forEach(btn=>{
  const p=btn.dataset.panel;if(!Object.hasOwn(toolTitles,p))return;
  btn.removeAttribute("aria-expanded");btn.removeAttribute("aria-controls");
- btn.addEventListener("click",()=>{if(toolMode===p)return;const href="./tools?"+new URLSearchParams({panel:p,lang});window.AlhidaaNavigation?.prepare(href,btn);location.assign(href)});
+ btn.addEventListener("click",()=>{if(toolMode===p)return;const href="./?"+new URLSearchParams({panel:p,lang});window.AlhidaaNavigation?.prepare(href,btn);location.assign(href)});
 });
 if("serviceWorker" in navigator && location.protocol.startsWith("http"))window.addEventListener("load",()=>navigator.serviceWorker.register("./sw.js",{updateViaCache:"none"}).catch(()=>{}));
 // Each page region is initialized independently: one broken widget must not blank the newspaper.
