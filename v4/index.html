@@ -1402,6 +1402,24 @@ body #hub .prism-tools .prism-tool[aria-expanded="true"] .prism-edge-mid{stop-co
 body #hub .prism-tools .prism-tool{background:none!important;border:0!important;box-shadow:none!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important}
 body #hub .prism-tools .prism-tool>.hub-icon svg{filter:none}
 @media(forced-colors:active){body #hub .prism-tools .prism-tool{border:1px solid ButtonText!important}}
+
+/* ALHIDAA — tactile glass prisms, independent of the editorial layout. */
+body #hub .prism-tools .prism-tool{transition:transform 240ms cubic-bezier(.18,.8,.25,1),scale 240ms cubic-bezier(.18,.8,.25,1)!important}
+body #hub .prism-tools .prism-tool>.prism-body{transition:transform 240ms cubic-bezier(.18,.8,.25,1),filter 200ms ease!important}
+body #hub .prism-tools .prism-tool>.hub-icon{transition:transform 250ms cubic-bezier(.18,.8,.25,1)}
+body #hub .prism-tools .prism-tool .ah-prism-touch-glint{opacity:0;transition:opacity 210ms ease;pointer-events:none}
+body #hub .prism-tools .prism-tool:is(.ah-prism-pressed,:focus-visible) .ah-prism-touch-glint{opacity:.9}
+body #hub .prism-tools .prism-tool[aria-expanded="true"]:not(.ah-prism-pressed) .ah-prism-touch-glint{opacity:.33}
+body #hub .prism-tools .prism-tool.ah-prism-pressed{scale:.96;transform:none}
+body #hub .prism-tools .prism-tool.ah-prism-pressed>.prism-body{transform:scale(.99);filter:drop-shadow(0 3px 8px var(--prism-glow))}
+body #hub .prism-tools .prism-tool.ah-prism-pressed>.hub-icon{transform:translateY(1px)}
+body #hub .prism-tools.prism-in-view .prism-tool>.prism-body{animation:none}
+#hubPanel.ah-prism-panel-motion:not([hidden]){animation:none}
+@media(prefers-reduced-motion:reduce){
+ body #hub .prism-tools .prism-tool,body #hub .prism-tools .prism-tool>.prism-body,body #hub .prism-tools .prism-tool>.hub-icon,body #hub .prism-tools .prism-tool .ah-prism-touch-glint{animation:none!important;transition:none!important;transform:none!important;scale:1!important}
+}
+body.reduce-motion #hub .prism-tools .prism-tool,body.reduce-motion #hub .prism-tools .prism-tool>.prism-body,body.reduce-motion #hub .prism-tools .prism-tool>.hub-icon,body.reduce-motion #hub .prism-tools .prism-tool .ah-prism-touch-glint{animation:none!important;transition:none!important;transform:none!important;scale:1!important}
+@media(forced-colors:active){body #hub .prism-tools .prism-tool .ah-prism-touch-glint{display:none}}
 </style><style id="alhidaa-space-prism-depth">
 /* SPACE PRISM LANGUAGE — glass depth and motion, without replacing editorial content. */
 body #hub .weekly-grid{perspective:1000px;gap:14px}
@@ -2416,5 +2434,57 @@ if(stage)stage.addEventListener("pointermove",e=>{if(e.pointerType!=="mouse"||dr
 })();
 </script>
 
-<script src="./space-nav.js?v=20261227-space" defer></script><script src="./alhidaa-analytics.js?v=20261224-1" defer></script><script src="./alhidaa-history.js" defer></script><script id="alhidaa-about-links">(()=>{"use strict";const sync=()=>{const fr=document.documentElement.lang==="fr",lang=fr?"fr":"ar",label=fr?"À propos d’Alhidaa — notre ligne éditoriale":"عن الحِداء — هويتنا التحريرية";document.querySelectorAll("a.about-link").forEach(a=>{a.href="./about.html?lang="+lang;a.setAttribute("aria-label",label);a.title=label;})};sync();new MutationObserver(sync).observe(document.documentElement,{attributes:true,attributeFilter:["lang"]});window.addEventListener("pageshow",sync);})();</script><script id="alhidaa-prism-state">(()=>{const panel=document.getElementById("hubPanel");const buttons=document.querySelectorAll(".prism-tools button[data-panel]");if(!panel||!buttons.length)return;const grid=document.querySelector(".prism-tools");if(grid&&"IntersectionObserver" in window){new IntersectionObserver(entries=>entries.forEach(entry=>grid.classList.toggle("prism-in-view",entry.isIntersecting)),{threshold:.2}).observe(grid)}const sync=()=>buttons.forEach(btn=>btn.setAttribute("aria-expanded",String(!panel.hidden&&panel.dataset.activePanel===btn.dataset.panel)));new MutationObserver(sync).observe(panel,{attributes:true,attributeFilter:["hidden","data-active-panel"]});sync()})();</script><script id="alhidaa-space-prism-interaction">(()=>{"use strict";const hub=document.getElementById("hub");if(!hub)return;const trigger=hub.querySelector(".history-prism-trigger"),details=hub.querySelector("#historyDetails");if(trigger&&details){const sync=()=>trigger.setAttribute("aria-expanded",String(details.open));trigger.addEventListener("click",()=>{details.open=!details.open;sync()});details.addEventListener("toggle",sync);sync()}if("IntersectionObserver"in window){const observer=new IntersectionObserver(entries=>entries.forEach(({target,isIntersecting})=>target.classList.toggle("hub-passing",isIntersecting)),{threshold:.23});hub.querySelectorAll(".weekly-grid>.weekly-card,.history-card").forEach(card=>observer.observe(card))}})();</script><script>(()=>{const a=document.getElementById("homeReaderLibrary");if(!a)return;const sync=()=>{const fr=document.documentElement.lang==="fr";a.href="./saved.html?lang="+(fr?"fr":"ar");a.textContent=fr?"Articles enregistrés":"المحفوظات"};sync();new MutationObserver(sync).observe(document.documentElement,{attributes:true,attributeFilter:["lang"]});})();</script></body></html>
+<script src="./space-nav.js?v=20261227-space" defer></script><script src="./alhidaa-analytics.js?v=20261224-1" defer></script><script src="./alhidaa-history.js" defer></script><script id="alhidaa-about-links">(()=>{"use strict";const sync=()=>{const fr=document.documentElement.lang==="fr",lang=fr?"fr":"ar",label=fr?"À propos d’Alhidaa — notre ligne éditoriale":"عن الحِداء — هويتنا التحريرية";document.querySelectorAll("a.about-link").forEach(a=>{a.href="./about.html?lang="+lang;a.setAttribute("aria-label",label);a.title=label;})};sync();new MutationObserver(sync).observe(document.documentElement,{attributes:true,attributeFilter:["lang"]});window.addEventListener("pageshow",sync);})();</script><script id="alhidaa-prism-state">
+(()=>{
+ "use strict";
+ const panel=document.getElementById("hubPanel"),grid=document.querySelector(".prism-tools");
+ if(!grid||!panel)return;
+ const buttons=[...grid.querySelectorAll("button[data-panel]")],tools=[...grid.querySelectorAll(".prism-tool")];
+ const motionOff=()=>document.body.classList.contains("reduce-motion")||matchMedia("(prefers-reduced-motion: reduce)").matches;
+ const ns="http://www.w3.org/2000/svg";
+ const clamp=v=>Math.min(.92,Math.max(.08,v));
+ tools.forEach((tool,i)=>{
+  const svg=tool.querySelector(".prism-body"),defs=svg?.querySelector("defs"),face=svg?.querySelector('path[fill^="url("]');
+  if(!svg||!defs||!face)return;
+  const id="ah-prism-touch-"+(i+1),gradient=document.createElementNS(ns,"radialGradient");
+  gradient.id=id;gradient.setAttribute("cx",".5");gradient.setAttribute("cy",".45");gradient.setAttribute("r",".66");
+  [[0,".76"],[.42,".24"],[1,"0"]].forEach(([offset,opacity])=>{
+   const stop=document.createElementNS(ns,"stop");stop.setAttribute("offset",offset);stop.setAttribute("stop-color","#ffffff");stop.setAttribute("stop-opacity",opacity);gradient.append(stop)
+  });
+  defs.append(gradient);
+  const glint=face.cloneNode(false);glint.setAttribute("fill","url(#"+id+")");glint.setAttribute("stroke","none");glint.setAttribute("class","ah-prism-touch-glint");glint.setAttribute("aria-hidden","true");glint.setAttribute("pointer-events","none");face.after(glint);
+  let pointer=null,frame=0,sample=null;
+  const reset=()=>{if(frame)cancelAnimationFrame(frame);frame=0;pointer=null;sample=null;tool.classList.remove("ah-prism-pressed")};
+  const shine=()=>{frame=0;if(!sample)return;const r=face.getBoundingClientRect();if(!r.width||!r.height)return;
+   let x=(sample.x-r.left)/r.width,y=(sample.y-r.top)/r.height;
+   if(tool.classList.contains("prism-down")){x=1-x;y=1-y}
+   gradient.setAttribute("cx",String(clamp(x)));gradient.setAttribute("cy",String(clamp(y)));
+  };
+  tool.addEventListener("pointerdown",e=>{
+   if(!e.isPrimary||e.button!==0||motionOff())return;
+   pointer=e.pointerId;sample={x:e.clientX,y:e.clientY};shine();tool.classList.add("ah-prism-pressed");
+  },{passive:true});
+  tool.addEventListener("pointermove",e=>{
+   if(pointer!==e.pointerId)return;sample={x:e.clientX,y:e.clientY};if(!frame)frame=requestAnimationFrame(shine)
+  },{passive:true});
+  for(const name of ["pointerup","pointercancel","pointerleave","lostpointercapture"]){
+   tool.addEventListener(name,e=>{if(e.pointerId===pointer)reset()},{passive:true});
+  }
+  tool.addEventListener("blur",reset);window.addEventListener("pagehide",reset);
+ });
+ let previous=panel.hidden?"":panel.dataset.activePanel||"",animation=null;
+ panel.classList.add("ah-prism-panel-motion");
+ const sync=()=>{
+  const key=panel.hidden?"":panel.dataset.activePanel||"";
+  buttons.forEach(btn=>btn.setAttribute("aria-expanded",String(key===btn.dataset.panel)));
+  if(key===previous)return;
+  previous=key;
+  animation?.cancel();animation=null;
+  if(!key||motionOff()||window.AlhidaaNavigation?.restoring||!panel.animate)return;
+  animation=panel.animate([{opacity:.89,transform:"translateY(7px)"},{opacity:1,transform:"translateY(0)"}],{duration:260,easing:"cubic-bezier(.16,1,.3,1)",fill:"none"});
+ };
+ new MutationObserver(sync).observe(panel,{attributes:true,attributeFilter:["hidden","data-active-panel"]});sync();
+ window.addEventListener("pageshow",sync);
+})();
+</script><script id="alhidaa-space-prism-interaction">(()=>{"use strict";const hub=document.getElementById("hub");if(!hub)return;const trigger=hub.querySelector(".history-prism-trigger"),details=hub.querySelector("#historyDetails");if(trigger&&details){const sync=()=>trigger.setAttribute("aria-expanded",String(details.open));trigger.addEventListener("click",()=>{details.open=!details.open;sync()});details.addEventListener("toggle",sync);sync()}if("IntersectionObserver"in window){const observer=new IntersectionObserver(entries=>entries.forEach(({target,isIntersecting})=>target.classList.toggle("hub-passing",isIntersecting)),{threshold:.23});hub.querySelectorAll(".weekly-grid>.weekly-card,.history-card").forEach(card=>observer.observe(card))}})();</script><script>(()=>{const a=document.getElementById("homeReaderLibrary");if(!a)return;const sync=()=>{const fr=document.documentElement.lang==="fr";a.href="./saved.html?lang="+(fr?"fr":"ar");a.textContent=fr?"Articles enregistrés":"المحفوظات"};sync();new MutationObserver(sync).observe(document.documentElement,{attributes:true,attributeFilter:["lang"]});})();</script></body></html>
 <!-- V4 Pages path-filter verification -->
