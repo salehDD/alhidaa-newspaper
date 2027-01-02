@@ -1032,3 +1032,38 @@ for (const item of [
   if (index < 0) stories.unshift(item);
   else stories[index] = item;
 }
+
+if (!stories.some(s=>s.id==="news-mauritania-brazil-lula-20270102")) stories.unshift({
+  "id": "news-mauritania-brazil-lula-20270102",
+  "section": "mauritania",
+  "cat": "موريتانيا",
+  "catFr": "Mauritanie",
+  "title": "وزير الدفاع يمثل الغزواني في تنصيب لولا دا سيلفا بالبرازيل",
+  "titleFr": "Bâ Ousmane représentera Ghazouani à l’investiture de Lula au Brésil",
+  "desc": "غادر وزير الدفاع الموريتاني با عثمان نواكشوط، الجمعة، متوجهًا إلى البرازيل لتمثيل الرئيس محمد ولد الشيخ الغزواني في مراسم تنصيب لويس إيناسيو لولا دا سيلفا لولاية رئاسية جديدة.",
+  "descFr": "Le ministre mauritanien de la Défense, Bâ Ousmane, a quitté Nouakchott vendredi pour le Brésil, où il représentera le président Mohamed Ould Cheikh El Ghazouani à la cérémonie d’investiture de Luiz Inácio Lula da Silva pour un nouveau mandat.",
+  "full": "غادر وزير الدفاع الموريتاني با عثمان نواكشوط، الجمعة، متوجهًا إلى البرازيل لتمثيل الرئيس محمد ولد الشيخ الغزواني في مراسم تنصيب لويس إيناسيو لولا دا سيلفا لولاية رئاسية جديدة.\n\nومن المقرر أن تُقام المراسم الثلاثاء 5 يناير في العاصمة البرازيلية برازيليا.\n\nوكان الغزواني قد هنّأ لولا دا سيلفا بإعادة انتخابه في أكتوبر الماضي، وأعرب عن حرص موريتانيا على تطوير التعاون مع البرازيل وتنويع مجالاته.",
+  "fullFr": "Le ministre mauritanien de la Défense, Bâ Ousmane, a quitté Nouakchott vendredi pour le Brésil, où il représentera le président Mohamed Ould Cheikh El Ghazouani à la cérémonie d’investiture de Luiz Inácio Lula da Silva pour un nouveau mandat.\n\nLa cérémonie est prévue le mardi 5 janvier à Brasília, la capitale brésilienne.\n\nEn octobre dernier, le président Ghazouani avait félicité Lula pour sa réélection et exprimé la volonté de la Mauritanie de renforcer et de diversifier sa coopération avec le Brésil.",
+  "image": "ba-ousmane-brazil-20270102.webp",
+  "credit": "صورة توضيحية مولّدة بالذكاء الاصطناعي · الحِداء",
+  "creditFr": "Illustration générée par intelligence artificielle · Alhidaa",
+  "source": "الإعلام نت",
+  "sourceUrl": "https://www.elilam.net/ar/node/18864",
+  "detailSources": [
+    {
+      "label": "الإعلام نت",
+      "url": "https://www.elilam.net/ar/node/18864"
+    },
+    {
+      "label": "Tawari.info",
+      "url": "https://www.tawari.info/article/23312"
+    },
+    {
+      "label": "الوكالة الموريتانية للأنباء",
+      "url": "https://www.ami.mr/archives/271359"
+    }
+  ],
+  "dateISO": "2027-01-02",
+  "date": "2 يناير 2027",
+  "publishedAt": "2027-01-02T02:13:00.886Z"
+});
