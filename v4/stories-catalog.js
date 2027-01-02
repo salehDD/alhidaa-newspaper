@@ -826,3 +826,40 @@ const alhidaaEconomy2027 = {
   "detailMethodFr": "Dossier original d’ALHIDAA, fondé sur l’annexe financière du PLFI 2027 et le rapport du FMI de juin 2026. Montants en nouvelles ouguiyas, projections et non réalisations. Ratios et simulation calculés par ALHIDAA. Les révisions seront datées. Mise à jour du 1er janvier 2027 : effectifs, BCI, trésorerie, budgets en commission, emploi, santé, éducation, retraites et balance des paiements. Aucun montant individuel ni coût de festival non documenté."
 };
 if(!stories.some(s=>s.id===alhidaaEconomy2027.id)) stories.unshift(alhidaaEconomy2027);
+
+if (!stories.some(s=>s.id==="news-us-israel-iran-20270102")) stories.unshift({
+  "id": "news-us-israel-iran-20270102",
+  "section": "middleeast",
+  "cat": "عاجل",
+  "catFr": "Urgent",
+  "title": "عاجل | قصف أمريكي إسرائيلي على إيران وطهران تعلن إطلاق صواريخ نحو إسرائيل",
+  "titleFr": "Urgent | Frappes américaines et israéliennes sur l’Iran, Téhéran annonce des tirs de missiles vers Israël",
+  "desc": "انفجارات في طهران ومشهد مع استئناف الضربات بعد أشهر من الهدوء النسبي.",
+  "descFr": "Des explosions ont été signalées à Téhéran et à Machhad après plusieurs mois de calme relatif.",
+  "full": "شنّت الولايات المتحدة وإسرائيل ضربات مشتركة على إيران فجر السبت 2 يناير 2027 بالتوقيت المحلي، وأفادت وسائل إعلام إيرانية رسمية بسماع انفجارات في العاصمة طهران ومدينة مشهد شمال شرقي البلاد.\n\nوأعلن التلفزيون الإيراني أن بلاده أطلقت موجة أولى من الصواريخ باتجاه إسرائيل، حيث دوّت صفارات الإنذار. ولم تتوافر للحِداء عند النشر حصيلة موثوقة للضحايا أو تقدير لحجم الأضرار.\n\nوقال الرئيس الأمريكي دونالد ترامب، في منشور مساء الجمعة بتوقيت واشنطن، إن القوات الأمريكية استخدمت صواريخ وطائرات ومسيّرات في الهجوم. وهدّد باستهداف منشآت الطاقة والبنية التحتية الإيرانية إذا هاجمت طهران منشآت الطاقة في المنطقة.\n\nوقال الجيش الإسرائيلي إن العملية تستهدف إضعاف البرنامج النووي الإيراني وعرقلة جهود إعادة بنائه. وتنفي طهران سعيها إلى امتلاك سلاح نووي.\n\nوتأتي الضربات بعد أشهر من الهدوء النسبي، تعثرت خلالها المفاوضات بين واشنطن وطهران بشأن البرنامج النووي وحرية مرور السفن عبر مضيق هرمز.",
+  "fullFr": "Les États-Unis et Israël ont mené des frappes conjointes contre l’Iran à l’aube du samedi 2 janvier 2027, heure locale. Les médias officiels iraniens ont fait état d’explosions à Téhéran et à Machhad, dans le nord-est du pays.\n\nLa télévision publique iranienne a annoncé une première salve de missiles en direction d’Israël, où les sirènes d’alerte ont retenti. À l’heure de la publication, ALHIDAA ne disposait d’aucun bilan fiable des victimes ou des dégâts.\n\nDans un message publié vendredi soir, heure de Washington, le président américain Donald Trump a indiqué que les forces américaines avaient employé des missiles, des avions et des drones. Il a menacé de frapper les installations énergétiques et les infrastructures iraniennes si Téhéran s’en prenait au secteur énergétique de la région.\n\nSelon l’armée israélienne, l’opération vise à affaiblir le programme nucléaire iranien et à entraver sa reconstitution. Téhéran dément chercher à se doter de l’arme nucléaire.\n\nCes frappes interviennent après plusieurs mois de calme relatif, alors que les négociations entre Washington et Téhéran sur le nucléaire et la libre circulation des navires dans le détroit d’Ormuz sont au point mort.",
+  "source": "Reuters",
+  "sourceUrl": "https://www.reuters.com/world/europe/iran-renews-threats-hit-global-economy-if-us-strikes-again-2027-01-01/",
+  "detailSources": [
+    {
+      "label": "Reuters",
+      "url": "https://www.reuters.com/world/europe/iran-renews-threats-hit-global-economy-if-us-strikes-again-2027-01-01/"
+    },
+    {
+      "label": "Associated Press",
+      "url": "https://apnews.com/article/3f0e95770678ea3bff06f2b4313c986d"
+    },
+    {
+      "label": "Associated Press – Tehran & Mashhad",
+      "url": "https://www.2news.com/news/national/iranian-state-media-reports-explosions-in-tehran-and-other-cities-as-us-iran-tensions-ratchet/article_7283b87d-fe5f-51c3-ab42-3810bd6e47e8.html"
+    }
+  ],
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Tehran_-_Azadi_Tower.jpg/1280px-Tehran_-_Azadi_Tower.jpg",
+  "credit": "صورة أرشيفية لبرج آزادي في طهران عام 2011 · Alireza Javaheri · CC BY 3.0",
+  "creditFr": "Archives · Tour Azadi à Téhéran en 2011 · Alireza Javaheri · CC BY 3.0",
+  "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Tehran_-_Azadi_Tower.jpg",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+  "dateISO": "2027-01-02",
+  "date": "2 يناير 2027",
+  "publishedAt": "2027-01-02T00:12:34Z"
+});
