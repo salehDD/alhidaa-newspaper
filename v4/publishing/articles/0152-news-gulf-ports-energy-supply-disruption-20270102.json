@@ -1,0 +1,36 @@
+{
+  "id": "news-gulf-ports-energy-supply-disruption-20270102",
+  "section": "economy",
+  "cat": "دولي · طاقة",
+  "catFr": "Monde · Énergie",
+  "title": "اضطراب الملاحة في الخليج ومخاوف بشأن إمدادات الطاقة العالمية",
+  "titleFr": "Golfe : perturbations maritimes et inquiétudes pour l’approvisionnement énergétique mondial",
+  "desc": "قطر للطاقة تعلق عمليات موانئها وتطلب مغادرة السفن، وسط تهديدات متبادلة ومخاطر على صادرات النفط والغاز.",
+  "descFr": "QatarEnergy suspend ses opérations portuaires et demande aux navires de partir, sur fond de menaces régionales.",
+  "full": "علقت شركة قطر للطاقة، السبت، العمليات في موانئها بمدينتي رأس لفان ومسيعيد الصناعيتين حتى إشعار آخر، وطلبت من السفن المغادرة في ظل تدهور الأوضاع الأمنية عقب تجدد المواجهة بين إيران والولايات المتحدة وإسرائيل.\n\nوتحدثت تقارير متطابقة عن اضطراب عمليات الشحن في عدد من الموانئ الخليجية الأخرى، فيما أعلنت إيران قيودًا وتهديدات مرتبطة بحركة ناقلات النفط في المنطقة.\n\nويزيد التصعيد المخاوف بشأن صادرات النفط والغاز الطبيعي المسال، وتكاليف الشحن والتأمين، في منطقة تُعد من أبرز مراكز إنتاج الطاقة وتصديرها عالميًا.\n\nولم تعلن قطر للطاقة موعدًا لاستئناف العمليات، ولا يمكن الجزم بتوقف جميع حركة الملاحة أو بحجم الخسائر المحتملة من هذه التطورات.",
+  "fullFr": "QatarEnergy a suspendu samedi les opérations de ses ports industriels de Ras Laffan et Mesaieed jusqu’à nouvel ordre et demandé aux navires de partir, dans un contexte de dégradation sécuritaire après la reprise du conflit entre l’Iran, les États-Unis et Israël.\n\nDes informations concordantes font état de perturbations du transport maritime dans d’autres ports du Golfe, tandis que l’Iran a annoncé des restrictions et des menaces concernant les pétroliers dans la région.\n\nL’escalade accroît les inquiétudes pour les exportations de pétrole et de gaz naturel liquéfié, ainsi que pour les coûts du fret et de l’assurance, dans l’une des principales régions productrices et exportatrices d’énergie.\n\nQatarEnergy n’a pas indiqué de date de reprise. Aucun élément ne permet de conclure à l’arrêt de toute la navigation ni de chiffrer les pertes potentielles.",
+  "publishedAt": "2027-01-02T15:26:12Z",
+  "dateISO": "2027-01-02",
+  "date": "2 يناير 2027",
+  "source": "رويترز — تعليق عمليات الموانئ",
+  "sourceFr": "Reuters — perturbations portuaires",
+  "sourceUrl": "https://www.reuters.com/world/middle-east/middle-east-ports-order-vessels-leave-after-iran-threats-2027-01-02/",
+  "detailSources": [
+    {
+      "label": "رويترز — تعليق عمليات الموانئ",
+      "labelFr": "Reuters — perturbations portuaires",
+      "url": "https://www.reuters.com/world/middle-east/middle-east-ports-order-vessels-leave-after-iran-threats-2027-01-02/"
+    },
+    {
+      "label": "البيان — بيان قطر للطاقة",
+      "labelFr": "Al Bayan — communiqué de QatarEnergy",
+      "url": "https://www.albayan.ae/news/middle-east/qatar/1575657"
+    }
+  ],
+  "image": "https://images.euronews.com/articles/stories/10/05/45/72/1200x675_cmsv2_a0ab6061-d35d-59da-b038-9809e683787a-10054572.jpg",
+  "credit": "سفينة في مضيق هرمز قبالة بندر عباس، 8 ديسمبر 2026 (أرشيف حديث) · أسوشيتد برس عبر يورونيوز",
+  "creditFr": "Navire dans le détroit d’Ormuz au large de Bandar Abbas, 8 décembre 2026 (archives récentes) · AP via Euronews",
+  "imageCreditUrl": "https://arabic.euronews.com/2027/01/01/escalation-dominates-the-scene-as-the-new-year-begins-washington-warns-tehran-while-cuba",
+  "detailMethod": "يتناول هذا الخبر القرارات الجديدة بتعليق عمليات الموانئ، لا حوادث الناقلات المؤرشفة في ديسمبر. الصورة أرشيفية حديثة وليست توثيقًا لتعليق العمليات اليوم.",
+  "detailMethodFr": "Ce nouvel article traite des suspensions portuaires, distinctes des incidents de décembre. Photo récente d’archives, non de la suspension du jour."
+}

@@ -832,41 +832,44 @@ if (!stories.some(s=>s.id==="news-us-israel-iran-20270102")) stories.unshift({
   "section": "middleeast",
   "cat": "عاجل",
   "catFr": "Urgent",
-  "title": "عاجل | قصف أمريكي إسرائيلي على إيران.. والجيش الإسرائيلي يعلن استهداف قادة عسكريين",
-  "titleFr": "Urgent | Frappes américano-israéliennes en Iran : Israël dit avoir visé des chefs militaires",
-  "desc": "انفجارات في طهران ومشهد مع استئناف الضربات بعد أشهر من الهدوء النسبي.",
-  "descFr": "Des explosions ont été signalées à Téhéran et à Machhad après plusieurs mois de calme relatif.",
-  "full": "شنّت الولايات المتحدة وإسرائيل ضربات مشتركة على إيران فجر السبت 2 يناير 2027 بالتوقيت المحلي، وأفادت وسائل إعلام إيرانية رسمية بسماع انفجارات في العاصمة طهران ومدينة مشهد شمال شرقي البلاد.\n\nوقال الجيش الإسرائيلي إن الضربات الأولى استهدفت قادة عسكريين إيرانيين ومنصات لإطلاق الصواريخ ومنظومات دفاع جوي. ولم يتسنّ للحِداء التحقق بشكل مستقل من نتائج هذه الضربات أو مصير القادة المستهدفين.\n\nوأعلن التلفزيون الإيراني أن بلاده أطلقت موجة أولى من الصواريخ باتجاه إسرائيل، حيث دوّت صفارات الإنذار. ولم تتوافر للحِداء عند النشر حصيلة موثوقة للضحايا أو تقدير لحجم الأضرار.\n\nوقال الرئيس الأمريكي دونالد ترامب، في منشور مساء الجمعة بتوقيت واشنطن، إن القوات الأمريكية استخدمت صواريخ وطائرات ومسيّرات في الهجوم. وهدّد باستهداف منشآت الطاقة والبنية التحتية الإيرانية إذا هاجمت طهران منشآت الطاقة في المنطقة.\n\nوقال الجيش الإسرائيلي إن العملية تستهدف إضعاف البرنامج النووي الإيراني وعرقلة جهود إعادة بنائه. وتنفي طهران سعيها إلى امتلاك سلاح نووي.\n\nوتأتي الضربات بعد أشهر من الهدوء النسبي، تعثرت خلالها المفاوضات بين واشنطن وطهران بشأن البرنامج النووي وحرية مرور السفن عبر مضيق هرمز.",
-  "fullFr": "Les États-Unis et Israël ont mené des frappes conjointes contre l’Iran à l’aube du samedi 2 janvier 2027, heure locale. Les médias officiels iraniens ont fait état d’explosions à Téhéran et à Machhad, dans le nord-est du pays.\n\nSelon l’armée israélienne, les premières frappes visaient des chefs militaires iraniens, des sites de lancement de missiles et des systèmes de défense antiaérienne. ALHIDAA n’a pas pu vérifier de manière indépendante les résultats des frappes ni le sort des responsables visés.\n\nLa télévision publique iranienne a annoncé une première salve de missiles en direction d’Israël, où les sirènes d’alerte ont retenti. À l’heure de la publication, ALHIDAA ne disposait d’aucun bilan fiable des victimes ou des dégâts.\n\nDans un message publié vendredi soir, heure de Washington, le président américain Donald Trump a indiqué que les forces américaines avaient employé des missiles, des avions et des drones. Il a menacé de frapper les installations énergétiques et les infrastructures iraniennes si Téhéran s’en prenait au secteur énergétique de la région.\n\nSelon l’armée israélienne, l’opération vise à affaiblir le programme nucléaire iranien et à entraver sa reconstitution. Téhéran dément chercher à se doter de l’arme nucléaire.\n\nCes frappes interviennent après plusieurs mois de calme relatif, alors que les négociations entre Washington et Téhéran sur le nucléaire et la libre circulation des navires dans le détroit d’Ormuz sont au point mort.",
-  "source": "Reuters",
-  "sourceUrl": "https://www.reuters.com/world/europe/iran-renews-threats-hit-global-economy-if-us-strikes-again-2027-01-01/",
+  "title": "تصاعد المواجهة بين إيران والولايات المتحدة وإسرائيل وامتدادها إلى الخليج",
+  "titleFr": "Escalade entre l’Iran, les États-Unis et Israël : le conflit s’étend au Golfe",
+  "desc": "رد إيراني على الضربات الأمريكية والإسرائيلية وسط إدانات إقليمية ومخاوف من توسع الحرب.",
+  "descFr": "Les représailles iraniennes suscitent des condamnations régionales et des craintes d’extension du conflit.",
+  "full": "اتسعت المواجهة العسكرية بين إيران والولايات المتحدة وإسرائيل السبت، بعدما استأنفت واشنطن وتل أبيب ضرباتهما على إيران، وردت طهران بهجمات طالت إسرائيل وعددًا من دول الخليج، في تصعيد يهدد بتوسيع رقعة الحرب في المنطقة.\n\nوأفادت وسائل إعلام إيرانية بسماع انفجارات في عدة مدن، بينها طهران ومشهد. وأعلنت إيران تنفيذ هجمات ردًا على الضربات. وتستمر التصريحات المتبادلة بشأن نتائج العمليات وحجم الأضرار، دون أن يتسنى التحقق المستقل من جميع الروايات.\n\nوأدانت وزارة الخارجية القطرية الهجمات الإيرانية على أراضي قطر ودول المنطقة، وحذرت من تداعيات التصعيد، فيما عبرت دول أخرى عن القلق إزاء تجدد الأعمال العسكرية.\n\nوانعكس التصعيد على حركة الطيران والملاحة التجارية وإمدادات الطاقة. وتتابع الحِداء تطورات الملف، مع الفصل بين التصريحات الرسمية والوقائع التي تؤكدها مصادر مستقلة.",
+  "fullFr": "Le conflit entre l’Iran, les États-Unis et Israël s’est élargi samedi après la reprise des frappes américaines et israéliennes en Iran, suivie de représailles iraniennes touchant Israël et plusieurs pays du Golfe. Cette escalade fait craindre une extension régionale de la guerre.\n\nLes médias iraniens ont signalé des explosions dans plusieurs villes, notamment Téhéran et Machhad. L’Iran a annoncé des frappes en riposte. Les déclarations contradictoires sur les résultats et les dégâts continuent, sans que l’ensemble des versions puisse être vérifié indépendamment.\n\nLe ministère qatari des Affaires étrangères a condamné les attaques iraniennes contre le Qatar et d’autres pays de la région, tandis que plusieurs États ont exprimé leur inquiétude face à la reprise des hostilités.\n\nL’escalade affecte le transport aérien, la navigation commerciale et les approvisionnements énergétiques. ALHIDAA suit les développements en distinguant déclarations officielles et faits dûment vérifiés.",
+  "source": "رويترز · الجزيرة · التلفزيون العربي",
+  "sourceUrl": "https://www.reuters.com/world/middle-east/dubai-airport-says-some-flights-are-delayed-or-cancelled-2027-01-02/",
   "detailSources": [
     {
-      "label": "Reuters",
-      "url": "https://www.reuters.com/world/europe/iran-renews-threats-hit-global-economy-if-us-strikes-again-2027-01-01/"
+      "label": "رويترز — تجدد المواجهات",
+      "labelFr": "Reuters — reprise des hostilités",
+      "url": "https://www.reuters.com/world/middle-east/dubai-airport-says-some-flights-are-delayed-or-cancelled-2027-01-02/"
     },
     {
-      "label": "Associated Press",
-      "url": "https://apnews.com/article/3f0e95770678ea3bff06f2b4313c986d"
+      "label": "الجزيرة — امتداد الهجمات إلى الخليج",
+      "labelFr": "Al Jazeera — attaques dans le Golfe",
+      "url": "https://www.aljazeera.com/news/2027/1/2/alerts-issued-as-iran-attacks-gulf-nations-in-response-to-us-israel-strikes"
     },
     {
-      "label": "Associated Press – Tehran & Mashhad",
-      "url": "https://www.2news.com/news/national/iranian-state-media-reports-explosions-in-tehran-and-other-cities-as-us-iran-tensions-ratchet/article_7283b87d-fe5f-51c3-ab42-3810bd6e47e8.html"
-    },
-    {
-      "label": "Associated Press",
-      "url": "https://apnews.com/article/3a8d6e7932bd765ac519cd7775c17223"
+      "label": "التلفزيون العربي — إدانات قطر",
+      "labelFr": "Al Araby — condamnations du Qatar",
+      "url": "https://www.alaraby.com/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D8%B9%D8%A7%D8%AC%D9%84%D8%A9"
     }
   ],
-  "image": "https://gdb.voanews.com/83b956ca-b351-4ed1-86b7-08df5c4514b2_tv_w1023_r0.jpg",
-  "credit": "نيران ودخان في مشهد فجر 2 يناير 2027 · لقطة من فيديو نشرته صوت أمريكا بالفارسية",
-  "creditFr": "Flammes et fumée à Machhad dans la nuit du 2 janvier 2027 · Image tirée d’une vidéo publiée par VOA Persian",
-  "imageCreditUrl": "https://ir.voanews.com/a/iran-mashad-city-explosions/8242840.html",
+  "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/2027-01-02T081747Z_1288420349_RC28KPA7JTHE_RTRMADP_3_IRAN-CRISIS-1798879214.jpg?resize=1200%2C675",
+  "credit": "دخان يتصاعد في مشهد بإيران، 2 يناير 2027 · رويترز عبر الجزيرة",
+  "creditFr": "Fumée à Machhad, Iran, le 2 janvier 2027 · Reuters via Al Jazeera",
+  "imageCreditUrl": "https://www.aljazeera.com/news/2027/1/2/alerts-issued-as-iran-attacks-gulf-nations-in-response-to-us-israel-strikes",
   "licenseUrl": "",
   "dateISO": "2027-01-02",
   "date": "2 يناير 2027",
   "publishedAt": "2027-01-02T00:24:23.000Z",
-  "originalPublishedAt": "2027-01-02T00:12:34Z"
+  "originalPublishedAt": "2027-01-02T00:12:34Z",
+  "sourceFr": "Reuters · Al Jazeera · Al Araby",
+  "detailMethod": "تحديث للخبر المنشور فجر 2 يناير مع الحفاظ على الرابط وتاريخ النشر الأصلي. لا حصيلة مؤكدة مستقلة في هذه المادة؛ الصورة من تغطية اليوم.",
+  "detailMethodFr": "Mise à jour de l’article publié le 2 janvier, avec maintien du lien et de la date de publication initiale. Pas de bilan indépendant confirmé dans cet article ; photo du jour.",
+  "updatedAt": "2027-01-02T15:26:10Z"
 });
 
 // 2 January 2027 — retain the original Gaza permalink.

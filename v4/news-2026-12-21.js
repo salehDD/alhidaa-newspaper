@@ -7192,5 +7192,247 @@ const alhidaaDec21Cards = [
     "publishedAt": "2027-01-01T13:08:00.056Z",
     "dateISO": "2027-01-01",
     "date": "1 يناير 2027"
+  },
+  {
+    "id": "news-middle-east-flight-cancellations-20270102",
+    "section": "world",
+    "cat": "دولي · نقل جوي",
+    "catFr": "Monde · Transport aérien",
+    "title": "إلغاء مئات الرحلات الجوية في الشرق الأوسط مع اتساع الحرب",
+    "titleFr": "Des centaines de vols annulés au Moyen-Orient sur fond d’escalade militaire",
+    "desc": "اضطراب واسع في حركة الطيران وإغلاق أو تقييد مجالات جوية في المنطقة.",
+    "descFr": "Le trafic aérien est fortement perturbé par la fermeture ou la restriction de plusieurs espaces aériens.",
+    "full": "ألغت شركات طيران مئات الرحلات الجوية من الشرق الأوسط وإليه السبت، بعد تجدد الضربات الأمريكية والإسرائيلية على إيران واتساع المواجهة في المنطقة.\n\nوأعلن مطار دبي الدولي تأثر بعض الرحلات بالتأخير أو الإلغاء نتيجة قيود مؤقتة على المجال الجوي الإماراتي. كما تأثرت رحلات عبر مطارات أخرى بالمنطقة، وعلقت شركات دولية وإقليمية عددًا من خدماتها.\n\nوأظهرت بيانات ملاحية نشرتها تقارير دولية أن الاضطراب طال نحو ألف رحلة من الرحلات المبرمجة في المنطقة أو لم تُنفذ، مع استمرار تغير جداول الطيران. وأوصت الوكالة الأوروبية لسلامة الطيران شركات الطيران بتجنب المجالات الجوية بالمنطقة.\n\nودعت المطارات والشركات المسافرين إلى التحقق من حالة رحلاتهم مباشرة قبل التوجه إلى المطارات، نظرًا لاحتمال تغير الإجراءات في أي وقت.",
+    "fullFr": "Des compagnies aériennes ont annulé samedi des centaines de vols au départ et à destination du Moyen-Orient après la reprise des frappes américano-israéliennes contre l’Iran et l’extension du conflit.\n\nL’aéroport international de Dubaï a signalé des retards et annulations à la suite de restrictions temporaires dans l’espace aérien des Émirats arabes unis. D’autres aéroports de la région ont été affectés, et plusieurs compagnies internationales et régionales ont suspendu des liaisons.\n\nDes données du secteur aérien relayées par la presse internationale font état d’environ un millier de vols annulés ou non effectués dans la région, avec des horaires en constante évolution. L’Agence européenne de la sécurité aérienne a recommandé aux compagnies d’éviter les espaces aériens concernés.\n\nLes aéroports et transporteurs invitent les voyageurs à vérifier leur vol directement avant de se rendre à l’aéroport, les mesures pouvant évoluer rapidement.",
+    "publishedAt": "2027-01-02T15:26:11Z",
+    "dateISO": "2027-01-02",
+    "date": "2 يناير 2027",
+    "source": "رويترز — اضطراب حركة الطيران",
+    "sourceFr": "Reuters — perturbations du trafic aérien",
+    "sourceUrl": "https://www.reuters.com/world/middle-east/dubai-airport-says-some-flights-are-delayed-or-cancelled-2027-01-02/",
+    "detailSources": [
+      {
+        "label": "رويترز — اضطراب حركة الطيران",
+        "labelFr": "Reuters — perturbations du trafic aérien",
+        "url": "https://www.reuters.com/world/middle-east/dubai-airport-says-some-flights-are-delayed-or-cancelled-2027-01-02/"
+      },
+      {
+        "label": "رويترز — قرارات شركات الطيران",
+        "labelFr": "Reuters — mesures prises par les compagnies",
+        "url": "https://www.reuters.com/world/middle-east/airlines-cancel-flights-after-us-israeli-strikes-iran-2027-01-02/"
+      }
+    ],
+    "image": "https://www.thecitizen.co.tz/resource/image/11267154/landscape_ratio3x2/1200/800/ec48dc8dc3a37465f70da01b1390642c/EBA7CEA966D04680E4A7357C4601A88D/iran-crisis-israel.jpg",
+    "credit": "قاعة المغادرة ولوحة الرحلات في مطار بن غوريون، 2 يناير 2027 · رويترز عبر The Citizen",
+    "creditFr": "Tableau des départs à l’aéroport Ben-Gourion, 2 janvier 2027 · Reuters via The Citizen",
+    "imageCreditUrl": "https://www.thecitizen.co.tz/kenya/news/diaspora/dubai-flight-disruption-leaves-kenyans-stranded-as-emirates-cancels-nairobi-services-11267146",
+    "detailMethod": "تغطية مستقلة لآثار الحرب على النقل المدني. صورة اليوم؛ الأرقام متغيرة وليست حصيلة نهائية.",
+    "detailMethodFr": "Couverture des conséquences du conflit sur le transport civil. Photo du jour ; données susceptibles d’évoluer."
+  },
+  {
+    "id": "news-gulf-ports-energy-supply-disruption-20270102",
+    "section": "economy",
+    "cat": "دولي · طاقة",
+    "catFr": "Monde · Énergie",
+    "title": "اضطراب الملاحة في الخليج ومخاوف بشأن إمدادات الطاقة العالمية",
+    "titleFr": "Golfe : perturbations maritimes et inquiétudes pour l’approvisionnement énergétique mondial",
+    "desc": "قطر للطاقة تعلق عمليات موانئها وتطلب مغادرة السفن، وسط تهديدات متبادلة ومخاطر على صادرات النفط والغاز.",
+    "descFr": "QatarEnergy suspend ses opérations portuaires et demande aux navires de partir, sur fond de menaces régionales.",
+    "full": "علقت شركة قطر للطاقة، السبت، العمليات في موانئها بمدينتي رأس لفان ومسيعيد الصناعيتين حتى إشعار آخر، وطلبت من السفن المغادرة في ظل تدهور الأوضاع الأمنية عقب تجدد المواجهة بين إيران والولايات المتحدة وإسرائيل.\n\nوتحدثت تقارير متطابقة عن اضطراب عمليات الشحن في عدد من الموانئ الخليجية الأخرى، فيما أعلنت إيران قيودًا وتهديدات مرتبطة بحركة ناقلات النفط في المنطقة.\n\nويزيد التصعيد المخاوف بشأن صادرات النفط والغاز الطبيعي المسال، وتكاليف الشحن والتأمين، في منطقة تُعد من أبرز مراكز إنتاج الطاقة وتصديرها عالميًا.\n\nولم تعلن قطر للطاقة موعدًا لاستئناف العمليات، ولا يمكن الجزم بتوقف جميع حركة الملاحة أو بحجم الخسائر المحتملة من هذه التطورات.",
+    "fullFr": "QatarEnergy a suspendu samedi les opérations de ses ports industriels de Ras Laffan et Mesaieed jusqu’à nouvel ordre et demandé aux navires de partir, dans un contexte de dégradation sécuritaire après la reprise du conflit entre l’Iran, les États-Unis et Israël.\n\nDes informations concordantes font état de perturbations du transport maritime dans d’autres ports du Golfe, tandis que l’Iran a annoncé des restrictions et des menaces concernant les pétroliers dans la région.\n\nL’escalade accroît les inquiétudes pour les exportations de pétrole et de gaz naturel liquéfié, ainsi que pour les coûts du fret et de l’assurance, dans l’une des principales régions productrices et exportatrices d’énergie.\n\nQatarEnergy n’a pas indiqué de date de reprise. Aucun élément ne permet de conclure à l’arrêt de toute la navigation ni de chiffrer les pertes potentielles.",
+    "publishedAt": "2027-01-02T15:26:12Z",
+    "dateISO": "2027-01-02",
+    "date": "2 يناير 2027",
+    "source": "رويترز — تعليق عمليات الموانئ",
+    "sourceFr": "Reuters — perturbations portuaires",
+    "sourceUrl": "https://www.reuters.com/world/middle-east/middle-east-ports-order-vessels-leave-after-iran-threats-2027-01-02/",
+    "detailSources": [
+      {
+        "label": "رويترز — تعليق عمليات الموانئ",
+        "labelFr": "Reuters — perturbations portuaires",
+        "url": "https://www.reuters.com/world/middle-east/middle-east-ports-order-vessels-leave-after-iran-threats-2027-01-02/"
+      },
+      {
+        "label": "البيان — بيان قطر للطاقة",
+        "labelFr": "Al Bayan — communiqué de QatarEnergy",
+        "url": "https://www.albayan.ae/news/middle-east/qatar/1575657"
+      }
+    ],
+    "image": "https://images.euronews.com/articles/stories/10/05/45/72/1200x675_cmsv2_a0ab6061-d35d-59da-b038-9809e683787a-10054572.jpg",
+    "credit": "سفينة في مضيق هرمز قبالة بندر عباس، 8 ديسمبر 2026 (أرشيف حديث) · أسوشيتد برس عبر يورونيوز",
+    "creditFr": "Navire dans le détroit d’Ormuz au large de Bandar Abbas, 8 décembre 2026 (archives récentes) · AP via Euronews",
+    "imageCreditUrl": "https://arabic.euronews.com/2027/01/01/escalation-dominates-the-scene-as-the-new-year-begins-washington-warns-tehran-while-cuba",
+    "detailMethod": "يتناول هذا الخبر القرارات الجديدة بتعليق عمليات الموانئ، لا حوادث الناقلات المؤرشفة في ديسمبر. الصورة أرشيفية حديثة وليست توثيقًا لتعليق العمليات اليوم.",
+    "detailMethodFr": "Ce nouvel article traite des suspensions portuaires, distinctes des incidents de décembre. Photo récente d’archives, non de la suspension du jour."
+  },
+  {
+    "id": "news-nouadhibou-culture-tourism-festival-20270102",
+    "section": "culture",
+    "cat": "موريتانيا · ثقافة",
+    "catFr": "Mauritanie · Culture",
+    "title": "انطلاق أول مهرجان للثقافة والتنمية والسياحة في نواذيبو",
+    "titleFr": "Nouadhibou accueille son premier festival de la culture, du développement et du tourisme",
+    "desc": "تظاهرة تسعى إلى إبراز التراث المحلي والمواهب ودعم السياحة والوحدة الوطنية.",
+    "descFr": "La manifestation entend mettre en valeur le patrimoine local, les talents et le tourisme.",
+    "full": "انطلقت مساء الجمعة في نواذيبو النسخة الأولى من مهرجان الثقافة والوحدة والتنمية والسياحة، بحضور ممثلين عن السلطات المحلية ووزارة الثقافة وفاعلين ثقافيين.\n\nوأشرف على افتتاح المهرجان الأمين العام لوزارة الثقافة سيدي محمد جدو خطري، رفقة والي داخلت نواذيبو وكالة محمد عبد الوهاب ولد محمد فاضل. وأكد المنظمون أن التظاهرة تهدف إلى تثمين الموروث الثقافي والتعريف بخصوصيات المدينة وإتاحة مساحة للشباب والمبدعين.\n\nويضع المهرجان الثقافة والسياحة ضمن مقاربة التنمية المحلية، ويسعى إلى دعم التواصل والتنوع الثقافي. ونُشر إعلان الافتتاح صباح السبت 2 يناير.",
+    "fullFr": "La première édition du festival de la culture, de l’unité, du développement et du tourisme s’est ouverte vendredi soir à Nouadhibou en présence de représentants du ministère de la Culture, des autorités locales et d’acteurs culturels.\n\nL’ouverture a été présidée par le secrétaire général du ministère de la Culture, Sidi Mohamed Jeddou Khatri, aux côtés du wali par intérim de Dakhlet Nouadhibou, Mohamed Abdelwahab Ould Mohamed Vadel. Les organisateurs entendent valoriser le patrimoine, les particularités de la ville et les talents des jeunes et des créateurs.\n\nLa culture et le tourisme sont présentés comme des leviers du développement local, du dialogue et de la diversité culturelle. L’annonce de l’ouverture a été publiée samedi 2 janvier.",
+    "publishedAt": "2027-01-02T15:26:13Z",
+    "dateISO": "2027-01-02",
+    "date": "2 يناير 2027",
+    "source": "الوكالة الموريتانية للأنباء — افتتاح المهرجان",
+    "sourceFr": "AMI — ouverture du festival",
+    "sourceUrl": "https://ami.mr/category/%D8%A3%D9%86%D8%B4%D8%B7%D8%A9-%D8%AD%D9%83%D9%88%D9%85%D9%8A%D8%A9/article/209940-%D8%A7%D9%86%D8%B7%D9%84%D8%A7%D9%82-%D8%A7%D9%84%D9%86%D8%B3%D8%AE%D8%A9-%D8%A7%D9%84%D8%A3%D9%88%D9%84%D9%89-%D9%85%D9%86-%D9%85%D9%87%D8%B1%D8%AC%D8%A7%D9%86-%D9%86%D9%88%D8%A7%D8%B0%D9%8A%D8%A8%D9%88-%D9%84%D9%84%D8%AB%D9%82%D8%A7%D9%81%D8%A9-%D9%88%D8%A7%D9%84%D8%AA%D9%86%D9%85%D9%8A%D8%A9-%D9%88%D8%A7%D9%84%D8%B3%D9%8A%D8%A7%D8%AD%D8%A9",
+    "detailSources": [
+      {
+        "label": "الوكالة الموريتانية للأنباء — افتتاح المهرجان",
+        "labelFr": "AMI — ouverture du festival",
+        "url": "https://ami.mr/category/%D8%A3%D9%86%D8%B4%D8%B7%D8%A9-%D8%AD%D9%83%D9%88%D9%85%D9%8A%D8%A9/article/209940-%D8%A7%D9%86%D8%B7%D9%84%D8%A7%D9%82-%D8%A7%D9%84%D9%86%D8%B3%D8%AE%D8%A9-%D8%A7%D9%84%D8%A3%D9%88%D9%84%D9%89-%D9%85%D9%86-%D9%85%D9%87%D8%B1%D8%AC%D8%A7%D9%86-%D9%86%D9%88%D8%A7%D8%B0%D9%8A%D8%A8%D9%88-%D9%84%D9%84%D8%AB%D9%82%D8%A7%D9%81%D8%A9-%D9%88%D8%A7%D9%84%D8%AA%D9%86%D9%85%D9%8A%D8%A9-%D9%88%D8%A7%D9%84%D8%B3%D9%8A%D8%A7%D8%AD%D8%A9"
+      }
+    ],
+    "image": "https://ami.mr/_img?w=1000&u=https%3A%2F%2Fami.mr%2Fsecure%2Fapi%2Fpublic%2Fimages%2Fnews%2F69a6b571ddd54b2493bf8d5c42ad190b.webp",
+    "credit": "حفل افتتاح مهرجان نواذيبو، مساء 1 يناير 2027 · الوكالة الموريتانية للأنباء",
+    "creditFr": "Ouverture du festival de Nouadhibou, soirée du 1er janvier 2027 · AMI",
+    "imageCreditUrl": "https://ami.mr/category/%D8%A3%D9%86%D8%B4%D8%B7%D8%A9-%D8%AD%D9%83%D9%88%D9%85%D9%8A%D8%A9/article/209940-%D8%A7%D9%86%D8%B7%D9%84%D8%A7%D9%82-%D8%A7%D9%84%D9%86%D8%B3%D8%AE%D8%A9-%D8%A7%D9%84%D8%A3%D9%88%D9%84%D9%89-%D9%85%D9%86-%D9%85%D9%87%D8%B1%D8%AC%D8%A7%D9%86-%D9%86%D9%88%D8%A7%D8%B0%D9%8A%D8%A8%D9%88-%D9%84%D9%84%D8%AB%D9%82%D8%A7%D9%81%D8%A9-%D9%88%D8%A7%D9%84%D8%AA%D9%86%D9%85%D9%8A%D8%A9-%D9%88%D8%A7%D9%84%D8%B3%D9%8A%D8%A7%D8%AD%D8%A9",
+    "detailMethod": "تحرير من التغطية الرسمية؛ الصورة من حفل الافتتاح.",
+    "detailMethodFr": "Rédaction à partir de la couverture officielle ; photo de l’ouverture."
+  },
+  {
+    "id": "news-nouadhibou-fishmeal-investigation-call-20270102",
+    "section": "mauritania",
+    "cat": "موريتانيا · ثروة سمكية",
+    "catFr": "Mauritanie · Pêche",
+    "title": "مطالب بتحقيق في أنباء عن توجيه 900 طن من الأسماك إلى مصانع موكا",
+    "titleFr": "Nouadhibou : appel à enquêter sur le transfert présumé de 900 tonnes de poisson vers des usines de farine",
+    "desc": "النائبة عزيزة منت جدو تطالب بالتحقق من المعلومات وحماية الثروة البحرية.",
+    "descFr": "La députée Aziza Mint Jeddou demande de vérifier les informations et de protéger les ressources halieutiques.",
+    "full": "طالبت النائبة عن نواذيبو عزيزة منت جدو بفتح تحقيق في معلومات قالت إنها تلقتها بشأن توجيه حمولة سفينة تبلغ 900 طن من الأسماك السطحية الصغيرة إلى مصانع دقيق وزيوت السمك، المعروفة محليًا بمصانع موكا.\n\nوتساءلت النائبة عن مبررات استخدام تلك الكميات في صناعة دقيق السمك، في وقت يحتاج فيه السوق المحلي إلى الأسماك بوصفها مصدرًا غذائيًا. ودعت إلى حماية الثروة البحرية وتحسين تثمينها لصالح السكان.\n\nوتعيد هذه المطالب طرح النقاش حول التوازن بين الصناعات التحويلية السمكية والاستهلاك المحلي واستدامة الموارد. ولم يتسن للحِداء التحقق بشكل مستقل من الحمولة المزعومة أو وجهتها، ولم نعثر في المصادر التي راجعناها على رد رسمي بشأن الواقعة؛ لذا لا تُعد المعلومات إثباتًا لحدوثها.",
+    "fullFr": "La députée de Nouadhibou Aziza Mint Jeddou a demandé une enquête sur des informations qu’elle affirme avoir reçues concernant le transfert présumé de 900 tonnes de petits poissons pélagiques vers des usines de farine et d’huile de poisson, appelées localement « moka ».\n\nElle s’interroge sur l’utilisation de ces quantités pour produire de la farine de poisson alors que le marché local a besoin de ressources alimentaires accessibles. Elle appelle à protéger et mieux valoriser les ressources marines au bénéfice de la population.\n\nCette demande relance le débat sur l’équilibre entre transformation industrielle, consommation locale et durabilité des stocks. ALHIDAA n’a pas vérifié indépendamment le volume présumé ni sa destination, et n’a pas trouvé de réponse officielle dans les sources consultées. Ces informations ne constituent donc pas une preuve des faits.",
+    "publishedAt": "2027-01-02T15:26:14Z",
+    "dateISO": "2027-01-02",
+    "date": "2 يناير 2027",
+    "source": "الحرية نت — مطالب النائبة",
+    "sourceFr": "El Hourriya — demande de la députée",
+    "sourceUrl": "https://elhourriya.net/?p=148166",
+    "detailSources": [
+      {
+        "label": "الحرية نت — مطالب النائبة",
+        "labelFr": "El Hourriya — demande de la députée",
+        "url": "https://elhourriya.net/?p=148166"
+      }
+    ],
+    "image": "https://elhourriya.net/wp-content/uploads/2027/01/D6D3E850-E038-41A8-B47C-976512FDC630-1024x768.png",
+    "credit": "تركيب بصري للنائبة ومصنع موكا نشرته الحرية نت؛ لا يوثق الحمولة المزعومة",
+    "creditFr": "Montage de la députée et d’une usine, publié par El Hourriya ; ne documente pas le chargement présumé",
+    "imageCreditUrl": "https://elhourriya.net/?p=148166",
+    "detailMethod": "خبر عن مطالبة برلمانية؛ لم تتحقق الحِداء من الاتهام أو الحمولة، والصورة تركيب نشره المصدر.",
+    "detailMethodFr": "Article sur un appel parlementaire ; allégations et tonnage non vérifiés. Illustration composite du média source."
+  },
+  {
+    "id": "news-mauritania-wfp-funding-shortfall-20270102",
+    "section": "mauritania",
+    "cat": "موريتانيا · أمن غذائي",
+    "catFr": "Mauritanie · Sécurité alimentaire",
+    "title": "عجز بـ287 مليون دولار في تمويل خطة برنامج الأغذية العالمي بموريتانيا",
+    "titleFr": "Mauritanie : déficit de 287 millions de dollars dans le financement du plan du PAM",
+    "desc": "وثيقة البرنامج تكشف تمويل 31.17% من احتياجات خطة 2024–2028.",
+    "descFr": "Seulement 31,17 % des besoins du plan stratégique 2024–2028 sont couverts.",
+    "full": "أظهرت وثيقة الموارد الصادرة عن برنامج الأغذية العالمي في 28 ديسمبر 2026 أن خطة البرنامج في موريتانيا للفترة 2024–2028 تواجه فجوة تمويلية تبلغ نحو 287.4 مليون دولار.\n\nوتقدر احتياجات الخطة الإجمالية بـ417.6 مليون دولار، بينما بلغت المساهمات المخصصة لها نحو 130.2 مليون دولار، أي 31.17% من الاحتياجات.\n\nوتشمل أنشطة البرنامج دعم الأمن الغذائي للأسر الهشة، ومساعدة اللاجئين الماليين بمخيم امبره، ودعم التغذية المدرسية والحماية الاجتماعية.\n\nوتعكس الفجوة التمويلية احتياجات الخطة متعددة السنوات حتى نهاية 2028، ولا تعني أن جميع عمليات البرنامج توقفت أو أن هذا العجز يخص ميزانية موريتانيا لعام 2027 وحده.",
+    "fullFr": "La fiche de ressources du Programme alimentaire mondial (PAM), datée du 28 décembre 2026, fait apparaître un déficit de financement d’environ 287,4 millions de dollars pour son plan mauritanien 2024–2028.\n\nLes besoins totaux sont estimés à 417,6 millions de dollars, contre environ 130,2 millions de contributions allouées, soit 31,17 % des besoins.\n\nLe plan soutient notamment les ménages vulnérables, les réfugiés maliens du camp de Mbera, l’alimentation scolaire et la protection sociale.\n\nLe déficit concerne l’ensemble du plan pluriannuel jusqu’à fin 2028. Il ne signifie ni l’arrêt de toutes les opérations ni un déficit du seul budget mauritanien de 2027.",
+    "publishedAt": "2027-01-02T15:26:15Z",
+    "dateISO": "2027-01-02",
+    "date": "2 يناير 2027",
+    "source": "برنامج الأغذية العالمي — وثيقة وضع الموارد",
+    "sourceFr": "PAM — fiche de situation des ressources",
+    "sourceUrl": "https://one.wfp.org/operations/current_operations/ResUpdates/MR03.pdf",
+    "detailSources": [
+      {
+        "label": "برنامج الأغذية العالمي — وثيقة وضع الموارد",
+        "labelFr": "PAM — fiche de situation des ressources",
+        "url": "https://one.wfp.org/operations/current_operations/ResUpdates/MR03.pdf"
+      },
+      {
+        "label": "مدار — قراءة بيانات التمويل",
+        "labelFr": "Madar — analyse des données de financement",
+        "url": "https://eng.madar.mr/maghreb/mauritania/wfp-mauritania-resource-situation-28-december-2026-plan-2024-2028-31-percent-funded-shortfall-287-million-dollars-20270102"
+      }
+    ],
+    "image": "https://www.wfp.org/sites/default/files/styles/open_graph_image/public/images/20221206_MR_BechirMalum%2012.jpg?itok=i9k6KtpC",
+    "credit": "وجبة مدرسية في كيفة، 2022 (أرشيف) · برنامج الأغذية العالمي / بشير معلوم",
+    "creditFr": "Repas scolaire à Kiffa, 2022 (archives) · PAM / Bachir Malum",
+    "imageCreditUrl": "https://www.wfp.org/countries/mauritania",
+    "detailMethod": "الأرقام من وثيقة البرنامج الأصلية، وقورنت بتغطية مدار؛ الصورة لأحد أنشطة البرنامج في موريتانيا وليست من إعلان اليوم.",
+    "detailMethodFr": "Chiffres tirés de la fiche officielle et comparés au compte rendu de Madar ; photo d’une activité du PAM en Mauritanie, non de l’annonce du jour."
+  },
+  {
+    "id": "news-mauritania-ndiago-italian-finance-20270102",
+    "section": "economy",
+    "cat": "موريتانيا · اقتصاد",
+    "catFr": "Mauritanie · Économie",
+    "title": "تمويل إيطالي مرتقب يصل إلى 150 مليون يورو لمحطة انجاكو",
+    "titleFr": "N’Diago : un financement italien envisagé jusqu’à 150 millions d’euros",
+    "desc": "اتفاق على الشروط الرئيسية لتمويل محطة موريتانية كهربائية تعمل بالغاز بقدرة 230 ميغاواط.",
+    "descFr": "Un accord de principe porte sur le financement d’une centrale à gaz de 230 MW en Mauritanie.",
+    "full": "أعلنت شركة أكوا السعودية توقيع اتفاق بشأن الشروط الرئيسية لتسهيل تمويلي مع مؤسسة كاسا ديبوزيتي إي بريستيتي الإيطالية، بقيمة تصل إلى 150 مليون يورو، لدعم تطوير محطة انجاكو لإنتاج الكهرباء في موريتانيا.\n\nويبلغ المخطط لقدرة المحطة 230 ميغاواط، وتعتمد على الغاز الطبيعي المحلي بتقنية الدورة المركبة. ويعد المشروع أول استثمار لشركة أكوا في موريتانيا في هذا المجال.\n\nوكانت الشركة قد وقعت في يوليو 2026 اتفاقيات مع الحكومة الموريتانية والشركة الموريتانية للكهرباء لتطوير المشروع وتشغيله. ويمثل التفاهم الجديد خطوة نحو تعبئة التمويل، لكنه ليس إعلانًا عن صرف المبلغ أو اكتمال تمويل المحطة.\n\nويستهدف المشروع دعم قدرة الشبكة الوطنية على الاستجابة للطلب المتزايد على الكهرباء.",
+    "fullFr": "Le groupe saoudien Acwa a annoncé la signature de conditions principales avec l’institution financière italienne Cassa Depositi e Prestiti pour une facilité pouvant atteindre 150 millions d’euros, destinée au développement de la centrale de N’Diago en Mauritanie.\n\nLa centrale au gaz à cycle combiné doit offrir une capacité de 230 MW et utiliser du gaz naturel mauritanien. Il s’agit du premier projet d’Acwa dans le pays.\n\nEn juillet 2026, le groupe avait conclu des accords avec le gouvernement mauritanien et la Société mauritanienne d’électricité pour le développement et l’exploitation du projet. Le nouvel accord constitue une étape vers la mobilisation des fonds, et non la confirmation de leur décaissement ou d’un financement intégral.\n\nLa centrale vise à renforcer la capacité du réseau national face à la demande croissante d’électricité.",
+    "publishedAt": "2027-01-02T15:26:16Z",
+    "dateISO": "2027-01-02",
+    "date": "2 يناير 2027",
+    "source": "أكوا — إعلان الاتفاق المبدئي، 31 ديسمبر",
+    "sourceFr": "Acwa — communiqué sur les conditions principales, 31 décembre",
+    "sourceUrl": "https://acwapower.com/en/media-center/latest-news/acwa-and-cassa-depositi-e-prestiti-sign-heads-of-terms-for-up-to-eur-150-million-in-financing-for-mauritania-s-n-diago-power-plant/",
+    "detailSources": [
+      {
+        "label": "أكوا — إعلان الاتفاق المبدئي، 31 ديسمبر",
+        "labelFr": "Acwa — communiqué sur les conditions principales, 31 décembre",
+        "url": "https://acwapower.com/en/media-center/latest-news/acwa-and-cassa-depositi-e-prestiti-sign-heads-of-terms-for-up-to-eur-150-million-in-financing-for-mauritania-s-n-diago-power-plant/"
+      },
+      {
+        "label": "أكوا — اتفاقيات المشروع في يوليو",
+        "labelFr": "Acwa — accords du projet en juillet",
+        "url": "https://www.acwapower.com/en/media-center/latest-news/acwa-signs-ppp-and-ppa-for-the-n-diago-230-mw-combined-cycle-gas-project-mauritania-s-first-large-scale-gas-fired-ipp/"
+      }
+    ],
+    "image": "https://acwapower.com/media/1unhddsa/acwa-cdp-ebl-hot-signing-1.jpg",
+    "credit": "صورة التوقيع المرافقة للإعلان الرسمي · أكوا",
+    "creditFr": "Image de signature accompagnant le communiqué officiel · Acwa",
+    "imageCreditUrl": "https://acwapower.com/en/media-center/latest-news/acwa-and-cassa-depositi-e-prestiti-sign-heads-of-terms-for-up-to-eur-150-million-in-financing-for-mauritania-s-n-diago-power-plant/",
+    "detailMethod": "إعلان الشركة هو المصدر الأولي؛ التمويل المقترح ليس صرفًا نهائيًا.",
+    "detailMethodFr": "Le communiqué de la société est la source primaire ; le financement envisagé n’est pas un décaissement."
+  },
+  {
+    "id": "news-mauritania-health-unions-strike-20270102",
+    "section": "mauritania",
+    "cat": "موريتانيا · صحة",
+    "catFr": "Mauritanie · Santé",
+    "title": "14 نقابة صحية تلوّح بإضراب مفتوح احتجاجًا على تأخر المستحقات",
+    "titleFr": "Mauritanie : 14 syndicats de la santé menacent d’une grève illimitée",
+    "desc": "نقابات الصحة تعلن برنامجًا احتجاجيًا متدرجًا وتطالب بفتح حوار وتسوية مستحقات المداومة.",
+    "descFr": "Les syndicats annoncent une mobilisation progressive et réclament le paiement des indemnités de garde.",
+    "full": "أعلنت لجنة الطوارئ للنقابات المهنية في قطاع الصحة، السبت في نواكشوط، برنامجًا احتجاجيًا تصاعديًا، احتجاجًا على تأخر المستحقات المالية للعاملين في القطاع، مطالبة الحكومة بفتح حوار جاد بشأن مطالبها.\n\nوقال رئيس اللجنة، نقيب الأطباء الأخصائيين أحمد ميمين، إن مستحقات المداومة تأخرت في بعض المؤسسات الصحية خلال عام 2026 لمدة تتراوح بين أربعة وستة أشهر، وإن ملفات مالية أخرى ظلت عالقة منذ عام 2020.\n\nويبدأ البرنامج بوقفات احتجاجية في المرافق الصحية، وقد يصل إلى إضراب جزئي ثم مفتوح إذا لم تستجب الحكومة للمطالب. ووقعت البيان 14 هيئة نقابية مهنية تمثل تخصصات متعددة، بينها الأطباء والصيادلة والممرضون والقابلات والفنيون.\n\nولم تعلن اللجنة بدء إضراب مفتوح فعليًا؛ إذ ربطت التصعيد بمدى استجابة السلطات وفتح مسار تفاوضي قابل للتنفيذ.",
+    "fullFr": "Le comité d’urgence des syndicats professionnels de la santé a annoncé samedi à Nouakchott une mobilisation progressive pour protester contre le retard des paiements dus au personnel et demander l’ouverture d’un dialogue avec le gouvernement.\n\nSon président, le syndicaliste des médecins spécialistes Ahmed Mimine, a affirmé que les indemnités de garde accusaient dans certains établissements quatre à six mois de retard en 2026, tandis que des dossiers financiers restent en suspens depuis 2020.\n\nLe programme prévoit d’abord des rassemblements dans les structures de santé et pourrait déboucher sur une grève partielle, puis illimitée, en l’absence de réponse. Quatorze organisations professionnelles ont signé le communiqué, représentant notamment médecins, pharmaciens, infirmiers, sages-femmes et techniciens.\n\nLe déclenchement d’une grève illimitée n’a pas été annoncé : cette étape dépend de la réponse des autorités et de l’ouverture de négociations.",
+    "publishedAt": "2027-01-02T15:26:17Z",
+    "dateISO": "2027-01-02",
+    "date": "2 يناير 2027",
+    "source": "الأخبار — المؤتمر الصحفي للنقابات",
+    "sourceFr": "Alakhbar — conférence des syndicats",
+    "sourceUrl": "https://www.alakhbar.info/6b38ee2eefe5970001b0f99b/",
+    "detailSources": [
+      {
+        "label": "الأخبار — المؤتمر الصحفي للنقابات",
+        "labelFr": "Alakhbar — conférence des syndicats",
+        "url": "https://www.alakhbar.info/6b38ee2eefe5970001b0f99b/"
+      },
+      {
+        "label": "تفاصيل — مطالب النقابات",
+        "labelFr": "Tefassil — revendications",
+        "url": "https://tefassil.mr/ar/news/post-27-01-0018"
+      }
+    ],
+    "image": "https://www.alakhbar.info/content/images/size/w1304/format/webp/2027/01/be2d25d3-3318-4aaf-baee-d8a165bcc523.jpeg",
+    "credit": "المؤتمر الصحفي للنقابات الصحية في نواكشوط، 2 يناير 2027 · الأخبار",
+    "creditFr": "Conférence des syndicats de la santé à Nouakchott, 2 janvier 2027 · Alakhbar",
+    "imageCreditUrl": "https://www.alakhbar.info/6b38ee2eefe5970001b0f99b/",
+    "detailMethod": "قورنت تغطيتان محليتان؛ فُصلت المطالب عن بدء الإضراب. الصورة من تغطية المؤتمر.",
+    "detailMethodFr": "Deux articles locaux comparés ; distinction entre revendications et déclenchement de la grève. Photo de la conférence."
   }
 ];

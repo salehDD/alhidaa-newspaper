@@ -1,0 +1,36 @@
+{
+  "id": "news-mauritania-wfp-funding-shortfall-20270102",
+  "section": "mauritania",
+  "cat": "موريتانيا · أمن غذائي",
+  "catFr": "Mauritanie · Sécurité alimentaire",
+  "title": "عجز بـ287 مليون دولار في تمويل خطة برنامج الأغذية العالمي بموريتانيا",
+  "titleFr": "Mauritanie : déficit de 287 millions de dollars dans le financement du plan du PAM",
+  "desc": "وثيقة البرنامج تكشف تمويل 31.17% من احتياجات خطة 2024–2028.",
+  "descFr": "Seulement 31,17 % des besoins du plan stratégique 2024–2028 sont couverts.",
+  "full": "أظهرت وثيقة الموارد الصادرة عن برنامج الأغذية العالمي في 28 ديسمبر 2026 أن خطة البرنامج في موريتانيا للفترة 2024–2028 تواجه فجوة تمويلية تبلغ نحو 287.4 مليون دولار.\n\nوتقدر احتياجات الخطة الإجمالية بـ417.6 مليون دولار، بينما بلغت المساهمات المخصصة لها نحو 130.2 مليون دولار، أي 31.17% من الاحتياجات.\n\nوتشمل أنشطة البرنامج دعم الأمن الغذائي للأسر الهشة، ومساعدة اللاجئين الماليين بمخيم امبره، ودعم التغذية المدرسية والحماية الاجتماعية.\n\nوتعكس الفجوة التمويلية احتياجات الخطة متعددة السنوات حتى نهاية 2028، ولا تعني أن جميع عمليات البرنامج توقفت أو أن هذا العجز يخص ميزانية موريتانيا لعام 2027 وحده.",
+  "fullFr": "La fiche de ressources du Programme alimentaire mondial (PAM), datée du 28 décembre 2026, fait apparaître un déficit de financement d’environ 287,4 millions de dollars pour son plan mauritanien 2024–2028.\n\nLes besoins totaux sont estimés à 417,6 millions de dollars, contre environ 130,2 millions de contributions allouées, soit 31,17 % des besoins.\n\nLe plan soutient notamment les ménages vulnérables, les réfugiés maliens du camp de Mbera, l’alimentation scolaire et la protection sociale.\n\nLe déficit concerne l’ensemble du plan pluriannuel jusqu’à fin 2028. Il ne signifie ni l’arrêt de toutes les opérations ni un déficit du seul budget mauritanien de 2027.",
+  "publishedAt": "2027-01-02T15:26:15Z",
+  "dateISO": "2027-01-02",
+  "date": "2 يناير 2027",
+  "source": "برنامج الأغذية العالمي — وثيقة وضع الموارد",
+  "sourceFr": "PAM — fiche de situation des ressources",
+  "sourceUrl": "https://one.wfp.org/operations/current_operations/ResUpdates/MR03.pdf",
+  "detailSources": [
+    {
+      "label": "برنامج الأغذية العالمي — وثيقة وضع الموارد",
+      "labelFr": "PAM — fiche de situation des ressources",
+      "url": "https://one.wfp.org/operations/current_operations/ResUpdates/MR03.pdf"
+    },
+    {
+      "label": "مدار — قراءة بيانات التمويل",
+      "labelFr": "Madar — analyse des données de financement",
+      "url": "https://eng.madar.mr/maghreb/mauritania/wfp-mauritania-resource-situation-28-december-2026-plan-2024-2028-31-percent-funded-shortfall-287-million-dollars-20270102"
+    }
+  ],
+  "image": "https://www.wfp.org/sites/default/files/styles/open_graph_image/public/images/20221206_MR_BechirMalum%2012.jpg?itok=i9k6KtpC",
+  "credit": "وجبة مدرسية في كيفة، 2022 (أرشيف) · برنامج الأغذية العالمي / بشير معلوم",
+  "creditFr": "Repas scolaire à Kiffa, 2022 (archives) · PAM / Bachir Malum",
+  "imageCreditUrl": "https://www.wfp.org/countries/mauritania",
+  "detailMethod": "الأرقام من وثيقة البرنامج الأصلية، وقورنت بتغطية مدار؛ الصورة لأحد أنشطة البرنامج في موريتانيا وليست من إعلان اليوم.",
+  "detailMethodFr": "Chiffres tirés de la fiche officielle et comparés au compte rendu de Madar ; photo d’une activité du PAM en Mauritanie, non de l’annonce du jour."
+}

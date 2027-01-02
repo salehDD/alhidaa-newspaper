@@ -1,0 +1,36 @@
+{
+  "id": "news-mauritania-ndiago-italian-finance-20270102",
+  "section": "economy",
+  "cat": "موريتانيا · اقتصاد",
+  "catFr": "Mauritanie · Économie",
+  "title": "تمويل إيطالي مرتقب يصل إلى 150 مليون يورو لمحطة انجاكو",
+  "titleFr": "N’Diago : un financement italien envisagé jusqu’à 150 millions d’euros",
+  "desc": "اتفاق على الشروط الرئيسية لتمويل محطة موريتانية كهربائية تعمل بالغاز بقدرة 230 ميغاواط.",
+  "descFr": "Un accord de principe porte sur le financement d’une centrale à gaz de 230 MW en Mauritanie.",
+  "full": "أعلنت شركة أكوا السعودية توقيع اتفاق بشأن الشروط الرئيسية لتسهيل تمويلي مع مؤسسة كاسا ديبوزيتي إي بريستيتي الإيطالية، بقيمة تصل إلى 150 مليون يورو، لدعم تطوير محطة انجاكو لإنتاج الكهرباء في موريتانيا.\n\nويبلغ المخطط لقدرة المحطة 230 ميغاواط، وتعتمد على الغاز الطبيعي المحلي بتقنية الدورة المركبة. ويعد المشروع أول استثمار لشركة أكوا في موريتانيا في هذا المجال.\n\nوكانت الشركة قد وقعت في يوليو 2026 اتفاقيات مع الحكومة الموريتانية والشركة الموريتانية للكهرباء لتطوير المشروع وتشغيله. ويمثل التفاهم الجديد خطوة نحو تعبئة التمويل، لكنه ليس إعلانًا عن صرف المبلغ أو اكتمال تمويل المحطة.\n\nويستهدف المشروع دعم قدرة الشبكة الوطنية على الاستجابة للطلب المتزايد على الكهرباء.",
+  "fullFr": "Le groupe saoudien Acwa a annoncé la signature de conditions principales avec l’institution financière italienne Cassa Depositi e Prestiti pour une facilité pouvant atteindre 150 millions d’euros, destinée au développement de la centrale de N’Diago en Mauritanie.\n\nLa centrale au gaz à cycle combiné doit offrir une capacité de 230 MW et utiliser du gaz naturel mauritanien. Il s’agit du premier projet d’Acwa dans le pays.\n\nEn juillet 2026, le groupe avait conclu des accords avec le gouvernement mauritanien et la Société mauritanienne d’électricité pour le développement et l’exploitation du projet. Le nouvel accord constitue une étape vers la mobilisation des fonds, et non la confirmation de leur décaissement ou d’un financement intégral.\n\nLa centrale vise à renforcer la capacité du réseau national face à la demande croissante d’électricité.",
+  "publishedAt": "2027-01-02T15:26:16Z",
+  "dateISO": "2027-01-02",
+  "date": "2 يناير 2027",
+  "source": "أكوا — إعلان الاتفاق المبدئي، 31 ديسمبر",
+  "sourceFr": "Acwa — communiqué sur les conditions principales, 31 décembre",
+  "sourceUrl": "https://acwapower.com/en/media-center/latest-news/acwa-and-cassa-depositi-e-prestiti-sign-heads-of-terms-for-up-to-eur-150-million-in-financing-for-mauritania-s-n-diago-power-plant/",
+  "detailSources": [
+    {
+      "label": "أكوا — إعلان الاتفاق المبدئي، 31 ديسمبر",
+      "labelFr": "Acwa — communiqué sur les conditions principales, 31 décembre",
+      "url": "https://acwapower.com/en/media-center/latest-news/acwa-and-cassa-depositi-e-prestiti-sign-heads-of-terms-for-up-to-eur-150-million-in-financing-for-mauritania-s-n-diago-power-plant/"
+    },
+    {
+      "label": "أكوا — اتفاقيات المشروع في يوليو",
+      "labelFr": "Acwa — accords du projet en juillet",
+      "url": "https://www.acwapower.com/en/media-center/latest-news/acwa-signs-ppp-and-ppa-for-the-n-diago-230-mw-combined-cycle-gas-project-mauritania-s-first-large-scale-gas-fired-ipp/"
+    }
+  ],
+  "image": "https://acwapower.com/media/1unhddsa/acwa-cdp-ebl-hot-signing-1.jpg",
+  "credit": "صورة التوقيع المرافقة للإعلان الرسمي · أكوا",
+  "creditFr": "Image de signature accompagnant le communiqué officiel · Acwa",
+  "imageCreditUrl": "https://acwapower.com/en/media-center/latest-news/acwa-and-cassa-depositi-e-prestiti-sign-heads-of-terms-for-up-to-eur-150-million-in-financing-for-mauritania-s-n-diago-power-plant/",
+  "detailMethod": "إعلان الشركة هو المصدر الأولي؛ التمويل المقترح ليس صرفًا نهائيًا.",
+  "detailMethodFr": "Le communiqué de la société est la source primaire ; le financement envisagé n’est pas un décaissement."
+}

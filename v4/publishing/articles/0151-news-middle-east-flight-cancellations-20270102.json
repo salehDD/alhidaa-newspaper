@@ -1,0 +1,36 @@
+{
+  "id": "news-middle-east-flight-cancellations-20270102",
+  "section": "world",
+  "cat": "دولي · نقل جوي",
+  "catFr": "Monde · Transport aérien",
+  "title": "إلغاء مئات الرحلات الجوية في الشرق الأوسط مع اتساع الحرب",
+  "titleFr": "Des centaines de vols annulés au Moyen-Orient sur fond d’escalade militaire",
+  "desc": "اضطراب واسع في حركة الطيران وإغلاق أو تقييد مجالات جوية في المنطقة.",
+  "descFr": "Le trafic aérien est fortement perturbé par la fermeture ou la restriction de plusieurs espaces aériens.",
+  "full": "ألغت شركات طيران مئات الرحلات الجوية من الشرق الأوسط وإليه السبت، بعد تجدد الضربات الأمريكية والإسرائيلية على إيران واتساع المواجهة في المنطقة.\n\nوأعلن مطار دبي الدولي تأثر بعض الرحلات بالتأخير أو الإلغاء نتيجة قيود مؤقتة على المجال الجوي الإماراتي. كما تأثرت رحلات عبر مطارات أخرى بالمنطقة، وعلقت شركات دولية وإقليمية عددًا من خدماتها.\n\nوأظهرت بيانات ملاحية نشرتها تقارير دولية أن الاضطراب طال نحو ألف رحلة من الرحلات المبرمجة في المنطقة أو لم تُنفذ، مع استمرار تغير جداول الطيران. وأوصت الوكالة الأوروبية لسلامة الطيران شركات الطيران بتجنب المجالات الجوية بالمنطقة.\n\nودعت المطارات والشركات المسافرين إلى التحقق من حالة رحلاتهم مباشرة قبل التوجه إلى المطارات، نظرًا لاحتمال تغير الإجراءات في أي وقت.",
+  "fullFr": "Des compagnies aériennes ont annulé samedi des centaines de vols au départ et à destination du Moyen-Orient après la reprise des frappes américano-israéliennes contre l’Iran et l’extension du conflit.\n\nL’aéroport international de Dubaï a signalé des retards et annulations à la suite de restrictions temporaires dans l’espace aérien des Émirats arabes unis. D’autres aéroports de la région ont été affectés, et plusieurs compagnies internationales et régionales ont suspendu des liaisons.\n\nDes données du secteur aérien relayées par la presse internationale font état d’environ un millier de vols annulés ou non effectués dans la région, avec des horaires en constante évolution. L’Agence européenne de la sécurité aérienne a recommandé aux compagnies d’éviter les espaces aériens concernés.\n\nLes aéroports et transporteurs invitent les voyageurs à vérifier leur vol directement avant de se rendre à l’aéroport, les mesures pouvant évoluer rapidement.",
+  "publishedAt": "2027-01-02T15:26:11Z",
+  "dateISO": "2027-01-02",
+  "date": "2 يناير 2027",
+  "source": "رويترز — اضطراب حركة الطيران",
+  "sourceFr": "Reuters — perturbations du trafic aérien",
+  "sourceUrl": "https://www.reuters.com/world/middle-east/dubai-airport-says-some-flights-are-delayed-or-cancelled-2027-01-02/",
+  "detailSources": [
+    {
+      "label": "رويترز — اضطراب حركة الطيران",
+      "labelFr": "Reuters — perturbations du trafic aérien",
+      "url": "https://www.reuters.com/world/middle-east/dubai-airport-says-some-flights-are-delayed-or-cancelled-2027-01-02/"
+    },
+    {
+      "label": "رويترز — قرارات شركات الطيران",
+      "labelFr": "Reuters — mesures prises par les compagnies",
+      "url": "https://www.reuters.com/world/middle-east/airlines-cancel-flights-after-us-israeli-strikes-iran-2027-01-02/"
+    }
+  ],
+  "image": "https://www.thecitizen.co.tz/resource/image/11267154/landscape_ratio3x2/1200/800/ec48dc8dc3a37465f70da01b1390642c/EBA7CEA966D04680E4A7357C4601A88D/iran-crisis-israel.jpg",
+  "credit": "قاعة المغادرة ولوحة الرحلات في مطار بن غوريون، 2 يناير 2027 · رويترز عبر The Citizen",
+  "creditFr": "Tableau des départs à l’aéroport Ben-Gourion, 2 janvier 2027 · Reuters via The Citizen",
+  "imageCreditUrl": "https://www.thecitizen.co.tz/kenya/news/diaspora/dubai-flight-disruption-leaves-kenyans-stranded-as-emirates-cancels-nairobi-services-11267146",
+  "detailMethod": "تغطية مستقلة لآثار الحرب على النقل المدني. صورة اليوم؛ الأرقام متغيرة وليست حصيلة نهائية.",
+  "detailMethodFr": "Couverture des conséquences du conflit sur le transport civil. Photo du jour ; données susceptibles d’évoluer."
+}
