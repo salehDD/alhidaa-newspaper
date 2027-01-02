@@ -854,10 +854,10 @@ if (!stories.some(s=>s.id==="news-us-israel-iran-20270102")) stories.unshift({
       "url": "https://www.2news.com/news/national/iranian-state-media-reports-explosions-in-tehran-and-other-cities-as-us-iran-tensions-ratchet/article_7283b87d-fe5f-51c3-ab42-3810bd6e47e8.html"
     }
   ],
-  "image": "https://gdb.voanews.com/2d648db4-b817-49b6-fee9-08df5c4820b1_w408_r1.jpg",
-  "credit": "دخان يتصاعد فوق مشهد فجر 2 يناير 2027، وفق تغطية صوت أمريكا بالفارسية",
-  "creditFr": "Fumée au-dessus de Machhad dans la nuit du 2 janvier 2027, selon VOA Persian",
-  "imageCreditUrl": "https://ir.voanews.com/a/live-coverage-of-iran-us-related-news/8240274.html?lbis=109178&top=1",
+  "image": "https://gdb.voanews.com/83b956ca-b351-4ed1-86b7-08df5c4514b2_tv_w1023_r0.jpg",
+  "credit": "نيران ودخان في مشهد فجر 2 يناير 2027 · لقطة من فيديو نشرته صوت أمريكا بالفارسية",
+  "creditFr": "Flammes et fumée à Machhad dans la nuit du 2 janvier 2027 · Image tirée d’une vidéo publiée par VOA Persian",
+  "imageCreditUrl": "https://ir.voanews.com/a/iran-mashad-city-explosions/8242840.html",
   "licenseUrl": "",
   "dateISO": "2027-01-02",
   "date": "2 يناير 2027",
