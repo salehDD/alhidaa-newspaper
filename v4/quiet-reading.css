@@ -84,6 +84,7 @@
  html[data-alhidaa-layout="essay"] body.day :is(.kicker,.archive-figure figcaption,.top,.foot) {color:var(--ah-accent)!important}
  html[data-alhidaa-layout="essay"] body.day .archive-figure {border-color:var(--ah-edge);background:#eceef3}
  html[data-alhidaa-layout="home"] body.day #hubPanel {color:var(--ah-heading)}
+ html[data-alhidaa-layout="home"] body.day #hubPanel :is(.research-entry span,.settings-group summary span) {color:var(--ah-accent)!important}
  html[data-alhidaa-layout="home"][data-ah-tool] body.day #ahToolPage #hubPanel {
    background:var(--ah-paper)!important;border-color:var(--ah-edge)!important;
  }
