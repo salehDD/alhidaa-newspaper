@@ -1,19 +1,8 @@
-/* ALHIDAA V4: wide, slow light ribbons + consistent existing controls. */
+/* ALHIDAA V4: consistent existing controls; animated canvas retired. */
 html:is([data-alhidaa-layout="home"],[data-alhidaa-layout="article"]) body{--ah-ui-ink:#f5f3ff;--ah-ui-focus:#beb0ff;--ah-ui-rim:#b5b4ef65;--ah-ui-hover:#b7a9ff26;--ah-ui-selected:#a58cf83b}
 html:is([data-alhidaa-layout="home"],[data-alhidaa-layout="article"]) body.day{--ah-ui-ink:#242044;--ah-ui-focus:#6952c2;--ah-ui-rim:#8575c766;--ah-ui-hover:#ffffff9c;--ah-ui-selected:#d3c7f5b0}
-body.ah-depth-ready{isolation:isolate;background-color:#0c1027!important;background-image:none!important}
-body.ah-depth-ready.day{background-color:#e8e7fa!important}
-body.ah-depth-ready::before,body.ah-depth-ready::after{content:none!important;animation:none!important}
-.ah-depth-layer{position:fixed;inset:-15%;width:130%;height:130%;display:block;max-width:none!important;max-height:none!important;pointer-events:none;user-select:none;z-index:-1;opacity:.87;transform-origin:center;animation:ahDepthRibbon 42s ease-in-out infinite alternate;animation-delay:var(--ah-depth-phase,0s);will-change:transform}
-body.day .ah-depth-layer{opacity:.93}
-html[data-alhidaa-layout="article"] .ah-depth-layer{opacity:.55;animation-duration:42s}
-html[data-alhidaa-layout="article"] body.day .ah-depth-layer{opacity:.64}
-@keyframes ahDepthRibbon{0%{transform:translate3d(-3%,1%,0) rotate(-3deg) scale(1.015)}100%{transform:translate3d(4%,-3%,0) rotate(4deg) scale(1.075)}}
-body:is(.is-gallery-moving,.ah-depth-busy) .ah-depth-layer,html[data-ah-depth-hidden] .ah-depth-layer{animation-play-state:paused}
-body.reduce-motion .ah-depth-layer,html[data-ah-reduced-motion="true"] .ah-depth-layer{animation:none!important;will-change:auto}
-body.high-contrast .ah-depth-layer{display:none!important}
-@media(prefers-reduced-motion:reduce){.ah-depth-layer{animation:none!important;will-change:auto}}
-@media(prefers-reduced-transparency:reduce),(prefers-contrast:more),(forced-colors:active){.ah-depth-layer{display:none!important}}
+/* Suppress a stale background layer until older cached pages have refreshed. */
+.ah-depth-layer{display:none!important;animation:none!important;will-change:auto!important}
 /* Keep the existing navigation/gesture physics, and enhance clarity and focus. */
 html[data-alhidaa-layout="home"] body .carousel-controls .arrow{min-width:44px;min-height:44px;color:var(--ah-ui-ink)!important}
 html[data-alhidaa-layout="home"] body .carousel-controls :is(.arrow,#carouselProgress):focus-visible,

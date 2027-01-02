@@ -1,0 +1,96 @@
+/* ALHIDAA V4 — Quiet reading. Static canvas; glass remains on interactive controls. */
+@media not all and (forced-colors: active) {
+ html[data-alhidaa-layout] {
+   color-scheme:only light;
+   background-color:#e9ebf0;
+ }
+ html[data-alhidaa-layout][data-alhidaa-theme="night"] {
+   color-scheme:only dark;
+   background-color:#11141d;
+ }
+ html[data-alhidaa-layout] body {
+   --ah-canvas:#11141d;--ah-paper:#1a1e29;--ah-heading:#f1f0f5;--ah-copy:#d6d9e3;
+   --ah-muted:#adb3c3;--ah-edge:#ffffff24;--ah-accent:#b8abe6;
+   --ah-canvas-gradient:radial-gradient(ellipse at 82% 0%,#242235 0%,transparent 55%),linear-gradient(160deg,#181b28 0%,#11141d 65%,#11141d 100%);
+   color-scheme:only dark;
+   background:var(--ah-canvas-gradient) var(--ah-canvas)!important;
+   background-attachment:scroll!important;
+   transition-property:color!important;
+ }
+ html[data-alhidaa-layout] body.day {
+   --ah-canvas:#e9ebf0;--ah-paper:#f7f8fa;--ah-heading:#202432;--ah-copy:#363b4a;
+   --ah-muted:#555c6b;--ah-edge:#77799433;--ah-accent:#5c4a91;
+   --ah-canvas-gradient:radial-gradient(ellipse at 82% 0%,#dedde9 0%,transparent 56%),linear-gradient(160deg,#e5e7ed 0%,#e9ebf0 65%,#e9ebf0 100%);
+   color-scheme:only light;
+ }
+ html[data-alhidaa-layout][data-alhidaa-theme="day"] {background-color:#e9ebf0!important;color-scheme:only light!important}
+ html[data-alhidaa-layout][data-alhidaa-theme="night"] {background-color:#11141d!important;color-scheme:only dark!important}
+ /* The page has no moving decorative background, including the first-visit gate. */
+ html[data-alhidaa-layout] body::before,html[data-alhidaa-layout] body::after {
+   content:none!important;animation:none!important;will-change:auto!important;
+ }
+ html[data-alhidaa-layout] .ah-depth-layer,
+ html[data-alhidaa-layout] #alhidaaLanguageGate .gate-orb {display:none!important;animation:none!important}
+ html[data-alhidaa-layout] #alhidaaLanguageGate,
+ html[data-alhidaa-layout] #alhidaaLanguageGate::backdrop {
+   background:var(--ah-canvas-gradient) var(--ah-canvas)!important;
+ }
+ /* Solid editorial paper: controls retain their optical glass; text never sits on moving glass. */
+ html[data-alhidaa-layout="article"] body #articleShell,
+ html[data-alhidaa-layout="article"] body #articleShell .article-content,
+ html[data-alhidaa-layout="essay"] body .essay,
+ html[data-alhidaa-layout="opinion"] body .opinion-detail {
+   background:var(--ah-paper)!important;
+   color:var(--ah-heading)!important;
+   border-color:var(--ah-edge)!important;
+   -webkit-backdrop-filter:none!important;backdrop-filter:none!important;
+   box-shadow:none;
+ }
+ html[data-alhidaa-layout="article"] body #articleShell {
+   box-shadow:0 12px 40px #00000018!important;
+ }
+ html[data-alhidaa-layout="article"] body #articleShell .article-content {box-shadow:none!important}
+ html[data-alhidaa-layout="article"] body #articleShell :is(.article-title,.article-lead),
+ html[data-alhidaa-layout="essay"] body .essay .body,
+ html[data-alhidaa-layout="opinion"] body .opinion-detail :is(h1,h2,h3) {color:var(--ah-heading)!important}
+ html[data-alhidaa-layout="article"] body #articleShell .article-body {color:var(--ah-copy)!important}
+ html[data-alhidaa-layout="article"] body #articleShell .article-meta {
+   color:var(--ah-muted)!important;border-color:var(--ah-edge);
+ }
+ html[data-alhidaa-layout="article"] body #articleShell .article-category {color:var(--ah-accent)!important}
+ html[data-alhidaa-layout="article"] body #articleShell .article-cover {background:var(--ah-paper)!important}
+ html[data-alhidaa-layout="article"] body.day #articleShell .article-cover::after {content:none!important}
+ html[data-alhidaa-layout="article"] body.day #articleShell .article-cover-credit:not(:empty) {
+   color:var(--ah-heading)!important;background:#f7f8faef;
+ }
+ html[data-alhidaa-layout="article"] body.day .article-page header.masthead {
+   background:linear-gradient(145deg,#f7f8fa,#e7e7ef)!important;
+   color:var(--ah-heading)!important;
+ }
+ html[data-alhidaa-layout="article"] body.day .article-page :is(#theme,#articleBack,.article-toolbar .ah-share-icon,.article-toolbar .count,.masthead .tag) {
+   background-color:#f7f8fae8!important;color:var(--ah-heading)!important;
+ }
+ html[data-alhidaa-layout="article"] body.day #articleShell :is(.article-research,.ah-reader-panel,.editorial-photo-note) {
+   background:#eceef3!important;color:var(--ah-copy)!important;border-color:var(--ah-edge)!important;
+   -webkit-backdrop-filter:none!important;backdrop-filter:none!important;
+ }
+ html[data-alhidaa-layout="research"] body.day :is(.hero,section),
+ html[data-alhidaa-layout="about"] body.day :is(main .glass),
+ html[data-alhidaa-layout="privacy"] body.day main {
+   background:var(--ah-paper)!important;border-color:var(--ah-edge)!important;
+ }
+ html[data-alhidaa-layout="research"] body.day {--fg:var(--ah-heading);--muted:var(--ah-muted);--violet:var(--ah-accent)}
+ html[data-alhidaa-layout="research"] body.day :is(.tag,.kicker,.brand span),
+ html[data-alhidaa-layout="essay"] body.day :is(.kicker,.archive-figure figcaption,.top,.foot) {color:var(--ah-accent)!important}
+ html[data-alhidaa-layout="essay"] body.day .archive-figure {border-color:var(--ah-edge);background:#eceef3}
+ html[data-alhidaa-layout="home"] body.day #hubPanel {color:var(--ah-heading)}
+ html[data-alhidaa-layout="home"][data-ah-tool] body.day #ahToolPage #hubPanel {
+   background:var(--ah-paper)!important;border-color:var(--ah-edge)!important;
+ }
+ html[data-alhidaa-layout] body.high-contrast {background:var(--ah-canvas)!important}
+}
+@media (forced-colors: active) {
+ html[data-alhidaa-layout] .ah-depth-layer,
+ html[data-alhidaa-layout] #alhidaaLanguageGate .gate-orb {display:none!important;animation:none!important}
+ html[data-alhidaa-layout] body::before,html[data-alhidaa-layout] body::after {content:none!important;animation:none!important}
+}

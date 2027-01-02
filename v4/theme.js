@@ -16,9 +16,9 @@
  function isDay(mode){return mode==="day"||(mode==="auto"&&!media?.matches)}
  function refresh(){
   const mode=getMode(),day=isDay(mode),root=document.documentElement;
-  memory=mode;root.dataset.alhidaaTheme=day?"day":"night";root.dataset.alhidaaThemeMode=mode;root.style.colorScheme=day?"light":"dark";
+  memory=mode;root.dataset.alhidaaTheme=day?"day":"night";root.dataset.alhidaaThemeMode=mode;root.style.colorScheme=day?"only light":"only dark";
   document.body?.classList.toggle("day",day);
-  const meta=document.querySelector('meta[name="theme-color"]');if(meta)meta.content=day?"#e2e4ff":"#090a18";
+  const meta=document.querySelector('meta[name="theme-color"]');if(meta)meta.content=day?"#e9ebf0":"#11141d";
   const button=document.getElementById("theme"),fr=root.lang==="fr";
   if(button){
    button.textContent=day?(fr?"◑ Clair":"◑ نهاري"):(fr?"◐ Sombre":"◐ ليلي");

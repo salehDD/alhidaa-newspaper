@@ -88,8 +88,8 @@ body:not(.day) .editorial-signature{background:radial-gradient(ellipse at 23% 18
 #weeklyEditorialLink{position:relative}#weeklyEditorialLink>.editorial-signature{--sig-size:27px;position:absolute;inset-inline-start:27px;inset-block-start:27px;z-index:3}
 @media(max-width:650px){#weeklyEditorialLink>.editorial-signature{inset-inline-start:24px;inset-block-start:24px;--sig-size:25px}}
 </style><style id="alhidaa-about-link-style">.space-brand-group{display:flex;align-items:center;gap:11px;min-width:0}.space-about-signature{display:grid;place-items:center;flex:0 0 auto;width:36px;height:37px;border-radius:50% 46% 52% 48%;background:radial-gradient(ellipse at 23% 18%,#fff 0%,#dedcffdf 38%,#b8c0e0b8 100%);box-shadow:inset 0 1px 2px #fff,inset 0 -1px 3px #d2d5ff90,0 2px 8px #090b2b25}.space-about-signature svg{width:67%;height:76%;fill:#151219;display:block;overflow:visible}.footer{align-items:center}.space-about-signature:focus-visible{outline:2px solid #8c70d5;outline-offset:4px}</style><script src="./navigation-memory.js?v=20270101-unified-motion-1"></script><script defer src="./alhidaa-motion.js?v=15.1.0-1"></script><script defer src="./organic-glass.js?v=20270101-motion-1"></script><link rel="stylesheet" href="./selected-opinion.css?v=20261230-2">
-<link rel="stylesheet" href="./screen-fit.css?v=20261230-1"><link rel="stylesheet" href="./motion-system.css?v=20270101-motion-1"><link rel="stylesheet" href="./organic-glass.css?v=20270101-clear-glass-3"></head>
-<body class="day">
+<link rel="stylesheet" href="./screen-fit.css?v=20261230-1"><link rel="stylesheet" href="./motion-system.css?v=20270101-motion-1"><link rel="stylesheet" href="./organic-glass.css?v=20270101-clear-glass-3"><link rel="stylesheet" href="./quiet-reading.css?v=20270102-quiet-1"></head>
+<body class="day"><script src="./theme.js?v=20270102-quiet-1"></script>
 <main class="wrap">
 <header class="glass">
 <div class="space-brand-group"><a class="space-about-signature about-link" href="./about.html?lang=ar" aria-label="عن الحِداء — هويتنا التحريرية" title="عن الحِداء — هويتنا التحريرية"><svg viewBox="112 28 235 324" focusable="false" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><path fill-rule="evenodd" d="M319 52 C277 46 205 38 161 40 C132 40 116 61 126 83 C134 101 164 122 185 139 Q192 151 196 148 L198 132 C225 109 274 91 310 77 Z M136 69 C166 65 230 66 268 73 C242 85 214 100 190 116 C172 101 153 82 136 69 Z"/><path d="M189 122 C163 141 146 168 136 197 C113 265 126 320 176 337 C242 358 317 315 334 251 C349 196 316 168 281 164 L155 158 C149 157 143 154 140 157 C158 180 192 188 230 190 L280 193 C311 195 331 214 329 237 C324 276 280 303 241 310 C201 318 165 309 146 285 C125 258 142 208 152 183 C161 161 178 142 197 128 Z"/><path class="signature-kasra" d="M202 281 L246 260 L244 272 L199 293 Z"/></svg></a><a class="brand" id="homeBrand" href="./index.html"><span><strong>الحِداء</strong><small id="brandCaption">المساحة · ALHIDAA SPACE</small></span></a></div>
@@ -121,8 +121,6 @@ body:not(.day) .editorial-signature{background:radial-gradient(ellipse at 23% 18
 const API = "https://alhidaa-space-api.salehmedlemin125.workers.dev/api/space";
 let lang = new URLSearchParams(location.search).get("lang") === "fr" ? "fr" : "ar";
 let payload = null, loadError = false, loading = false, photoExpiryTimer;
-let selectedTheme = "day";
-try { selectedTheme = localStorage.getItem("alhidaa_theme") === "night" ? "night" : "day"; } catch {}
 const $ = id => document.getElementById(id);
 const tr = (ar, fr) => lang === "ar" ? ar : fr;
 const esc = value => String(value ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
@@ -137,20 +135,7 @@ const dateLabel = value => {
   if (!value || !Number.isFinite(d.getTime())) return "";
   return new Intl.DateTimeFormat(tr("ar-MR", "fr-FR"), {dateStyle:"medium",timeStyle:"short",timeZone:"UTC"}).format(d) + " UTC";
 };
-function theme() {
-  document.body.classList.toggle("day", selectedTheme !== "night");
-  $("theme").textContent = selectedTheme === "night" ? tr("☼ نهاري", "☼ Clair") : tr("◐ ليلي", "◐ Sombre");
-  document.querySelector('meta[name="theme-color"]').content = selectedTheme === "night" ? "#090a18" : "#e2e4ff";
-}
-function syncTheme() {
-  try { selectedTheme = localStorage.getItem("alhidaa_theme") === "night" ? "night" : "day"; } catch {}
-  theme();
-}
-function toggleTheme() {
-  selectedTheme = selectedTheme === "day" ? "night" : "day";
-  try { localStorage.setItem("alhidaa_theme", selectedTheme); } catch {}
-  theme();
-}
+function theme() { window.AlhidaaTheme?.refresh(); }
 function text(id, ar, fr) { $(id).textContent = tr(ar, fr); }
 function placeholder(message, kind = "empty") {
   return '<div class="' + kind + ' glass">' + esc(message) + '</div>';
@@ -272,7 +257,7 @@ async function load() {
   } catch { payload = null; loadError = true; }
   finally { clearTimeout(timer); loading = false; render(); window.AlhidaaNavigation?.refresh(); }
 }
-$("theme").addEventListener("click", toggleTheme);
+
 $("language").addEventListener("click", () => {
   lang = lang === "ar" ? "fr" : "ar";
   try {
@@ -282,8 +267,8 @@ $("language").addEventListener("click", () => {
   } catch {}
   render();
 });
-window.addEventListener("storage", e => { if (e.key === "alhidaa_theme") syncTheme(); });
-window.addEventListener("pageshow", e => { syncTheme(); if (e.persisted) { render(); load(); } });
+
+window.addEventListener("pageshow", e => { window.AlhidaaTheme?.refresh(); if (e.persisted) { render(); load(); } });
 document.addEventListener("visibilitychange", () => { if (!document.hidden) { render(); load(); } });
 render();
 load();
