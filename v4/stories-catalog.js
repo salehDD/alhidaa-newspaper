@@ -854,11 +854,11 @@ if (!stories.some(s=>s.id==="news-us-israel-iran-20270102")) stories.unshift({
       "url": "https://www.2news.com/news/national/iranian-state-media-reports-explosions-in-tehran-and-other-cities-as-us-iran-tensions-ratchet/article_7283b87d-fe5f-51c3-ab42-3810bd6e47e8.html"
     }
   ],
-  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Tehran_-_Azadi_Tower.jpg/1280px-Tehran_-_Azadi_Tower.jpg",
-  "credit": "صورة أرشيفية لبرج آزادي في طهران عام 2011 · Alireza Javaheri · CC BY 3.0",
-  "creditFr": "Archives · Tour Azadi à Téhéran en 2011 · Alireza Javaheri · CC BY 3.0",
-  "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Tehran_-_Azadi_Tower.jpg",
-  "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+  "image": "https://gdb.voanews.com/2d648db4-b817-49b6-fee9-08df5c4820b1_w408_r1.jpg",
+  "credit": "دخان يتصاعد فوق مشهد فجر 2 يناير 2027، وفق تغطية صوت أمريكا بالفارسية",
+  "creditFr": "Fumée au-dessus de Machhad dans la nuit du 2 janvier 2027, selon VOA Persian",
+  "imageCreditUrl": "https://ir.voanews.com/a/live-coverage-of-iran-us-related-news/8240274.html?lbis=109178&top=1",
+  "licenseUrl": "",
   "dateISO": "2027-01-02",
   "date": "2 يناير 2027",
   "publishedAt": "2027-01-02T00:12:34Z"
