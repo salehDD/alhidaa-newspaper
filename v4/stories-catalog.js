@@ -832,12 +832,12 @@ if (!stories.some(s=>s.id==="news-us-israel-iran-20270102")) stories.unshift({
   "section": "middleeast",
   "cat": "عاجل",
   "catFr": "Urgent",
-  "title": "عاجل | قصف أمريكي إسرائيلي على إيران وطهران تعلن إطلاق صواريخ نحو إسرائيل",
-  "titleFr": "Urgent | Frappes américaines et israéliennes sur l’Iran, Téhéran annonce des tirs de missiles vers Israël",
+  "title": "عاجل | قصف أمريكي إسرائيلي على إيران.. والجيش الإسرائيلي يعلن استهداف قادة عسكريين",
+  "titleFr": "Urgent | Frappes américano-israéliennes en Iran : Israël dit avoir visé des chefs militaires",
   "desc": "انفجارات في طهران ومشهد مع استئناف الضربات بعد أشهر من الهدوء النسبي.",
   "descFr": "Des explosions ont été signalées à Téhéran et à Machhad après plusieurs mois de calme relatif.",
-  "full": "شنّت الولايات المتحدة وإسرائيل ضربات مشتركة على إيران فجر السبت 2 يناير 2027 بالتوقيت المحلي، وأفادت وسائل إعلام إيرانية رسمية بسماع انفجارات في العاصمة طهران ومدينة مشهد شمال شرقي البلاد.\n\nوأعلن التلفزيون الإيراني أن بلاده أطلقت موجة أولى من الصواريخ باتجاه إسرائيل، حيث دوّت صفارات الإنذار. ولم تتوافر للحِداء عند النشر حصيلة موثوقة للضحايا أو تقدير لحجم الأضرار.\n\nوقال الرئيس الأمريكي دونالد ترامب، في منشور مساء الجمعة بتوقيت واشنطن، إن القوات الأمريكية استخدمت صواريخ وطائرات ومسيّرات في الهجوم. وهدّد باستهداف منشآت الطاقة والبنية التحتية الإيرانية إذا هاجمت طهران منشآت الطاقة في المنطقة.\n\nوقال الجيش الإسرائيلي إن العملية تستهدف إضعاف البرنامج النووي الإيراني وعرقلة جهود إعادة بنائه. وتنفي طهران سعيها إلى امتلاك سلاح نووي.\n\nوتأتي الضربات بعد أشهر من الهدوء النسبي، تعثرت خلالها المفاوضات بين واشنطن وطهران بشأن البرنامج النووي وحرية مرور السفن عبر مضيق هرمز.",
-  "fullFr": "Les États-Unis et Israël ont mené des frappes conjointes contre l’Iran à l’aube du samedi 2 janvier 2027, heure locale. Les médias officiels iraniens ont fait état d’explosions à Téhéran et à Machhad, dans le nord-est du pays.\n\nLa télévision publique iranienne a annoncé une première salve de missiles en direction d’Israël, où les sirènes d’alerte ont retenti. À l’heure de la publication, ALHIDAA ne disposait d’aucun bilan fiable des victimes ou des dégâts.\n\nDans un message publié vendredi soir, heure de Washington, le président américain Donald Trump a indiqué que les forces américaines avaient employé des missiles, des avions et des drones. Il a menacé de frapper les installations énergétiques et les infrastructures iraniennes si Téhéran s’en prenait au secteur énergétique de la région.\n\nSelon l’armée israélienne, l’opération vise à affaiblir le programme nucléaire iranien et à entraver sa reconstitution. Téhéran dément chercher à se doter de l’arme nucléaire.\n\nCes frappes interviennent après plusieurs mois de calme relatif, alors que les négociations entre Washington et Téhéran sur le nucléaire et la libre circulation des navires dans le détroit d’Ormuz sont au point mort.",
+  "full": "شنّت الولايات المتحدة وإسرائيل ضربات مشتركة على إيران فجر السبت 2 يناير 2027 بالتوقيت المحلي، وأفادت وسائل إعلام إيرانية رسمية بسماع انفجارات في العاصمة طهران ومدينة مشهد شمال شرقي البلاد.\n\nوقال الجيش الإسرائيلي إن الضربات الأولى استهدفت قادة عسكريين إيرانيين ومنصات لإطلاق الصواريخ ومنظومات دفاع جوي. ولم يتسنّ للحِداء التحقق بشكل مستقل من نتائج هذه الضربات أو مصير القادة المستهدفين.\n\nوأعلن التلفزيون الإيراني أن بلاده أطلقت موجة أولى من الصواريخ باتجاه إسرائيل، حيث دوّت صفارات الإنذار. ولم تتوافر للحِداء عند النشر حصيلة موثوقة للضحايا أو تقدير لحجم الأضرار.\n\nوقال الرئيس الأمريكي دونالد ترامب، في منشور مساء الجمعة بتوقيت واشنطن، إن القوات الأمريكية استخدمت صواريخ وطائرات ومسيّرات في الهجوم. وهدّد باستهداف منشآت الطاقة والبنية التحتية الإيرانية إذا هاجمت طهران منشآت الطاقة في المنطقة.\n\nوقال الجيش الإسرائيلي إن العملية تستهدف إضعاف البرنامج النووي الإيراني وعرقلة جهود إعادة بنائه. وتنفي طهران سعيها إلى امتلاك سلاح نووي.\n\nوتأتي الضربات بعد أشهر من الهدوء النسبي، تعثرت خلالها المفاوضات بين واشنطن وطهران بشأن البرنامج النووي وحرية مرور السفن عبر مضيق هرمز.",
+  "fullFr": "Les États-Unis et Israël ont mené des frappes conjointes contre l’Iran à l’aube du samedi 2 janvier 2027, heure locale. Les médias officiels iraniens ont fait état d’explosions à Téhéran et à Machhad, dans le nord-est du pays.\n\nSelon l’armée israélienne, les premières frappes visaient des chefs militaires iraniens, des sites de lancement de missiles et des systèmes de défense antiaérienne. ALHIDAA n’a pas pu vérifier de manière indépendante les résultats des frappes ni le sort des responsables visés.\n\nLa télévision publique iranienne a annoncé une première salve de missiles en direction d’Israël, où les sirènes d’alerte ont retenti. À l’heure de la publication, ALHIDAA ne disposait d’aucun bilan fiable des victimes ou des dégâts.\n\nDans un message publié vendredi soir, heure de Washington, le président américain Donald Trump a indiqué que les forces américaines avaient employé des missiles, des avions et des drones. Il a menacé de frapper les installations énergétiques et les infrastructures iraniennes si Téhéran s’en prenait au secteur énergétique de la région.\n\nSelon l’armée israélienne, l’opération vise à affaiblir le programme nucléaire iranien et à entraver sa reconstitution. Téhéran dément chercher à se doter de l’arme nucléaire.\n\nCes frappes interviennent après plusieurs mois de calme relatif, alors que les négociations entre Washington et Téhéran sur le nucléaire et la libre circulation des navires dans le détroit d’Ormuz sont au point mort.",
   "source": "Reuters",
   "sourceUrl": "https://www.reuters.com/world/europe/iran-renews-threats-hit-global-economy-if-us-strikes-again-2027-01-01/",
   "detailSources": [
@@ -852,6 +852,10 @@ if (!stories.some(s=>s.id==="news-us-israel-iran-20270102")) stories.unshift({
     {
       "label": "Associated Press – Tehran & Mashhad",
       "url": "https://www.2news.com/news/national/iranian-state-media-reports-explosions-in-tehran-and-other-cities-as-us-iran-tensions-ratchet/article_7283b87d-fe5f-51c3-ab42-3810bd6e47e8.html"
+    },
+    {
+      "label": "Associated Press",
+      "url": "https://apnews.com/article/3a8d6e7932bd765ac519cd7775c17223"
     }
   ],
   "image": "https://gdb.voanews.com/83b956ca-b351-4ed1-86b7-08df5c4514b2_tv_w1023_r0.jpg",
@@ -861,5 +865,170 @@ if (!stories.some(s=>s.id==="news-us-israel-iran-20270102")) stories.unshift({
   "licenseUrl": "",
   "dateISO": "2027-01-02",
   "date": "2 يناير 2027",
-  "publishedAt": "2027-01-02T00:12:34Z"
+  "publishedAt": "2027-01-02T00:24:23.000Z",
+  "originalPublishedAt": "2027-01-02T00:12:34Z"
 });
+
+// 2 January 2027 — retain the original Gaza permalink.
+for (const item of [
+  {
+    "id": "news-tunisia-wages-pensions-20270102",
+    "section": "maghreb",
+    "cat": "المغرب العربي",
+    "catFr": "Maghreb",
+    "title": "تونس ترفع أجور موظفين بين 90 و120 دينارًا شهريًا وتعدّل معاشات التقاعد",
+    "titleFr": "Tunisie : hausse mensuelle de 90 à 120 dinars dans le secteur public et revalorisation des pensions",
+    "desc": "دخلت في تونس، الجمعة أول يناير، الدفعة الثانية من الزيادات المبرمجة في الأجور ومعاشات التقاعد ضمن برنامج يمتد من 2026 إلى 2028.",
+    "descFr": "La deuxième tranche du programme tunisien de revalorisation des salaires et des pensions pour 2026-2028 est entrée en vigueur vendredi 1er janvier.",
+    "full": "دخلت في تونس، الجمعة أول يناير، الدفعة الثانية من الزيادات المبرمجة في الأجور ومعاشات التقاعد ضمن برنامج يمتد من 2026 إلى 2028.\n\nوتتراوح الزيادة الشهرية في الوظيفة العمومية والمنشآت العمومية المعنية بين 90 و120 دينارًا تونسيًا بحسب الصنف المهني. وفي القطاع الخاص غير الزراعي المشمول بالاتفاقيات القطاعية المشتركة، ترتفع الأجور الأساسية ومنحتا النقل والحضور بنسبة 5%.\n\nوبلغ الأجر الأدنى المضمون لنظام العمل 48 ساعة أسبوعيًا 582 دينارًا و400 مليم شهريًا. ويختلف أثر الزيادة على المتقاعدين باختلاف أنظمة التقاعد ومدى ارتباط معاشاتهم بالأجر الأدنى.",
+    "fullFr": "La deuxième tranche du programme tunisien de revalorisation des salaires et des pensions pour 2026-2028 est entrée en vigueur vendredi 1er janvier.\n\nLa hausse mensuelle va de 90 à 120 dinars selon la catégorie professionnelle dans la fonction publique et les entreprises publiques concernées. Dans le secteur privé non agricole couvert par les conventions collectives sectorielles, les salaires de base et les indemnités de transport et de présence progressent de 5 %.\n\nLe salaire minimum garanti atteint 582,400 dinars par mois pour 48 heures hebdomadaires. La revalorisation des pensions dépend du régime de retraite et de leur indexation éventuelle sur le salaire minimum.",
+    "credit": "أوراق نقدية تونسية · صورة توضيحية من Tuniscope",
+    "creditFr": "Billets tunisiens · Illustration Tuniscope",
+    "image": "https://www.tuniscope.com/uploads/images/content/argent-121125-v.jpg",
+    "imageCreditUrl": "https://www.tuniscope.com/ar/article/446253/actu-arabe/arabe/augmentation-salaire-smig-tunisie-4590117",
+    "source": "Tunisie Numérique",
+    "sourceUrl": "https://ar.tunisienumerique.com/%D8%A7%D9%84%D8%A3%D8%AC%D9%88%D8%B1-%D9%88%D8%AC%D8%B1%D8%A7%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D8%AA%D9%82%D8%A7%D8%B9%D8%AF-%D9%88%D8%A7%D9%84%D8%A3%D8%AC%D8%B1-%D8%A7%D9%84%D8%A3%D8%AF%D9%86%D9%89/",
+    "detailSources": [
+      {
+        "label": "Tunisie Numérique",
+        "url": "https://ar.tunisienumerique.com/%D8%A7%D9%84%D8%A3%D8%AC%D9%88%D8%B1-%D9%88%D8%AC%D8%B1%D8%A7%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D8%AA%D9%82%D8%A7%D8%B9%D8%AF-%D9%88%D8%A7%D9%84%D8%A3%D8%AC%D8%B1-%D8%A7%D9%84%D8%A3%D8%AF%D9%86%D9%89/"
+      },
+      {
+        "label": "Tuniscope",
+        "url": "https://www.tuniscope.com/ar/article/446253/actu-arabe/arabe/augmentation-salaire-smig-tunisie-4590117"
+      }
+    ],
+    "dateISO": "2027-01-02",
+    "date": "2 يناير 2027",
+    "publishedAt": "2027-01-02T00:24:18.000Z"
+  },
+  {
+    "id": "news-nouakchott-art-environment-20270102",
+    "section": "culture",
+    "cat": "ثقافة",
+    "catFr": "Culture",
+    "title": "أكثر من 30 عملاً تشكيليًا عن البيئة في معرض بنواكشوط",
+    "titleFr": "À Nouakchott, plus de 30 œuvres explorent le rapport à l’environnement",
+    "desc": "عرض أكثر من 15 طالبًا في المعهد الوطني للفنون بنواكشوط حصيلة ثلاثة أشهر من العمل على موضوع البيئة، في معرض ضم أكثر من 30 عملًا تشكيليًا.",
+    "descFr": "Plus de quinze élèves de l’Institut national des arts ont présenté à Nouakchott plus de trente œuvres réalisées au cours de trois mois de travail sur l’environnement.",
+    "full": "عرض أكثر من 15 طالبًا في المعهد الوطني للفنون بنواكشوط حصيلة ثلاثة أشهر من العمل على موضوع البيئة، في معرض ضم أكثر من 30 عملًا تشكيليًا.\n\nواحتضن مقر المعهد مساء الجمعة أول يناير معرض «مخرجات ورشة البيئة»، الذي جمع أعمال الطلبة مع نهاية فترة التكوين.\n\nوربط مدير المعهد عبد الباقي محمد بين نظرة الفنان إلى بيئته وبين الذاكرة والهوية. ودعا الطلبة إلى مواصلة التجريب بعد انتهاء الورشة، بحثًا عن لغة بصرية تميز أعمال كل منهم.",
+    "fullFr": "Plus de quinze élèves de l’Institut national des arts ont présenté à Nouakchott plus de trente œuvres réalisées au cours de trois mois de travail sur l’environnement.\n\nL’exposition, organisée vendredi soir 1er janvier dans les locaux de l’Institut, réunissait les créations issues de l’atelier consacré à ce thème.\n\nPour le directeur de l’Institut, Abdel Baki Mohamed, le regard porté sur l’environnement touche à la mémoire et à l’identité. Il a invité les élèves à poursuivre leurs expérimentations pour développer chacun leur propre langage visuel.",
+    "credit": "افتتاح المعرض في المعهد الوطني للفنون بنواكشوط · الوكالة الموريتانية للأنباء",
+    "creditFr": "Ouverture de l’exposition à l’Institut national des arts · AMI",
+    "image": "https://ami.mr/_img?u=https%3A%2F%2Fami.mr%2Fsecure%2Fapi%2Fpublic%2Fimages%2Fnews%2F61fd6aefb6be40d899020aa62194a8dd.webp&w=1000",
+    "imageCreditUrl": "https://ami.mr/category/%D8%AB%D9%82%D8%A7%D9%81%D8%A9/article/209933-%D8%A7%D9%84%D9%85%D8%B9%D9%87%D8%AF-%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A-%D9%84%D9%84%D9%81%D9%86%D9%88%D9%86-%D9%8A%D9%86%D8%B8%D9%85-%D9%85%D8%B9%D8%B1%D8%B6%D8%A7-%D9%84%D9%84%D9%81%D9%86-%D8%A7%D9%84%D8%AA%D8%B4%D9%83%D9%8A%D9%84%D9%8A",
+    "source": "الوكالة الموريتانية للأنباء",
+    "sourceUrl": "https://ami.mr/category/%D8%AB%D9%82%D8%A7%D9%81%D8%A9/article/209933-%D8%A7%D9%84%D9%85%D8%B9%D9%87%D8%AF-%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A-%D9%84%D9%84%D9%81%D9%86%D9%88%D9%86-%D9%8A%D9%86%D8%B8%D9%85-%D9%85%D8%B9%D8%B1%D8%B6%D8%A7-%D9%84%D9%84%D9%81%D9%86-%D8%A7%D9%84%D8%AA%D8%B4%D9%83%D9%8A%D9%84%D9%8A",
+    "detailSources": [
+      {
+        "label": "الوكالة الموريتانية للأنباء",
+        "url": "https://ami.mr/category/%D8%AB%D9%82%D8%A7%D9%81%D8%A9/article/209933-%D8%A7%D9%84%D9%85%D8%B9%D9%87%D8%AF-%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A-%D9%84%D9%84%D9%81%D9%86%D9%88%D9%86-%D9%8A%D9%86%D8%B8%D9%85-%D9%85%D8%B9%D8%B1%D8%B6%D8%A7-%D9%84%D9%84%D9%81%D9%86-%D8%A7%D9%84%D8%AA%D8%B4%D9%83%D9%8A%D9%84%D9%8A"
+      }
+    ],
+    "dateISO": "2027-01-02",
+    "date": "2 يناير 2027",
+    "publishedAt": "2027-01-02T00:24:19.000Z"
+  },
+  {
+    "id": "news-gaza-renewed-violence-20270101",
+    "section": "middleeast",
+    "cat": "الشرق الأوسط",
+    "catFr": "Moyen-Orient",
+    "title": "ارتفاع حصيلة قصف جيش الاحتلال الإسرائيلي على غزة إلى 20 شهيدًا في أول أيام العام",
+    "titleFr": "Gaza : le bilan des frappes israéliennes du 1er janvier monte à 20 morts",
+    "desc": "ارتفعت حصيلة قصف جيش الاحتلال الإسرائيلي على قطاع غزة منذ فجر الجمعة أول يناير إلى 20 شهيدًا، بينهم أطفال ونساء، وفق مصدر طبي فلسطيني.",
+    "descFr": "Le bilan des frappes de l’armée israélienne dans la bande de Gaza depuis l’aube du vendredi 1er janvier est passé à 20 morts, dont des femmes et des enfants, selon une source médicale palestinienne.",
+    "full": "ارتفعت حصيلة قصف جيش الاحتلال الإسرائيلي على قطاع غزة منذ فجر الجمعة أول يناير إلى 20 شهيدًا، بينهم أطفال ونساء، وفق مصدر طبي فلسطيني.\n\nوفي دير البلح وسط القطاع، استشهد فلسطينيان وأصيب آخرون إثر قصف استهدف سطح منزل لعائلة العزايزة في شارع المزرعة شرقي المدينة.\n\nوسبق ذلك استشهاد فلسطينيين اثنين في غارتين متزامنتين على وسط القطاع وشماله. وتخص الحصيلة المعلنة هجمات الجمعة، وقد ارتفعت مع ورود تقارير طبية من مناطق متفرقة.",
+    "fullFr": "Le bilan des frappes de l’armée israélienne dans la bande de Gaza depuis l’aube du vendredi 1er janvier est passé à 20 morts, dont des femmes et des enfants, selon une source médicale palestinienne.\n\nÀ Deir al-Balah, dans le centre du territoire, deux Palestiniens ont été tués et plusieurs autres blessés lorsqu’une frappe a touché le toit de la maison de la famille Al-Azayza, rue Al-Mazraa, dans l’est de la ville.\n\nDeux autres Palestiniens avaient auparavant été tués dans deux frappes simultanées dans le centre et le nord du territoire. Le bilan porte sur les attaques de vendredi.",
+    "credit": "قطاع غزة، 1 يناير 2027 · رويترز عبر التلفزيون العربي",
+    "creditFr": "Bande de Gaza, 1er janvier 2027 · Reuters via Al Araby TV",
+    "image": "https://www.alaraby.com/sites/default/files/styles/d08_standard/public/2027-01/2027-01-01T093314Z_1973887034_RC2IJPAHAXQZ_RTRMADP_3_ISRAEL-PALESTINIANS-GAZA.JPG?h=8c8994dd&itok=LobSI4eN",
+    "imageCreditUrl": "https://www.alaraby.com/news/%D9%82%D8%B5%D9%81-%D8%B9%D9%84%D9%89-%D8%BA%D8%B2%D8%A9-20-%D8%B4%D9%87%D9%8A%D8%AF%D9%8B%D8%A7-%D9%81%D9%8A-%D8%A7%D9%84%D9%82%D8%B7%D8%A7%D8%B9-%D9%85%D9%86%D8%B0-%D9%81%D8%AC%D8%B1-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D8%A3%D9%88%D9%84-%D9%85%D9%86-2027",
+    "source": "التلفزيون العربي",
+    "sourceUrl": "https://www.alaraby.com/news/%D9%82%D8%B5%D9%81-%D8%B9%D9%84%D9%89-%D8%BA%D8%B2%D8%A9-20-%D8%B4%D9%87%D9%8A%D8%AF%D9%8B%D8%A7-%D9%81%D9%8A-%D8%A7%D9%84%D9%82%D8%B7%D8%A7%D8%B9-%D9%85%D9%86%D8%B0-%D9%81%D8%AC%D8%B1-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D8%A3%D9%88%D9%84-%D9%85%D9%86-2027",
+    "detailSources": [
+      {
+        "label": "التلفزيون العربي",
+        "url": "https://www.alaraby.com/news/%D9%82%D8%B5%D9%81-%D8%B9%D9%84%D9%89-%D8%BA%D8%B2%D8%A9-20-%D8%B4%D9%87%D9%8A%D8%AF%D9%8B%D8%A7-%D9%81%D9%8A-%D8%A7%D9%84%D9%82%D8%B7%D8%A7%D8%B9-%D9%85%D9%86%D8%B0-%D9%81%D8%AC%D8%B1-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D8%A3%D9%88%D9%84-%D9%85%D9%86-2027"
+      },
+      {
+        "label": "Associated Press",
+        "url": "https://apnews.com/article/3146a7e926615db6aff7d5af380fd843"
+      },
+      {
+        "label": "Reuters",
+        "url": "https://www.reuters.com/world/middle-east/israeli-strikes-kill-nine-gaza-palestinian-health-officials-say-2027-01-01/"
+      }
+    ],
+    "dateISO": "2027-01-02",
+    "date": "2 يناير 2027",
+    "originalPublishedAt": "2027-01-01T13:08:08.056Z",
+    "detailMethod": "تحديث لحصيلة الأول من يناير على رابط الخبر الأصلي، استنادًا إلى إفادة طبية نقلها التلفزيون العربي.",
+    "detailMethodFr": "Bilan du 1er janvier actualisé selon les informations médicales rapportées par Al Araby TV.",
+    "publishedAt": "2027-01-02T00:24:20.000Z"
+  },
+  {
+    "id": "alhidaa-report-nouadhibou-fishermen-20270102",
+    "section": "mauritania",
+    "cat": "تقارير صحيفة الحِداء",
+    "catFr": "Rapports d’ALHIDAA",
+    "title": "حين لا يكفي البحر.. صيادو نواذيبو يبحثون عن رزق بديل",
+    "titleFr": "À Nouadhibou, quand la pêche au poulpe ne nourrit plus les familles",
+    "desc": "على شاطئ نواذيبو، ينشغل الحسين مع زملائه بإعداد شباك لصيد الأسماك السطحية. أمضى سنوات يقود رحلات صيد الأخطبوط، لكنه قرر هذا الموسم أن يتركه مؤقتًا بعدما عاد من البحر بعائد لا يغطي كلفة الخروج إليه.",
+    "descFr": "Sur la plage de Nouadhibou, El Houssein prépare avec ses collègues des filets destinés aux poissons pélagiques. Après des années à diriger des sorties de pêche au poulpe, il suspend cette activité. Cette saison, les recettes ne couvraient plus les frais de sortie.",
+    "full": "على شاطئ نواذيبو، ينشغل الحسين مع زملائه بإعداد شباك لصيد الأسماك السطحية. أمضى سنوات يقود رحلات صيد الأخطبوط، لكنه قرر هذا الموسم أن يتركه مؤقتًا بعدما عاد من البحر بعائد لا يغطي كلفة الخروج إليه.\n\nجاء الحسين من بومديد بولاية العصابة، على بعد مئات الكيلومترات من الساحل. وفي شهادته عن المواسم السابقة، يتذكر رحلات كان عائد الواحدة منها على البحارة يصل إلى نحو 200 ألف أوقية قديمة.\n\nأما هذا الموسم، فيقول إنه أنفق نحو 40 ألف أوقية قديمة ليتجهز للعمل، ثم وجد نفسه بلا مدخرات. والرقمان يصفان جانبين مختلفين من تجربته، أحدهما عائد رحلة في مواسم سابقة والآخر ما دفعه شخصيًا للاستعداد للموسم الحالي.\n\nوبين انتظار تحسن أسعار الأخطبوط وتدبير مصروف البيت، اختار الحسين وزملاء له تغيير ما يصطادونه. فالتزامات أسرهم لا تنتظر عودة الأسعار إلى مستويات تتيح لهم تغطية النفقات.\n\nولا يعرف البحارة بعدُ كم ستدر عليهم الشباك التي يجهزونها. لكنهم يستطيعون مواصلة العمل في البحر، مع إبقاء باب العودة إلى الأخطبوط مفتوحًا إذا تحسنت مردوديته.",
+    "fullFr": "Sur la plage de Nouadhibou, El Houssein prépare avec ses collègues des filets destinés aux poissons pélagiques. Après des années à diriger des sorties de pêche au poulpe, il suspend cette activité. Cette saison, les recettes ne couvraient plus les frais de sortie.\n\nOriginaire de Boumdeid, dans l’Assaba, à des centaines de kilomètres du littoral, il se souvient de sorties qui rapportaient aux marins jusqu’à 200 000 anciennes ouguiyas lors des saisons précédentes.\n\nCette fois, il dit avoir engagé près de 40 000 anciennes ouguiyas pour se préparer à travailler et se retrouver sans économies. Le premier montant correspond aux recettes d’une sortie passée, le second à ses propres dépenses de préparation cette saison.\n\nLes dépenses familiales ne peuvent attendre une remontée du prix du poulpe. Avec plusieurs collègues, il a donc choisi de changer d’espèce cible.\n\nLe revenu de cette nouvelle pêche reste incertain. Elle permet néanmoins à ces marins de poursuivre leur métier en attendant de pouvoir, si les conditions le permettent, revenir au poulpe.",
+    "credit": "بحارة يجهزون شباكهم في نواذيبو · صحراء ميديا",
+    "creditFr": "Des pêcheurs préparent leurs filets à Nouadhibou · Sahara Médias",
+    "image": "https://b3002856.assetcdn.net/2.0/3002856/wp-content/uploads/2027/01/2fa8f73b-f01f-4e77-9ce2-313c78b31d20.jpg?lossy=2&strip=1&webp=1",
+    "imageCreditUrl": "https://saharamedias.net/272586/",
+    "source": "صحراء ميديا · شهادات البحارة، محمد يوسف",
+    "sourceUrl": "https://saharamedias.net/272586/",
+    "detailSources": [
+      {
+        "label": "صحراء ميديا · شهادات البحارة، محمد يوسف",
+        "url": "https://saharamedias.net/272586/"
+      }
+    ],
+    "dateISO": "2027-01-02",
+    "date": "2 يناير 2027",
+    "detailMethod": "تقرير مبني على شهادات بحارة جمعها محمد يوسف لصحراء ميديا في نواذيبو. تعكس الأرقام تجربة فردية.",
+    "detailMethodFr": "Synthèse de témoignages recueillis par Mohamed Youssef pour Sahara Médias à Nouadhibou. Les chiffres décrivent une expérience individuelle.",
+    "publishedAt": "2027-01-02T00:24:21.000Z"
+  },
+  {
+    "id": "news-mauritania-property-notary-20270102",
+    "section": "mauritania",
+    "cat": "موريتانيا",
+    "catFr": "Mauritanie",
+    "title": "موريتانيا تُلزم بتوثيق بيع العقارات المسجلة وتخفّض رسوم التسجيل إلى النصف",
+    "titleFr": "Mauritanie : acte notarié obligatoire pour les ventes immobilières et droits d’enregistrement réduits de moitié",
+    "desc": "يصبح اللجوء إلى موثق معتمد إلزاميًا في موريتانيا ابتداء من الاثنين 4 يناير 2027 لتحرير عقود بيع العقارات المسجلة أو التنازل عنها أو نقل ملكيتها.",
+    "descFr": "À compter du lundi 4 janvier 2027, les actes de vente, de cession ou de transfert de propriété de biens immobiliers immatriculés en Mauritanie devront être établis par un notaire agréé.",
+    "full": "يصبح اللجوء إلى موثق معتمد إلزاميًا في موريتانيا ابتداء من الاثنين 4 يناير 2027 لتحرير عقود بيع العقارات المسجلة أو التنازل عنها أو نقل ملكيتها.\n\nوقررت وزارة العقارات وأملاك الدولة والإصلاح العقاري خفض رسوم تسجيل عقود نقل الملكية من 2% إلى 1% لمدة 12 شهرًا. ويخص التخفيض رسوم التسجيل، بينما يقتصر شرط التوثيق الجديد على العقود التي تحرر اعتبارًا من تاريخ سريانه.\n\nوتبقى العقود المحررة قبل 4 يناير خاضعة للأحكام التي كانت نافذة عند تحريرها. وتقول الوزارة إن الإجراءين يهدفان إلى الحد من تزوير المعاملات وتشجيع المالكين على تسوية أوضاع عقاراتهم.",
+    "fullFr": "À compter du lundi 4 janvier 2027, les actes de vente, de cession ou de transfert de propriété de biens immobiliers immatriculés en Mauritanie devront être établis par un notaire agréé.\n\nLe ministère des Domaines, du Patrimoine de l’État et de la Réforme foncière a également annoncé une réduction des droits d’enregistrement sur les transferts de propriété. Le taux passe de 2 % à 1 % pour douze mois.\n\nLes actes établis avant le 4 janvier restent soumis aux règles en vigueur à la date de leur rédaction. Le ministère entend limiter les fraudes et encourager la régularisation des situations foncières.",
+    "credit": "صورة مرافقة لإعلان إجراءات التوثيق العقاري · TIG",
+    "creditFr": "Photo accompagnant l’annonce sur les actes notariés · TIG",
+    "image": "https://tig.mr/r7b/r62678.jpg/xl",
+    "imageCreditUrl": "https://tig.mr/contents/article/65714",
+    "source": "TIG",
+    "sourceUrl": "https://tig.mr/contents/article/65714",
+    "detailSources": [
+      {
+        "label": "TIG",
+        "url": "https://tig.mr/contents/article/65714"
+      },
+      {
+        "label": "تفاصيل",
+        "url": "https://tefassil.mr/ar/news/%D9%88%D8%B2%D8%A7%D8%B1%D8%A9-%D8%A7%D9%84%D8%B9%D9%82%D8%A7%D8%B1%D8%A7%D8%AA-%D8%AA%D9%84%D8%B2%D9%85-%D8%A8%D8%AA%D9%88%D8%AB%D9%8A%D9%82-%D8%B9%D9%82%D9%88%D8%AF-%D8%A7%D9%84%D8%A8%D9%8A%D8%B9-%D9%88%D8%AA%D8%AE%D9%81%D8%B6-%D8%B1%D8%B3%D9%88%D9%85-%D8%A7%D9%84%D8%AA%D8%B3%D8%AC%D9%8A%D9%84-%D8%A7%D9%84%D9%89-1-%D8%A7%D8%A8%D8%AA%D8%AF%D8%A7%D8%A1-%D9%85%D9%86-4-%D9%8A%D9%86%D8%A7%D9%8A%D8%B1"
+      }
+    ],
+    "dateISO": "2027-01-02",
+    "date": "2 يناير 2027",
+    "publishedAt": "2027-01-02T00:24:22.000Z"
+  }
+]) {
+  const index = stories.findIndex(s => s.id === item.id);
+  if (index < 0) stories.unshift(item);
+  else stories[index] = item;
+}
